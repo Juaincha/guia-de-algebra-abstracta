@@ -28,4 +28,4 @@ De las simetrías de un triángulo equilátero y del cubo de Rubik a la definici
 
 ### 4. [[Teoría de Anillos/index|Teoría de Anillos]]
 
-Las estructuras con suma y multiplicación, como los enteros, los enteros módulo $n$ y los polinomios. Parte de la definición de anillo y de cuerpo, sigue con los ideales, los anillos cociente y los homomorfismos, distingue los ideales primos de los maximales, y termina con la división de polinomios y el teorema chino del resto.
+Las estructuras con suma y multiplicación, como los enteros, los enteros módulo $n$ y los polinomios. Parte de la definición de anillo y de cuerpo, sigue con los ideales, los anillos cociente y los homomorfismos, distingue los ideales primos de los maximales, sigue con la división de polinomios y el teorema chino del resto, y termina con la factorización única, que explica por qué los enteros, los polinomios y los enteros de Gauss se descomponen en primos de una sola manera.

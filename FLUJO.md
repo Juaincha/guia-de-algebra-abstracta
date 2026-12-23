@@ -68,13 +68,18 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Ideales primos y maximales | ☑ | ☑ | Cocientes que son dominios o cuerpos. |
 | Anillos de polinomios | ☑ | — | División con resto, teorema del factor, cantidad de raíces y $\mathbb{C}=\mathbb{R}[x]/\langle x^2+1 \rangle$. |
 | Teorema chino del resto | ☑ | ☑ | Como isomorfismo de anillos, con sistemas de congruencias y unidades. |
+| Divisibilidad en un dominio | ⧗ | — | Asociados, irreducibles y primos, con $6$ factorizado de dos maneras en $\mathbb{Z}[\sqrt{-5}]$. |
+| Dominios euclidianos | ⧗ | ⧗ | $\mathbb{Z}$, $K[x]$ y $\mathbb{Z}[i]$, con el algoritmo de Euclides. |
+| Dominios de ideales principales | ⧗ | — | Máximo común divisor e identidad de Bézout demostrada; $\mathbb{Z}[x]$ no es DIP. |
+| Factorización única | ⧗ | — | Todo DIP es DFU; teorema fundamental de la aritmética. |
+| Enteros de Gauss | ⧗ | ⧗ | Teorema de Fermat de las sumas de dos cuadrados y clasificación de los primos de Gauss. |
+| Polinomios irreducibles | ⧗ | ⧗ | Lema de Gauss, criterio de Eisenstein y el cuerpo de cuatro elementos. |
 
 ## Próximos pasos
 
-La sección de Teoría de Anillos está publicada desde #26. Ideas para la próxima sección, si te parecen:
+La parte «Factorización» de Teoría de Anillos está en un pull request abierto. Idea para después, si te parece:
 
-1. **Más anillos:** dominios euclidianos y de ideales principales, factorización única, y $\mathbb{Z}[i]$ con los primos de Gauss.
-2. **Cuerpos:** extensiones, cuerpos finitos y construcciones con regla y compás.
+1. **Cuerpos:** extensiones, cuerpos finitos y construcciones con regla y compás. El cuerpo de cuatro elementos de *Polinomios irreducibles* ya es una primera puerta.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
