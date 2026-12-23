@@ -10,13 +10,13 @@ Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: la
 
 ### Parte 1: Bases
 - [[Introducción]]
-- [[Definiciones de grupo]] 
+- [[Definiciones de grupo]]
 - [[Propiedades básicas]]
 ### Parte 2: Grupos Importantes
 - [[Grupo diedral]]
 - [[Grupo simétrico]]
-- [[Grupo aditivo de enteros mod n]] 🚧
+- [[Grupo aditivo de enteros mod n]]
 
-### Parte 3: 
-- [[Biyectividad del producto y orden]] 🚧
-- [[Tablas de Cayley]] 🚧
+### Parte 3: Orden y tablas
+- [[Biyectividad del producto y orden]]
+- [[Tablas de Cayley]]
