@@ -54,4 +54,4 @@ Ya están escritos subgrupos, grupos cíclicos, Lagrange, isomorfismos, el teore
 
 Fuera de Teoría de Grupos quedan dos temas que la portada y el índice de Relaciones ya nombran: **lógica proposicional** y **relaciones de tolerancia**.
 
-Otras ideas pendientes de Central: rehacer las figuras de Particiones con el tamaño de letra de las demás y activar el índice de cada artículo en la barra lateral.
+Otra idea pendiente de Central: rehacer las figuras de Particiones con el tamaño de letra de las demás. El índice de cada artículo en la barra lateral ya está publicado desde el 21 de noviembre (IndiceEnExplorador en quartz.ts).
