@@ -47,7 +47,7 @@ Fijemos un elemento $a \in G$ y multipliquemos por $a$ a todos los elementos del
 >>
 >> Para $R_a$ el argumento es idéntico, usando la **cancelación por la derecha** para la inyectividad y $x=y·a^{-1}$ para la sobreyectividad.
 
-Si $G$ es finito, esto quiere decir que al multiplicar todos sus elementos por $a$ se obtienen otra vez todos los elementos de $G$, cada uno una sola vez, aunque en otro orden. Es decir, $L_a$ es una **permutación** de $G$, en el sentido de [[Grupo simétrico]].
+Si $G$ es finito, esto quiere decir que al multiplicar todos sus elementos por $a$ se obtienen otra vez todos los elementos de $G$, cada uno una sola vez, aunque en otro orden. Es decir, $L_a$ es una **permutación** de $G$, en el sentido de [[Grupo simétrico]]. Esta observación es la base del [[Teorema de Cayley]].
 
 ![[biyectividad-multiplicar-por-r.svg|Dos filas con los seis elementos de D3 en cajas de colores, unidas por flechas que llevan cada elemento de arriba a su producto por r abajo|620]]
 
