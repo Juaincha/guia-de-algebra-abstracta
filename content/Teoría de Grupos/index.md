@@ -31,4 +31,9 @@ Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: la
 - [[Teorema de Cayley]]
 - [[Subgrupos normales y grupos cociente]]
 - [[Primer teorema de isomorfía]]
+- [[Segundo y tercer teoremas de isomorfía]]
 - [[Producto directo de grupos]]
+
+### Parte 6: Permutaciones y acciones
+- [[Signo de una permutación y grupo alternante]]
+- [[Acciones de grupo y teorema órbita-estabilizador]]
