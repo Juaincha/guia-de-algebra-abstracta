@@ -48,7 +48,7 @@ Para hablar de una multiplicación iterada de un mismo elemento, podemos definir
 >[!definicion] Definición
 > Para todo $a \in G$, $n \in \mathbb{N}$, definimos $a^1=a$ y $a^{n+1}=a·a^n$.
 
-De esta forma, $a^n=a·a···a$, con $n$ factores. Para demostrar las propiedades de esta operación, utilizamos el principio de inducción.
+De esta forma, $a^n=a·a···a$, con $n$ factores. Para demostrar las propiedades de esta operación, utilizamos el [[Métodos de demostración#Inducción|principio de inducción]].
 
 >[!general] Suma de exponentes
 >>[!teorema] Teorema

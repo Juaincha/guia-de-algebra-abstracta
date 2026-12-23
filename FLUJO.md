@@ -21,6 +21,13 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Artículo | Texto | Figuras | Notas |
 | --- | :---: | :---: | --- |
 | Portada | ☑ | ☑ | Revisión de texto (#15, 2026-12-23). |
+| Lógica proposicional (índice) | ⧗ | ⧗ | Sección nueva, antes de Relaciones. Basada en tus apuntes «Lógica proposicional» (PDF), con correcciones y artículos agregados. |
+| Introducción a la lógica proposicional | ⧗ | ⧗ | Lenguaje, tablas de verdad y axiomas, como pediste. |
+| Teoremas básicos de la lógica | ⧗ | — | Tus teoremas, demostrados desde los axiomas. Se corrigió la unicidad del complemento. |
+| Los dieciséis conectivos | ⧗ | ⧗ | Nuevo: NAND, NOR, XOR, forma normal disyuntiva y conjuntos completos. |
+| Cuantificadores | ⧗ | — | Nuevo. |
+| Métodos de demostración | ⧗ | — | Nuevo, con enlaces a las demostraciones de la guía que usa cada método. |
+| Álgebra de Boole | ⧗ | ⧗ | Tus apuntes de Boole y conjuntos, completados con la inclusión. |
 | Relaciones (índice) | ☑ | ☑ | Revisión de texto (#15): se agrega la definición de relación binaria. |
 | Relaciones de equivalencia | ☑ | ☑ | |
 | Particiones | ☑ | ☑ | El texto de sus figuras es algo más chico que el de las demás. |
@@ -48,18 +55,17 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Ecuación de clases y centro de un grupo | ☑ | ☑ | Escrito (#21). Incluye los puntos fijos de un $p$-grupo y los grupos de orden $p^2$. |
 | Teorema de Cauchy | ☑ | ☑ | Escrito (#21), con la demostración de los collares. |
 | Teoremas de Sylow | ☑ | ☑ | Escrito (#21), con $A_4$ y los grupos de orden $15$. |
-| Grupos simples | ⧗ | ⧗ | En el pull request de la quinta tanda. Demuestra que $A_5$ es simple. |
-| Grupos abelianos finitos | ⧗ | ⧗ | En el pull request de la quinta tanda, con el teorema fundamental demostrado. |
-| Grupos de orden pequeño | ⧗ | ⧗ | En el pull request de la quinta tanda: lista hasta orden $10$, con $Q_8$. |
+| Grupos simples | ☑ | ☑ | Escrito (#23). Demuestra que $A_5$ es simple. |
+| Grupos abelianos finitos | ☑ | ☑ | Escrito (#23), con el teorema fundamental demostrado. |
+| Grupos de orden pequeño | ☑ | ☑ | Escrito (#23): lista hasta orden $10$, con $Q_8$. |
 
 ## Próximos pasos
 
-Con la quinta tanda, Teoría de Grupos cierra con la clasificación de los grupos simples, de los abelianos finitos y de los de orden pequeño. Lo que sigue sale de esta sección:
+Con la sección de lógica proposicional, la portada ya no nombra temas sin escribir, salvo las relaciones de tolerancia. Siguen:
 
-1. **Lógica proposicional:** la portada ya la nombra y aún no tiene sección.
-2. **Relaciones de tolerancia:** el índice de Relaciones ya la nombra.
-3. **Anillos:** una sección nueva, desde la definición hasta los ideales y los anillos cociente, con $\mathbb{Z}_n$ como ejemplo central.
+1. **Relaciones de tolerancia:** el índice de Relaciones ya la nombra.
+2. **Anillos:** una sección nueva, desde la definición hasta los ideales y los anillos cociente, con $\mathbb{Z}_n$ como ejemplo central.
 
-El pull request #22 oculta las fechas de escritura de los artículos.
+Las fechas de escritura de los artículos están ocultas desde #22.
 
 Otra idea pendiente de Central: rehacer las figuras de Particiones con el tamaño de letra de las demás. El índice de cada artículo en la barra lateral ya está publicado desde el 21 de noviembre (IndiceEnExplorador en quartz.ts).
