@@ -1,7 +1,7 @@
 ---
 description: "El grupo diedral, formado por las simetrías de un polígono regular de n lados: rotaciones, reflexiones y cómo se componen."
 ---
-El grupo diedral $(D_n,\circ)$ es el grupo de simetrías de un polígono regular de $n$ lados. Consideremos un $n$-gono y fijémonos en sus vértices. Luego, una simetría es una transformación del polígono que mantiene su forma general pero que varía la posición de sus vértices. Las dos simetrías básicas que cumplen esto son la rotación y la reflexión. Generalmente, nombramos los vértices del polígono en sentido antihorario, en orden alfabético o numérico.
+El grupo diedral $(D_n,\circ)$ es el grupo de simetrías de un polígono regular de $n$ lados. Consideremos un $n$-gono y fijémonos en sus vértices. Luego, una simetría es una transformación del polígono que mantiene su forma general, aunque puede cambiar la posición de sus vértices. Las dos simetrías básicas que cumplen esto son la rotación y la reflexión. Generalmente, nombramos los vértices del polígono en sentido antihorario, en orden alfabético o numérico.
 
 ![[grupo-diedral-pentagono.svg|Un pentágono regular con los vértices A, B, C, D y E en sentido antihorario, cada uno de un color|280]]
 
@@ -21,7 +21,7 @@ Ahora, si llamamos $s_A$ a la reflexión respecto al eje que pasa por el vértic
 
 Una observación importante es que reflejar a través del eje que pasa por cualquier vértice y el centro es equivalente a hacer una serie de rotaciones y después reflejar a través del eje que pasa por $A$ y el centro. Por ejemplo, en el pentágono de la figura, $s_B = s_A \circ r^{3}$ (¡verifícalo tú mismo!). Para evitar trabajar con tantos símbolos, no se escribe el símbolo de composición y se asume que si dos elementos están juntos es porque hay que hacer su composición. Esto se llama yuxtaposición. Luego tenemos $s_B=s_A \: r^{3}$. De esta misma forma, podemos obtener $s_C =s_A \: r$, $s_{AB}=s_Ar^4$, etc. Esto no es una demostración, pero se intuye que todas las reflexiones se pueden escribir como combinación de rotaciones y $s_A$. Por eso, lo que se suele hacer es olvidar el resto de reflexiones y llamar $s_A=s$.
 
-Con todo esto, el conjunto de todas las rotaciones y reflexiones del $n$-gono es $\{e,r,r^2,...,s_A,s_{AB},...\}=\{e,r,r^2,...r^{n-1},s,sr,sr^2,...sr^{n-1}\}$. Las potencias de $r$ llegan hasta $r^{n-1}$ porque $r^n=e$ y, por lo tanto, para cualquier $k$, $r^{n+k}=r^k$, de modo que ir más allá de $r^{n-1}$ da una potencia de $r$ que ya había aparecido en el conjunto.
+Con todo esto, el conjunto de todas las rotaciones y reflexiones del $n$-gono es $\{e,r,r^2,\dots,s_A,s_{AB},\dots\}=\{e,r,r^2,\dots,r^{n-1},s,sr,sr^2,\dots,sr^{n-1}\}$. Las potencias de $r$ llegan hasta $r^{n-1}$ porque $r^n=e$ y, por lo tanto, para cualquier $k$, $r^{n+k}=r^k$, de modo que ir más allá de $r^{n-1}$ da una potencia de $r$ que ya había aparecido en el conjunto.
 
 ## Propiedad mixta
 
@@ -52,13 +52,13 @@ Hasta ahora no se ha demostrado ninguna de estas afirmaciones. Hay varias formas
 >
 >*El pentágono en el plano complejo. Sus vértices están en la circunferencia unitaria, con el vértice principal en $1$, y $R_{360^\circ/n}$ los gira 72° en sentido antihorario.*
 >
-> Ahora, definimos $S: \mathbb{C} \rightarrow \mathbb{C}$ tal que, para todo $z \in \mathbb{C}$, $S(z)=e^{-i\theta}$, donde $\theta$ es el ángulo polar de $z$. Esto corresponde a una reflexión a través del eje formado por el vértice principal y el origen, es decir, el eje horizontal, porque $e^{-i\theta}=cos(-\theta)+isen(-\theta)=cos(\theta)-isen(\theta)$. Como la parte imaginaria cambia de signo, estamos reflejando respecto al eje real. Con estas dos funciones:
+> Ahora, definimos $S: \mathbb{C} \rightarrow \mathbb{C}$ tal que, para todo $z \in \mathbb{C}$, $S(z)=\overline{z}$, el conjugado de $z$. Para un vértice $z=e^{i\theta}$, esto da $S(z)=e^{-i\theta}$. Esto corresponde a una reflexión a través del eje formado por el vértice principal y el origen, es decir, el eje horizontal, porque $e^{-i\theta}=\cos(-\theta)+i\,\mathrm{sen}(-\theta)=\cos(\theta)-i\,\mathrm{sen}(\theta)$. Como la parte imaginaria cambia de signo, estamos reflejando respecto al eje real. Con estas dos funciones:
 >
 >1. Sea $Q(m): ({R_{360^\circ/n}})^m(z)=z·e^{2\pi im/n}$. $Q(1): R_{360^\circ/n}(z)=z·e^{2\pi i/n}$, que es la definición, por lo que $Q(1)$ es verdadera. Sea $Q(m)$ verdadera. Luego, $({R_{360^\circ/n}})^m(z)=z·e^{2\pi im/n}$. Componiendo ambos lados con $R_{360^\circ/n}$, obtenemos $({R_{360^\circ/n}})^{m+1}(z)=R_{360^\circ/n}(z·e^{2\pi im/n})=z·e^{2\pi im/n}·e^{2\pi i/n}=z·e^{2\pi i(m+1)/n}$, que es precisamente $Q(m+1)$. Como $Q(1)$ es verdadera y $Q(m) \implies Q(m+1)$, por inducción, para todo $m\in \mathbb{N}$, $({R_{360^\circ/n}})^m(z)=z·e^{2\pi im/n}$. Con esta identidad, tenemos $({R_{360^\circ/n}})^n(z)=z·e^{2\pi in/n}=z·e^{2\pi i}=z$. Luego $({R_{360^\circ/n}})^n$ deja constante cada vértice, por lo que $({R_{360^\circ/n}})^n=e_N$.
 >
->2. $S^2=S \circ S(z)$. Sea $z=e^{i\theta}$. Luego, $S(z)=e^{-i\theta}=e^{i(-\theta)}$. Como $S(z)$ es de la forma $e^{i\alpha}$ con $\alpha=-\theta$, $S \circ S(z)=e^{-i\alpha}=e^{-i(-\theta)}=e^{i\theta}=z$. Como $S^2$ deja constante cada vértice, $S^2=e_N$.
+>2. $S^2(z)=S \circ S(z)$. Sea $z=e^{i\theta}$. Luego, $S(z)=e^{-i\theta}=e^{i(-\theta)}$. Como $S(z)$ es de la forma $e^{i\alpha}$ con $\alpha=-\theta$, $S \circ S(z)=e^{-i\alpha}=e^{-i(-\theta)}=e^{i\theta}=z$. Como $S^2$ deja constante cada vértice, $S^2=e_N$.
 >
->3. $SR_{360^\circ/n}S=S \circ R_{360^\circ/n} \circ S(z)$. Sea $z=e^{i\theta}$. Luego, $S \circ R_{360^\circ/n} \circ S(z) = S \circ R_{360^\circ/n}(e^{-i\theta})=S(e^{-i\theta}·e^{2\pi i/n})=S(e^{i((2\pi /n)-\theta)})=e^{-i((2\pi /n)-\theta)}=e^{i((\theta-2\pi /n))}=z·e^{-i2\pi /n}$. Para verificar que es el inverso, podemos componer con $R_{360^\circ/n}$. $SR_{360^\circ/n}S \circ R_{360^\circ/n}(z)=SR_{360^\circ/n}S(e^{i\theta}·e^{2\pi i/n})= SR_{360^\circ/n} S(e^{i((2\pi /n)+\theta)})=e^{i((2\pi /n)+\theta)}·e^{-i2\pi /n}=e^{i((2\pi /n)+\theta -(2\pi /n))}=e^{i\theta}=z$. Luego $(SR_{360^\circ/n}S) R_{360^\circ/n}=e_N$, por lo que $SR_{360^\circ/n}S=(R_{360^\circ/n})^{-1}$.
+>3. $SR_{360^\circ/n}S(z)=S \circ R_{360^\circ/n} \circ S(z)$. Sea $z=e^{i\theta}$. Luego, $S \circ R_{360^\circ/n} \circ S(z) = S \circ R_{360^\circ/n}(e^{-i\theta})=S(e^{-i\theta}·e^{2\pi i/n})=S(e^{i((2\pi /n)-\theta)})=e^{-i((2\pi /n)-\theta)}=e^{i(\theta-2\pi /n)}=z·e^{-i2\pi /n}$. Para verificar que es el inverso, podemos componer con $R_{360^\circ/n}$. $SR_{360^\circ/n}S \circ R_{360^\circ/n}(z)=SR_{360^\circ/n}S(e^{i\theta}·e^{2\pi i/n})= SR_{360^\circ/n} S(e^{i((2\pi /n)+\theta)})=e^{i((2\pi /n)+\theta)}·e^{-i2\pi /n}=e^{i((2\pi /n)+\theta -(2\pi /n))}=e^{i\theta}=z$. Luego $(SR_{360^\circ/n}S) R_{360^\circ/n}=e_N$, por lo que $SR_{360^\circ/n}S=(R_{360^\circ/n})^{-1}$.
 >
 > Con esto, se obtiene $({R_{360^\circ/n}})^n=e_N$, $S^2=e_N$ y $SR_{360^\circ/n}S=(R_{360^\circ/n})^{-1}$.
 
@@ -67,7 +67,7 @@ Hasta ahora no se ha demostrado ninguna de estas afirmaciones. Hay varias formas
 Ahora viene la parte más importante: demostrar que, a partir de las relaciones $r^n=e$, $s^2=e$ y $srs=r^{-1}$, el conjunto $D_n$ es un grupo.
 
 >[!teorema] Teorema
-> Sea $D_n=\{e,r,r^2,...r^{n-1},s,sr,sr^2,...sr^{n-1}\}$ tal que se cumplen:
+> Sea $D_n=\{e,r,r^2,\dots,r^{n-1},s,sr,sr^2,\dots,sr^{n-1}\}$ tal que se cumplen:
 > 1. $\circ$ es una operación asociativa en $D_n$, que también denotamos por yuxtaposición.
 > 2. Para todo $a\in D_n$, $ea=a$.
 > 3. $r^n=e$, $s^2=e$ y $srs=r^{n-1}$.
@@ -75,7 +75,7 @@ Ahora viene la parte más importante: demostrar que, a partir de las relaciones 
 > Luego, $(D_n,\circ)$ es un grupo.
 
 >[!demostracion] Demostración
-> Sea $D_n=\{e,r,r^2,...r^{n-1},s,sr,sr^2,...sr^{n-1}\}$ y $r^n=e$, $s^2=e$, $srs=r^{n-1}$. Queremos mostrar que se cumplen los cuatro axiomas de grupo. Dejamos la clausura para el final porque usa una propiedad que demostraremos al estudiar el inverso. Para efectos de esta demostración, $x\in [0,n-1]$ indica que $x$ es entero.
+> Sea $D_n=\{e,r,r^2,\dots,r^{n-1},s,sr,sr^2,\dots,sr^{n-1}\}$ y $r^n=e$, $s^2=e$, $srs=r^{n-1}$. Queremos mostrar que se cumplen los cuatro axiomas de grupo. Dejamos la clausura para el final porque usa una propiedad que demostraremos al estudiar el inverso. Para efectos de esta demostración, $x\in [0,n-1]$ indica que $x$ es un entero entre $0$ y $n-1$.
 > 
 > 1. Por hipótesis, la operación $\circ$ es asociativa. Por lo tanto se cumple el axioma de asociatividad en $(D_n,\circ)$.
 > 2. Para el neutro, por hipótesis $e$ es el neutro. Por lo tanto se cumple el axioma de neutro en $(D_n,\circ)$.

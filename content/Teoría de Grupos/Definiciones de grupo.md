@@ -8,7 +8,7 @@ description: La definición de grupo con sus cuatro axiomas, la bilateralidad de
 > 1. Para todo $a,b \in G$ tenemos $a·b \in G$. Esta propiedad se conoce como **clausura**.
 > 2. Para todo $a,b,c \in G$ se cumple $(a·b)·c=a·(b·c)$. Esta propiedad se llama **asociatividad**.
 > 3. Existe un $e \in G$ tal que, para todo $a \in G$, $e·a=a$. A $e$ se le conoce como **elemento neutro**.
-> 4. Para todo $a \in G$ existe un $b \in G$ tal que $b·a=e$, donde $e$ está dado por el axioma anterior. $b$ se denota $a^{-1}$ y se conoce como **inverso**.
+> 4. Para todo $a \in G$ existe un $b \in G$ tal que $b·a=e$, donde $e$ está dado por el axioma anterior. $b$ se denota $a^{-1}$ y se conoce como **inverso**. En [[Propiedades básicas]] demostraremos que este $b$ es único, lo que justifica darle un nombre propio.
 
 Una operación binaria es simplemente una operación que toma dos elementos y entrega un resultado. Cuando el grupo es $G$ y la operación es $·$, el grupo se denota $(G,·)$. Generalmente, cuando el grupo es abstracto, $·$ se llama multiplicación o simplemente operación. De esta definición se desprenden varias propiedades. Es muy importante considerar que si $a=b$, entonces podemos aplicar la regla de sustitución ya que son exactamente el mismo objeto, y también podemos realizar la misma operación a ambos lados. Ahora, las propiedades fundamentales de los grupos son:
 
@@ -17,14 +17,14 @@ Una operación binaria es simplemente una operación que toma dos elementos y en
 >> Para todo $a \in G$ existe un $a^{-1} \in G$ tal que $a^{-1}·a=a·a^{-1}=e$.
 >
 >>[!demostracion] Demostración
->>Por el axioma de **neutro**, existe un $e_1 \in G$ tal que para todo $a \in G$, $e_1·a=a$. Luego el axioma de **inverso** asegura que para todo $a \in G$ existe un $b\in G$ tal que $b·a=e_1$. Tengamos $(b·a)·b$, que existe por el axioma de **clausura**. Como $b·a=e_1$, sustituyendo obtenemos $(b·a)·b= e_1·b=b$. Por lo tanto $(b·a)·b=b$. Por el axioma de **inverso**, existe un $c \in G$ tal que $c·b=e_1$. Multiplicando a ambos lados de $(b·a)·b=b$ por $c$ por la izquierda, obtenemos $c·((b·a)·b)=c·b$. Por el axioma de **asociatividad**, $c·((b·a)·b)=(c·(b·a))·b=((c·b)·a)·b$. Como $c·b=e_1$, sustituyendo obtenemos $((c·b)·a)·b=(e_1·a)·b=a·b$, y todo esto era igual a $c·b$. Luego, $a·b=c·b$. Como $c·b=e_1$, $a·b=e_1$. Además ya habíamos establecido que $b·a=e_1$. Por lo tanto existe un $e \in G$ tal que $a·b=b·a=e$.
+>>Por el axioma de **neutro**, existe un $e_1 \in G$ tal que para todo $a \in G$, $e_1·a=a$. Sea $a \in G$. El axioma de **inverso** asegura que existe un $b\in G$ tal que $b·a=e_1$. Tengamos $(b·a)·b$, que existe por el axioma de **clausura**. Como $b·a=e_1$, sustituyendo obtenemos $(b·a)·b= e_1·b=b$. Por lo tanto $(b·a)·b=b$. Por el axioma de **inverso**, existe un $c \in G$ tal que $c·b=e_1$. Multiplicando a ambos lados de $(b·a)·b=b$ por $c$ por la izquierda, obtenemos $c·((b·a)·b)=c·b$. Por el axioma de **asociatividad**, $c·((b·a)·b)=(c·(b·a))·b=((c·b)·a)·b$. Como $c·b=e_1$, sustituyendo obtenemos $((c·b)·a)·b=(e_1·a)·b=a·b$, y todo esto era igual a $c·b$. Luego, $a·b=c·b$. Como $c·b=e_1$, $a·b=e_1$. Además ya habíamos establecido que $b·a=e_1$. Por lo tanto el inverso $b=a^{-1}$ cumple $a^{-1}·a=a·a^{-1}=e_1$. Como $a \in G$ es arbitrario y $e_1$ es el neutro $e$ de la definición, para todo $a \in G$ existe un $a^{-1} \in G$ tal que $a^{-1}·a=a·a^{-1}=e$.
 
 >[!general] Bilateralidad del neutro
 >>[!teorema] Teorema
 >> Existe un $e \in G$ tal que, para todo $a \in G$, $e·a=a·e=a$.
 >
 >>[!demostracion] Demostración
->> Sea $a \in G$. Por el axioma de **inverso**, existe un $b\in G$ tal que $b·a=e_1$, tal que según el axioma del **neutro**, $e_1 \in G$ existe y satisface $e_1·a=a$. Tengamos $a·e_1$. Sustituyendo $e_1=b·a$, $a·e_1=a·(b·a)$. Por axioma de **asociatividad**, $a·(b·a)=(a·b)·a$. Por el teorema de **bilateralidad del inverso**, $a·b=e_1$. Sustituyendo, $(a·b)·a=e_1·a=a$. Por transitividad, $a·e_1=a$. Además, por axioma del **neutro** $e_1·a=a$. Como $a\in G$ es arbitrario, existe un $e_1 \in G$ tal que para todo $a\in G$, $e_1·a=a·e_1=a$.
+>> Por el axioma del **neutro**, existe un $e_1 \in G$ tal que, para todo $a \in G$, $e_1·a=a$. Sea $a \in G$. Por el axioma de **inverso**, existe un $b\in G$ tal que $b·a=e_1$. Tengamos $a·e_1$. Sustituyendo $e_1=b·a$, $a·e_1=a·(b·a)$. Por axioma de **asociatividad**, $a·(b·a)=(a·b)·a$. Por el teorema de **bilateralidad del inverso**, $a·b=e_1$. Sustituyendo, $(a·b)·a=e_1·a=a$. Por transitividad, $a·e_1=a$. Además, por axioma del **neutro** $e_1·a=a$. Como $a\in G$ es arbitrario, existe un $e_1 \in G$ tal que para todo $a\in G$, $e_1·a=a·e_1=a$.
 
 ## Tres definiciones equivalentes
 
@@ -82,14 +82,14 @@ Ahora vamos a practicar cómo demostrar si ciertos conjuntos con una operación 
 >> Primero, sabemos que el producto de dos números racionales resulta en otro número racional. Luego, sabemos que en los racionales $(a·b)·c=a·(b·c)$. Ahora, sabemos que existe un $e \in \mathbb{Q}$ tal que, para todo $a \in \mathbb{Q}$, $e·a=a$, con $e=1$ ya que $1·a=a$. Pero nuevamente falla el inverso. Sabemos que para todo $a \in \mathbb{Q} \setminus \{0\}$ existe un $b \in \mathbb{Q}$ tal que $b·a=1$, donde $b=\frac{1}{a}$. El problema es $0$: no existe un $b \in \mathbb{Q}$ tal que $b·0=1$. De hecho, sabemos que para todo $b \in \mathbb{Q}$ tenemos $b·0=0$. Como $0$ no tiene inverso multiplicativo, $(\mathbb{Q},·)$ no es un grupo.
 
 >[!ejercicio] Ejercicio
-> Demostrar si $(\mathbb{N},\wedge)$ es un grupo o no.
+> Demostrar si $(\mathbb{N},\star)$ es un grupo o no, donde $a \star b=a^b$.
 >>[!demostracion]- Solución
->> Primero, para todo $a,b\in \mathbb{N}$ tenemos $a^b \in \mathbb{N}$. Pero probemos la asociatividad: por un lado, $(a^b)^c=a^{bc}$. Por otro lado, $a^{(b^c)}= a^{b^c}$. Pero además $a^{bc} \neq a^{b^c}$ en general. Como falla la asociatividad, $(\mathbb{N},\wedge)$ no es un grupo.
+>> Primero, para todo $a,b\in \mathbb{N}$ tenemos $a \star b=a^b \in \mathbb{N}$, por lo que hay clausura. Pero probemos la asociatividad: por un lado, $(a \star b) \star c=(a^b)^c=a^{bc}$. Por otro lado, $a \star (b \star c)=a^{(b^c)}$. Estas dos expresiones no siempre coinciden. Por ejemplo, con $a=b=2$ y $c=3$, $(2 \star 2) \star 3=2^{2·3}=2^6=64$, mientras que $2 \star (2 \star 3)=2^{(2^3)}=2^8=256$. Como falla la asociatividad, $(\mathbb{N},\star)$ no es un grupo.
 
 >[!ejercicio] Ejercicio
 > Demostrar si $(\mathbb{Z},+)$ es un grupo o no.
 >>[!demostracion]- Solución
->> Sabemos que si $a,b,c \in \mathbb{Z}$ tenemos $a+b \in \mathbb{Z}$, por lo que se cumple la clausura, y $(a+b)+c=a+(b+c)$, por lo que hay asociatividad. Ahora al igual que con $\mathbb{N}_0$, existe un $e \in \mathbb{Z}$ tal que, para todo $a \in \mathbb{Z}$, $a+e=a$ con $e=0$. De este modo, existe el neutro. Por último, para todo $a \in \mathbb{Z}$, $-a \in \mathbb{Z}$ por lo que para todo $a \in \mathbb{Z}$ existe un $b \in \mathbb{Z}$ tal que $a+b=0$, con $b=-a$, de modo que existe el inverso. Al satisfacer los axiomas, $(\mathbb{Z},+)$ es un grupo.
+>> Sabemos que si $a,b,c \in \mathbb{Z}$ tenemos $a+b \in \mathbb{Z}$, por lo que se cumple la clausura, y $(a+b)+c=a+(b+c)$, por lo que hay asociatividad. Ahora, al igual que con $\mathbb{N}_0$, existe un $e \in \mathbb{Z}$ tal que, para todo $a \in \mathbb{Z}$, $a+e=a$ con $e=0$. De este modo, existe el neutro. Por último, para todo $a \in \mathbb{Z}$, $-a \in \mathbb{Z}$ por lo que para todo $a \in \mathbb{Z}$ existe un $b \in \mathbb{Z}$ tal que $a+b=0$, con $b=-a$, de modo que existe el inverso. Al satisfacer los axiomas, $(\mathbb{Z},+)$ es un grupo.
 
 ## Grupos abelianos
 
@@ -107,6 +107,6 @@ Una propiedad adicional que suele ser interesante de estudiar es la **conmutativ
 >[!ejercicio] Ejercicio
 > Demuestra que $(\mathbb{R} \setminus \{0\},·)$ es un grupo abeliano.
 >>[!demostracion]- Solución
->> Primero hay que demostrar que $(\mathbb{R} \setminus \{0\},·)$ es un grupo. Para todo $a,b\in\mathbb{R} \setminus \{0\}$ su producto es real no nulo. Por lo tanto, $a·b \in\mathbb{R} \setminus \{0\}$ y tenemos **clausura**. Además, para todo $a,b,c\in\mathbb{R} \setminus \{0\}$ tenemos $(a·b)·c=a·(b·c)$, por lo tanto tenemos **asociatividad**. Sabemos que existe un $e\in \mathbb{R}$ tal que para todo $a\in \mathbb{R}$ se cumple $e·a=a$, con $e=1$. Por lo tanto existe el **neutro**. Como $1 \neq 0$, $1 \in\mathbb{R} \setminus \{0\}$. Por último, sabemos que para todo $a\in \mathbb{R}$ distinto de cero, existe un $\frac{1}{a}$ distinto de cero tal que $\frac{1}{a}·a=1$. Luego existe el **inverso**.
+>> Primero hay que demostrar que $(\mathbb{R} \setminus \{0\},·)$ es un grupo. Para todo $a,b\in\mathbb{R} \setminus \{0\}$ su producto es real no nulo. Por lo tanto, $a·b \in\mathbb{R} \setminus \{0\}$ y tenemos **clausura**. Además, para todo $a,b,c\in\mathbb{R} \setminus \{0\}$ tenemos $(a·b)·c=a·(b·c)$, por lo tanto tenemos **asociatividad**. Sabemos que para todo $a\in \mathbb{R}$ se cumple $1·a=a$, y como $1 \neq 0$, $1 \in\mathbb{R} \setminus \{0\}$. Por lo tanto existe el **neutro**, con $e=1$. Por último, sabemos que para todo $a\in \mathbb{R}$ distinto de cero, existe un $\frac{1}{a}$ distinto de cero tal que $\frac{1}{a}·a=1$. Luego existe el **inverso**.
 >>
 >> Cumplidos los cuatro axiomas, $(\mathbb{R} \setminus \{0\},·)$ es un grupo. Por último, para todo $a,b\in \mathbb{R} \setminus \{0\}$ tenemos $a·b=b·a$. Por lo tanto $(\mathbb{R} \setminus \{0\},·)$ es un grupo abeliano.
