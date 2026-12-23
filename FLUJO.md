@@ -38,19 +38,21 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Grupos cíclicos | ☑ | ☑ | Escrito (#18). |
 | Clases laterales y teorema de Lagrange | ☑ | ☑ | Escrito (#18). |
 | Homomorfismos e isomorfismos | ☑ | ☑ | Escrito (#18), con la clasificación de los grupos cíclicos. |
-| Teorema de Cayley | ⧗ | ⧗ | En el pull request de la segunda tanda. |
-| Subgrupos normales y grupos cociente | ⧗ | ⧗ | En el pull request de la segunda tanda. Muestra que $\mathbb{Z}_n=\mathbb{Z}/n\mathbb{Z}$. |
-| Primer teorema de isomorfía | ⧗ | ⧗ | En el pull request de la segunda tanda, con $\mathbb{R}/\mathbb{Z} \cong S^1$. |
-| Producto directo de grupos | ⧗ | ⧗ | En el pull request de la segunda tanda. |
+| Teorema de Cayley | ☑ | ☑ | Escrito (#19). |
+| Subgrupos normales y grupos cociente | ☑ | ☑ | Escrito (#19). Muestra que $\mathbb{Z}_n=\mathbb{Z}/n\mathbb{Z}$. |
+| Primer teorema de isomorfía | ☑ | ☑ | Escrito (#19), con $\mathbb{R}/\mathbb{Z} \cong S^1$. |
+| Producto directo de grupos | ☑ | ☑ | Escrito (#19). |
+| Segundo y tercer teoremas de isomorfía | ⧗ | ⧗ | En el pull request de la tercera tanda, con el diamante de $4\mathbb{Z}$ y $6\mathbb{Z}$. |
+| Signo de una permutación y grupo alternante | ⧗ | ⧗ | En el pull request de la tercera tanda. Demuestra que $A_4$ no tiene subgrupos de orden $6$. |
+| Acciones de grupo y teorema órbita-estabilizador | ⧗ | ⧗ | En el pull request de la tercera tanda, con las órbitas del cuadrado. |
 
 ## Próximos pasos
 
-Ya están escritos subgrupos, grupos cíclicos, Lagrange, isomorfismos, el teorema de Cayley, subgrupos normales y cocientes, el primer teorema de isomorfía y el producto directo. Siguen, en orden:
+Ya están escritos los temas hasta el producto directo, y en la tercera tanda el signo y el grupo alternante, las acciones de grupo y los teoremas de isomorfía segundo y tercero. Siguen, en orden:
 
-1. **Signo de una permutación y grupo alternante:** permutaciones pares e impares, el homomorfismo signo y $A_n$ como su núcleo. Presenta $A_4$, el grupo de las rotaciones del tetraedro que aparece en Lagrange, y demuestra que no tiene subgrupos de orden $6$.
-2. **Acciones de grupo y teorema órbita-estabilizador:** explica por qué el tetraedro tiene $12=4·3$ rotaciones y da otra demostración del teorema de Cayley.
-3. **Segundo y tercer teoremas de isomorfía.**
-4. **Teoremas de Sylow:** el recíproco parcial de Lagrange para potencias de primos.
+1. **Teoremas de Sylow:** el recíproco parcial de Lagrange para potencias de primos, demostrado con acciones de grupo. Incluye el teorema de Cauchy.
+2. **Ecuación de clases y centro de un grupo:** la acción por conjugación, con la consecuencia de que un grupo de orden $p^2$ es abeliano.
+3. **Grupos simples:** por qué $A_5$ no tiene subgrupos normales propios, ligado a las rotaciones del icosaedro.
 
 Fuera de Teoría de Grupos quedan dos temas que la portada y el índice de Relaciones ya nombran: **lógica proposicional** y **relaciones de tolerancia**.
 

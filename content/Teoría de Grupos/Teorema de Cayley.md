@@ -41,7 +41,7 @@ Cuando $X=\{1,2,\dots,n\}$, $S_X$ es el grupo $S_n$ de [[Grupo simétrico]].
 >>
 >> Por lo tanto $\lambda$ es una biyección entre $G$ y $\mathrm{Im}\,\lambda$. Por **el núcleo y la imagen son subgrupos**, $\mathrm{Im}\,\lambda \leq S_G$, y $\lambda$, vista como función de $G$ en $\mathrm{Im}\,\lambda$, es un isomorfismo. Luego $G \cong \mathrm{Im}\,\lambda$, un subgrupo de $S_G$.
 
-Las referencias a **inyectividad y núcleo** y a **el núcleo y la imagen son subgrupos** son teoremas de [[Homomorfismos e isomorfismos]].
+Las referencias a **inyectividad y núcleo** y a **el núcleo y la imagen son subgrupos** son teoremas de [[Homomorfismos e isomorfismos]]. En [[Acciones de grupo y teorema órbita-estabilizador]] veremos que $\lambda$ es un caso particular de una idea más general, la de un grupo que actúa sobre un conjunto.
 
 ## Una tabla de Cayley son sus permutaciones
 

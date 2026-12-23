@@ -53,6 +53,8 @@ Notemos que el teorema anterior se usó dos veces, en sentidos opuestos: la dire
 
 Una clase lateral $t+\mathbb{Z}$ es el conjunto de reales que se diferencian de $t$ en un entero, es decir, los puntos que caen en el mismo lugar al enrollar la recta. Por eso $\mathbb{R}/\mathbb{Z}$ se puede pensar como "los reales módulo $1$", de la misma forma en que $\mathbb{Z}_n$ son los enteros módulo $n$.
 
+En [[Segundo y tercer teoremas de isomorfía]] usaremos este teorema dos veces más, eligiendo bien el homomorfismo, para relacionar cocientes entre sí.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio
