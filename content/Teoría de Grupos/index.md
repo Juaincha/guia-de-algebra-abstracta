@@ -37,3 +37,8 @@ Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: la
 ### Parte 6: Permutaciones y acciones
 - [[Signo de una permutación y grupo alternante]]
 - [[Acciones de grupo y teorema órbita-estabilizador]]
+
+### Parte 7: Teoremas de Sylow
+- [[Ecuación de clases y centro de un grupo]]
+- [[Teorema de Cauchy]]
+- [[Teoremas de Sylow]]

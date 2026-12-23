@@ -112,6 +112,8 @@ El **teorema de Lagrange** de [[Clases laterales y teorema de Lagrange]] dice qu
 >>
 >> Sea $\sigma$ un ciclo de tres elementos. Como $\sigma^3=\mathrm{id}$, $\sigma=\sigma^4=(\sigma^2)^2$. Aplicando lo anterior con $g=\sigma^2$, obtenemos $\sigma \in H$. Luego $H$ contiene a los $8$ ciclos de tres elementos y a la identidad, así que $|H| \geq 9>6$, lo cual es una contradicción. Por lo tanto no existe tal $H$.
 
+En [[Teorema de Cauchy]] y [[Teoremas de Sylow]] veremos qué parte del recíproco sí es cierta: hay subgrupos de orden $p$ para cada primo $p$ que divide al orden del grupo, y también de orden igual a la mayor potencia de $p$ que lo divide.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio
