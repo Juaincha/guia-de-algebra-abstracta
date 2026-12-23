@@ -26,5 +26,9 @@ Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: la
 - [[Grupos cíclicos]]
 - [[Clases laterales y teorema de Lagrange]]
 
-### Parte 5: Homomorfismos
+### Parte 5: Homomorfismos y cocientes
 - [[Homomorfismos e isomorfismos]]
+- [[Teorema de Cayley]]
+- [[Subgrupos normales y grupos cociente]]
+- [[Primer teorema de isomorfía]]
+- [[Producto directo de grupos]]

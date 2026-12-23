@@ -34,21 +34,23 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Grupo aditivo de enteros mod n | ☑ | ☑ | Escrito (#16). |
 | Biyectividad del producto y orden | ☑ | ☑ | Escrito (#16). |
 | Tablas de Cayley | ☑ | ☑ | Escrito (#16). |
-| Subgrupos | ⧗ | ⧗ | Escrito en el pull request de temas nuevos, con diagramas de subgrupos de $\mathbb{Z}_{12}$ y $D_3$. |
-| Grupos cíclicos | ⧗ | ⧗ | Escrito en el pull request de temas nuevos. |
-| Clases laterales y teorema de Lagrange | ⧗ | ⧗ | Escrito en el pull request de temas nuevos. |
-| Homomorfismos e isomorfismos | ⧗ | ⧗ | Escrito en el pull request de temas nuevos, con la clasificación de los grupos cíclicos. |
+| Subgrupos | ☑ | ☑ | Escrito (#18), con diagramas de subgrupos de $\mathbb{Z}_{12}$ y $D_3$. |
+| Grupos cíclicos | ☑ | ☑ | Escrito (#18). |
+| Clases laterales y teorema de Lagrange | ☑ | ☑ | Escrito (#18). |
+| Homomorfismos e isomorfismos | ☑ | ☑ | Escrito (#18), con la clasificación de los grupos cíclicos. |
+| Teorema de Cayley | ⧗ | ⧗ | En el pull request de la segunda tanda. |
+| Subgrupos normales y grupos cociente | ⧗ | ⧗ | En el pull request de la segunda tanda. Muestra que $\mathbb{Z}_n=\mathbb{Z}/n\mathbb{Z}$. |
+| Primer teorema de isomorfía | ⧗ | ⧗ | En el pull request de la segunda tanda, con $\mathbb{R}/\mathbb{Z} \cong S^1$. |
+| Producto directo de grupos | ⧗ | ⧗ | En el pull request de la segunda tanda. |
 
 ## Próximos pasos
 
-En orden, para que cada artículo se apoye en los anteriores. Los primeros cuatro de la lista anterior (subgrupos, grupos cíclicos, Lagrange e isomorfismos) ya están escritos.
+Ya están escritos subgrupos, grupos cíclicos, Lagrange, isomorfismos, el teorema de Cayley, subgrupos normales y cocientes, el primer teorema de isomorfía y el producto directo. Siguen, en orden:
 
-1. **Teorema de Cayley:** todo grupo es isomorfo a un grupo de permutaciones. Usa la biyectividad del producto, el grupo simétrico y los isomorfismos.
-2. **Subgrupos normales y grupos cociente:** cuándo las clases laterales izquierdas y derechas coinciden, y cómo se opera con ellas. Muestra que $\mathbb{Z}_n$ es el cociente $\mathbb{Z}/n\mathbb{Z}$.
-3. **Primer teorema de isomorfía:** $G/\ker \varphi \cong \mathrm{Im}\,\varphi$, con el ejemplo de $\mathbb{Z} \to \mathbb{Z}_n$.
-4. **Producto directo de grupos:** $\mathbb{Z}_2 \times \mathbb{Z}_2 \cong V$ y $\mathbb{Z}_2 \times \mathbb{Z}_3 \cong \mathbb{Z}_6$.
-5. **Signo de una permutación y grupo alternante:** para presentar $A_4$, el grupo de las rotaciones del tetraedro que aparece en Lagrange.
-6. **Acciones de grupo y teorema órbita-estabilizador:** explica por qué el tetraedro tiene $12=4·3$ rotaciones.
+1. **Signo de una permutación y grupo alternante:** permutaciones pares e impares, el homomorfismo signo y $A_n$ como su núcleo. Presenta $A_4$, el grupo de las rotaciones del tetraedro que aparece en Lagrange, y demuestra que no tiene subgrupos de orden $6$.
+2. **Acciones de grupo y teorema órbita-estabilizador:** explica por qué el tetraedro tiene $12=4·3$ rotaciones y da otra demostración del teorema de Cayley.
+3. **Segundo y tercer teoremas de isomorfía.**
+4. **Teoremas de Sylow:** el recíproco parcial de Lagrange para potencias de primos.
 
 Fuera de Teoría de Grupos quedan dos temas que la portada y el índice de Relaciones ya nombran: **lógica proposicional** y **relaciones de tolerancia**.
 
