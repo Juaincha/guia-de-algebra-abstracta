@@ -20,16 +20,16 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 
 | Artículo | Texto | Figuras | Notas |
 | --- | :---: | :---: | --- |
-| Portada | ⧗ | ☑ | Revisión en el pull request #15. |
-| Relaciones (índice) | ⧗ | ☑ | Revisión en #15: se agrega la definición de relación binaria. |
+| Portada | ☑ | ☑ | Revisión de texto (#15, 2026-12-23). |
+| Relaciones (índice) | ☑ | ☑ | Revisión de texto (#15): se agrega la definición de relación binaria. |
 | Relaciones de equivalencia | ☑ | ☑ | |
 | Particiones | ☑ | ☑ | El texto de sus figuras es algo más chico que el de las demás. |
 | Relaciones de orden | ⧗ | ⧗ | Completado en #16, con diagramas de Hasse. |
-| Teoría de Grupos (índice) | ⧗ | ☑ | Título de la Parte 3 en #15. |
+| Teoría de Grupos (índice) | ☑ | ☑ | Revisión de texto (#15). |
 | Introducción | ☑ | ☑ | |
-| Definiciones de grupo | ⧗ | ☑ | Revisión en #15. |
-| Propiedades básicas | ⧗ | ☑ | Revisión en #15. |
-| Grupo diedral | ⧗ | ☑ | Revisión en #15. |
+| Definiciones de grupo | ☑ | ☑ | Revisión de texto (#15). |
+| Propiedades básicas | ☑ | ☑ | Revisión de texto (#15). |
+| Grupo diedral | ☑ | ☑ | Revisión de texto (#15). |
 | Grupo simétrico | ☑ | ☑ | |
 | Grupo aditivo de enteros mod n | ⧗ | ⧗ | Escrito en #16. |
 | Biyectividad del producto y orden | ⧗ | ⧗ | Escrito en #16. |
