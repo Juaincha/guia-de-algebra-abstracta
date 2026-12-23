@@ -68,7 +68,7 @@ La hipótesis de que no hay divisores de cero es esencial. En $\mathbb{Z}_8$, el
 >>[!demostracion] Demostración
 >> Sea $I \trianglelefteq K[x]$. Si $I=\{0\}$, entonces $I=\langle 0 \rangle$. Si no, sea $g \in I$ distinto de $0$ de grado lo más pequeño posible. Por la absorción, $\langle g \rangle \subseteq I$. Sea $f \in I$. Por la **división con resto**, $f=q·g+r$ con $r=0$ o $\deg r<\deg g$. Como $f \in I$ y $q·g \in I$, $r=f-q·g \in I$. Como $g$ tiene el menor grado entre los elementos no nulos de $I$, no puede ser que $\deg r<\deg g$, así que $r=0$ y $f=q·g \in \langle g \rangle$. Por lo tanto $I=\langle g \rangle$.
 
-Es la misma demostración que para los subgrupos de $\mathbb{Z}$ en [[Grupos cíclicos]], cambiando el valor absoluto por el grado.
+Es la misma demostración que para los subgrupos de $\mathbb{Z}$ en [[Grupos cíclicos]], cambiando el valor absoluto por el grado. En [[Dominios euclidianos]] veremos que esa demostración funciona en cualquier anillo donde se pueda dividir con resto.
 
 ## Los complejos como cociente
 
