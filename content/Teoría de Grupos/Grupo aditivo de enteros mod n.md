@@ -106,6 +106,8 @@ Otra similitud es que todas las rotaciones son potencias de $r$, y todos los ele
 
 De este modo, $\mathbb{Z}_n=\{[0],1[1],2[1],\dots,(n-1)[1]\}$, igual que las rotaciones son $\{e,r,r^2,\dots,r^{n-1}\}$. Los grupos en que todos los elementos son potencias de un mismo elemento se llaman **cíclicos**, y los estudiamos en [[Grupos cíclicos]].
 
+Las clases también se pueden multiplicar, con $[a]·[b]=[a·b]$. Con la suma y la multiplicación a la vez, $\mathbb{Z}_n$ es un anillo, y lo estudiamos en [[Dominios de integridad y cuerpos]].
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

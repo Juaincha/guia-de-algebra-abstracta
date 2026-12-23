@@ -1,0 +1,93 @@
+---
+description: Qué es un anillo, un conjunto con una suma y una multiplicación que se comportan como las de los enteros, con sus ejemplos principales y sus primeras propiedades, como que 0·a=0.
+---
+Un grupo tiene una sola operación. Pero los objetos más familiares de las matemáticas, como los enteros, los reales o los polinomios, tienen dos: se pueden sumar y multiplicar, y las dos operaciones se relacionan por la distributividad. Un anillo es la estructura que captura esa situación. En esta sección usamos todo lo de [[Teoría de Grupos/index|Teoría de Grupos]], porque con la suma, un anillo es un grupo abeliano.
+
+## Definición
+
+>[!definicion] Definición
+> Un **anillo** es un conjunto $R$ con dos operaciones binarias, una suma $+$ y una multiplicación $·$, tales que:
+> 1. $(R,+)$ es un grupo abeliano. Su neutro se denota $0$ y el inverso de $a$ se denota $-a$.
+> 2. La multiplicación es **asociativa**: para todo $a,b,c \in R$, $(a·b)·c=a·(b·c)$.
+> 3. Hay un **neutro multiplicativo** $1 \in R$: para todo $a \in R$, $1·a=a·1=a$.
+> 4. La multiplicación es **distributiva** respecto a la suma: para todo $a,b,c \in R$, $a·(b+c)=a·b+a·c$ y $(a+b)·c=a·c+b·c$.
+>
+> Si además $a·b=b·a$ para todo $a,b \in R$, decimos que $R$ es un **anillo conmutativo**.
+
+Como en los grupos, muchas veces escribimos $ab$ en vez de $a·b$, y $a-b$ en vez de $a+(-b)$. Algunos libros no piden el neutro multiplicativo y llaman a lo que definimos aquí "anillo con unidad". En esta guía todos los anillos tienen $1$.
+
+## Ejemplos
+
+- **Los enteros.** $(\mathbb{Z},+,·)$ es un anillo conmutativo. Es el ejemplo modelo: casi todo lo que se estudia de anillos generaliza alguna propiedad de $\mathbb{Z}$.
+- **Los números.** $\mathbb{Q}$, $\mathbb{R}$ y $\mathbb{C}$ son anillos conmutativos con la suma y la multiplicación usuales.
+- **Los enteros módulo $n$.** En [[Grupo aditivo de enteros mod n]] vimos que $(\mathbb{Z}_n,+)$ es un grupo abeliano. Definiendo $[a]·[b] \coloneqq [a·b]$, que está bien definida por el mismo argumento que la suma, $\mathbb{Z}_n$ es un anillo conmutativo, con neutro multiplicativo $[1]$.
+- **Las matrices.** El conjunto $M_2(\mathbb{R})$ de las matrices de $2 \times 2$ con entradas reales, con la suma y el producto de matrices, es un anillo con neutro la matriz identidad. No es conmutativo: por ejemplo, $\begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}\begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$, mientras que en el otro orden se obtiene $\begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}$.
+- **Los polinomios.** El conjunto $\mathbb{R}[x]$ de los polinomios con coeficientes reales, con la suma y el producto usuales, es un anillo conmutativo. Lo estudiamos en [[Anillos de polinomios]].
+- **El anillo cero.** El conjunto $\{0\}$, con $0+0=0$ y $0·0=0$, es un anillo en el que $1=0$. Es el único anillo con esa propiedad, como veremos enseguida.
+- **Producto de anillos.** Si $R$ y $S$ son anillos, $R \times S$ con las operaciones componente a componente, $(r,s)+(r',s')=(r+r',s+s')$ y $(r,s)·(r',s')=(rr',ss')$, es un anillo con neutro $(1,1)$. Es la versión para anillos del [[Producto directo de grupos]].
+
+En cambio, $(\mathbb{N}_0,+,·)$ no es un anillo, porque no tiene inversos aditivos, y $2\mathbb{Z}$, los enteros pares, cumple todo salvo que no tiene neutro multiplicativo.
+
+## Primeras propiedades
+
+Como $(R,+)$ es un grupo, en un anillo valen todas las [[Propiedades básicas]] de los grupos para la suma: el $0$ y los inversos $-a$ son únicos, $-(-a)=a$, y se puede cancelar en sumas. Las propiedades nuevas son las que relacionan la suma con la multiplicación. En todo lo que sigue, $R$ es un anillo y $a,b \in R$.
+
+>[!general] Multiplicar por cero
+>>[!teorema] Teorema
+>> $0·a=a·0=0$.
+>
+>>[!demostracion] Demostración
+>> Como $0$ es el neutro de la suma, $0+0=0$. Luego, por la distributividad, $0·a=(0+0)·a=0·a+0·a$. Sumando $-(0·a)$ a ambos lados, $0=0·a$. Del mismo modo, $a·0=a·(0+0)=a·0+a·0$, y por lo tanto $a·0=0$.
+
+Notemos que la demostración usa la distributividad. Es ella la que obliga a que multiplicar por cero dé cero, no una regla aparte.
+
+>[!general] Reglas de los signos
+>>[!teorema] Teorema
+>> $(-a)·b=a·(-b)=-(a·b)$ y $(-a)·(-b)=a·b$.
+>
+>>[!demostracion] Demostración
+>> Por la distributividad y **multiplicar por cero**, $a·b+(-a)·b=(a+(-a))·b=0·b=0$. Luego $(-a)·b$ es el inverso aditivo de $a·b$, y por la **unicidad del inverso**, $(-a)·b=-(a·b)$. Del mismo modo, $a·b+a·(-b)=a·(b+(-b))=a·0=0$, así que $a·(-b)=-(a·b)$. Por último, aplicando lo anterior dos veces, $(-a)·(-b)=-(a·(-b))=-(-(a·b))=a·b$.
+
+En particular, $(-1)·a=-a$. Así, "menos por menos es más" no es una convención, sino una consecuencia de los axiomas.
+
+>[!general] El anillo cero
+>>[!teorema] Teorema
+>> Si $1=0$ en $R$, entonces $R=\{0\}$.
+>
+>>[!demostracion] Demostración
+>> Sea $a \in R$. Por el neutro multiplicativo y **multiplicar por cero**, $a=1·a=0·a=0$. Por lo tanto todo elemento de $R$ es $0$.
+
+Por eso, salvo en el anillo cero, $1 \neq 0$.
+
+## Unidades
+
+En un anillo no todo elemento tiene inverso multiplicativo: en $\mathbb{Z}$, el $2$ no tiene, porque no hay ningún entero $b$ con $2b=1$.
+
+>[!definicion] Definición
+> Un elemento $u \in R$ es una **unidad** si existe $v \in R$ con $u·v=v·u=1$. El conjunto de las unidades de $R$ se denota $R^{\times}$.
+
+>[!general] Las unidades forman un grupo
+>>[!teorema] Teorema
+>> $(R^{\times},·)$ es un grupo.
+>
+>>[!demostracion] Demostración
+>> Sean $u,u' \in R^{\times}$, con inversos $v$ y $v'$. Luego $(u·u')·(v'·v)=u·(u'·v')·v=u·1·v=u·v=1$, y del mismo modo $(v'·v)·(u·u')=1$, así que $u·u' \in R^{\times}$ y hay **clausura**. La multiplicación es **asociativa** por ser un anillo. Como $1·1=1$, $1 \in R^{\times}$ es el **neutro**. Por último, si $u \in R^{\times}$ con inverso $v$, la misma igualdad $u·v=v·u=1$ dice que $v \in R^{\times}$ con inverso $u$, así que hay **inverso**. Por lo tanto $R^{\times}$ es un grupo.
+
+Por ejemplo, $\mathbb{Z}^{\times}=\{1,-1\}$, que es isomorfo a $\mathbb{Z}_2$, y $\mathbb{R}^{\times}=\mathbb{R} \setminus \{0\}$. En $\mathbb{Z}_n$, las unidades son las clases $[a]$ con $\mathrm{mcd}(a,n)=1$, como se ve en un ejercicio de [[Dominios de integridad y cuerpos]].
+
+## Ejercicios
+
+>[!ejercicio] Ejercicio
+> Sea $R$ un anillo. Demuestra que $(a+b)^2=a^2+ab+ba+b^2$, donde $x^2=x·x$, y que si $R$ es conmutativo esto es $a^2+2ab+b^2$, con $2ab=ab+ab$.
+>>[!demostracion]- Solución
+>> Por la distributividad por la izquierda y luego por la derecha, $(a+b)·(a+b)=(a+b)·a+(a+b)·b=a·a+b·a+a·b+b·b$. Reordenando la suma, que es conmutativa, $(a+b)^2=a^2+ab+ba+b^2$. Si $R$ es conmutativo, $ba=ab$, así que $(a+b)^2=a^2+ab+ab+b^2=a^2+2ab+b^2$.
+
+>[!ejercicio] Ejercicio
+> En $M_2(\mathbb{R})$, encuentra dos matrices $A,B$ con $(A+B)^2 \neq A^2+2AB+B^2$.
+>>[!demostracion]- Solución
+>> Por el ejercicio anterior, $(A+B)^2=A^2+AB+BA+B^2$, así que basta que $AB \neq BA$. Con $A=\begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ y $B=\begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}$, vimos que $AB=\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ y $BA=\begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}$. Luego $(A+B)^2=A^2+AB+BA+B^2$ y $A^2+2AB+B^2$ difieren en $BA-AB=\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix} \neq 0$.
+
+>[!ejercicio] Ejercicio
+> Sea $R$ un anillo en el que $a^2=a$ para todo $a$. Demuestra que $a+a=0$ para todo $a$, y que $R$ es conmutativo.
+>>[!demostracion]- Solución
+>> Por la hipótesis aplicada a $a+a$ y el primer ejercicio, $a+a=(a+a)^2=a^2+a^2+a^2+a^2=a+a+a+a$. Restando $a+a$, $0=a+a$. Luego $-a=a$ para todo $a$. Ahora sean $a,b \in R$. Por la hipótesis aplicada a $a+b$, $a+b=(a+b)^2=a^2+ab+ba+b^2=a+ab+ba+b$. Restando $a+b$, $ab+ba=0$, así que $ab=-(ba)=ba$, usando que todo elemento es su propio inverso aditivo. Por lo tanto $R$ es conmutativo. Un ejemplo de estos anillos es $\mathcal{P}(X)$ con la diferencia simétrica como suma y la intersección como producto, que es otra forma de ver el [[Álgebra de Boole|álgebra de Boole]] de los subconjuntos.

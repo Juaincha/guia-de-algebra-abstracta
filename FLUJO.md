@@ -32,7 +32,7 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Relaciones de equivalencia | ☑ | ☑ | |
 | Particiones | ☑ | ☑ | El texto de sus figuras es algo más chico que el de las demás. |
 | Relaciones de orden | ☑ | ☑ | Completado (#16, 2026-12-23), con diagramas de Hasse. |
-| Relaciones de tolerancia | ⧗ | ⧗ | Nuevo: bloques, cuándo una tolerancia es equivalencia y clausura transitiva. |
+| Relaciones de tolerancia | ☑ | ☑ | Escrito (#25): bloques, cuándo una tolerancia es equivalencia y clausura transitiva. |
 | Teoría de Grupos (índice) | ☑ | ☑ | Revisión de texto (#15). |
 | Introducción | ☑ | ☑ | |
 | Definiciones de grupo | ☑ | ☑ | Revisión de texto (#15). |
@@ -59,12 +59,22 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Grupos simples | ☑ | ☑ | Escrito (#23). Demuestra que $A_5$ es simple. |
 | Grupos abelianos finitos | ☑ | ☑ | Escrito (#23), con el teorema fundamental demostrado. |
 | Grupos de orden pequeño | ☑ | ☑ | Escrito (#23): lista hasta orden $10$, con $Q_8$. |
+| Teoría de Anillos (índice) | ⧗ | — | Sección nueva, después de Teoría de Grupos. |
+| Definición de anillo | ⧗ | — | Anillos con uno, ejemplos, reglas de los signos y grupo de unidades. |
+| Dominios de integridad y cuerpos | ⧗ | ⧗ | $\mathbb{Z}_n$ es cuerpo si y solo si $n$ es primo, con las tablas de $\mathbb{Z}_5$ y $\mathbb{Z}_6$. |
+| Subanillos e ideales | ⧗ | ⧗ | Ideales de $\mathbb{Z}$ y de $\mathbb{Z}_{12}$; un anillo es cuerpo si solo tiene los ideales triviales. |
+| Anillos cociente | ⧗ | — | $\mathbb{Z}/n\mathbb{Z}=\mathbb{Z}_n$ como anillo, con la regla de los nueves. |
+| Homomorfismos de anillos | ⧗ | — | Primer teorema de isomorfía para anillos. |
+| Ideales primos y maximales | ⧗ | ⧗ | Cocientes que son dominios o cuerpos. |
+| Anillos de polinomios | ⧗ | — | División con resto, teorema del factor, cantidad de raíces y $\mathbb{C}=\mathbb{R}[x]/\langle x^2+1 \rangle$. |
+| Teorema chino del resto | ⧗ | ⧗ | Como isomorfismo de anillos, con sistemas de congruencias y unidades. |
 
 ## Próximos pasos
 
-Con las relaciones de tolerancia, la guía ya no nombra temas sin escribir. Lo que sigue es una sección nueva:
+La sección de Teoría de Anillos está en un pull request abierto. Ideas para después, si te parecen:
 
-1. **Anillos:** desde la definición hasta los ideales y los anillos cociente, con $\mathbb{Z}_n$ como ejemplo central. Antes de escribirla, Claude propone el plan de la sección.
+1. **Más anillos:** dominios euclidianos y de ideales principales, factorización única, y $\mathbb{Z}[i]$ con los primos de Gauss.
+2. **Cuerpos:** extensiones, cuerpos finitos y construcciones con regla y compás.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
