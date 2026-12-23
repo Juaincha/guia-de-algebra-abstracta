@@ -293,6 +293,43 @@ config.plugins.transformers.push({
 } as never)
 
 // ════════════════════════════════════════════════════════════════════════
+//  Casillas V y F de las tablas de verdad
+//
+//  En una tabla, cada casilla cuyo texto sea exactamente "V" o "F" recibe
+//  la clase `valor-v` o `valor-f`, y custom.scss la pinta de verde o de
+//  rojo, con los mismos colores que la figura de los dieciséis conectivos
+//  (VERDE y ROJO de figuras/estilo.py). Los encabezados (<th>) no se
+//  tocan, ni las casillas con mas texto, como "ambas son V".
+//
+//  Los articulos no cambian: las tablas se siguen escribiendo con V y F
+//  sueltas, y Obsidian las muestra igual que antes, sin color.
+// ════════════════════════════════════════════════════════════════════════
+
+function colorearValoresDeVerdad(nodo: NodoHast): void {
+  for (const hijo of nodo.children ?? []) {
+    if (hijo.type !== "element") continue
+    if (hijo.tagName === "td") {
+      const texto = textoPlano(hijo).trim()
+      if (texto === "V" || texto === "F") {
+        const props = (hijo.properties ??= {})
+        const cls = props.className
+        const clase = texto === "V" ? "valor-v" : "valor-f"
+        props.className = Array.isArray(cls) ? [...cls, clase] : [clase]
+      }
+      continue
+    }
+    colorearValoresDeVerdad(hijo)
+  }
+}
+
+config.plugins.transformers.push({
+  name: "TablasDeVerdad",
+  htmlPlugins() {
+    return [() => (arbol: NodoHast) => colorearValoresDeVerdad(arbol)]
+  },
+} as never)
+
+// ════════════════════════════════════════════════════════════════════════
 //  Puntuacion pegada a las formulas
 //
 //  Entre el final de un $...$ y el signo que va pegado detras hay un

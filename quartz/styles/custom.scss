@@ -607,3 +607,27 @@ li.section-li > .section > .meta {
 li.section-li > .section {
   grid-template-columns: 1fr auto !important;
 }
+
+// ═══════════════════════════════════════════════════════════════════
+//  Tablas de verdad
+//
+//  quartz.ts (TablasDeVerdad) marca cada casilla que dice solo "V" o
+//  "F". Mismos colores que la figura de los dieciséis conectivos:
+//  VERDE #44cf6e y ROJO #e05a5a de figuras/estilo.py. El fondo es
+//  translúcido para que el texto se lea en modo claro y oscuro.
+// ═══════════════════════════════════════════════════════════════════
+
+td.valor-v,
+td.valor-f {
+  text-align: center;
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px var(--light);
+}
+
+td.valor-v {
+  background-color: rgba(68, 207, 110, 0.35);
+}
+
+td.valor-f {
+  background-color: rgba(224, 90, 90, 0.35);
+}
