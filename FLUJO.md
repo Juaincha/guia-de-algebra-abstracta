@@ -42,17 +42,20 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Subgrupos normales y grupos cociente | ☑ | ☑ | Escrito (#19). Muestra que $\mathbb{Z}_n=\mathbb{Z}/n\mathbb{Z}$. |
 | Primer teorema de isomorfía | ☑ | ☑ | Escrito (#19), con $\mathbb{R}/\mathbb{Z} \cong S^1$. |
 | Producto directo de grupos | ☑ | ☑ | Escrito (#19). |
-| Segundo y tercer teoremas de isomorfía | ⧗ | ⧗ | En el pull request de la tercera tanda, con el diamante de $4\mathbb{Z}$ y $6\mathbb{Z}$. |
-| Signo de una permutación y grupo alternante | ⧗ | ⧗ | En el pull request de la tercera tanda. Demuestra que $A_4$ no tiene subgrupos de orden $6$. |
-| Acciones de grupo y teorema órbita-estabilizador | ⧗ | ⧗ | En el pull request de la tercera tanda, con las órbitas del cuadrado. |
+| Segundo y tercer teoremas de isomorfía | ☑ | ☑ | Escrito (#20), con el diamante de $4\mathbb{Z}$ y $6\mathbb{Z}$. |
+| Signo de una permutación y grupo alternante | ☑ | ☑ | Escrito (#20). Demuestra que $A_4$ no tiene subgrupos de orden $6$. |
+| Acciones de grupo y teorema órbita-estabilizador | ☑ | ☑ | Escrito (#20), con las órbitas del cuadrado. |
+| Ecuación de clases y centro de un grupo | ⧗ | ⧗ | En el pull request de la cuarta tanda. Incluye los puntos fijos de un $p$-grupo y los grupos de orden $p^2$. |
+| Teorema de Cauchy | ⧗ | ⧗ | En el pull request de la cuarta tanda, con la demostración de los collares. |
+| Teoremas de Sylow | ⧗ | ⧗ | En el pull request de la cuarta tanda, con $A_4$ y los grupos de orden $15$. |
 
 ## Próximos pasos
 
-Ya están escritos los temas hasta el producto directo, y en la tercera tanda el signo y el grupo alternante, las acciones de grupo y los teoremas de isomorfía segundo y tercero. Siguen, en orden:
+Con la cuarta tanda, Teoría de Grupos llega hasta los teoremas de Sylow. Siguen, en orden:
 
-1. **Teoremas de Sylow:** el recíproco parcial de Lagrange para potencias de primos, demostrado con acciones de grupo. Incluye el teorema de Cauchy.
-2. **Ecuación de clases y centro de un grupo:** la acción por conjugación, con la consecuencia de que un grupo de orden $p^2$ es abeliano.
-3. **Grupos simples:** por qué $A_5$ no tiene subgrupos normales propios, ligado a las rotaciones del icosaedro.
+1. **Grupos simples:** por qué $A_5$ no tiene subgrupos normales propios, ligado a las rotaciones del icosaedro, y por qué no hay grupos simples de orden $12$ o $15$.
+2. **Grupos abelianos finitos:** todo grupo abeliano finito es un producto de grupos cíclicos.
+3. **Grupos de orden pequeño:** la lista de todos los grupos de orden hasta $8$, salvo isomorfismo.
 
 Fuera de Teoría de Grupos quedan dos temas que la portada y el índice de Relaciones ya nombran: **lógica proposicional** y **relaciones de tolerancia**.
 
