@@ -61,7 +61,7 @@ Con las tablas podemos comparar grupos fácilmente. Veamos dos grupos de orden $
 
 La tabla de la izquierda es la de $(\mathbb{Z}_4,+)$ con sus elementos renombrados. En ella, $a$ tiene orden $4$, porque $a^2=b$, $a^3=c$ y $a^4=e$. La de la derecha es la del **grupo de Klein** $V$, en el que $a^2=b^2=c^2=e$ y el producto de dos elementos distintos de $e$ es el tercero. Este grupo aparece, por ejemplo, como el grupo de simetrías de un rectángulo que no es cuadrado: no hacer nada, la reflexión horizontal, la reflexión vertical y la rotación de 180°.
 
-Los dos grupos son abelianos, ya que sus tablas son simétricas, pero no son el mismo grupo con otros nombres: en $V$ todos los elementos tienen orden $1$ o $2$, mientras que $\mathbb{Z}_4$ tiene elementos de orden $4$. Se puede demostrar que todo grupo de orden $4$ es uno de estos dos, salvo el nombre de sus elementos.
+Los dos grupos son abelianos, ya que sus tablas son simétricas, pero no son el mismo grupo con otros nombres: en $V$ todos los elementos tienen orden $1$ o $2$, mientras que $\mathbb{Z}_4$ tiene elementos de orden $4$. Todo grupo de orden $4$ es uno de estos dos, salvo el nombre de sus elementos, como demostramos en un ejercicio de [[Clases laterales y teorema de Lagrange]].
 
 ## Ejercicios
 

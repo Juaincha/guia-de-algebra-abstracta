@@ -93,7 +93,7 @@ La tabla es simétrica respecto a la diagonal, porque el grupo es abeliano. Que 
 
 ## Conexión con las rotaciones
 
-En [[Grupo diedral]] demostramos que, para $p,q \in [0,n-1]$, $r^p \circ r^q=r^c$, donde $c$ es el resto de dividir $p+q$ por $n$. En $\mathbb{Z}_n$ ocurre exactamente lo mismo: $[p]+[q]=[c]$. Es decir, si cambiamos el nombre de cada rotación $r^k$ por $[k]$, la composición de rotaciones se convierte en la suma de $\mathbb{Z}_n$. Las rotaciones $\{e,r,\dots,r^{n-1}\}$ y $\mathbb{Z}_n$ son, en el fondo, el mismo grupo con elementos distintos. Más adelante formalizaremos esta idea con el concepto de **isomorfismo**.
+En [[Grupo diedral]] demostramos que, para $p,q \in [0,n-1]$, $r^p \circ r^q=r^c$, donde $c$ es el resto de dividir $p+q$ por $n$. En $\mathbb{Z}_n$ ocurre exactamente lo mismo: $[p]+[q]=[c]$. Es decir, si cambiamos el nombre de cada rotación $r^k$ por $[k]$, la composición de rotaciones se convierte en la suma de $\mathbb{Z}_n$. Las rotaciones $\{e,r,\dots,r^{n-1}\}$ y $\mathbb{Z}_n$ son, en el fondo, el mismo grupo con elementos distintos. En [[Homomorfismos e isomorfismos]] formalizaremos esta idea con el concepto de **isomorfismo**.
 
 Otra similitud es que todas las rotaciones son potencias de $r$, y todos los elementos de $\mathbb{Z}_n$ se obtienen sumando $[1]$ consigo mismo:
 
@@ -104,7 +104,7 @@ Otra similitud es que todas las rotaciones son potencias de $r$, y todos los ele
 >>[!demostracion] Demostración
 >> Sea $P(k): k[1]=[k]$. Por definición, $1[1]=[1]$, así que $P(1)$ es verdadera. Sea $P(k)$ verdadera, con $k \in \mathbb{N}$. Luego, por definición de potencias en notación aditiva, $(k+1)[1]=[1]+k[1]$. Como $P(k)$ es verdadera, $[1]+k[1]=[1]+[k]=[1+k]=[k+1]$. Luego $(k+1)[1]=[k+1]$, por lo que $P(k+1)$ es verdadera. Como $P(1)$ es verdadera y $P(k) \implies P(k+1)$, por inducción, para todo $k \in \mathbb{N}$, $k[1]=[k]$.
 
-De este modo, $\mathbb{Z}_n=\{[0],1[1],2[1],\dots,(n-1)[1]\}$, igual que las rotaciones son $\{e,r,r^2,\dots,r^{n-1}\}$. Los grupos en que todos los elementos son potencias de un mismo elemento se llaman **cíclicos**, y también tendrán su propio capítulo.
+De este modo, $\mathbb{Z}_n=\{[0],1[1],2[1],\dots,(n-1)[1]\}$, igual que las rotaciones son $\{e,r,r^2,\dots,r^{n-1}\}$. Los grupos en que todos los elementos son potencias de un mismo elemento se llaman **cíclicos**, y los estudiamos en [[Grupos cíclicos]].
 
 ## Ejercicios
 

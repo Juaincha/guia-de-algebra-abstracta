@@ -125,7 +125,7 @@ Este teorema dice que las potencias de un elemento de orden $n$ se comportan igu
 >> - $\mathrm{ord}([4])=\mathrm{ord}([8])=3$.
 >> - $\mathrm{ord}([6])=2$.
 >>
->> Notemos que $[k]$ y su inverso $[12-k]$ siempre tienen el mismo orden, como dice el ejercicio anterior, y que todos los órdenes dividen a $12$. Lo segundo no es casualidad: es el **teorema de Lagrange**, que veremos más adelante.
+>> Notemos que $[k]$ y su inverso $[12-k]$ siempre tienen el mismo orden, como dice el ejercicio anterior, y que todos los órdenes dividen a $12$. Lo segundo no es casualidad: es el **teorema de Lagrange**, que veremos en [[Clases laterales y teorema de Lagrange]].
 
 >[!ejercicio] Ejercicio
 > Demuestra que si todo elemento de $G$ cumple $a^2=e$, entonces $G$ es abeliano.
