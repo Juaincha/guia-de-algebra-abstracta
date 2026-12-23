@@ -21,17 +21,18 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Artículo | Texto | Figuras | Notas |
 | --- | :---: | :---: | --- |
 | Portada | ☑ | ☑ | Revisión de texto (#15, 2026-12-23). |
-| Lógica proposicional (índice) | ⧗ | ⧗ | Sección nueva, antes de Relaciones. Basada en tus apuntes «Lógica proposicional» (PDF), con correcciones y artículos agregados. |
-| Introducción a la lógica proposicional | ⧗ | ⧗ | Lenguaje, tablas de verdad y axiomas, como pediste. |
-| Teoremas básicos de la lógica | ⧗ | — | Tus teoremas, demostrados desde los axiomas. Se corrigió la unicidad del complemento. |
-| Los dieciséis conectivos | ⧗ | ⧗ | Nuevo: NAND, NOR, XOR, forma normal disyuntiva y conjuntos completos. |
-| Cuantificadores | ⧗ | — | Nuevo. |
-| Métodos de demostración | ⧗ | — | Nuevo, con enlaces a las demostraciones de la guía que usa cada método. |
-| Álgebra de Boole | ⧗ | ⧗ | Tus apuntes de Boole y conjuntos, completados con la inclusión. |
+| Lógica proposicional (índice) | ☑ | ☑ | Sección nueva, antes de Relaciones. Basada en tus apuntes «Lógica proposicional» (PDF), con correcciones y artículos agregados. |
+| Introducción a la lógica proposicional | ☑ | ☑ | Lenguaje, tablas de verdad y axiomas, como pediste. |
+| Teoremas básicos de la lógica | ☑ | — | Tus teoremas, demostrados desde los axiomas. Se corrigió la unicidad del complemento. |
+| Los dieciséis conectivos | ☑ | ☑ | Nuevo: NAND, NOR, XOR, forma normal disyuntiva y conjuntos completos. |
+| Cuantificadores | ☑ | — | Nuevo. |
+| Métodos de demostración | ☑ | — | Nuevo, con enlaces a las demostraciones de la guía que usa cada método. |
+| Álgebra de Boole | ☑ | ☑ | Tus apuntes de Boole y conjuntos, completados con la inclusión. |
 | Relaciones (índice) | ☑ | ☑ | Revisión de texto (#15): se agrega la definición de relación binaria. |
 | Relaciones de equivalencia | ☑ | ☑ | |
 | Particiones | ☑ | ☑ | El texto de sus figuras es algo más chico que el de las demás. |
 | Relaciones de orden | ☑ | ☑ | Completado (#16, 2026-12-23), con diagramas de Hasse. |
+| Relaciones de tolerancia | ⧗ | ⧗ | Nuevo: bloques, cuándo una tolerancia es equivalencia y clausura transitiva. |
 | Teoría de Grupos (índice) | ☑ | ☑ | Revisión de texto (#15). |
 | Introducción | ☑ | ☑ | |
 | Definiciones de grupo | ☑ | ☑ | Revisión de texto (#15). |
@@ -61,10 +62,9 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 
 ## Próximos pasos
 
-Con la sección de lógica proposicional, la portada ya no nombra temas sin escribir, salvo las relaciones de tolerancia. Siguen:
+Con las relaciones de tolerancia, la guía ya no nombra temas sin escribir. Lo que sigue es una sección nueva:
 
-1. **Relaciones de tolerancia:** el índice de Relaciones ya la nombra.
-2. **Anillos:** una sección nueva, desde la definición hasta los ideales y los anillos cociente, con $\mathbb{Z}_n$ como ejemplo central.
+1. **Anillos:** desde la definición hasta los ideales y los anillos cociente, con $\mathbb{Z}_n$ como ejemplo central. Antes de escribirla, Claude propone el plan de la sección.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
