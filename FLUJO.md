@@ -22,7 +22,7 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | --- | :---: | :---: | --- |
 | Portada | ☑ | ☑ | Revisión de texto (#15, 2026-12-23). |
 | Lógica proposicional (índice) | ☑ | ☑ | Sección nueva, antes de Relaciones. Basada en tus apuntes «Lógica proposicional» (PDF), con correcciones y artículos agregados. |
-| Introducción a la lógica proposicional | ☑ | ☑ | Lenguaje, tablas de verdad y axiomas, como pediste. |
+| Introducción a la lógica proposicional | ☑ | ☑ | Lenguaje, tablas de verdad y axiomas, como pediste. Las casillas V y F se pintan de verde y rojo en el sitio. |
 | Teoremas básicos de la lógica | ☑ | — | Tus teoremas, demostrados desde los axiomas. Se corrigió la unicidad del complemento. |
 | Los dieciséis conectivos | ☑ | ☑ | Nuevo: NAND, NOR, XOR, forma normal disyuntiva y conjuntos completos. |
 | Cuantificadores | ☑ | — | Nuevo. |
@@ -59,19 +59,19 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Grupos simples | ☑ | ☑ | Escrito (#23). Demuestra que $A_5$ es simple. |
 | Grupos abelianos finitos | ☑ | ☑ | Escrito (#23), con el teorema fundamental demostrado. |
 | Grupos de orden pequeño | ☑ | ☑ | Escrito (#23): lista hasta orden $10$, con $Q_8$. |
-| Teoría de Anillos (índice) | ⧗ | — | Sección nueva, después de Teoría de Grupos. |
-| Definición de anillo | ⧗ | — | Anillos con uno, ejemplos, reglas de los signos y grupo de unidades. |
-| Dominios de integridad y cuerpos | ⧗ | ⧗ | $\mathbb{Z}_n$ es cuerpo si y solo si $n$ es primo, con las tablas de $\mathbb{Z}_5$ y $\mathbb{Z}_6$. |
-| Subanillos e ideales | ⧗ | ⧗ | Ideales de $\mathbb{Z}$ y de $\mathbb{Z}_{12}$; un anillo es cuerpo si solo tiene los ideales triviales. |
-| Anillos cociente | ⧗ | — | $\mathbb{Z}/n\mathbb{Z}=\mathbb{Z}_n$ como anillo, con la regla de los nueves. |
-| Homomorfismos de anillos | ⧗ | — | Primer teorema de isomorfía para anillos. |
-| Ideales primos y maximales | ⧗ | ⧗ | Cocientes que son dominios o cuerpos. |
-| Anillos de polinomios | ⧗ | — | División con resto, teorema del factor, cantidad de raíces y $\mathbb{C}=\mathbb{R}[x]/\langle x^2+1 \rangle$. |
-| Teorema chino del resto | ⧗ | ⧗ | Como isomorfismo de anillos, con sistemas de congruencias y unidades. |
+| Teoría de Anillos (índice) | ☑ | — | Sección nueva (#26), después de Teoría de Grupos. |
+| Definición de anillo | ☑ | — | Anillos con uno, ejemplos, reglas de los signos y grupo de unidades. |
+| Dominios de integridad y cuerpos | ☑ | ☑ | $\mathbb{Z}_n$ es cuerpo si y solo si $n$ es primo, con las tablas de $\mathbb{Z}_5$ y $\mathbb{Z}_6$. |
+| Subanillos e ideales | ☑ | ☑ | Ideales de $\mathbb{Z}$ y de $\mathbb{Z}_{12}$; un anillo es cuerpo si solo tiene los ideales triviales. |
+| Anillos cociente | ☑ | — | $\mathbb{Z}/n\mathbb{Z}=\mathbb{Z}_n$ como anillo, con la regla de los nueves. |
+| Homomorfismos de anillos | ☑ | — | Primer teorema de isomorfía para anillos. |
+| Ideales primos y maximales | ☑ | ☑ | Cocientes que son dominios o cuerpos. |
+| Anillos de polinomios | ☑ | — | División con resto, teorema del factor, cantidad de raíces y $\mathbb{C}=\mathbb{R}[x]/\langle x^2+1 \rangle$. |
+| Teorema chino del resto | ☑ | ☑ | Como isomorfismo de anillos, con sistemas de congruencias y unidades. |
 
 ## Próximos pasos
 
-La sección de Teoría de Anillos está en un pull request abierto. Ideas para después, si te parecen:
+La sección de Teoría de Anillos está publicada desde #26. Ideas para la próxima sección, si te parecen:
 
 1. **Más anillos:** dominios euclidianos y de ideales principales, factorización única, y $\mathbb{Z}[i]$ con los primos de Gauss.
 2. **Cuerpos:** extensiones, cuerpos finitos y construcciones con regla y compás.
