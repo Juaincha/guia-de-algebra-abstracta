@@ -593,3 +593,17 @@ html body .indice-articulo {
     scroll-margin-top: 1.5rem;
   }
 }
+
+/* Sin fechas: los artículos no muestran cuándo se escribieron, ni en su
+   encabezado ni en las listas de las carpetas. El tiempo de lectura se mantiene. */
+.content-meta time {
+  display: none;
+}
+
+li.section-li > .section > .meta {
+  display: none;
+}
+
+li.section-li > .section {
+  grid-template-columns: 1fr auto !important;
+}
