@@ -20,3 +20,11 @@ Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: la
 ### Parte 3: Orden y tablas
 - [[Biyectividad del producto y orden]]
 - [[Tablas de Cayley]]
+
+### Parte 4: Subgrupos y Lagrange
+- [[Subgrupos]]
+- [[Grupos cíclicos]]
+- [[Clases laterales y teorema de Lagrange]]
+
+### Parte 5: Homomorfismos
+- [[Homomorfismos e isomorfismos]]

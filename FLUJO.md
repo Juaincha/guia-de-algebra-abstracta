@@ -34,14 +34,22 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Grupo aditivo de enteros mod n | ☑ | ☑ | Escrito (#16). |
 | Biyectividad del producto y orden | ☑ | ☑ | Escrito (#16). |
 | Tablas de Cayley | ☑ | ☑ | Escrito (#16). |
+| Subgrupos | ⧗ | ⧗ | Escrito en el pull request de temas nuevos, con diagramas de subgrupos de $\mathbb{Z}_{12}$ y $D_3$. |
+| Grupos cíclicos | ⧗ | ⧗ | Escrito en el pull request de temas nuevos. |
+| Clases laterales y teorema de Lagrange | ⧗ | ⧗ | Escrito en el pull request de temas nuevos. |
+| Homomorfismos e isomorfismos | ⧗ | ⧗ | Escrito en el pull request de temas nuevos, con la clasificación de los grupos cíclicos. |
 
 ## Próximos pasos
 
-En orden, para que cada artículo se apoye en los anteriores:
+En orden, para que cada artículo se apoye en los anteriores. Los primeros cuatro de la lista anterior (subgrupos, grupos cíclicos, Lagrange e isomorfismos) ya están escritos.
 
-1. **Subgrupos:** definición, criterio para reconocer un subgrupo y el subgrupo $\langle a \rangle$ generado por un elemento.
-2. **Grupos cíclicos:** los grupos generados por un elemento, que se anuncian en «Grupo aditivo de enteros mod n».
-3. **Clases laterales y teorema de Lagrange:** usa las relaciones de equivalencia y las particiones, y explica por qué los órdenes de $\mathbb{Z}_{12}$ dividen a $12$, como se anuncia en «Biyectividad del producto y orden».
-4. **Isomorfismos:** formaliza que las rotaciones de $D_n$ y $\mathbb{Z}_n$ son «el mismo grupo».
+1. **Teorema de Cayley:** todo grupo es isomorfo a un grupo de permutaciones. Usa la biyectividad del producto, el grupo simétrico y los isomorfismos.
+2. **Subgrupos normales y grupos cociente:** cuándo las clases laterales izquierdas y derechas coinciden, y cómo se opera con ellas. Muestra que $\mathbb{Z}_n$ es el cociente $\mathbb{Z}/n\mathbb{Z}$.
+3. **Primer teorema de isomorfía:** $G/\ker \varphi \cong \mathrm{Im}\,\varphi$, con el ejemplo de $\mathbb{Z} \to \mathbb{Z}_n$.
+4. **Producto directo de grupos:** $\mathbb{Z}_2 \times \mathbb{Z}_2 \cong V$ y $\mathbb{Z}_2 \times \mathbb{Z}_3 \cong \mathbb{Z}_6$.
+5. **Signo de una permutación y grupo alternante:** para presentar $A_4$, el grupo de las rotaciones del tetraedro que aparece en Lagrange.
+6. **Acciones de grupo y teorema órbita-estabilizador:** explica por qué el tetraedro tiene $12=4·3$ rotaciones.
+
+Fuera de Teoría de Grupos quedan dos temas que la portada y el índice de Relaciones ya nombran: **lógica proposicional** y **relaciones de tolerancia**.
 
 Otras ideas pendientes de Central: rehacer las figuras de Particiones con el tamaño de letra de las demás y activar el índice de cada artículo en la barra lateral.
