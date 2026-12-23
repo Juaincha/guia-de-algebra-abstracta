@@ -14,10 +14,14 @@ aliases:
 
 Las secciones están pensadas para leerse en orden, aunque cada artículo se sostiene por su cuenta si prefieres ir directo a un tema.
 
-### 1. [[Relaciones/index|Relaciones]]
+### 1. [[Lógica proposicional/index|Lógica proposicional]]
+
+El lenguaje de las demostraciones: los conectivos y sus tablas de verdad, los axiomas de la lógica, los cuantificadores y los métodos de demostración, como la contradicción o la inducción. Termina con las álgebras de Boole, que muestran que la lógica y la teoría de conjuntos siguen las mismas leyes.
+
+### 2. [[Relaciones/index|Relaciones]]
 
 Qué es una relación, cómo se representa en diagramas y qué tipos existen. Es la base sobre la que se construye casi todo lo que viene después: las relaciones de equivalencia y las particiones reaparecen una y otra vez en teoría de grupos.
 
-### 2. [[Teoría de Grupos/index|Teoría de Grupos]]
+### 3. [[Teoría de Grupos/index|Teoría de Grupos]]
 
 De las simetrías de un triángulo equilátero y del cubo de Rubik a la definición axiomática de grupo, junto con los primeros teoremas que se desprenden de ella, los grupos más importantes, el orden de sus elementos, sus tablas de Cayley, los subgrupos, el teorema de Lagrange, los isomorfismos, los grupos cociente, el grupo alternante, las acciones de grupo, los teoremas de Sylow y la clasificación de los grupos simples, de los abelianos finitos y de los de orden pequeño.

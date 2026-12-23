@@ -63,7 +63,7 @@ En el ejemplo de la figura, los puntos fijos son $3$, que es múltiplo de $3$, y
 >
 >>[!demostracion] Demostración
 >> - _Sentido $\Rightarrow$_: Si $|G|=p^n$, por **el orden de un elemento divide al orden del grupo**, el orden de cada elemento divide a $p^n$, y por la factorización única en primos, es una potencia de $p$.
->> - _Sentido $\Leftarrow$_: Supongamos que $|G|$ no es una potencia de $p$. Luego algún primo $q \neq p$ divide a $|G|$. Por el **teorema de Cauchy**, $G$ tiene un elemento de orden $q$, que no es una potencia de $p$. Por contrarrecíproca, si todos los órdenes son potencias de $p$, entonces $|G|$ es una potencia de $p$.
+>> - _Sentido $\Leftarrow$_: Supongamos que $|G|$ no es una potencia de $p$. Luego algún primo $q \neq p$ divide a $|G|$. Por el **teorema de Cauchy**, $G$ tiene un elemento de orden $q$, que no es una potencia de $p$. Por [[Métodos de demostración#Por contrarrecíproca|contrarrecíproca]], si todos los órdenes son potencias de $p$, entonces $|G|$ es una potencia de $p$.
 
 >[!general] Grupos de orden 2p
 >>[!teorema] Teorema
