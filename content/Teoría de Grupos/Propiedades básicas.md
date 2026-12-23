@@ -10,7 +10,7 @@ Una vez demostradas las propiedades bilaterales del neutro y del inverso, es mom
 >> Existe un único $e \in G$ tal que, para todo $a \in G$, $e·a=a$.
 >
 >>[!demostracion] Demostración
->> Sean $e_1,e_2 \in G$ tales que, para todo $a \in G$, $e_1·a=a$ y $e_2·a=a$. Sea $a=e_2$. Luego, por la propiedad de $e_1$, $e_1·e_2=e_2$. Por la **bilateralidad del neutro**, tomando el neutro por la derecha, $e_1·e_2=e_1$. Por transitividad, $e_1=e_2$. Como dos neutros cualesquiera son iguales, existe un único $e \in G$ tal que, para todo $a \in G$, $e·a=a$.
+>> Sea $e_1$ el neutro dado por el axioma, que por la **bilateralidad del neutro** también cumple $a·e_1=a$ para todo $a \in G$. Sea $e_2 \in G$ tal que, para todo $a \in G$, $e_2·a=a$. Sea $a=e_1$. Luego, por la propiedad de $e_2$, $e_2·e_1=e_1$. Por otro lado, como $e_1$ también es neutro por la derecha, $e_2·e_1=e_2$. Por transitividad, $e_1=e_2$. Como cualquier neutro por la izquierda es igual a $e_1$, existe un único $e \in G$ tal que, para todo $a \in G$, $e·a=a$.
 
 >[!general] Unicidad del inverso
 >>[!teorema] Teorema
@@ -48,7 +48,7 @@ Para hablar de una multiplicación iterada de un mismo elemento, podemos definir
 >[!definicion] Definición
 > Para todo $a \in G$, $n \in \mathbb{N}$, definimos $a^1=a$ y $a^{n+1}=a·a^n$.
 
-De esta forma, $a^n=a·a·a···a$, $n$ veces. Para demostrar las propiedades de esta operación, utilizamos el principio de inducción.
+De esta forma, $a^n=a·a···a$, con $n$ factores. Para demostrar las propiedades de esta operación, utilizamos el principio de inducción.
 
 >[!general] Suma de exponentes
 >>[!teorema] Teorema
@@ -88,7 +88,7 @@ De este modo, con $n=-1$, obtenemos $a^{-1+1}=a·a^{-1}$, por lo que $a^0=e$. Ad
 >> Para todo $a \in G$, $m,n \in \mathbb{Z}$, se cumple $(a^m)^n=a^{mn}$.
 >
 >> [!demostracion] Demostración
->> Sean $a\in G$, $m \in \mathbb{Z}$. Sea $P(n): (a^m)^n=a^{mn}$. $P(1): (a^m)^1=a^{1m}$, $a^m=a^m$. Luego $P(1)$ es verdadera. Ahora, sea $P(k)$ verdadera. Luego $(a^m)^k=a^{mk}$. Multiplicando por $a^m$ por la izquierda a ambos lados: $a^m·(a^m)^k=a^m·a^{mk}$. Por suma de exponentes: $a^m·(a^m)^k=(a^m)^1·(a^m)^k=(a^m)^{k+1}$ en la izquierda, $a^m·a^{mk}=a^{mk+m}=a^{m(k+1)}$ en la derecha. Luego obtenemos $(a^m)^{k+1}= a^{m(k+1)}$, es decir, $P(k+1)$ es verdadera. Como $P(1)$ es verdadera y $P(k) \implies P(k+1)$, por inducción, para todo $n\in \mathbb{N}$ se cumple $(a^m)^n=a^{mn}$.
+>> Sean $a\in G$, $m \in \mathbb{Z}$. Sea $P(n): (a^m)^n=a^{mn}$. $P(1): (a^m)^1=a^{m·1}$, es decir, $a^m=a^m$. Luego $P(1)$ es verdadera. Ahora, sea $P(k)$ verdadera. Luego $(a^m)^k=a^{mk}$. Multiplicando por $a^m$ por la izquierda a ambos lados: $a^m·(a^m)^k=a^m·a^{mk}$. Por suma de exponentes, extendida a exponentes enteros: $a^m·(a^m)^k=(a^m)^1·(a^m)^k=(a^m)^{k+1}$ en la izquierda, $a^m·a^{mk}=a^{mk+m}=a^{m(k+1)}$ en la derecha. Luego obtenemos $(a^m)^{k+1}= a^{m(k+1)}$, es decir, $P(k+1)$ es verdadera. Como $P(1)$ es verdadera y $P(k) \implies P(k+1)$, por inducción, para todo $n\in \mathbb{N}$ se cumple $(a^m)^n=a^{mn}$.
 >>
 >> Ahora, sea $s \in \mathbb{Z}^-$ tal que $s=-n$, donde $n\in \mathbb{N}$. Luego, $(a^m)^s=(a^m)^{-n}=((a^m)^n)^{-1}$. Como ya se demostró $(a^m)^n=a^{mn}$, sustituyendo: $((a^m)^n)^{-1}=(a^{mn})^{-1}=a^{-mn}$. Sustituyendo $-n=s$: $a^{-mn}=a^{ms}$. Por lo tanto $(a^m)^s=a^{ms}$, por lo que la propiedad se cumple para los exponentes negativos. Para incluir el $0$, notamos que $(a^m)^0=e=a^0=a^{m0}$, por lo que $(a^m)^0=a^{m0}$ y por lo tanto la propiedad se cumple para todo $n \in \mathbb{Z}$. Como $a\in G$ y $m\in \mathbb{Z}$ son arbitrarios, para todo $a\in G$, $m,n\in \mathbb{Z}$ se cumple $(a^m)^n=a^{mn}$.
 
