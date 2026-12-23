@@ -24,16 +24,16 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Relaciones (índice) | ☑ | ☑ | Revisión de texto (#15): se agrega la definición de relación binaria. |
 | Relaciones de equivalencia | ☑ | ☑ | |
 | Particiones | ☑ | ☑ | El texto de sus figuras es algo más chico que el de las demás. |
-| Relaciones de orden | ⧗ | ⧗ | Completado en #16, con diagramas de Hasse. |
+| Relaciones de orden | ☑ | ☑ | Completado (#16, 2026-12-23), con diagramas de Hasse. |
 | Teoría de Grupos (índice) | ☑ | ☑ | Revisión de texto (#15). |
 | Introducción | ☑ | ☑ | |
 | Definiciones de grupo | ☑ | ☑ | Revisión de texto (#15). |
 | Propiedades básicas | ☑ | ☑ | Revisión de texto (#15). |
 | Grupo diedral | ☑ | ☑ | Revisión de texto (#15). |
 | Grupo simétrico | ☑ | ☑ | |
-| Grupo aditivo de enteros mod n | ⧗ | ⧗ | Escrito en #16. |
-| Biyectividad del producto y orden | ⧗ | ⧗ | Escrito en #16. |
-| Tablas de Cayley | ⧗ | ⧗ | Escrito en #16. |
+| Grupo aditivo de enteros mod n | ☑ | ☑ | Escrito (#16). |
+| Biyectividad del producto y orden | ☑ | ☑ | Escrito (#16). |
+| Tablas de Cayley | ☑ | ☑ | Escrito (#16). |
 
 ## Próximos pasos
 
