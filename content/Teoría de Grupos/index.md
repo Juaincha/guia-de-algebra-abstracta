@@ -42,3 +42,8 @@ Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: la
 - [[Ecuación de clases y centro de un grupo]]
 - [[Teorema de Cauchy]]
 - [[Teoremas de Sylow]]
+
+### Parte 8: Clasificación
+- [[Grupos simples]]
+- [[Grupos abelianos finitos]]
+- [[Grupos de orden pequeño]]

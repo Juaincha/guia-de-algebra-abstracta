@@ -45,18 +45,21 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Segundo y tercer teoremas de isomorfía | ☑ | ☑ | Escrito (#20), con el diamante de $4\mathbb{Z}$ y $6\mathbb{Z}$. |
 | Signo de una permutación y grupo alternante | ☑ | ☑ | Escrito (#20). Demuestra que $A_4$ no tiene subgrupos de orden $6$. |
 | Acciones de grupo y teorema órbita-estabilizador | ☑ | ☑ | Escrito (#20), con las órbitas del cuadrado. |
-| Ecuación de clases y centro de un grupo | ⧗ | ⧗ | En el pull request de la cuarta tanda. Incluye los puntos fijos de un $p$-grupo y los grupos de orden $p^2$. |
-| Teorema de Cauchy | ⧗ | ⧗ | En el pull request de la cuarta tanda, con la demostración de los collares. |
-| Teoremas de Sylow | ⧗ | ⧗ | En el pull request de la cuarta tanda, con $A_4$ y los grupos de orden $15$. |
+| Ecuación de clases y centro de un grupo | ☑ | ☑ | Escrito (#21). Incluye los puntos fijos de un $p$-grupo y los grupos de orden $p^2$. |
+| Teorema de Cauchy | ☑ | ☑ | Escrito (#21), con la demostración de los collares. |
+| Teoremas de Sylow | ☑ | ☑ | Escrito (#21), con $A_4$ y los grupos de orden $15$. |
+| Grupos simples | ⧗ | ⧗ | En el pull request de la quinta tanda. Demuestra que $A_5$ es simple. |
+| Grupos abelianos finitos | ⧗ | ⧗ | En el pull request de la quinta tanda, con el teorema fundamental demostrado. |
+| Grupos de orden pequeño | ⧗ | ⧗ | En el pull request de la quinta tanda: lista hasta orden $10$, con $Q_8$. |
 
 ## Próximos pasos
 
-Con la cuarta tanda, Teoría de Grupos llega hasta los teoremas de Sylow. Siguen, en orden:
+Con la quinta tanda, Teoría de Grupos cierra con la clasificación de los grupos simples, de los abelianos finitos y de los de orden pequeño. Lo que sigue sale de esta sección:
 
-1. **Grupos simples:** por qué $A_5$ no tiene subgrupos normales propios, ligado a las rotaciones del icosaedro, y por qué no hay grupos simples de orden $12$ o $15$.
-2. **Grupos abelianos finitos:** todo grupo abeliano finito es un producto de grupos cíclicos.
-3. **Grupos de orden pequeño:** la lista de todos los grupos de orden hasta $8$, salvo isomorfismo.
+1. **Lógica proposicional:** la portada ya la nombra y aún no tiene sección.
+2. **Relaciones de tolerancia:** el índice de Relaciones ya la nombra.
+3. **Anillos:** una sección nueva, desde la definición hasta los ideales y los anillos cociente, con $\mathbb{Z}_n$ como ejemplo central.
 
-Fuera de Teoría de Grupos quedan dos temas que la portada y el índice de Relaciones ya nombran: **lógica proposicional** y **relaciones de tolerancia**.
+El pull request #22 oculta las fechas de escritura de los artículos.
 
 Otra idea pendiente de Central: rehacer las figuras de Particiones con el tamaño de letra de las demás. El índice de cada artículo en la barra lateral ya está publicado desde el 21 de noviembre (IndiceEnExplorador en quartz.ts).
