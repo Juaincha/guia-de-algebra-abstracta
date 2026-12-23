@@ -1,0 +1,38 @@
+name: Verificar contenido
+
+# Corre en cada cambio propuesto (pull request) hacia main, antes de publicar.
+# Si algo falla, el cambio muestra una cruz roja y no conviene fusionarlo.
+on:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Enlaces, imágenes y llamadas
+        run: python3 scripts/verificar_contenido.py content
+
+      - name: Fórmulas (KaTeX)
+        run: node scripts/verificar_formulas.mjs content
+
+      - name: Construir el sitio
+        run: npx quartz build
