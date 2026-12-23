@@ -1,12 +1,12 @@
 ---
 title: Guía de Álgebra Abstracta
-description: Una guía de álgebra abstracta en español para matemáticos autodidactas, desde lógica y relaciones hasta teoría de grupos.
+description: Una guía de álgebra abstracta en español para matemáticos autodidactas, desde lógica y relaciones hasta teoría de grupos y de anillos.
 aliases:
   - Guía de Álgebra Abstracta
 ---
 
 
-¡Bienvenido a esta guía de álgebra abstracta! Mi nombre es Sebastián Podlech y diseñé esta guía para que matemáticos autodidactas puedan aprender álgebra abstracta sin tener que saltar de libro en libro y de sitio en sitio. En esta página he reunido todo lo que he aprendido a través de varias fuentes. Te invito a aprender sobre diversos temas como lógica proposicional, relaciones, teoría de grupos, etc. Si no te interesa una demostración en particular, puedes saltarla sin problema. Cualquier duda, comentario o error que hayas notado, házmelo saber con un comentario. ¡Espero que esto te ayude en tu camino como matemático!
+¡Bienvenido a esta guía de álgebra abstracta! Mi nombre es Sebastián Podlech y diseñé esta guía para que matemáticos autodidactas puedan aprender álgebra abstracta sin tener que saltar de libro en libro y de sitio en sitio. En esta página he reunido todo lo que he aprendido a través de varias fuentes. Te invito a aprender sobre diversos temas como lógica proposicional, relaciones, teoría de grupos, teoría de anillos, etc. Si no te interesa una demostración en particular, puedes saltarla sin problema. Cualquier duda, comentario o error que hayas notado, házmelo saber con un comentario. ¡Espero que esto te ayude en tu camino como matemático!
 
 ![[portada-tabla-de-cayley-d3.svg|Una tabla de seis por seis con los elementos e, r, r cuadrado, s, rs y r cuadrado s en casillas de seis colores|410]]
 
@@ -25,3 +25,7 @@ Qué es una relación, cómo se representa en diagramas y qué tipos existen. Es
 ### 3. [[Teoría de Grupos/index|Teoría de Grupos]]
 
 De las simetrías de un triángulo equilátero y del cubo de Rubik a la definición axiomática de grupo, junto con los primeros teoremas que se desprenden de ella, los grupos más importantes, el orden de sus elementos, sus tablas de Cayley, los subgrupos, el teorema de Lagrange, los isomorfismos, los grupos cociente, el grupo alternante, las acciones de grupo, los teoremas de Sylow y la clasificación de los grupos simples, de los abelianos finitos y de los de orden pequeño.
+
+### 4. [[Teoría de Anillos/index|Teoría de Anillos]]
+
+Las estructuras con suma y multiplicación, como los enteros, los enteros módulo $n$ y los polinomios. Parte de la definición de anillo y de cuerpo, sigue con los ideales, los anillos cociente y los homomorfismos, distingue los ideales primos de los maximales, y termina con la división de polinomios y el teorema chino del resto.
