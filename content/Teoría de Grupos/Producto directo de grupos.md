@@ -57,6 +57,8 @@ Por ejemplo, $\mathbb{Z}_2 \times \mathbb{Z}_3 \cong \mathbb{Z}_6$, porque $\mat
 
 *En $\mathbb{Z}_2 \times \mathbb{Z}_3$, sumar $([1],[1])$ una y otra vez pasa por los seis elementos antes de volver a $([0],[0])$. Como $([1],[1])$ tiene orden $6$, el grupo es cíclico e isomorfo a $\mathbb{Z}_6$.*
 
+En [[Grupos abelianos finitos]] veremos que todo grupo abeliano finito es un producto de grupos cíclicos como estos.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

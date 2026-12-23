@@ -119,7 +119,7 @@ Para la siguiente aplicación necesitamos un lema sobre subgrupos normales que s
 >>
 >> Por **grupos de orden primo**, $P \cong \mathbb{Z}_3$ y $Q \cong \mathbb{Z}_5$, así que $G \cong \mathbb{Z}_3 \times \mathbb{Z}_5$. Como $\mathrm{mcd}(3,5)=1$, por el **producto de grupos cíclicos** de [[Producto directo de grupos]], por lo tanto $G \cong \mathbb{Z}_{15}$.
 
-Es decir, salvo isomorfismo, hay un solo grupo de orden $15$. El mismo argumento funciona para cualquier orden $p·q$ con $p<q$ primos y $q \not\equiv 1 \pmod p$, como $33=3·11$ o $35=5·7$.
+Es decir, salvo isomorfismo, hay un solo grupo de orden $15$. El mismo argumento funciona para cualquier orden $p·q$ con $p<q$ primos y $q \not\equiv 1 \pmod p$, como $33=3·11$ o $35=5·7$. En [[Grupos simples]] usaremos estas mismas cuentas para descartar que un grupo de cierto orden sea simple, y en [[Grupos de orden pequeño]] haremos la lista de todos los grupos de orden hasta $10$.
 
 ## Ejercicios
 
