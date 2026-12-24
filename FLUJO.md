@@ -74,21 +74,31 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Factorización única | ☑ | — | Todo DIP es DFU; teorema fundamental de la aritmética. |
 | Enteros de Gauss | ☑ | ☑ | Teorema de Fermat de las sumas de dos cuadrados y clasificación de los primos de Gauss. |
 | Polinomios irreducibles | ☑ | ☑ | Lema de Gauss, criterio de Eisenstein y el cuerpo de cuatro elementos. |
-| Teoría de Cuerpos (índice) | ⧗ | ⧗ | Sección nueva. Se sostiene sola: parte desde la definición de cuerpo y repite en corto, con enlaces, lo que ya está en anillos. |
-| Definición de cuerpo | ⧗ | — | Axiomas, $\mathbb{Z}_p$, primeras propiedades. |
-| Subcuerpos y homomorfismos de cuerpos | ⧗ | — | $\mathbb{Q}(\sqrt{2})$ y conjugación. |
-| Característica y cuerpo primo | ⧗ | — | Incluye el homomorfismo de Frobenius. |
-| Espacios vectoriales sobre un cuerpo | ⧗ | ⧗ | Lema del intercambio y dimensión, demostrados. |
-| Polinomios sobre un cuerpo | ⧗ | — | Resumen corto de anillos, con la combinación que da uno. |
-| Extensiones y grado | ⧗ | — | |
-| Elementos algebraicos y polinomio mínimo | ⧗ | — | Base de $K(\alpha)$ y $\mathbb{Q}(\sqrt[3]{2})$. |
-| Ley de la torre | ⧗ | ⧗ | $\mathbb{Q}(\sqrt{2},\sqrt{3})$ de grado $4$. |
-| Construcciones con regla y compás | ⧗ | ⧗ | Duplicar el cubo y trisecar $60°$, imposibles. |
-| Cuerpos finitos | ⧗ | ⧗ | Tamaño $p^n$, $\mathbb{F}_8$, $\mathbb{F}_9$ y grupo multiplicativo cíclico. |
+| Teoría de Cuerpos (índice) | ☑ | ☑ | Sección nueva (#29). Se sostiene sola: parte desde la definición de cuerpo y repite en corto, con enlaces, lo que ya está en anillos. |
+| Definición de cuerpo | ☑ | — | Axiomas, $\mathbb{Z}_p$, primeras propiedades. |
+| Subcuerpos y homomorfismos de cuerpos | ☑ | — | $\mathbb{Q}(\sqrt{2})$ y conjugación. |
+| Característica y cuerpo primo | ☑ | — | Incluye el homomorfismo de Frobenius. |
+| Espacios vectoriales sobre un cuerpo | ☑ | ☑ | Lema del intercambio y dimensión, demostrados. |
+| Polinomios sobre un cuerpo | ☑ | — | Resumen corto de anillos, con la combinación que da uno. |
+| Extensiones y grado | ☑ | — | |
+| Elementos algebraicos y polinomio mínimo | ☑ | — | Base de $K(\alpha)$ y $\mathbb{Q}(\sqrt[3]{2})$. |
+| Ley de la torre | ☑ | ☑ | $\mathbb{Q}(\sqrt{2},\sqrt{3})$ de grado $4$. |
+| Construcciones con regla y compás | ☑ | ☑ | Duplicar el cubo y trisecar $60°$, imposibles. |
+| Cuerpos finitos | ☑ | ☑ | Tamaño $p^n$, $\mathbb{F}_8$, $\mathbb{F}_9$ y grupo multiplicativo cíclico. |
+| Teoría de Galois (índice) | ⧗ | ⧗ | Sección nueva. Todos los cuerpos son subcuerpos de $\mathbb{C}$. |
+| Automorfismos de cuerpos | ⧗ | — | |
+| Cuerpo de descomposición | ⧗ | ⧗ | Incluye que los irreducibles no tienen raíces repetidas. |
+| Homomorfismos hacia los complejos | ⧗ | — | Hay exactamente $[L:K]$ homomorfismos en $\mathbb{C}$. |
+| Teorema del elemento primitivo | ⧗ | — | |
+| Extensiones de Galois | ⧗ | — | Caracterización y teorema de Artin. |
+| Teorema fundamental de Galois | ⧗ | ⧗ | Con $\mathbb{Q}(\sqrt{2},\sqrt{3})$ y el grupo de Klein. |
+| El grupo de Galois de x³-2 | ⧗ | ⧗ | $S_3$ y sus seis cuerpos intermedios. |
+| Grupos resolubles | ⧗ | — | $S_n$ no es resoluble para $n \geq 5$. |
+| Resolubilidad por radicales | ⧗ | ⧗ | Teorema de Galois (una dirección) y $x^5-6x+3$ con grupo $S_5$. |
 
 ## Próximos pasos
 
-La sección Teoría de Cuerpos está en un pull request abierto. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
+La sección Teoría de Galois está en un pull request abierto. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 

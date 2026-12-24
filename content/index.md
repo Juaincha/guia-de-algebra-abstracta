@@ -1,12 +1,12 @@
 ---
 title: Guía de Álgebra Abstracta
-description: Una guía de álgebra abstracta en español para matemáticos autodidactas, desde lógica y relaciones hasta teoría de grupos, de anillos y de cuerpos.
+description: Una guía de álgebra abstracta en español para matemáticos autodidactas, desde lógica y relaciones hasta teoría de grupos, de anillos, de cuerpos y de Galois.
 aliases:
   - Guía de Álgebra Abstracta
 ---
 
 
-¡Bienvenido a esta guía de álgebra abstracta! Mi nombre es Sebastián Podlech y diseñé esta guía para que matemáticos autodidactas puedan aprender álgebra abstracta sin tener que saltar de libro en libro y de sitio en sitio. En esta página he reunido todo lo que he aprendido a través de varias fuentes. Te invito a aprender sobre diversos temas como lógica proposicional, relaciones, teoría de grupos, teoría de anillos, teoría de cuerpos, etc. Si no te interesa una demostración en particular, puedes saltarla sin problema. Cualquier duda, comentario o error que hayas notado, házmelo saber con un comentario. ¡Espero que esto te ayude en tu camino como matemático!
+¡Bienvenido a esta guía de álgebra abstracta! Mi nombre es Sebastián Podlech y diseñé esta guía para que matemáticos autodidactas puedan aprender álgebra abstracta sin tener que saltar de libro en libro y de sitio en sitio. En esta página he reunido todo lo que he aprendido a través de varias fuentes. Te invito a aprender sobre diversos temas como lógica proposicional, relaciones, teoría de grupos, teoría de anillos, teoría de cuerpos, teoría de Galois, etc. Si no te interesa una demostración en particular, puedes saltarla sin problema. Cualquier duda, comentario o error que hayas notado, házmelo saber con un comentario. ¡Espero que esto te ayude en tu camino como matemático!
 
 ![[portada-tabla-de-cayley-d3.svg|Una tabla de seis por seis con los elementos e, r, r cuadrado, s, rs y r cuadrado s en casillas de seis colores|410]]
 
@@ -33,3 +33,7 @@ Las estructuras con suma y multiplicación, como los enteros, los enteros módul
 ### 5. [[Teoría de Cuerpos/index|Teoría de Cuerpos]]
 
 Los conjuntos donde se puede sumar, restar, multiplicar y dividir, estudiados desde su definición. Mira cada cuerpo como un espacio vectorial sobre otro más pequeño, mide su grado y lo multiplica con la ley de la torre. Con eso demuestra que es imposible duplicar el cubo o trisecar un ángulo de $60°$ con regla y compás, y termina con los cuerpos finitos.
+
+### 6. [[Teoría de Galois/index|Teoría de Galois]]
+
+Las simetrías de las raíces de un polinomio. Asocia a cada polinomio un grupo, demuestra el teorema fundamental que pone en correspondencia sus subgrupos con los cuerpos intermedios, y lo usa para demostrar que no hay una fórmula con raíces para las ecuaciones de grado $5$.
