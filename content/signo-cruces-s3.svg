@@ -348,148 +348,9 @@ z
     </g>
    </g>
    <g id="text_8">
-    <!-- $2$ cruces -->
-    <g style="fill: #448aff" transform="translate(46.98 247.917188) scale(0.12 -0.12)">
-     <defs>
-      <path id="DejaVuSerif-3" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-46" d="M 3291 997 
-Q 3169 466 2822 187 
-Q 2475 -91 1925 -91 
-Q 1200 -91 759 389 
-Q 319 869 319 1663 
-Q 319 2459 759 2936 
-Q 1200 3413 1925 3413 
-Q 2241 3413 2553 3339 
-Q 2866 3266 3181 3116 
-L 3181 2266 
-L 2847 2266 
-Q 2781 2703 2561 2903 
-Q 2341 3103 1931 3103 
-Q 1466 3103 1228 2742 
-Q 991 2381 991 1663 
-Q 991 944 1227 581 
-Q 1463 219 1931 219 
-Q 2303 219 2525 412 
-Q 2747 606 2828 997 
-L 3291 997 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-55" d="M 3059 3328 
-L 3059 2497 
-L 2728 2497 
-Q 2713 2744 2591 2866 
-Q 2469 2988 2234 2988 
-Q 1809 2988 1582 2694 
-Q 1356 2400 1356 1850 
-L 1356 331 
-L 2022 331 
-L 2022 0 
-L 263 0 
-L 263 331 
-L 781 331 
-L 781 2994 
-L 231 2994 
-L 231 3322 
-L 1356 3322 
-L 1356 2731 
-Q 1525 3078 1790 3245 
-Q 2056 3413 2438 3413 
-Q 2578 3413 2733 3391 
-Q 2888 3369 3059 3328 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-58" d="M 2266 3322 
-L 3341 3322 
-L 3341 331 
-L 3884 331 
-L 3884 0 
-L 2766 0 
-L 2766 588 
-Q 2606 256 2353 82 
-Q 2100 -91 1766 -91 
-Q 1213 -91 952 223 
-Q 691 538 691 1209 
-L 691 2988 
-L 172 2988 
-L 172 3322 
-L 1269 3322 
-L 1269 1388 
-Q 1269 781 1417 556 
-Q 1566 331 1947 331 
-Q 2347 331 2556 625 
-Q 2766 919 2766 1478 
-L 2766 2988 
-L 2266 2988 
-L 2266 3322 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-48" d="M 3469 1600 
-L 991 1600 
-L 991 1575 
-Q 991 903 1244 561 
-Q 1497 219 1991 219 
-Q 2369 219 2611 417 
-Q 2853 616 2950 1006 
-L 3413 1006 
-Q 3275 459 2904 184 
-Q 2534 -91 1931 -91 
-Q 1203 -91 761 389 
-Q 319 869 319 1663 
-Q 319 2450 753 2931 
-Q 1188 3413 1894 3413 
-Q 2647 3413 3050 2948 
-Q 3453 2484 3469 1600 
-z
-M 2791 1931 
-Q 2772 2513 2545 2808 
-Q 2319 3103 1894 3103 
-Q 1497 3103 1269 2806 
-Q 1041 2509 991 1931 
-L 2791 1931 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-56" d="M 359 184 
-L 359 959 
-L 691 959 
-Q 703 588 923 403 
-Q 1144 219 1575 219 
-Q 1963 219 2166 364 
-Q 2369 509 2369 788 
-Q 2369 1006 2220 1140 
-Q 2072 1275 1594 1428 
-L 1178 1569 
-Q 750 1706 558 1912 
-Q 366 2119 366 2438 
-Q 366 2894 700 3153 
-Q 1034 3413 1625 3413 
-Q 1888 3413 2178 3344 
-Q 2469 3275 2778 3144 
-L 2778 2419 
-L 2447 2419 
-Q 2434 2741 2221 2922 
-Q 2009 3103 1644 3103 
-Q 1281 3103 1095 2975 
-Q 909 2847 909 2591 
-Q 909 2381 1050 2254 
-Q 1191 2128 1613 1997 
-L 2069 1856 
-Q 2541 1709 2748 1489 
-Q 2956 1269 2956 922 
-Q 2956 450 2595 179 
-Q 2234 -91 1600 -91 
-Q 1278 -91 972 -22 
-Q 666 47 359 184 
-z
-" transform="scale(0.015625)"/>
-     </defs>
+    <!-- $2$ -->
+    <g style="fill: #448aff" transform="translate(69 247.917188) scale(0.12 -0.12)">
      <use xlink:href="#Cmr10-31" transform="translate(0 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-3" transform="translate(50 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(81.787109 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-55" transform="translate(137.792969 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-58" transform="translate(185.595703 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(250 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-48" transform="translate(306.005859 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-56" transform="translate(365.185547 0.390625)"/>
     </g>
    </g>
    <g id="text_9">
@@ -539,16 +400,9 @@ z
     </g>
    </g>
    <g id="text_16">
-    <!-- $2$ cruces -->
-    <g style="fill: #448aff" transform="translate(163.62 247.917188) scale(0.12 -0.12)">
+    <!-- $2$ -->
+    <g style="fill: #448aff" transform="translate(185.64 247.917188) scale(0.12 -0.12)">
      <use xlink:href="#Cmr10-31" transform="translate(0 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-3" transform="translate(50 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(81.787109 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-55" transform="translate(137.792969 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-58" transform="translate(185.595703 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(250 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-48" transform="translate(306.005859 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-56" transform="translate(365.185547 0.390625)"/>
     </g>
    </g>
    <g id="text_17">
@@ -665,8 +519,8 @@ z
     </g>
    </g>
    <g id="text_24">
-    <!-- $0$ cruces -->
-    <g style="fill: #448aff" transform="translate(280.26 247.917188) scale(0.12 -0.12)">
+    <!-- $0$ -->
+    <g style="fill: #448aff" transform="translate(302.28 247.917188) scale(0.12 -0.12)">
      <defs>
       <path id="Cmr10-28" d="M 1600 -141 
 Q 816 -141 533 504 
@@ -700,13 +554,6 @@ z
 " transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#Cmr10-28" transform="translate(0 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-3" transform="translate(50 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(81.787109 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-55" transform="translate(137.792969 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-58" transform="translate(185.595703 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(250 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-48" transform="translate(306.005859 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-56" transform="translate(365.185547 0.390625)"/>
     </g>
    </g>
    <g id="text_25">
@@ -755,15 +602,9 @@ z
     </g>
    </g>
    <g id="text_32">
-    <!-- $1$ cruce -->
-    <g style="fill: #e9973f" transform="translate(399.96 247.917188) scale(0.12 -0.12)">
+    <!-- $1$ -->
+    <g style="fill: #e9973f" transform="translate(418.92 247.917188) scale(0.12 -0.12)">
      <use xlink:href="#Cmr10-64" transform="translate(0 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-3" transform="translate(50 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(81.787109 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-55" transform="translate(137.792969 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-58" transform="translate(185.595703 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(250 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-48" transform="translate(306.005859 0.390625)"/>
     </g>
    </g>
    <g id="text_33">
@@ -812,16 +653,9 @@ z
     </g>
    </g>
    <g id="text_40">
-    <!-- $3$ cruces -->
-    <g style="fill: #e9973f" transform="translate(513.54 247.917188) scale(0.12 -0.12)">
+    <!-- $3$ -->
+    <g style="fill: #e9973f" transform="translate(535.56 247.917188) scale(0.12 -0.12)">
      <use xlink:href="#Cmr10-6e" transform="translate(0 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-3" transform="translate(50 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(81.787109 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-55" transform="translate(137.792969 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-58" transform="translate(185.595703 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(250 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-48" transform="translate(306.005859 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-56" transform="translate(365.185547 0.390625)"/>
     </g>
    </g>
    <g id="text_41">
@@ -870,15 +704,9 @@ z
     </g>
    </g>
    <g id="text_48">
-    <!-- $1$ cruce -->
-    <g style="fill: #e9973f" transform="translate(633.24 247.917188) scale(0.12 -0.12)">
+    <!-- $1$ -->
+    <g style="fill: #e9973f" transform="translate(652.2 247.917188) scale(0.12 -0.12)">
      <use xlink:href="#Cmr10-64" transform="translate(0 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-3" transform="translate(50 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(81.787109 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-55" transform="translate(137.792969 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-58" transform="translate(185.595703 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(250 0.390625)"/>
-     <use xlink:href="#DejaVuSerif-48" transform="translate(306.005859 0.390625)"/>
     </g>
    </g>
   </g>

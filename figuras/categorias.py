@@ -104,7 +104,7 @@ def equivalencia_matrices():
     for (x, y), t in puntos:
         ax.add_patch(Circle((x, y), 0.06, fc=TINTA, ec="none", zorder=3))
         ax.text(x + 0.12, y + 0.16, t, ha="left", va="center", fontsize=13, color=TINTA)
-    ax.text(2.6, 0.45, r"espacios de dimensión $3$", ha="center", va="center",
+    ax.text(2.6, 0.45, r"$\dim V=3$", ha="center", va="center",
             fontsize=12, color=GRIS)
     ax.add_patch(Circle((7.6, 2.1), 0.09, fc=TINTA, ec="none", zorder=3))
     ax.text(7.6, 2.5, r"$3$", ha="center", va="center", fontsize=16, color=TINTA)
@@ -133,8 +133,6 @@ def inicial_terminal():
             ax.add_patch(FancyArrowPatch(a0, b0, arrowstyle="-|>", mutation_scale=15,
                                          color=AZUL if sale else NARANJA, lw=1.7,
                                          shrinkA=17, shrinkB=17, zorder=3))
-    ax.text(2.3, 0.15, "inicial", ha="center", va="center", fontsize=14, color=AZUL)
-    ax.text(6.7, 0.15, "terminal", ha="center", va="center", fontsize=14, color=NARANJA)
     guardar(fig, "categorias-inicial-terminal.svg")
 
 
@@ -151,7 +149,7 @@ def mono_epi():
                                      connectionstyle=f"arc3,rad={rad}", zorder=3))
         ax.text(2.3, y1 + dy, t, ha="center", va="center", fontsize=14, color=AZUL)
     flecha(ax, A, B, NARANJA, "$f$", (4.9, y1 + 0.3), "center", enc=0.35)
-    ax.text(7.3, y1, "mono", ha="center", va="center", fontsize=14, color=TINTA)
+    ax.text(7.3, y1, r"$\hookrightarrow$", ha="center", va="center", fontsize=24, color=TINTA)
     # epi: A -> B => Y
     A2, B2, Y = (1.0, y2), (3.6, y2), (6.2, y2)
     for p, t in [(A2, "$A$"), (B2, "$B$"), (Y, "$Y$")]:
@@ -162,7 +160,7 @@ def mono_epi():
                                      lw=1.7, shrinkA=16, shrinkB=16,
                                      connectionstyle=f"arc3,rad={rad}", zorder=3))
         ax.text(4.9, y2 + dy, t, ha="center", va="center", fontsize=14, color=AZUL)
-    ax.text(7.3, y2, "epi", ha="center", va="center", fontsize=14, color=TINTA)
+    ax.text(7.3, y2, r"$\twoheadrightarrow$", ha="center", va="center", fontsize=24, color=TINTA)
     guardar(fig, "categorias-mono-epi.svg")
 
 

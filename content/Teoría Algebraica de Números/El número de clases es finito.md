@@ -24,7 +24,7 @@ $$
 
 ![[numeros-palomar-p.svg|Los puntos a más b raíz de menos 5 dibujados como una red, coloreados en dos colores según si están o no en el ideal P; un rectángulo marca los cuatro puntos con a y b entre 0 y 1, y dos de ellos tienen el mismo color|520]]
 
-*En $\mathbb{Z}[\sqrt{-5}]$, con $I=P=\langle 2,1+\sqrt{-5} \rangle$ y $N(P)=2$, se toma $s=1$. Los cuatro puntos del rectángulo caen en solo dos clases, y dos con el mismo color, como $0$ y $1+\sqrt{-5}$, dan un elemento de $P$ con norma $6 \leq 6·2$.*
+*En $\mathbb{Z}[\sqrt{-5}]$, con $I=P=\langle 2,1+\sqrt{-5} \rangle$ y $N(P)=2$, se toma $s=1$. Los puntos naranjos están en $P$ y los azules no. Los cuatro puntos del rectángulo caen en solo dos clases, y dos con el mismo color, como $0$ y $1+\sqrt{-5}$, dan un elemento de $P$ con norma $6 \leq 6·2$.*
 
 ## Dos hechos que usamos
 

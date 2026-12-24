@@ -14,11 +14,11 @@ def celda(ax, x, y, lado, color):
 def clases_a5():
     fig, ax = lienzo(10.4, 4.4)
     clases = [
-        (1, TURQUESA, r"$\mathrm{id}$", "no mover nada"),
-        (15, AZUL, r"$(12)(34)$", "giros de 180°"),
-        (20, VERDE, r"$(123)$", "giros de 120° y 240°"),
-        (12, NARANJA, r"$(12345)$", "giros de 72° y 288°"),
-        (12, MORADO, r"$(13524)$", "giros de 144° y 216°"),
+        (1, TURQUESA, r"$\mathrm{id}$", r"$0^\circ$"),
+        (15, AZUL, r"$(12)(34)$", r"$180^\circ$"),
+        (20, VERDE, r"$(123)$", r"$120^\circ$, $240^\circ$"),
+        (12, NARANJA, r"$(12345)$", r"$72^\circ$, $288^\circ$"),
+        (12, MORADO, r"$(13524)$", r"$144^\circ$, $216^\circ$"),
     ]
     lado, cols = 0.36, 12
     x0, y0 = 0.45, 1.2
@@ -77,14 +77,14 @@ def orden_pequeno():
         9: [(r"\mathbb{Z}_9", 0), (r"\mathbb{Z}_3^2", 0)],
         10: [(r"\mathbb{Z}_{10}", 0), ("D_5", 1)],
     }
-    fig, ax = lienzo(10.9, 4.9)
+    fig, ax = lienzo(10.9, 4.4)
     ancho, alto = 0.92, 0.5
     for n, lista in grupos.items():
         x = 0.55 + (n - 1) * 1.0
-        ax.text(x + ancho / 2, 4.35, f"${n}$", ha="center", va="center", fontsize=15,
+        ax.text(x + ancho / 2, 3.85, f"${n}$", ha="center", va="center", fontsize=15,
                 color=TINTA)
         for j, (nombre, noab) in enumerate(lista):
-            y = 3.55 - j * 0.62
+            y = 3.05 - j * 0.62
             color = NARANJA if noab else AZUL
             ax.add_patch(FancyBboxPatch((x, y - alto / 2), ancho, alto,
                                         boxstyle="round,pad=0,rounding_size=0.1",
@@ -92,12 +92,6 @@ def orden_pequeno():
             tam = 10 if len(nombre) > 20 else 12
             ax.text(x + ancho / 2, y, f"${nombre}$", ha="center", va="center",
                     fontsize=tam, color=TINTA)
-    ax.add_patch(FancyBboxPatch((3.6, 0.38), 0.3, 0.26, boxstyle="round,pad=0,rounding_size=0.06",
-                                fc=AZUL, alpha=0.3, ec=AZUL))
-    ax.text(4.0, 0.51, "abeliano", ha="left", va="center", fontsize=12, color=TINTA)
-    ax.add_patch(FancyBboxPatch((5.6, 0.38), 0.3, 0.26, boxstyle="round,pad=0,rounding_size=0.06",
-                                fc=NARANJA, alpha=0.3, ec=NARANJA))
-    ax.text(6.0, 0.51, "no abeliano", ha="left", va="center", fontsize=12, color=TINTA)
     guardar(fig, "orden-pequeno-grupos-hasta-10.svg")
 
 

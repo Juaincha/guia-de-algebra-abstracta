@@ -6,9 +6,9 @@ Una representación de un grupo es una manera de escribir cada uno de sus elemen
 
 Todos los grupos son finitos y todos los espacios vectoriales son de dimensión finita sobre $\mathbb{C}$.
 
-![[representaciones-tabla-s3.svg|La tabla de caracteres de S_3 con colores: tres filas, trivial, signo y triángulo, y tres columnas, la identidad, las transposiciones y los 3-ciclos; las casillas positivas en tonos verdes, las negativas en tonos rojos y los ceros en gris|420]]
+![[representaciones-tabla-s3.svg|La tabla de caracteres de S_3 con colores: tres filas, chi 1, chi 2 y chi 3, y tres columnas, la identidad, las transposiciones y los 3-ciclos; las casillas positivas en tonos verdes, las negativas en tonos rojos y los ceros en gris|420]]
 
-*La tabla de caracteres de $S_3$, que resume sus tres representaciones irreducibles.*
+*La tabla de caracteres de $S_3$, que resume sus tres representaciones irreducibles: $\chi_1$ es la trivial, $\chi_2$ el signo y $\chi_3$ la del triángulo.*
 
 ### Parte 1: Representaciones
 - [[Definición de representación]]

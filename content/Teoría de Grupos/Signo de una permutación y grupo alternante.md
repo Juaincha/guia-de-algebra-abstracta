@@ -30,7 +30,7 @@ Las inversiones se pueden contar con un dibujo. Escribimos $1,2,\dots,n$ en una 
 
 ![[signo-cruces-s3.svg|Seis diagramas de líneas que unen los números 1, 2 y 3 de arriba con los de abajo; los tres primeros en azul con 2, 2 y 0 cruces y los tres últimos en naranjo con 1, 3 y 1 cruces|640]]
 
-*Las seis permutaciones de $S_3$ dibujadas como líneas. Las azules tienen una cantidad par de cruces y son pares; las naranjas tienen una cantidad impar y son impares. En $(13)$ las tres líneas pasan por el mismo punto, pero cada par de líneas se cruza una vez, así que hay tres cruces.*
+*Las seis permutaciones de $S_3$ dibujadas como líneas, con su cantidad de cruces debajo. Las azules tienen una cantidad par de cruces y son pares; las naranjas tienen una cantidad impar y son impares. En $(13)$ las tres líneas pasan por el mismo punto, pero cada par de líneas se cruza una vez, así que hay tres cruces.*
 
 Para demostrar las propiedades del signo conviene escribirlo como un producto. La idea es comparar cada diferencia $j-i$ con la diferencia $\sigma(j)-\sigma(i)$ de las imágenes. Por ejemplo, para $\sigma=(12)$ en $S_3$, que manda $1 \mapsto 2$, $2 \mapsto 1$ y $3 \mapsto 3$:
 

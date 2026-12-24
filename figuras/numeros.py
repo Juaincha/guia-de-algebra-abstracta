@@ -165,9 +165,9 @@ def palomar_p():
         x, y = P(a, b)
         ax.text(x, y + 0.34, e, fontsize=13, color=TINTA, ha="center", va="center", zorder=4)
     ax.add_patch(Circle((0.55, 0.42), 0.11, fc=NARANJA, ec="none"))
-    ax.text(0.75, 0.42, r"en $P$", fontsize=12, color=TINTA, ha="left", va="center")
+    ax.text(0.75, 0.42, r"$\in P$", fontsize=12, color=TINTA, ha="left", va="center")
     ax.add_patch(Circle((2.05, 0.42), 0.11, fc=AZUL, ec="none"))
-    ax.text(2.25, 0.42, r"fuera de $P$", fontsize=12, color=TINTA, ha="left", va="center")
+    ax.text(2.25, 0.42, r"$\notin P$", fontsize=12, color=TINTA, ha="left", va="center")
     guardar(fig, "numeros-palomar-p.svg")
 
 
@@ -193,16 +193,17 @@ def raiz_primitiva_7():
     fig, ax = lienzo(8.6, 4.6)
     _ciclo(ax, 2.5, 2.35, 1.6, ["$3$", "$2$", "$6$", "$4$", "$5$", "$1$"], r"$\cdot 3$")
     _ciclo(ax, 6.6, 2.35, 1.05, ["$2$", "$4$", "$1$"], r"$\cdot 2$", color=GRIS)
-    ax.text(2.5, 0.25, "raíz primitiva", ha="center", va="center", fontsize=13, color=TINTA)
-    ax.text(6.6, 0.25, "no es raíz primitiva", ha="center", va="center", fontsize=13,
-            color=TINTA)
+    ax.text(2.5, 0.25, r"$\langle 3 \rangle=\mathbb{Z}_7^\times$", ha="center", va="center",
+            fontsize=14, color=TINTA)
+    ax.text(6.6, 0.25, r"$\langle 2 \rangle \neq \mathbb{Z}_7^\times$", ha="center",
+            va="center", fontsize=14, color=TINTA)
     guardar(fig, "numeros-raiz-primitiva-7.svg")
 
 
 def unidades_9_y_8():
     fig, ax = lienzo(8.6, 4.6)
     _ciclo(ax, 2.5, 2.35, 1.6, ["$2$", "$4$", "$8$", "$7$", "$5$", "$1$"], r"$\cdot 2$")
-    ax.text(2.5, 0.25, r"$\mathbb{Z}_9^\times$: cíclico", ha="center", va="center",
+    ax.text(2.5, 0.25, r"$\mathbb{Z}_9^\times$", ha="center", va="center",
             fontsize=13, color=TINTA)
     c = (6.6, 2.0)
     ax.add_patch(Circle(c, 0.32, fc=TURQUESA, alpha=0.3, ec="none", zorder=3))
@@ -215,7 +216,7 @@ def unidades_9_y_8():
         ax.add_patch(FancyArrowPatch(q, c, arrowstyle="-|>", mutation_scale=13, color=GRIS,
                                      lw=1.4, shrinkA=19, shrinkB=19, zorder=2))
     ax.text(c[0], c[1] - 0.75, r"$x^2$", ha="center", va="center", fontsize=14, color=GRIS)
-    ax.text(6.6, 0.25, r"$\mathbb{Z}_8^\times$: no es cíclico", ha="center", va="center",
+    ax.text(6.6, 0.25, r"$\mathbb{Z}_8^\times$", ha="center", va="center",
             fontsize=13, color=TINTA)
     guardar(fig, "numeros-unidades-9-y-8.svg")
 
@@ -273,8 +274,8 @@ def cuatro_cuadrados():
                                ec="none", alpha=0.85, zorder=2))
         ax.text(x + lado / 2, y + lado * 0.39, rf"${n}$", ha="center", va="center",
                 fontsize=14, color=TINTA, zorder=3)
-    for k, (color, texto) in enumerate([(TURQUESA, "un cuadrado"), (AZUL, "dos"),
-                                        (VERDE, "tres"), (NARANJA, "cuatro")]):
+    for k, (color, texto) in enumerate([(TURQUESA, "$1$"), (AZUL, "$2$"),
+                                        (VERDE, "$3$"), (NARANJA, "$4$")]):
         y = 3.6 - k * 0.6
         ax.add_patch(Rectangle((9.15, y), 0.35, 0.3, fc=color, ec="none", alpha=0.85))
         ax.text(9.6, y + 0.15, texto, ha="left", va="center", fontsize=12, color=TINTA)

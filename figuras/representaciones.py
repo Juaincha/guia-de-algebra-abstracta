@@ -38,11 +38,11 @@ def triangulo():
 
 
 def tabla_s3():
-    filas = ["trivial", "signo", "triángulo"]
+    filas = [r"$\chi_1$", r"$\chi_2$", r"$\chi_3$"]
     cols = [r"$e$", r"$(1\,2)$", r"$(1\,2\,3)$"]
     valores = [[1, 1, 1], [1, -1, 1], [2, 0, -1]]
-    fig, ax = lienzo(6.0, 3.0)
-    x0, y0, an, al, cab = 2.1, 2.55, 1.15, 0.55, 1.6
+    fig, ax = lienzo(5.0, 3.0)
+    x0, y0, an, al, cab = 1.1, 2.55, 1.15, 0.55, 0.6
     for j, col in enumerate(cols):
         ax.text(x0 + an * (j + 0.5), y0 - al / 2, col, ha="center", va="center",
                 fontsize=14, color=TINTA)
@@ -62,17 +62,17 @@ def tabla_s3():
 
 
 def tabla_s4():
-    filas = ["trivial", "signo", "triángulo", "estándar", r"estándar $\cdot$ signo"]
+    filas = [r"$\chi_1$", r"$\chi_2$", r"$\chi_3$", r"$\chi_4$", r"$\chi_5$"]
     cols = [r"$e$", r"$(1\,2)$", r"$(1\,2)(3\,4)$", r"$(1\,2\,3)$", r"$(1\,2\,3\,4)$"]
     tamanos = [1, 6, 3, 8, 6]
     valores = [[1, 1, 1, 1, 1], [1, -1, 1, 1, -1], [2, 0, 2, -1, 0], [3, 1, -1, 0, -1], [3, -1, -1, 0, 1]]
-    fig, ax = lienzo(8.6, 4.5)
-    x0, y0, an, al, cab = 2.75, 4.05, 1.12, 0.55, 2.45
+    fig, ax = lienzo(7.1, 4.5)
+    x0, y0, an, al, cab = 1.25, 4.05, 1.12, 0.55, 0.95
     for j, (col, t) in enumerate(zip(cols, tamanos)):
         ax.text(x0 + an * (j + 0.5), y0 - al / 2, col, ha="center", va="center", fontsize=12, color=TINTA)
         ax.text(x0 + an * (j + 0.5), y0 - al * 6.55, f"${t}$", ha="center", va="center", fontsize=12,
                 color=GRIS_SUAVE)
-    ax.text(x0 - 0.15, y0 - al * 6.55, "tamaño", ha="right", va="center", fontsize=12, color=GRIS_SUAVE)
+    ax.text(x0 - 0.15, y0 - al * 6.55, r"$|C|$", ha="right", va="center", fontsize=12, color=GRIS_SUAVE)
     for i, (f, fila) in enumerate(zip(filas, valores)):
         y = y0 - al * (i + 1.5)
         ax.text(x0 - 0.15, y, f, ha="right", va="center", fontsize=13, color=TINTA)
@@ -189,8 +189,8 @@ def diedral_pentagono():
     from matplotlib.patches import Circle
     fig, ax = lienzo(9.0, 4.6)
     R = 1.6
-    for cx, paso, nom in [(2.4, 1, r"$\rho_1$: un quinto de vuelta"),
-                          (6.6, 2, r"$\rho_2$: dos quintos de vuelta")]:
+    for cx, paso, nom in [(2.4, 1, r"$\rho_1$: $72^\circ$"),
+                          (6.6, 2, r"$\rho_2$: $144^\circ$")]:
         cy = 2.5
         pts = [(cx + R * math.cos(math.radians(90 - 72 * k)),
                 cy + R * math.sin(math.radians(90 - 72 * k))) for k in range(5)]
@@ -295,12 +295,12 @@ def tetraedro():
         P = _dibujar_poliedro(ax, V, c, esc, R, 2 * math.sqrt(2))
         if tipo == 3:
             a, b = _eje(ax, V[3], c, esc, R, NARANJA, 1.8)
-            ax.text(cx, 0.2, r"tercio de vuelta: $(123)$", ha="center", va="center",
+            ax.text(cx, 0.2, r"$120^\circ$: $(123)$", ha="center", va="center",
                     fontsize=13, color=NARANJA)
         else:
             m = (V[0] + V[1]) / 2
             a, b = _eje(ax, m, c, esc, R, AZUL, 1.9)
-            ax.text(cx, 0.2, r"media vuelta: $(12)(34)$", ha="center", va="center",
+            ax.text(cx, 0.2, r"$180^\circ$: $(12)(34)$", ha="center", va="center",
                     fontsize=13, color=AZUL)
         for k, (x, y, z) in enumerate(P):
             ax.add_patch(Circle((x, y), 0.2, fc="white", ec=TINTA,
@@ -325,9 +325,9 @@ def icosaedro():
                 if all((min(a, b), max(a, b)) in ady for a, b in combinations(t, 2)))
     R = _rot(0.35, 0.3)
     iv = max(range(12), key=lambda k: math.hypot(*(R @ V[k])[:2]) - 3 * abs((R @ V[k])[2]))
-    ejes = [(V[iv], NARANJA, "quinto de vuelta"),
-            (sum(V[k] for k in cara), VERDE, "tercio de vuelta"),
-            ((V[ady[0][0]] + V[ady[0][1]]), AZUL, "media vuelta")]
+    ejes = [(V[iv], NARANJA, r"$72^\circ$"),
+            (sum(V[k] for k in cara), VERDE, r"$120^\circ$"),
+            ((V[ady[0][0]] + V[ady[0][1]]), AZUL, r"$180^\circ$")]
     for k, (d, col, nom) in enumerate(ejes):
         c, esc = (1.75 + 3.25 * k, 2.4), 0.85
         _dibujar_poliedro(ax, V, c, esc, R, 2.0)

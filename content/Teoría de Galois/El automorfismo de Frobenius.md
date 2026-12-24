@@ -71,7 +71,7 @@ El grado sale de la **ley de la torre**: $n=[\mathbb{F}_{p^n}:\mathbb{F}_{p^d}]�
 
 ![[galois-frobenius-12.svg|Dos diagramas lado a lado: a la izquierda los seis subcuerpos del cuerpo con p a la 12 elementos, uno por cada divisor de 12, y a la derecha los seis subgrupos generados por potencias de F, cada uno en la misma posición que su cuerpo|560]]
 
-*Los subcuerpos de $\mathbb{F}_{p^{12}}$ y los subgrupos de su grupo de Galois $\langle F \rangle \cong \mathbb{Z}_{12}$. Los dos diagramas tienen la forma del diagrama de los divisores de $12$.*
+*A la izquierda, los subcuerpos de $\mathbb{F}_{p^{12}}$; a la derecha, los subgrupos de su grupo de Galois $\langle F \rangle \cong \mathbb{Z}_{12}$. Los dos diagramas tienen la forma del diagrama de los divisores de $12$.*
 
 La parte de normalidad también se ve. Como $\mathbb{Z}_n$ es abeliano, todos sus subgrupos son normales, y en efecto cada $\mathbb{F}_{p^d}/\mathbb{Z}_p$ es de Galois, por el teorema de este artículo aplicado a $\mathbb{F}_{p^d}$. Su grupo es $\mathbb{Z}_d$, que es el cociente de $\mathbb{Z}_n$ por el subgrupo de $n/d$ elementos, y lo genera otra vez $a \mapsto a^p$: el Frobenius de $\mathbb{F}_{p^d}$ es la restricción del de $\mathbb{F}_{p^n}$.
 

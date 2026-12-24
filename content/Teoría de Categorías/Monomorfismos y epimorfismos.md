@@ -17,9 +17,9 @@ Una función inyectiva se puede cancelar por la izquierda: si $f \circ g_1=f \ci
 > 1. $f$ es un **monomorfismo** si para todo par $g_1,g_2:X \to A$, $f \circ g_1=f \circ g_2$ implica $g_1=g_2$.
 > 2. $f$ es un **epimorfismo** si para todo par $h_1,h_2:B \to Y$, $h_1 \circ f=h_2 \circ f$ implica $h_1=h_2$.
 
-![[categorias-mono-epi.svg|Dos diagramas. Arriba, dos flechas paralelas g1 y g2 de X a A, seguidas de f de A a B. Abajo, f de A a B seguida de dos flechas paralelas h1 y h2 de B a Y|520]]
+![[categorias-mono-epi.svg|Dos diagramas. Arriba, dos flechas paralelas g1 y g2 de X a A, seguidas de f de A a B. Abajo, f de A a B seguida de dos flechas paralelas h1 y h2 de B a Y. A la derecha de cada fila, el símbolo de flecha con cola de un monomorfismo y el de flecha con doble punta de un epimorfismo|520]]
 
-*Un monomorfismo se cancela cuando va al final, y un epimorfismo, cuando va al principio.*
+*Arriba, $f$ es un monomorfismo, que se marca con $\hookrightarrow$ y se cancela cuando va al final. Abajo, $f$ es un epimorfismo, que se marca con $\twoheadrightarrow$ y se cancela cuando va al principio.*
 
 Un epimorfismo dice que $f$ "cubre" lo suficiente de $B$ como para que dos flechas que salen de $B$ queden determinadas por lo que hacen en la imagen de $f$.
 

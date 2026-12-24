@@ -21,7 +21,7 @@ Así, $g$ es una raíz primitiva si y solo si $g,g^2,\dots,g^{p-1}$ son, en alg�
 
 ![[numeros-raiz-primitiva-7.svg|Seis nodos en un círculo con los restos 3, 2, 6, 4, 5 y 1, en ese orden, unidos por flechas que multiplican por 3 módulo 7; a la derecha, tres nodos 2, 4 y 1 en un ciclo más corto, con flechas que multiplican por 2|540]]
 
-*Multiplicar por $3$ módulo $7$ recorre los seis restos distintos de $0$. Multiplicar por $2$ vuelve al $1$ después de tres pasos.*
+*Multiplicar por $3$ módulo $7$ recorre los seis restos distintos de $0$. Multiplicar por $2$ vuelve al $1$ después de tres pasos. Por eso $3$ es raíz primitiva módulo $7$ y $2$ no lo es.*
 
 >[!general] Existencia de raíces primitivas
 >>[!teorema] Teorema

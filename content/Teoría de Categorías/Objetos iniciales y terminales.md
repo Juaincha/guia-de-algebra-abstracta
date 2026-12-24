@@ -16,7 +16,7 @@ Una **categoría** tiene objetos, conjuntos de flechas $\mathrm{Hom}(A,B)$, una 
 
 ![[categorias-inicial-terminal.svg|Dos diagramas. A la izquierda, un objeto I al centro con una flecha que sale hacia cada uno de cuatro objetos alrededor. A la derecha, un objeto T al centro con una flecha que llega desde cada uno de cuatro objetos alrededor|560]]
 
-*Del objeto inicial sale exactamente una flecha hacia cada objeto, y al terminal llega exactamente una flecha desde cada objeto.*
+*A la izquierda, un objeto inicial $I$: de él sale exactamente una flecha hacia cada objeto. A la derecha, un objeto terminal $T$: a él llega exactamente una flecha desde cada objeto.*
 
 ## Ejemplos
 

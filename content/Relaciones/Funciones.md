@@ -12,7 +12,7 @@ En [[Relaciones/index|Relaciones]] vimos que una relación en $A$ es un subconju
 
 ![[relaciones-funciones.svg|Cuatro diagramas de flechas entre dos óvalos. El primero es una función: de cada punto de la izquierda sale exactamente una flecha. El segundo no es función porque de un punto salen dos flechas. El tercero no es función porque de un punto no sale ninguna. El cuarto sí es función aunque dos flechas lleguen al mismo punto|640]]
 
-*Solo el primero y el último son funciones. Lo que se pide es que de cada punto de la izquierda salga exactamente una flecha. A la derecha pueden llegar varias flechas, o ninguna.*
+*Solo el primero y el último, marcados con $\checkmark$, son funciones. Lo que se pide es que de cada punto de la izquierda salga exactamente una flecha. A la derecha pueden llegar varias flechas, o ninguna.*
 
 Dos funciones $f,g:A \to B$ son iguales si $f(a)=g(a)$ para todo $a \in A$, porque entonces son el mismo subconjunto de $A \times B$.
 

@@ -8,7 +8,7 @@ Para evitar complicaciones técnicas, todos los cuerpos son subcuerpos de $\math
 
 ![[galois-correspondencia-klein.svg|Dos diagramas lado a lado: a la izquierda los cinco cuerpos entre Q y Q de raíz de 2 y raíz de 3, y a la derecha los cinco subgrupos del grupo de Klein dibujados al revés, cada uno en la misma posición que su cuerpo|560]]
 
-*Los cuerpos entre $\mathbb{Q}$ y $\mathbb{Q}(\sqrt{2},\sqrt{3})$ y los subgrupos de su grupo de Galois, en correspondencia.*
+*A la izquierda, los cuerpos entre $\mathbb{Q}$ y $\mathbb{Q}(\sqrt{2},\sqrt{3})$; a la derecha, los subgrupos de su grupo de Galois, cada uno en la posición de su cuerpo.*
 
 ### Parte 1: Bases
 - [[Automorfismos de cuerpos]]

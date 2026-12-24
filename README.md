@@ -1,17 +1,35 @@
-# Quartz v5
+# Guía de Álgebra Abstracta
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+Una guía de álgebra abstracta en español, pensada para aprender desde cero, de Sebastián Podlech.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+**Sitio:** https://juaincha.github.io/guia-de-algebra-abstracta/
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+La guía está ordenada en tres niveles:
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+- **Fundamentos:** lógica proposicional, relaciones y aritmética de los enteros.
+- **Álgebra abstracta:** teoría de grupos, de anillos, de cuerpos y de Galois.
+- **Álgebra abstracta avanzada:** módulos, representaciones, álgebra conmutativa, categorías, álgebra homológica y teoría algebraica de números.
 
-## Sponsors
+## Cómo está organizado el repositorio
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+- `content/`: los artículos en Markdown, una carpeta por sección, y las figuras en SVG. Es lo único que se publica.
+- `figuras/`: los scripts de Python que generan las figuras, con un estilo común en `figuras/estilo.py`.
+- `scripts/`: la revisión automática del contenido (enlaces, figuras, fórmulas).
+- `FLUJO.md`: cómo llega un cambio al sitio y el estado de cada artículo.
+- `quartz.config.yaml` y `quartz.ts`: la configuración del sitio y sus ajustes propios.
+- `quartz/`: el generador del sitio.
+
+## Construir el sitio en el computador
+
+Se necesita Node 22 o más reciente.
+
+```bash
+npm ci
+npx quartz build --serve
+```
+
+El sitio queda en `http://localhost:8080`. Cada cambio que llega a `main` se publica solo en GitHub Pages.
+
+## Créditos
+
+El sitio se genera con [Quartz](https://github.com/jackyzha0/quartz), de Jacky Zhao, publicado con la licencia MIT, cuyo texto está en `LICENSE.txt`.

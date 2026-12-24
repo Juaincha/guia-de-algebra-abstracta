@@ -80,7 +80,7 @@ Cuando los coeficientes están en un cuerpo, toda serie con término constante d
 
 ![[anillos-series-formales.svg|Una franja horizontal dividida en bandas, de izquierda a derecha: las series de orden 0, que son las unidades, las de orden 1, las de orden 2, y así; debajo, llaves que muestran que el ideal generado por x es todo menos la primera banda, el generado por x al cuadrado es todo menos las dos primeras, y así|560]]
 
-*Las series de $K[\![x]\!]$ ordenadas por su orden. Las de orden $0$ son las unidades, y el ideal $\langle x^m \rangle$ son las de orden al menos $m$, junto con el $0$.*
+*Las series de $K[\![x]\!]$ ordenadas por su orden, $\mathrm{ord}$. Las de orden $0$ son las unidades, y el ideal $\langle x^m \rangle$ son las de orden al menos $m$, junto con el $0$.*
 
 Así, $K[\![x]\!]$ es un anillo muy simple: lo único que importa de una serie, hasta multiplicar por una unidad, es su orden. Por eso aparece como el modelo de un anillo local, y en [[Localización]] se ve que $K[x]$ localizado en el ideal $\langle x \rangle$ se parece mucho a él: ahí también todo polinomio con término constante distinto de $0$ se vuelve invertible.
 
