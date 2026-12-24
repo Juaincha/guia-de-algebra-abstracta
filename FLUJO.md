@@ -91,8 +91,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Ley de la torre | ☑ | ☑ | $\mathbb{Q}(\sqrt{2},\sqrt{3})$ de grado $4$. |
 | Construcciones con regla y compás | ☑ | ☑ | Duplicar el cubo y trisecar $60°$, imposibles. |
 | Cuerpos finitos | ☑ | ☑ | Tamaño $p^n$, $\mathbb{F}_8$, $\mathbb{F}_9$ y grupo multiplicativo cíclico. |
-| Existencia y unicidad de los cuerpos finitos | ⧗ | — | Un cuerpo donde un polinomio se factoriza, raíces de $x^q-x$ forman un cuerpo y son distintas, existencia y unicidad. |
-| Polinomios irreducibles sobre cuerpos finitos | ⧗ | ⧗ | Factorización de $x^{p^n}-x$, conteo $\sum d N_d=p^n$, hay irreducibles de todo grado; figura de $\mathbb{F}_{16}$. |
+| Existencia y unicidad de los cuerpos finitos | ☑ | — | Un cuerpo donde un polinomio se factoriza, raíces de $x^q-x$ forman un cuerpo y son distintas, existencia y unicidad. |
+| Polinomios irreducibles sobre cuerpos finitos | ☑ | ☑ | Factorización de $x^{p^n}-x$, conteo $\sum d N_d=p^n$, hay irreducibles de todo grado; figura de $\mathbb{F}_{16}$. |
 | Teoría de Galois (índice) | ☑ | ☑ | Sección nueva (#30). Todos los cuerpos son subcuerpos de $\mathbb{C}$. |
 | Automorfismos de cuerpos | ☑ | — | |
 | Cuerpo de descomposición | ☑ | ☑ | Incluye que los irreducibles no tienen raíces repetidas. |
@@ -105,7 +105,7 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Resolubilidad por radicales | ☑ | ☑ | Teorema de Galois (una dirección) y $x^5-6x+3$ con grupo $S_5$. |
 | Extensiones ciclotómicas | ☑ | ☑ | $\mathrm{Gal}\cong\mathbb{Z}_n^\times$; $\Phi_p$ irreducible demostrado, $\Phi_n$ en general sin demostrar; $\mathbb{Q}(\zeta_5)$ con figura y $\mathbb{Q}(\zeta_8)$. |
 | Polígonos regulares construibles | ☑ | — | Gauss-Wantzel completo salvo la irreducibilidad de $\Phi_n$; primos de Fermat; fórmula del 17-ágono. |
-| El automorfismo de Frobenius | ⧗ | ⧗ | $\mathrm{Aut}(\mathbb{F}_{p^n})\cong\mathbb{Z}_n$, subcuerpos uno por divisor, correspondencia con figura de $\mathbb{F}_{p^{12}}$. |
+| El automorfismo de Frobenius | ☑ | ☑ | $\mathrm{Aut}(\mathbb{F}_{p^n})\cong\mathbb{Z}_n$, subcuerpos uno por divisor, correspondencia con figura de $\mathbb{F}_{p^{12}}$. |
 | Teoría de Módulos (índice) | ☑ | ☑ | Sección nueva (#31). Se sostiene sola; todos los anillos son conmutativos. |
 | Definición de módulo | ☑ | — | Espacios vectoriales, grupos abelianos, ideales y el $K[x]$-módulo de un operador; torsión. |
 | Submódulos y cocientes de módulos | ☑ | — | Criterio del submódulo, generadores y $\mathbb{Q}$ no finitamente generado. |
@@ -115,6 +115,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Teorema de estructura de módulos | ☑ | ☑ | $R^r \oplus R/\langle d_1 \rangle \oplus \cdots$, con la red de $\mathbb{Z}^2/N \cong \mathbb{Z}_5$. |
 | Grupos abelianos finitamente generados | ☑ | — | Factores invariantes, divisores elementales y un cálculo con Smith. |
 | Matrices y formas canónicas | ☑ | — | Forma canónica racional y forma de Jordan. |
+| Factores invariantes de una matriz | ⧗ | — | $V_T \cong K[x]^n/\mathrm{col}(xI-A)$ con demostración, Smith de $xI-A$, $\chi_A=\prod d_i$, Cayley-Hamilton, semejanza; ejemplo de la matriz de unos. |
+| Cálculo de la forma de Jordan | ⧗ | ⧗ | Divisores elementales, $r_k-r_{k-1}$ bloques de tamaño $\ge k$ (figura de cadenas), base de Jordan de un $4\times 4$, potencias y recurrencia con raíz doble. |
 | Álgebra Homológica (índice) | ☑ | ☑ | Sección nueva, en el nivel avanzado. Figuras en figuras/homologica.py. |
 | Sucesiones exactas | ☑ | ☑ | Exactitud, sucesiones cortas, $\mathbb{Z}_4$ y $\mathbb{Z}_2 \times \mathbb{Z}_2$ con las mismas piezas. |
 | Sucesiones exactas que se parten | ☑ | — | Lema de partición; las que terminan en un libre se parten. |
@@ -164,8 +166,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Residuos cuadráticos | ☑ | ☑ | Mitad son residuos, Legendre, criterio de Euler, $(-1/p)$; figura módulo 11. |
 | Reciprocidad cuadrática | ☑ | ☑ | Lema de Gauss, regla del 2, demostración de Eisenstein con figura de la red. |
 | Primos en anillos cuadráticos | ☑ | — | Inerte, se parte, se ramifica en $\mathbb{Z}[\sqrt d]$; $\mathbb{Z}[i]$ y $\mathbb{Z}[\sqrt{-5}]$. |
-| La ecuación de Pell | ⧗ | ⧗ | $d=2$ con figura de la hipérbola, aproximación de Dirichlet, existencia con el palomar, soluciones = potencias de la fundamental, tabla. |
-| El número de clases es finito | ⧗ | ⧗ | Elemento de norma $\le M·N(I)$ (palomar, con figura), $I\bar I=\langle N(I)\rangle$ sin demostración, cota de clases, $h=1$ para $\mathbb{Z}[\sqrt{-2}]$ y $h=2$ para $\mathbb{Z}[\sqrt{-5}]$. |
+| La ecuación de Pell | ☑ | ☑ | $d=2$ con figura de la hipérbola, aproximación de Dirichlet, existencia con el palomar, soluciones = potencias de la fundamental, tabla. |
+| El número de clases es finito | ☑ | ☑ | Elemento de norma $\le M·N(I)$ (palomar, con figura), $I\bar I=\langle N(I)\rangle$ sin demostración, cota de clases, $h=1$ para $\mathbb{Z}[\sqrt{-2}]$ y $h=2$ para $\mathbb{Z}[\sqrt{-5}]$. |
 | Grupos libres | ☑ | ☑ | Palabras reducidas, asociatividad con la acción sobre las palabras, propiedad universal; figura del árbol de $F_2$. |
 | Generadores y relaciones | ☑ | — | Subgrupo normal generado, teorema de von Dyck, presentaciones de $\mathbb{Z}_n$, $\mathbb{Z}^2$ y $D_n$. |
 | Grafos de Cayley | ☑ | ☑ | Relaciones como caminos cerrados; figuras de $D_4$ y $\mathbb{Z}^2$. |

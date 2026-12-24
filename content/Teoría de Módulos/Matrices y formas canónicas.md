@@ -20,7 +20,7 @@ $$
 V_T \cong K[x]/\langle d_1 \rangle \oplus \cdots \oplus K[x]/\langle d_k \rangle,
 $$
 
-con $d_1 \mid \cdots \mid d_k$, que podemos tomar mónicos, multiplicando por constantes. Son los **factores invariantes** de $T$. El último, $d_k$, anula a todos los sumandos, y es el **polinomio mínimo** de $T$: el polinomio mónico de menor grado con $d_k(T)=0$.
+con $d_1 \mid \cdots \mid d_k$, que podemos tomar mónicos, multiplicando por constantes. Son los **factores invariantes** de $T$. El último, $d_k$, anula a todos los sumandos, y es el **polinomio mínimo** de $T$: el polinomio mónico de menor grado con $d_k(T)=0$. En [[Factores invariantes de una matriz]] vemos cómo calcularlos a partir de la matriz de $T$.
 
 ## La forma canónica racional
 
@@ -70,7 +70,7 @@ Un bloque de Jordan describe una cadena de vectores. Por ejemplo, con $A=\begin{
 >>[!teorema] Teorema
 >> Todo operador lineal de un espacio de dimensión finita sobre $\mathbb{C}$ tiene una base en la que su matriz es diagonal por bloques, con bloques de Jordan $J_e(\lambda)$, donde los $\lambda$ son los valores propios de $T$.
 
-En particular, $T$ es diagonalizable si y solo si todos los bloques tienen tamaño $1$, es decir, si y solo si el polinomio mínimo $d_k$ no tiene raíces repetidas. Por ejemplo, la rotación tiene polinomio mínimo $x^2+1=(x-i)(x+i)$, así que sobre $\mathbb{C}$ es semejante a $\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}$.
+En [[Cálculo de la forma de Jordan]] vemos cómo encontrar los bloques y la base en la práctica. En particular, $T$ es diagonalizable si y solo si todos los bloques tienen tamaño $1$, es decir, si y solo si el polinomio mínimo $d_k$ no tiene raíces repetidas. Por ejemplo, la rotación tiene polinomio mínimo $x^2+1=(x-i)(x+i)$, así que sobre $\mathbb{C}$ es semejante a $\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}$.
 
 ## Ejercicios
 
