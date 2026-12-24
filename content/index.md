@@ -34,6 +34,7 @@ El núcleo de un primer curso: las tres estructuras básicas y la teoría que la
 
 Temas que usan el nivel anterior como base y llevan a la matemática de investigación.
 
+- **[[Presentaciones de Grupos/index|Presentaciones de Grupos]]:** los grupos libres, la descripción de un grupo con generadores y relaciones, y los grafos de Cayley.
 - **[[Teoría de Módulos/index|Teoría de Módulos]]:** la forma normal de Smith y el teorema de estructura, con los grupos abelianos finitamente generados y la forma de Jordan.
 - **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres y sus tablas de caracteres.
 - **[[Álgebra Conmutativa/index|Álgebra Conmutativa]]:** los anillos noetherianos y los dos teoremas de Hilbert, que unen los ideales de polinomios con la geometría.
