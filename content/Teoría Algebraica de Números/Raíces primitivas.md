@@ -47,7 +47,13 @@ Para ver si $g$ es una raíz primitiva, no hace falta calcular las $p-1$ potenci
 >>[!demostracion] Demostración
 >> Sea $m$ el orden de $g$, que divide a $p-1$. Si $m=p-1$, ningún exponente menor que $p-1$ da $1$, en particular ninguno de los $\frac{p-1}{q}$. Si $m<p-1$, el cociente $\frac{p-1}{m}>1$ tiene algún factor primo $q$, y entonces $m$ divide a $\frac{p-1}{q}$, así que $g^{(p-1)/q} \equiv 1$.
 
-**Ejemplo.** Para $p=23$, $p-1=22=2·11$. Basta revisar $g^{11}$ y $g^2$. Con $g=5$: $5^2=25 \equiv 2$, y $5^{11} \equiv -1$, que se calcula elevando al cuadrado varias veces. Ninguno es $1$, así que $5$ es una raíz primitiva módulo $23$. Con $g=2$, en cambio, $2^{11}=2048=89·23+1 \equiv 1$, así que $2$ no lo es.
+**Ejemplo.** Para $p=23$, $p-1=22=2·11$. Basta revisar $g^{11}$ y $g^2$. Con $g=5$: $5^2=25 \equiv 2$, y para $5^{11}$ no hace falta calcular once productos. Elevando al cuadrado una y otra vez, $5^2 \equiv 2$, $5^4 \equiv 4$ y $5^8 \equiv 16$, y como $11=8+2+1$,
+
+$$
+5^{11}=5^8·5^2·5 \equiv 16·2·5=160=6·23+22 \equiv -1 \pmod{23}.
+$$
+
+Este método de los **cuadrados repetidos** calcula $g^k$ con unas $2\log_2 k$ multiplicaciones, en vez de $k$. Ninguno es $1$, así que $5$ es una raíz primitiva módulo $23$. Con $g=2$, en cambio, $2^{11}=2048=89·23+1 \equiv 1$, así que $2$ no lo es.
 
 ## Índices
 
@@ -62,7 +68,15 @@ $$
 $$
 En otras palabras, $a \mapsto \mathrm{ind}_g(a)$ es un isomorfismo de $\mathbb{Z}_p^\times$ en $\mathbb{Z}_{p-1}$, el que existe por **clasificación de los grupos cíclicos**.
 
-Con los índices, una ecuación de potencias se vuelve lineal.
+**Ejemplo.** Módulo $7$, con $g=3$, las potencias $3^0,3^1,\dots,3^5$ son $1,3,2,6,4,5$, y eso da la tabla de índices:
+
+| $a$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| $\mathrm{ind}_3(a)$ | $0$ | $2$ | $1$ | $4$ | $5$ | $3$ |
+
+Por ejemplo, $\mathrm{ind}_3(2·5)=\mathrm{ind}_3(3)=1$, y $\mathrm{ind}_3(2)+\mathrm{ind}_3(5)=2+5=7 \equiv 1 \pmod 6$. Es como multiplicar con una tabla de logaritmos: se suman los índices y se lee el resultado en la tabla.
+
+Con los índices, una ecuación de potencias se vuelve lineal. Por ejemplo, para resolver $x^3 \equiv 6 \pmod 7$, escribimos $x \equiv 3^y$. Como $\mathrm{ind}_3(6)=3$, la ecuación es $3y \equiv 3 \pmod 6$, es decir, $y$ impar: $y=1,3,5$, que dan $x=3$, $x=6$ y $x=5$. Comprobación: $3^3=27 \equiv 6$, $6^3=216 \equiv 6$ y $5^3=125 \equiv 6 \pmod 7$. El teorema siguiente hace esto en general.
 
 >[!general] Ecuaciones de potencias módulo p
 >>[!teorema] Teorema
@@ -83,6 +97,8 @@ Con $k=2$, $d=2$ y el teorema dice que $a$ es un cuadrado si y solo si $a^{(p-1)
 ## Criptografía
 
 Calcular $g^k$ módulo $p$ es rápido, elevando al cuadrado varias veces. El problema inverso, encontrar $k$ a partir de $g^k$, es el logaritmo discreto, y para primos de cientos de cifras no se conoce ningún método rápido. Esa diferencia es la base del intercambio de claves de Diffie y Hellman: dos personas eligen en secreto exponentes $x$ e $y$, se envían $g^x$ y $g^y$ por un canal público, y cada una calcula $g^{xy}$ con su exponente, sin que quien escucha pueda hacerlo.
+
+Con números pequeños, para ver el mecanismo: sean $p=23$ y $g=5$, la raíz primitiva de antes. Una persona elige $x=6$ y envía $5^6 \equiv 8$; la otra elige $y=15$ y envía $5^{15} \equiv 19$. La primera calcula $19^6 \equiv 2$ y la segunda $8^{15} \equiv 2$: ambas obtienen $g^{xy}=5^{90} \equiv 2 \pmod{23}$, porque $(g^y)^x=(g^x)^y$. Quien escucha conoce $8$ y $19$, pero para obtener el $2$ necesita $x$ o $y$, es decir, un logaritmo discreto. Con $p=23$ eso se hace probando; con un primo de cientos de cifras, no.
 
 ## Ejercicios
 

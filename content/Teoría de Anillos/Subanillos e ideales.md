@@ -24,6 +24,8 @@ Por ejemplo, $\mathbb{Z}$ es un subanillo de $\mathbb{Q}$, que es un subanillo d
 
 Los enteros pares no son un subanillo, pero tienen una propiedad más fuerte: cualquier entero multiplicado por un par da un par. Esa es la propiedad que permite formar un cociente.
 
+Para ver por qué, pensemos qué significa formar un cociente $R/I$: es construir un anillo nuevo en el que los elementos de $I$ se vuelven $0$, como en $\mathbb{Z}_n$ los múltiplos de $n$ se vuelven $[0]$. Si $a \in I$ se vuelve $0$, entonces, para cualquier $r \in R$, el producto $r·a$ tiene que volverse $r·0$, que es $0$ por **multiplicar por cero** de [[Definición de anillo]]. Es decir, $r·a$ también tiene que estar en $I$. Del mismo modo, si $a$ y $b$ se vuelven $0$, también $a-b$. Esas dos exigencias son exactamente la definición que sigue, y en [[Anillos cociente]] veremos que bastan.
+
 >[!definicion] Definición
 > Sea $R$ un anillo conmutativo. Un **ideal** de $R$ es un subconjunto $I \subseteq R$ tal que:
 > 1. $(I,+)$ es un subgrupo de $(R,+)$.
@@ -34,6 +36,8 @@ Los enteros pares no son un subanillo, pero tienen una propiedad más fuerte: cu
 La segunda condición se llama **absorción**: al multiplicar un elemento del ideal por cualquier elemento del anillo, el resultado se queda en el ideal. Es más exigente que ser cerrado bajo la multiplicación: $\mathbb{Z}$ es cerrado bajo la multiplicación dentro de $\mathbb{Q}$, pero no es un ideal de $\mathbb{Q}$, porque $\frac{1}{2}·1=\frac{1}{2} \notin \mathbb{Z}$. En cambio, $2\mathbb{Z}$ sí es un ideal de $\mathbb{Z}$: un entero cualquiera por un par es par. En un anillo no conmutativo se distinguen ideales por la izquierda, por la derecha y bilaterales, pero en esta sección trabajamos con anillos conmutativos.
 
 Todo anillo conmutativo tiene al menos dos ideales: $\{0\}$, por **multiplicar por cero**, y $R$ mismo. Un ideal $I$ es **propio** si $I \neq R$.
+
+Un ejemplo que no viene de los enteros: sea $c \in \mathbb{R}$ y sea $I_c$ el conjunto de los polinomios $p \in \mathbb{R}[x]$ con $p(c)=0$. Es un subgrupo aditivo, porque $0$ se anula en $c$ y si $p(c)=q(c)=0$, entonces $(p-q)(c)=0$. Y absorbe, porque si $p(c)=0$ y $r$ es cualquier polinomio, $(r·p)(c)=r(c)·p(c)=r(c)·0=0$. Luego $I_c$ es un ideal de $\mathbb{R}[x]$. Lo mismo vale para las funciones $\mathbb{R} \to \mathbb{R}$ que se anulan en un punto. En cambio, los polinomios con $p(c)=1$ no forman un ideal: ni siquiera contienen al $0$.
 
 >[!general] Un ideal que contiene una unidad es todo el anillo
 >>[!teorema] Teorema

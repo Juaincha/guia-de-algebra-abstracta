@@ -5,7 +5,9 @@ In [[Conjugacy Classes of the Symmetric Group]] we saw that the classes of $S_n$
 
 ## One Irreducible per Partition
 
-Recall that the **Young diagram** of a partition $\lambda$ of $n$ has one row of boxes for each part, from the longest at the top to the shortest at the bottom, aligned to the left. The correspondence is:
+Recall that the **Young diagram** of a partition $\lambda$ of $n$ has one row of boxes for each part, from the longest at the top to the shortest at the bottom, aligned to the left.
+
+That the counts agree we already know: by [[Conjugacy Classes of the Symmetric Group]], the classes of $S_n$ are the cycle types, which are the partitions of $n$, and by **irreducibles and conjugacy classes**, from [[Character Tables]], there are as many irreducibles as classes. But that only says there is a bijection, without saying which one. For example, the class of $4$-cycles in $S_4$, with partition $(4)$, has nothing to do with the irreducible $V_{(4)}$, which is the trivial one. What the following theorem says is that there is a way to build, from each diagram, a concrete irreducible. The correspondence is:
 
 >[!general] Irreducibles of the symmetric group
 >>[!teorema] Theorem
@@ -34,6 +36,10 @@ For $S_4$, this matches the table: $(4)$ is the trivial one, $(1,1,1,1)$ is the 
 >> where the product runs over all the boxes $c$ of the diagram and $h(c)$ is the length of its hook.
 
 In the diagram of the figure, the product of the hook lengths is $6·4·2·1·3·1·1=144$, so the irreducible $V_{(4,2,1)}$ of $S_7$ has degree $\frac{5040}{144}=35$.
+
+![[representaciones-ganchos-s4.svg|The five Young diagrams of the partitions of 4, each box with its hook length, and under each one the quotient of 24 by the product of the hook lengths: 1, 3, 2, 3 and 1. The row of four and the column of four are in turquoise, the diagrams 3+1 and 2+1+1 in blue, and the square 2+2 in orange|720]]
+
+*The five diagrams of $S_4$ with the hook length in each box and the degree given by the formula. Diagrams of the same color are transposes of each other and have the same degree: in turquoise, the trivial and the sign; in blue, the standard and the standard times the sign. The square $2+2$, in orange, is its own transpose.*
 
 **Checking it on $S_4$.** The hook lengths of $(3,1)$ are $4,2,1$ in the first row and $1$ in the second, with product $8$, and $\frac{24}{8}=3$. Those of $(2,2)$ are $3,2$ and $2,1$, with product $12$, and $\frac{24}{12}=2$. For $(4)$ the hook lengths are $4,3,2,1$ and the degree is $\frac{24}{24}=1$. The degrees $1,3,2,3,1$ are those of the table.
 

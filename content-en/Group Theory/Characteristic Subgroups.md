@@ -93,4 +93,8 @@ That suggests the fix: require $K$ to be characteristic in $H$.
 >[!ejercicio] Exercise
 > Let $G=\mathbb{Z}_p \times \mathbb{Z}_p$ with $p$ prime. Prove that no subgroup of order $p$ is characteristic.
 >>[!demostracion]- Solution
->> $G$ is a vector space of dimension $2$ over $\mathbb{Z}_p$, and its automorphisms include the invertible linear maps. A subgroup of order $p$ is a line $\langle v \rangle$. Completing $v$ to a basis $\{v,w\}$, the linear map that swaps $v$ and $w$ is invertible and takes $\langle v \rangle$ to $\langle w \rangle \neq \langle v \rangle$.
+>> We write $G$ additively. A subgroup $H$ of order $p$ is cyclic, $H=\langle v \rangle$ with $v \neq 0$. We choose $w \notin H$, which exists because $|G|=p^2>p$, and let $K=\langle w \rangle$, also of order $p$. Since $H \cap K$ is a subgroup of $K$ that does not contain $w$, it is not all of $K$, and by **Lagrange's theorem** it is $\{0\}$.
+>>
+>> Let's see that every element of $G$ can be written uniquely as $iv+jw$ with $0 \leq i,j<p$. If $iv+jw=i'v+j'w$, then $(i-i')v=(j'-j)w \in H \cap K=\{0\}$, so $i=i'$ and $j=j'$, because $v$ and $w$ have order $p$. Hence there are $p^2$ elements of that form, which are all of them.
+>>
+>> Let $\varphi(iv+jw)=jv+iw$, which swaps the coefficients. Since sums are computed coefficient by coefficient, modulo $p$, $\varphi$ is a homomorphism, and it is bijective because $\varphi \circ \varphi$ is the identity. But $\varphi(v)=w \notin H$, so $\varphi(H) \neq H$. In the language of linear algebra, $G$ is a plane over $\mathbb{Z}_p$, $H$ is a line and $\varphi$ is an invertible linear map that moves it.

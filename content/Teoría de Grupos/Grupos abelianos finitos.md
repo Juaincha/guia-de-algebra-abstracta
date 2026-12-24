@@ -39,6 +39,8 @@ La idea es separar un subgrupo cíclico lo más grande posible y repetir.
 
 Que el elemento tenga orden máximo es esencial, y un ejemplo muestra por qué. En $\mathbb{Z}_4 \times \mathbb{Z}_2$, el elemento $a=([1],[0])$ tiene orden $4$, el máximo, y se separa: con $K=\langle ([0],[1]) \rangle$ se tiene $\langle a \rangle \cap K=\{e\}$ y $\langle a \rangle K$ tiene $4·2=8$ elementos, todo el grupo. En cambio, $b=([2],[0])$ tiene orden $2$ y no se puede separar. Un complemento tendría que ser un subgrupo de orden $4$ que no contenga a $b$. Pero los subgrupos de orden $4$ son $\langle ([1],[0]) \rangle$, $\langle ([1],[1]) \rangle$ y $\{e,([2],[0]),([0],[1]),([2],[1])\}$, y los tres contienen a $b$, porque $2·([1],[1])=([2],[0])$. Un elemento que es "el doble de otro" queda atrapado dentro de un cíclico más grande.
 
+La demostración del teorema siguiente tiene tres pasos. Primero encuentra un elemento $c$ de orden $p$ fuera de $\langle a \rangle$. Después pasa al cociente por $H=\langle c \rangle$, que es un grupo más chico, y comprueba que ahí $aH$ sigue teniendo orden máximo, así que por inducción se puede separar con un complemento $\overline{K}$. Por último sube ese complemento a $G$ y comprueba que sigue siendo un complemento de $\langle a \rangle$. Que $c$ esté fuera de $\langle a \rangle$ es lo que permite achicar el grupo sin que $a$ pierda orden en el cociente.
+
 >[!general] Separar un cíclico de orden máximo
 >>[!teorema] Teorema
 >> Sea $G$ un $p$-grupo abeliano y sea $a \in G$ un elemento de orden máximo $p^n$. Luego existe $K \leq G$ con $\langle a \rangle \cap K=\{e\}$ y $\langle a \rangle K=G$. En particular, $G \cong \langle a \rangle \times K$.
@@ -78,6 +80,18 @@ Juntando los dos pasos obtenemos el resultado principal.
 
 Se puede demostrar además que esta descomposición es única salvo el orden de los factores. Por ejemplo, $\mathbb{Z}_4 \times \mathbb{Z}_2$ y $\mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2$ no son isomorfos, porque el primero tiene un elemento de orden $4$ y el segundo no.
 
+En la práctica, para ver que dos de estos productos no son isomorfos basta contar elementos, porque un isomorfismo conserva el orden de cada elemento. Por ejemplo, para los cinco grupos abelianos de orden $16=2^4$, contamos cuántos elementos cumplen $2x=0$ y cuántos cumplen $4x=0$, escribiendo los grupos con suma. En $\mathbb{Z}_{2^n}$, con $n \geq 1$, hay $2$ elementos con $2x=0$, y hay $4$ con $4x=0$ si $n \geq 2$, o $2$ si $n=1$. En un producto, $2x=0$ y $4x=0$ se cumplen coordenada a coordenada, así que las cantidades de cada factor se multiplican:
+
+| Grupo | $2x=0$ | $4x=0$ |
+| --- | :---: | :---: |
+| $\mathbb{Z}_{16}$ | $2$ | $4$ |
+| $\mathbb{Z}_8 \times \mathbb{Z}_2$ | $4$ | $8$ |
+| $\mathbb{Z}_4 \times \mathbb{Z}_4$ | $4$ | $16$ |
+| $\mathbb{Z}_4 \times \mathbb{Z}_2 \times \mathbb{Z}_2$ | $8$ | $16$ |
+| $\mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2$ | $16$ | $16$ |
+
+No hay dos filas iguales, así que los cinco grupos son distintos.
+
 ## Listar los grupos abelianos de un orden
 
 El teorema convierte una pregunta de grupos en una pregunta de contar. Un $p$-grupo abeliano de orden $p^k$ es $\mathbb{Z}_{p^{n_1}} \times \cdots \times \mathbb{Z}_{p^{n_s}}$ con $n_1+\cdots+n_s=k$. Luego hay tantos $p$-grupos abelianos de orden $p^k$ como formas de escribir $k$ como suma de enteros positivos sin importar el orden, que se llaman **particiones** de $k$.
@@ -88,7 +102,14 @@ El teorema convierte una pregunta de grupos en una pregunta de contar. Un $p$-gr
 
 **Orden 8.** Las particiones de $3$ son $3$, $2+1$ y $1+1+1$. Luego los grupos abelianos de orden $8$ son $\mathbb{Z}_8$, $\mathbb{Z}_4 \times \mathbb{Z}_2$ y $\mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2$.
 
-**Orden 72.** Como $72=2^3·3^2$, el grupo es el producto de un grupo abeliano de orden $8$ y uno de orden $9$. Hay $3$ opciones para el primero y $2$ para el segundo, $\mathbb{Z}_9$ y $\mathbb{Z}_3 \times \mathbb{Z}_3$, porque las particiones de $2$ son $2$ y $1+1$. Luego hay $3·2=6$ grupos abelianos de orden $72$.
+**Orden 72.** Como $72=2^3·3^2$, el grupo es el producto de un grupo abeliano de orden $8$ y uno de orden $9$. Hay $3$ opciones para el primero y $2$ para el segundo, $\mathbb{Z}_9$ y $\mathbb{Z}_3 \times \mathbb{Z}_3$, porque las particiones de $2$ son $2$ y $1+1$. Luego hay $3·2=6$ grupos abelianos de orden $72$:
+
+$$
+\begin{aligned}
+&\mathbb{Z}_8 \times \mathbb{Z}_9, && \mathbb{Z}_4 \times \mathbb{Z}_2 \times \mathbb{Z}_9, && \mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_9,\\
+&\mathbb{Z}_8 \times \mathbb{Z}_3 \times \mathbb{Z}_3, && \mathbb{Z}_4 \times \mathbb{Z}_2 \times \mathbb{Z}_3 \times \mathbb{Z}_3, && \mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_3 \times \mathbb{Z}_3.
+\end{aligned}
+$$
 
 **Orden sin cuadrados.** Si $n=p_1 \cdots p_r$ con primos distintos, cada exponente es $1$, que tiene una sola partición. Luego el único grupo abeliano de orden $n$ es $\mathbb{Z}_{p_1} \times \cdots \times \mathbb{Z}_{p_r}$, que por el **producto de grupos cíclicos** es $\mathbb{Z}_n$. Por ejemplo, todo grupo abeliano de orden $30$ es cíclico.
 

@@ -42,7 +42,7 @@ We might expect the integers of $\mathbb{Q}(\sqrt{d})$ to be the $a+b\sqrt{d}$ w
 >> 2. If $d \equiv 1 \pmod 4$, then $\mathcal{O}=\mathbb{Z}\left[\frac{1+\sqrt{d}}{2}\right]=\left\{\frac{a+b\sqrt{d}}{2} \mid a,b \in \mathbb{Z},\ a \equiv b \pmod 2\right\}$.
 >
 >>[!demostracion] Proof
->> Let $\alpha=a+b\sqrt{d}$ with $a,b \in \mathbb{Q}$. By **integers and the norm**, $\alpha \in \mathcal{O}$ if and only if $2a \in \mathbb{Z}$ and $a^2-db^2 \in \mathbb{Z}$. Let us write $a=\frac{A}{2}$ with $A \in \mathbb{Z}$. Then $4(a^2-db^2)=A^2-d(2b)^2$ is an integer, so $d(2b)^2 \in \mathbb{Z}$, and since $d$ is squarefree, $2b=B \in \mathbb{Z}$: if the denominator of $2b$ had a prime $p$, then $p^2$ would divide $d$. The condition becomes $A^2-dB^2 \equiv 0 \pmod 4$.
+>> Let $\alpha=a+b\sqrt{d}$ with $a,b \in \mathbb{Q}$. By **integers and the norm**, $\alpha \in \mathcal{O}$ if and only if $2a \in \mathbb{Z}$ and $a^2-db^2 \in \mathbb{Z}$. Let us write $a=\frac{A}{2}$ with $A \in \mathbb{Z}$. Then $4(a^2-db^2)=A^2-d(2b)^2$ is an integer, so $d(2b)^2 \in \mathbb{Z}$. Let us see that this forces $2b \in \mathbb{Z}$. Write $2b=\frac{u}{v}$ with $\gcd(u,v)=1$ and $v \geq 1$. That $\frac{du^2}{v^2}$ is an integer says that $v^2 \mid du^2$, and since $v$ has no factors in common with $u$, $v^2 \mid d$. Since $d$ is squarefree, $v=1$. Thus $2b=B \in \mathbb{Z}$. The condition becomes $A^2-dB^2 \equiv 0 \pmod 4$.
 >>
 >> The squares modulo $4$ are $0$ and $1$, depending on parity.
 >> - If $d \equiv 2$ or $3 \pmod 4$: if $B$ is odd, $A^2-dB^2 \equiv A^2-d$, which is $A^2-2$ or $A^2-3$ modulo $4$, and is never $0$. Hence $B$ is even, and then $A^2 \equiv 0$, so $A$ is even. That is, $a,b \in \mathbb{Z}$.
@@ -55,6 +55,24 @@ We might expect the integers of $\mathbb{Q}(\sqrt{d})$ to be the $a+b\sqrt{d}$ w
 ![[numeros-redes-cuadraticas.svg|Two lattices of points in the complex plane: on the left the Gaussian integers forming a grid of squares, and on the right the integers of Q of the square root of minus 3 forming a lattice of equilateral triangles, with the points of Z of the square root of minus 3 drawn larger|560]]
 
 *On the left, $\mathbb{Z}[i]$. On the right, $\mathbb{Z}[\omega]$: the large points form $\mathbb{Z}[\sqrt{-3}]$, which leaves out half of the integers of the field.*
+
+## Why we must take all the integers
+
+It might seem more convenient to always work with $\mathbb{Z}[\sqrt{d}]$ and forget about denominators. The case $d=-3$ shows that this comes at a cost. In $\mathbb{Z}[\sqrt{-3}]$,
+
+$$
+4=2·2=(1+\sqrt{-3})(1-\sqrt{-3}).
+$$
+
+All three factors have norm $4$, and $\mathbb{Z}[\sqrt{-3}]$ has no elements of norm $2$, because $a^2+3b^2=2$ has no integer solutions. So none of them can be split into two factors that are not units, because the norms of those factors would have to be $2$ and $2$. Moreover, $2$ and $1 \pm \sqrt{-3}$ are not obtained from one another by multiplying by $\pm 1$, which are the only units of $\mathbb{Z}[\sqrt{-3}]$. They are two factorizations of $4$ that have nothing to do with each other.
+
+In $\mathbb{Z}[\omega]$ the problem disappears. The number $\frac{1+\sqrt{-3}}{2}=-\omega^2$ has norm $\frac{1+3}{4}=1$, so it is a unit, and
+
+$$
+1+\sqrt{-3}=2·\frac{1+\sqrt{-3}}{2}, \qquad 1-\sqrt{-3}=2·\frac{1-\sqrt{-3}}{2},
+$$
+
+with both factors on the right being units. That is, in $\mathbb{Z}[\omega]$, $1+\sqrt{-3}$ and $1-\sqrt{-3}$ are $2$ times a unit, and the two factorizations of $4$ are the same. In fact, $\mathbb{Z}[\omega]$ has unique factorization, as we see in [[Factorization of Ideals]]. The denominators that the theorem adds are not a technical detail: they are the elements that $\mathbb{Z}[\sqrt{-3}]$ was missing for its arithmetic to work.
 
 ## Exercises
 

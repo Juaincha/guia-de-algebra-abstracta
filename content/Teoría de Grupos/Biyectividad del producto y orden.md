@@ -73,6 +73,8 @@ El menor $n$ existe por el **principio del buen orden**: todo subconjunto no vac
 - En $\mathbb{Z}_n$, en notación aditiva, $\mathrm{ord}([1])=n$: por lo visto en [[Grupo aditivo de enteros mod n]], $k[1]=[k] \neq [0]$ para $1 \leq k \leq n-1$, y $n[1]=[n]=[0]$.
 - En $(\mathbb{Z},+)$, $1$ tiene orden infinito, porque $k·1=k \neq 0$ para todo $k \in \mathbb{N}$. En $(\mathbb{R}\setminus\{0\},·)$, $\mathrm{ord}(-1)=2$, mientras que $2$ tiene orden infinito, porque $2^k>1$ para todo $k \in \mathbb{N}$.
 
+Conocer el orden de dos elementos no basta para conocer el orden de su producto. En $D_n$, $s$ y $sr$ tienen orden $2$, pero su producto es $s·sr=s^2r=r$, que tiene orden $n$. Es decir, multiplicando dos elementos de orden $2$ se puede obtener un elemento de cualquier orden. Del mismo modo, en $S_3$, $(12)$ y $(23)$ tienen orden $2$, mientras que $(12)(23)=(123)$ tiene orden $3$.
+
 Los elementos de orden infinito solo aparecen en grupos infinitos:
 
 >[!general] Orden finito en grupos finitos

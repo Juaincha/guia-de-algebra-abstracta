@@ -73,7 +73,20 @@ $$
 
 which is $P(k+1)$. By the principle of induction, $P(n)$ is true for all $n \in \mathbb{N}$.
 
-There is a variant, **strong induction**, in which to deduce $P(k+1)$ we may assume not only $P(k)$ but $P(1),\dots,P(k)$ all at once. It is equivalent to ordinary induction, applied to the predicate "$P(1) \land \cdots \land P(n)$".
+**Starting at another number.** If a statement holds only from some $n_0$ on, we prove $P(n_0)$ as the base case and $P(k) \Rightarrow P(k+1)$ for all $k \geq n_0$. It is the same idea as with the dominoes: if domino $n_0$ falls, all the ones after it fall. For example, $2^n>n^2$ is false for $n=2,3,4$ (with $n=4$ it gives $16>16$), but it holds for all $n \geq 5$: the base case is $32>25$, and if $2^k>k^2$ with $k \geq 5$, then $2^{k+1}=2·2^k>2k^2=k^2+k·k \geq k^2+5k>k^2+2k+1=(k+1)^2$, using that $5k>2k+1$.
+
+**Why both parts are needed.** An inductive step without a base case proves nothing: "if $k+1=k$, then $(k+1)+1=k+1$" is a true implication for every $k$, but $n+1=n$ is false for every $n$, because no domino falls first. And the inductive step has to hold for **every** $k$. A classic example of a mistake is "all horses have the same color", by induction on the number $n$ of horses in a group: the case $n=1$ is true, and to go from $k$ to $k+1$ we split the $k+1$ horses into the first $k$ and the last $k$, each of which has a single color by the induction hypothesis, and since the two groups share horses, all of them have the same color. The mistake is in the step from $k=1$ to $k+1=2$: the "first $k$" is the first horse and the "last $k$" is the second, and they share none. The chain of dominoes breaks between the first and the second.
+
+There is a variant, **strong induction**, in which to deduce $P(k+1)$ we may assume not only $P(k)$ but $P(1),\dots,P(k)$ all at once. It is useful when the case $k+1$ relies on any earlier case, not necessarily the one immediately before.
+
+>[!general] Strong induction
+>>[!teorema] Theorem
+>> Let $P(n)$ be a predicate on $\mathbb{N}$. If $P(1)$ is true and, for all $k \in \mathbb{N}$, $(P(1) \land \cdots \land P(k)) \Rightarrow P(k+1)$, then $P(n)$ is true for all $n \in \mathbb{N}$.
+>
+>>[!demostracion] Proof
+>> Let $Q(n)$ be the predicate "$P(1) \land \cdots \land P(n)$", that is, "$P$ holds for all the numbers from $1$ to $n$". We apply ordinary induction to $Q$. The base case $Q(1)$ is $P(1)$, which is true. For the inductive step, suppose $Q(k)$. By the hypothesis of the theorem, $Q(k)$ implies $P(k+1)$, so $P(1),\dots,P(k),P(k+1)$ are all true, which is $Q(k+1)$. By the principle of induction, $Q(n)$ is true for all $n$, and in particular so is $P(n)$.
+
+**Example.** Every integer $n \geq 2$ is prime or a product of primes. If $n=2$, it is prime. Suppose the statement holds for all integers from $2$ to $k$, and let's look at $k+1$. If $k+1$ is prime, we are done. If not, $k+1=ab$ with $2 \leq a,b \leq k$. By the induction hypothesis, $a$ and $b$ are primes or products of primes, so $ab$ is also a product of primes. Here ordinary induction is not enough: for $k+1=12=3·4$ we need to know the statement for $3$ and for $4$, not for $11$. This is the first step of the **fundamental theorem of arithmetic** in [[Prime Numbers and Factorization]].
 
 In the guide, induction is used in [[Basic Properties]] for the laws of exponents and in [[Dihedral Group]] for the powers of a rotation, and strong induction is used in [[Sylow Theorems]] for the first Sylow theorem and in [[Finite Abelian Groups]].
 
@@ -92,4 +105,4 @@ In the guide, induction is used in [[Basic Properties]] for the laws of exponent
 >[!ejercicio] Exercise
 > Prove by contradiction that there are infinitely many prime numbers.
 >>[!demostracion]- Solution
->> Suppose that there are finitely many primes, $p_1,\dots,p_k$. Let $N=p_1 \cdots p_k+1$. Since $N>1$, it has some prime factor, which is some $p_i$. Hence $p_i$ divides $N$ and $p_1 \cdots p_k$, so it divides their difference, which is $1$, which is a contradiction. Therefore there are infinitely many prime numbers.
+>> Suppose that there are finitely many primes, $p_1,\dots,p_k$. Let $N=p_1 \cdots p_k+1$. Since $N>1$, it has some prime factor, by the strong induction example in this article, and that factor is some $p_i$. Hence $p_i$ divides $N$ and $p_1 \cdots p_k$, so it divides their difference, which is $1$, which is a contradiction. Therefore there are infinitely many prime numbers.

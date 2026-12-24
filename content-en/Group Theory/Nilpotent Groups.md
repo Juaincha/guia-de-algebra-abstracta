@@ -16,6 +16,14 @@ Recall from [[Class Equation and Center of a Group]] that the center $Z(G)$ cons
 
 In particular, $Z_1=Z(G)$. Each $Z_i$ is normal in $G$, by induction: $Z_{i+1}$ is the preimage of the center of $G/Z_i$, which is normal, under the projection $G \to G/Z_i$.
 
+To understand which elements are in $Z_{i+1}$, note that $gZ_i$ commutes with $xZ_i$ if and only if $gxZ_i=xgZ_i$, that is, if $gx=xg·z$ for some $z \in Z_i$. So $Z_{i+1}$ consists of the $g$ that commute with all the elements of $G$ **up to an error that lies in $Z_i$**. The center $Z_1$ consists of those that commute with everything with no error; $Z_2$ of those that commute with everything up to a central error, and so on. For example, in $D_4$, with $Z_1=\{e,r^2\}$, the rotation $r$ does not commute with $s$, but
+
+$$
+r·s=s·r^{-1}=(s·r)·r^2,
+$$
+
+and the error $r^2$ is in $Z_1$. In $D_4$ the same happens with any pair of elements, because $D_4/Z_1$ has order $4$ and is abelian, and that is why $Z_2=D_4$.
+
 **Examples.**
 - An abelian group is nilpotent with $c=1$, because $Z_1=Z(G)=G$.
 - In $D_4$, the center is $\{e,r^2\}$, and the quotient $D_4/\{e,r^2\}$ has order $4$, so it is abelian and its center is everything. Hence $Z_2=D_4$, and $D_4$ is nilpotent.

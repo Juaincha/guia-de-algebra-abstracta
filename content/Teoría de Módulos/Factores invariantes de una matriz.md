@@ -5,7 +5,7 @@ En [[Matrices y formas canónicas]] vimos que un operador $T$ de un espacio $V$ 
 
 ## El módulo de un operador como cociente
 
-En el [[Teorema de estructura de módulos]], todo módulo finitamente generado se escribe como $R^n/N$, y los factores invariantes salen de la forma de Smith de una matriz cuyas columnas generan $N$. Para $V_T$ hay una elección natural.
+En el [[Teorema de estructura de módulos]], todo módulo finitamente generado se escribe como $R^n/N$, y los factores invariantes salen de la forma de Smith de una matriz cuyas columnas generan $N$. Para $V_T$ hay una elección natural. Como $x·v_j=T(v_j)=\sum_i a_{ij}v_i$, los elementos $x\,e_j-\sum_i a_{ij}e_i$ de $K[x]^n$, que son las columnas de $xI-A$, describen exactamente cómo actúa $x$ sobre la base: son la "tabla de multiplicar por $x$". El teorema siguiente dice que esas relaciones bastan.
 
 >[!general] Presentación del módulo de un operador
 >>[!teorema] Teorema
@@ -28,6 +28,8 @@ Así, la receta es:
 >
 >>[!demostracion] Demostración
 >> Por el teorema anterior y la demostración del **teorema de estructura**, $V_T$ es la suma de los $K[x]/\langle e_i \rangle$, donde $e_i$ recorre la diagonal de la forma de Smith. Ningún $e_i$ es $0$: si lo fuera, $V_T$ tendría un sumando $K[x]$, que tiene dimensión infinita sobre $K$. Multiplicando filas por constantes, cada $e_i$ se puede tomar mónico. Los que son constantes son $1$ y dan sumandos $\{0\}$, y los demás son los factores invariantes.
+
+En el caso más simple, $n=1$ y $A=(a)$, la matriz $xI-A$ es $(x-a)$, y el teorema dice que $V_T \cong K[x]/\langle x-a \rangle$. Es correcto: $T$ es multiplicar por $a$, y en $K[x]/\langle x-a \rangle$ la clase de $x$ es la de $a$, así que multiplicar por $x$ es multiplicar por $a$.
 
 ## El polinomio característico y Cayley-Hamilton
 

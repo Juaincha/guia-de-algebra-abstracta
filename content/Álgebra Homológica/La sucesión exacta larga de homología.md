@@ -112,6 +112,12 @@ $$
 $$
 Ese paso intermedio, armar la sucesión exacta corta de complejos, lo usamos aquí sin demostración. La sucesión dice cuánto deja de ser exacto el producto tensorial: el núcleo de $M' \otimes N \to M \otimes N$ es la imagen de $\mathrm{Tor}_1(M'',N)$.
 
+**Un ejemplo.** Con $0 \to \mathbb{Z} \xrightarrow{\cdot n} \mathbb{Z} \to \mathbb{Z}_n \to 0$ y un grupo abeliano $N$, el término $\mathrm{Tor}_1(\mathbb{Z},N)$ es $0$, porque $\mathbb{Z}$ es libre y se puede usar la resolución $0 \to \mathbb{Z} \xrightarrow{\mathrm{id}} \mathbb{Z} \to 0$, que tiene $P_1=0$. Usando $\mathbb{Z} \otimes N \cong N$, la flecha $\mathbb{Z} \otimes N \to \mathbb{Z} \otimes N$ es la multiplicación por $n$ en $N$, y la sucesión larga queda
+$$
+0 \to \mathrm{Tor}_1(\mathbb{Z}_n,N) \to N \xrightarrow{\ \cdot n\ } N \to \mathbb{Z}_n \otimes N \to 0.
+$$
+Leyendo la exactitud lugar por lugar, $\mathrm{Tor}_1(\mathbb{Z}_n,N)$ es el núcleo de multiplicar por $n$, es decir, $\{x \in N \mid nx=0\}$, y $\mathbb{Z}_n \otimes N$ es su conúcleo, $N/nN$. Es el mismo resultado que el cálculo directo de [[Los funtores Tor]], ahora leído de la sucesión larga.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

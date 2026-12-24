@@ -58,6 +58,14 @@ Contemos cuántas pinturas deja fijas cada rotación.
 
 Por el lema, hay $\frac{16+2+4+2}{4}=6$ collares, como al contar a mano.
 
+En este ejemplo se puede ver la demostración completa. En la tabla siguiente hay una fila por cada rotación, una columna por cada pintura y un punto grande en cada par $(g,x)$ con $g \star x=x$, es decir, en cada elemento del conjunto $F$ de la demostración.
+
+![[grupos-burnside-pares.svg|Una tabla con cuatro filas, e, r, r cuadrado y r al cubo, y dieciséis columnas encabezadas por los collares de cuatro cuentas, agrupadas en seis franjas de colores según su órbita; un punto negro grande marca cada par en que la rotación deja fija la pintura; a la derecha las sumas de las filas, 16, 2, 4 y 2, y abajo las de las columnas, que en cada franja suman 4|720]]
+
+*Los pares $(g,x)$ con $g \star x=x$ para los collares de $4$ cuentas. Cada franja de color es una órbita: turquesa para las dos pinturas de un solo color, azul para una negra, verde para una blanca, naranjo para dos negras juntas y morado para dos negras separadas. A la derecha, la suma de cada fila es $|\mathrm{Fix}(g)|$; abajo, la de cada columna es $|G_x|$.*
+
+Sumando por filas se obtiene $16+2+4+2=24$. Sumando por columnas, cada columna cuenta los elementos del estabilizador de su pintura, y aquí está lo importante: dentro de cada franja, las columnas suman exactamente $4=|G|$. Una órbita con muchas pinturas tiene estabilizadores chicos, y una con pocas los tiene grandes. La órbita azul tiene $4$ pinturas, cada una fija solo por $e$, y la morada tiene $2$, cada una fija por $e$ y por $r^2$. Eso es el **teorema órbita-estabilizador**: $|G \star x|·|G_x|=|G|$. Así, cada órbita aporta $|G|$ puntos a la tabla, la tabla tiene $|G|$ veces la cantidad de órbitas, $24=4·6$, y al dividir por $|G|$ queda la cantidad de órbitas.
+
 Con $3$ colores, sin listar nada: $e$ deja fijas las $3^4=81$ pinturas, $r$ y $r^3$ dejan fijas $3$, y $r^2$ deja fijas $3^2=9$. Hay $\frac{81+3+9+3}{4}=24$ collares.
 
 ## Pulseras: se pueden dar vuelta

@@ -61,6 +61,19 @@ As in $\mathbb{Z}_n$, a class has many names, so we have to check that the resul
 >>[!demostracion] Proof
 >> Let $aN,bN,cN \in G/N$. By the previous theorem, the operation is well defined, and $aN·bN=(a·b)N \in G/N$, so there is **closure**. By associativity in $G$, $(aN·bN)·cN=((a·b)·c)N=(a·(b·c))N=aN·(bN·cN)$, so there is **associativity**. Since $eN·aN=(e·a)N=aN$, $eN$ is the **identity**. Since $a^{-1}N·aN=(a^{-1}·a)N=eN$, $a^{-1}N$ is the **inverse** of $aN$. Finally, $G/N$ has one element for each distinct coset, so $|G/N|=[G:N]$, and by **Lagrange's theorem**, $[G:N]=\frac{|G|}{|N|}$.
 
+## The projection onto the quotient
+
+In $G/N$, the elements $a$ and $a·n$, with $n \in N$, name the same class. That is, computing in $G/N$ is computing in $G$ while pretending that the elements of $N$ are the identity. This idea is formalized by the function that sends each element to its class, which shows up again and again when working with quotients.
+
+>[!general] The projection onto the quotient
+>>[!teorema] Theorem
+>> Let $N \trianglelefteq G$. The function $\pi: G \to G/N$ defined by $\pi(a)=aN$, called the **projection**, is a surjective homomorphism with $\ker \pi=N$. In particular, the normal subgroups of $G$ are exactly the kernels of the homomorphisms out of $G$.
+>
+>>[!demostracion] Proof
+>> By the definition of the operation of the quotient, $\pi(a·b)=(a·b)N=aN·bN=\pi(a)·\pi(b)$, so $\pi$ is a homomorphism. Every element of $G/N$ is of the form $aN=\pi(a)$, so it is surjective. The identity of $G/N$ is $eN=N$, and by the theorem that **cosets are equivalence classes** from [[Cosets and Lagrange's Theorem]], $aN=eN$ if and only if $e^{-1}·a=a \in N$. Hence $\ker \pi=N$.
+>>
+>> Thus every normal subgroup is the kernel of a homomorphism, namely $\pi$. Conversely, in the examples we saw that the kernel of any homomorphism is normal.
+
 ## Examples of quotients
 
 **$\mathbb{Z}/n\mathbb{Z}$.** In $(\mathbb{Z},+)$, which is abelian, $n\mathbb{Z}$ is normal. Its cosets $a+n\mathbb{Z}$ are exactly the classes $[a]$ of congruence modulo $n$, and the operation of the quotient, $(a+n\mathbb{Z})+(b+n\mathbb{Z})=(a+b)+n\mathbb{Z}$, is the addition $[a]+[b]=[a+b]$. That is, the group $\mathbb{Z}_n$ we built in [[Additive Group of Integers mod n]] is the quotient $\mathbb{Z}/n\mathbb{Z}$, and the proof that addition is well defined was a special case of the theorem above.

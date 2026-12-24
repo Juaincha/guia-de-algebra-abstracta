@@ -75,6 +75,8 @@ Para el segundo teorema usamos una acción sobre las clases laterales. Si $Q \le
 
 ## Tercer teorema de Sylow: cuántos hay
 
+Para contar los subgrupos de Sylow usamos que $G$ los mueve al conjugar, y miramos cuáles elementos dejan quieto a uno de ellos. Esos elementos forman un subgrupo que tiene nombre propio.
+
 >[!definicion] Definición
 > Sea $H \leq G$. El **normalizador** de $H$ es $N_G(H)=\{g \in G \mid gHg^{-1}=H\}$.
 
@@ -92,6 +94,21 @@ $G$ actúa por conjugación sobre el conjunto $\mathrm{Syl}_p(G)$, con $g \star 
 >> Para la segunda parte, restringimos la acción a $P$, que actúa por conjugación sobre $\mathrm{Syl}_p(G)$. $P$ es un punto fijo, porque $x·P·x^{-1}=P$ para todo $x \in P$. Sea $Q$ otro punto fijo. Luego $x·Q·x^{-1}=Q$ para todo $x \in P$, es decir, $P \subseteq N_G(Q)$. Sea $N=N_G(Q)$. Como $|N|$ divide a $|G|$ y $Q \leq N$ tiene orden $p^k$, $P$ y $Q$ son $p$-subgrupos de Sylow de $N$. Por el **segundo teorema de Sylow** aplicado a $N$, existe $n \in N$ con $P=n·Q·n^{-1}$, y como $n \in N_G(Q)$, $n·Q·n^{-1}=Q$. Luego $P=Q$, y el único punto fijo es $P$. Por los **puntos fijos de un p-grupo**, $n_p \equiv 1 \pmod p$.
 
 ## Aplicaciones
+
+En resumen, si $|G|=p^k·m$ con $p$ primo que no divide a $m$:
+1. Hay subgrupos de orden $p^k$.
+2. Todos ellos son conjugados entre sí. En particular, son isomorfos, porque la conjugación $c_g$ es un isomorfismo de cada uno en el otro.
+3. Su cantidad $n_p$ es $[G:N_G(P)]$, divide a $m$ y deja resto $1$ al dividirla por $p$.
+
+La tercera parte es la que más se usa en la práctica, porque deja a $n_p$ en una lista corta de posibilidades que solo depende de $|G|$. Cuando esa lista es $\{1\}$, el subgrupo de Sylow es normal sin necesidad de conocer el grupo.
+
+**Los subgrupos de Sylow de $S_4$.** Como $|S_4|=24=2^3·3$, el tercer teorema dice que $n_3$ divide a $8$ y $n_3 \equiv 1 \pmod 3$, así que $n_3 \in \{1,4\}$, y que $n_2$ divide a $3$ y es impar, así que $n_2 \in \{1,3\}$. Los subgrupos de orden $3$ están generados por $3$-ciclos. Hay ocho $3$-ciclos y cada subgrupo de orden $3$ contiene dos, así que $n_3=4$. Los $2$-subgrupos de Sylow tienen orden $8$. Uno de ellos es el grupo de simetrías de un cuadrado con los vértices $1,2,3,4$ en ese orden:
+
+$$
+\{\mathrm{id},\ (1\,2\,3\,4),\ (1\,3)(2\,4),\ (1\,4\,3\,2),\ (1\,3),\ (2\,4),\ (1\,2)(3\,4),\ (1\,4)(2\,3)\},
+$$
+
+que es una copia de $D_4$: tres rotaciones, dos reflexiones por las diagonales y dos por los ejes que pasan por la mitad de los lados. Poniendo los números en el cuadrado en otro orden se obtienen otras copias. Según cuál número quede opuesto al $1$, hay tres copias, que son distintas porque contienen $4$-ciclos distintos, como $(1\,2\,3\,4)$ y $(1\,3\,2\,4)$. Como $n_2 \in \{1,3\}$ y ya hay tres, $n_2=3$.
 
 **Los subgrupos de Sylow de $A_4$.** Como $|A_4|=4·3$, el tercer teorema dice que $n_3$ divide a $4$ y $n_3 \equiv 1 \pmod 3$, así que $n_3 \in \{1,4\}$, y que $n_2$ divide a $3$ y es impar, así que $n_2 \in \{1,3\}$. Los subgrupos $\langle(123)\rangle$, $\langle(124)\rangle$, $\langle(134)\rangle$ y $\langle(234)\rangle$ son distintos y tienen orden $3$, así que $n_3=4$. Por otro lado, un subgrupo de orden $4$ solo puede tener elementos de orden $1$, $2$ o $4$. En $A_4$ no hay elementos de orden $4$, y los de orden $2$ son los tres productos de dos transposiciones disjuntas. Luego todo subgrupo de orden $4$ está contenido en $V=\{\mathrm{id},(12)(34),(13)(24),(14)(23)\}$, que tiene $4$ elementos, así que es $V$. Por lo tanto $n_2=1$, y $V \trianglelefteq A_4$.
 

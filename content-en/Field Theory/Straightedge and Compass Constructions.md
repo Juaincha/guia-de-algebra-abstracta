@@ -12,7 +12,14 @@ We start with two points of the plane, $(0,0)$ and $(1,0)$, and keep constructin
 
 A new point is **constructed** if it is the intersection of two lines, of a line and a circle, or of two circles, drawn in this way. A real number $a$ is **constructible** if the point $(a,0)$ can be constructed in a finite number of steps.
 
-With these rules we can carry out the constructions of school geometry: drawing the perpendicular to a line through a point, the parallel to a line through a point, and copying a segment onto a line. We will use them without repeating them. In particular, if $a$ and $b$ are constructible, so is the point $(a,b)$, by raising perpendiculars.
+With these rules we can carry out the constructions of school geometry, which we will use several times. Let us recall how they are done, to see that they only use the two rules:
+
+- **Copying a segment.** To carry the length $|PQ|$ onto a line through a constructed point $A$, we draw the circle with center $A$ and radius $|PQ|$, which the compass rule allows directly, and intersect it with the line. We get two points, one on each side of $A$.
+- **The perpendicular bisector.** Given two constructed points $P \neq Q$, the circle with center $P$ and radius $|PQ|$ and the circle with center $Q$ and radius $|PQ|$ meet in two points. The line through them is the perpendicular bisector of $PQ$: the points at the same distance from $P$ and from $Q$, perpendicular to $PQ$ through its midpoint.
+- **The perpendicular through a point.** Let $\ell$ be a drawn line and $P$ a constructed point. We take a constructed point $A \in \ell$, different from $P$, and the circle with center $P$ and radius $|PA|$, which meets $\ell$ at $A$ and at another point $A'$. Since $P$ is at the same distance from $A$ and from $A'$, the perpendicular bisector of $AA'$ passes through $P$, and it is the perpendicular to $\ell$ through $P$. If the circle touches $\ell$ only at $A$, the line $PA$ is already perpendicular to $\ell$.
+- **The parallel through a point.** We draw the perpendicular $m$ to $\ell$ through $P$, and then the perpendicular to $m$ through $P$.
+
+In particular, if $a$ and $b$ are constructible, so is the point $(a,b)$: the vertical axis is the perpendicular to the horizontal axis through $(0,0)$, copying $|b|$ onto it gives $(0,b)$, and the perpendiculars to the axes through $(a,0)$ and through $(0,b)$ meet at $(a,b)$. Conversely, if the point $(a,b)$ is constructible, the perpendicular to the horizontal axis through it meets that axis at $(a,0)$, so $a$ is constructible, and likewise $b$.
 
 ## What can be constructed
 
@@ -27,6 +34,10 @@ With these rules we can carry out the constructions of school geometry: drawing 
 >> - _Square root._ Let $a>0$. On the horizontal axis, we mark $(-1,0)$ and $(a,0)$, and draw the circle that has this segment as a diameter, whose center $\left(\frac{a-1}{2},0\right)$ is constructible. The perpendicular to the axis through $(0,0)$ meets it at a point $(0,h)$. The triangle with vertices $(-1,0)$, $(a,0)$ and $(0,h)$ is inscribed in a semicircle, so it has a right angle at $(0,h)$, and its altitude satisfies $h^2=1·a$. So $h=\sqrt{a}$, and copying that segment onto the horizontal axis, $\sqrt{a}$ is constructible.
 >>
 >> By the **subfield test**, the constructible numbers form a subfield of $\mathbb{R}$, closed under square roots of positive numbers.
+
+![[cuerpos-division-con-paralelas.svg|Two parallel lines going down from left to right: the blue one joins b on the vertical axis with 1 on the horizontal axis, and the orange one joins a on the vertical axis with a over b on the horizontal axis; the two triangles they form with the axes are shaded|340]]
+
+*Division with parallels. The blue triangle, with legs $1$ and $b$, and the orange one, with legs $\frac{a}{b}$ and $a$, are similar because their hypotenuses are parallel, so their legs are proportional: $\frac{a/b}{1}=\frac{a}{b}$. This is the intercept theorem (Thales' theorem).*
 
 ![[cuerpos-raiz-con-compas.svg|A semicircle over the segment from minus 1 to a on the horizontal axis; the perpendicular at the origin meets it at height root of a, forming an inscribed right triangle|460]]
 
@@ -51,6 +62,10 @@ The converse is also true: square roots are the only thing added at each step. T
 >> - _Two circles._ Subtracting their equations makes $x^2+y^2$ disappear, and what remains is the equation of a line, which brings us back to the previous case.
 >>
 >> So $F_k=F_{k-1}$ or $F_k=F_{k-1}(\sqrt{d})$, and in the second case, $\sqrt{d}$ is a root of $x^2-d$, so its degree is $1$ or $2$. In any case, $[F_k:F_{k-1}] \in \{1,2\}$, and by the **tower law**, $[F_N:\mathbb{Q}]$ is a power of $2$. Since $\alpha \in F_N$, by **the degree of an element divides that of the extension**, from [[Tower Law]], $[\mathbb{Q}(\alpha):\mathbb{Q}]$ divides a power of $2$, so it is a power of $2$.
+
+To see the theorem at work, take $\alpha=\sqrt{3+\sqrt{2}}$, which is constructible because it is obtained with two square roots. The chain of fields is $\mathbb{Q} \subseteq \mathbb{Q}(\sqrt{2}) \subseteq \mathbb{Q}(\sqrt{2},\alpha)$, and each step adjoins the square root of an element of the previous one, so it has degree $1$ or $2$. Hence the last field has degree $1$, $2$ or $4$ over $\mathbb{Q}$, and the degree of $\alpha$ divides that number. In fact, $\alpha^2=3+\sqrt{2}$ gives $(\alpha^2-3)^2=2$, so $\alpha$ is a root of $x^4-6x^2+7$, a polynomial of degree $4$, in agreement with the above.
+
+The converse of the theorem is false: having degree a power of $2$ is not enough to be constructible. For example, $x^4-4x+2$ is irreducible by **Eisenstein's criterion** with $p=2$, from [[Irreducible Polynomials]], and it has a real root between $0$ and $1$, because it equals $2$ at $0$ and $-1$ at $1$; that root has degree $4$, but it is not constructible. Proving this requires knowing whether it can be reached with steps of degree $2$, and that is decided by [[Galois Theory/index|Galois Theory]], as in [[Constructible Regular Polygons]]. To prove that something can **not** be constructed, on the other hand, the theorem is enough, as we see next.
 
 ## Doubling the cube
 

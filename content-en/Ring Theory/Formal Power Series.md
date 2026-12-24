@@ -23,7 +23,7 @@ Throughout the article, $R$ is a commutative ring and $K$ is a field.
 > \Big(\sum a_nx^n\Big)\Big(\sum b_nx^n\Big)=\sum_{n=0}^{\infty}c_nx^n, \qquad c_n=\sum_{i+j=n}a_ib_j.
 > $$
 
-Each $c_n$ is a finite sum, of $n+1$ terms, so the product makes sense without any talk of convergence. With these operations $R[\![x]\!]$ is a commutative ring, and checking the axioms is the same as for $R[x]$. Polynomials are the series with only finitely many coefficients other than $0$, so $R[x] \subseteq R[\![x]\!]$.
+Each $c_n$ is a finite sum, of $n+1$ terms, so the product makes sense without any talk of convergence. With these operations $R[\![x]\!]$ is a commutative ring, and checking the axioms is the same as for $R[x]$ in [[Polynomial Rings]]: each axiom is an equality between coefficients, and the coefficient of $x^k$ depends only on the coefficients of degree at most $k$, so the computations are finite even though the series are not. Polynomials are the series with only finitely many coefficients other than $0$, so $R[x] \subseteq R[\![x]\!]$.
 
 ## The Units
 
@@ -44,7 +44,11 @@ In $K[x]$, the only units are the constants other than $0$, because the degree o
 
 **Examples.**
 - $1-x$ is a unit of $R[\![x]\!]$, with inverse $1+x+x^2+x^3+\cdots$. Indeed, the product is $1+(x-x)+(x^2-x^2)+\cdots=1$: all the terms cancel except the first. This is the geometric series, which here is an exact equality, without requiring $|x|<1$.
-- $1-x-x^2$ is a unit. If its inverse is $\sum F_nx^n$, the formula gives $F_0=1$, $F_1=1$ and $F_n=F_{n-1}+F_{n-2}$, so
+- $1-x-x^2$ is a unit. Its coefficients are $a_0=1$, $a_1=-1$, $a_2=-1$ and $a_n=0$ for $n \geq 3$. If its inverse is $\sum F_nx^n$, the formula gives $F_0=a_0^{-1}=1$, $F_1=-(a_1F_0)=1$, and for $n \geq 2$, since only $a_1$ and $a_2$ contribute,
+$$
+F_n=-\big(a_1F_{n-1}+a_2F_{n-2}\big)=F_{n-1}+F_{n-2}.
+$$
+This is the Fibonacci recurrence, so
 $$
 \frac{1}{1-x-x^2}=1+x+2x^2+3x^3+5x^4+8x^5+\cdots,
 $$
@@ -99,4 +103,10 @@ So $K[\![x]\!]$ is a very simple ring: the only thing that matters about a serie
 >[!ejercicio] Exercise
 > Use the generating function of the Fibonacci numbers to prove that $F_0+F_1+\cdots+F_n=F_{n+2}-1$, with $F_0=F_1=1$.
 >>[!demostracion]- Solution
->> If $F=\sum F_nx^n=\frac{1}{1-x-x^2}$, the partial sums $S_n=F_0+\cdots+F_n$ are the coefficients of $\frac{F}{1-x}$, by the geometric series. Now, $\frac{1}{(1-x)(1-x-x^2)}$ and $\frac{F-1-x}{x^2}-\frac{1}{1-x}$ are equal: multiplying by $(1-x)(1-x-x^2)x^2$, both sides give $x^2$, using $F(1-x-x^2)=1$. The coefficient of $x^n$ in the second is $F_{n+2}-1$. So $S_n=F_{n+2}-1$.
+>> Let $F=\sum F_nx^n=\frac{1}{1-x-x^2}$. The partial sums $S_n=F_0+\cdots+F_n$ are the coefficients of $S=\frac{F}{1-x}=F·(1+x+x^2+\cdots)$, because the coefficient of $x^n$ in that product is $\sum_{i+j=n}F_i·1=F_0+\cdots+F_n$.
+>>
+>> On the other hand, since $F_0=F_1=1$, the series $F-1-x=F_2x^2+F_3x^3+\cdots$ is $x^2·G$, with $G=\sum_{n \geq 0}F_{n+2}x^n$. Let $T=G-\frac{1}{1-x}$, whose coefficient of $x^n$ is $F_{n+2}-1$. We want to see that $S=T$. We multiply both by the series $x^2(1-x)(1-x-x^2)$. On one hand, $S·x^2(1-x)(1-x-x^2)=x^2·F(1-x-x^2)=x^2$. On the other,
+>> $$
+>> T·x^2(1-x)(1-x-x^2)=(F-1-x)(1-x)(1-x-x^2)-x^2(1-x-x^2)=(1-x)-(1+x)(1-x)(1-x-x^2)-x^2(1-x-x^2),
+>> $$
+>> using $F(1-x-x^2)=1$. Since $(1+x)(1-x)=1-x^2$, the last two terms add up to $-(1-x^2+x^2)(1-x-x^2)=-(1-x-x^2)$, and the total is $(1-x)-(1-x-x^2)=x^2$. So $S·h=T·h$ with $h=x^2(1-x)(1-x-x^2) \neq 0$, and since $\mathbb{Z}[\![x]\!]$ is a domain, by the same argument with the order as for $K[\![x]\!]$, we can cancel $h$. Therefore $S=T$, that is, $S_n=F_{n+2}-1$. For example, $1+1+2+3+5=12=13-1=F_6-1$.

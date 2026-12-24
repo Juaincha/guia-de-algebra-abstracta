@@ -72,6 +72,14 @@ Por ejemplo, con $p=13$, $n=6!=720=55·13+5$, y $5^2=25=2·13-1 \equiv -1 \pmod{
 
 Este teorema lo enunció Fermat en 1640, y la primera demostración publicada es de Euler, más de cien años después. Con los enteros de Gauss cabe en unas líneas. Por ejemplo, $13=9+4=(3+2i)(3-2i)$ y $29=25+4=(5+2i)(5-2i)$. En [[Sumas de dos cuadrados]] usamos la misma idea para ver qué enteros cualesquiera son suma de dos cuadrados, y de cuántas maneras.
 
+## Cómo encontrar los dos cuadrados
+
+La demostración del teorema de Fermat dice que $a+bi$ existe, pero no cómo encontrarlo. El algoritmo de Euclides de [[Dominios euclidianos]] lo calcula: $a+bi$ es un máximo común divisor de $p$ y $n+i$, donde $n$ es el número de **una raíz de menos uno**.
+
+Veamos por qué. Sea $d$ un máximo común divisor de $p$ y $n+i$, que existe y es combinación de ambos por la **identidad de Bézout en un DIP** de [[Dominios de ideales principales]]. Como $d \mid p$, $N(d)$ divide a $N(p)=p^2$, así que $N(d)$ es $1$, $p$ o $p^2$. Si fuera $p^2$, $d$ sería asociado de $p$, y $p$ dividiría a $n+i$, lo que vimos que es falso. Si fuera $1$, $d$ sería una unidad, y existirían $r,s$ con $1=r·p+s·(n+i)$. Multiplicando por $n-i$, $n-i=r·p·(n-i)+s·(n^2+1)$, y como $p$ divide a $n^2+1$, $p$ dividiría a $n-i$, lo que también es falso. Luego $N(d)=p$, y si $d=a+bi$, entonces $p=a^2+b^2$.
+
+**Ejemplo.** Con $p=13$ vimos que $n=5$ cumple $5^2 \equiv -1 \pmod{13}$. Dividimos $13$ por $5+i$: $\frac{13}{5+i}=\frac{13(5-i)}{26}=2{,}5-0{,}5i$, y redondeando, $q=2$, con resto $13-2(5+i)=3-2i$. Luego $\frac{5+i}{3-2i}=\frac{(5+i)(3+2i)}{13}=\frac{13+13i}{13}=1+i$, exacto. El último resto distinto de $0$ es $3-2i$, y efectivamente $13=3^2+2^2$.
+
 ## Todos los primos de Gauss
 
 >[!general] Clasificación de los primos de Gauss

@@ -37,6 +37,8 @@ The formula says that $G$ is determined by $N$, $H$ and the way $H$ acts on $N$ 
 
 Now the other way around: we start from two groups $N$ and $H$ and a way of making $H$ act on $N$, and we build $G$.
 
+The idea is to copy the formula of the internal semidirect product. There, when multiplying $n_1h_1$ by $n_2h_2$, the $h_1$ "passes over" $n_2$ and turns it into $h_1n_2h_1^{-1}$. Now there is no ambient group in which to conjugate, so that transformation is given as data: for each $h \in H$, an automorphism $\varphi_h$ of $N$ that says what $h$ does to the elements of $N$. For the formula to be associative, letting $h_1$ act and then $h_2$ has to be the same as letting $h_1h_2$ act, and that amounts to asking that $h \mapsto \varphi_h$ be a homomorphism.
+
 >[!definicion] Definition
 > Let $N$ and $H$ be groups and let $\varphi: H \to \mathrm{Aut}(N)$ be a homomorphism, with $\varphi_h$ the automorphism corresponding to $h$. The **semidirect product** $N \rtimes_\varphi H$ is the set $N \times H$ with the product
 > $$
@@ -62,9 +64,17 @@ If $\varphi$ is trivial, $N \rtimes_\varphi H=N \times H$. The interesting case 
 
 ## Examples
 
-**The dihedral group.** Let $\varphi: \mathbb{Z}_2 \to \mathrm{Aut}(\mathbb{Z}_n)$ be the homomorphism that sends $1$ to $k \mapsto -k$. Then $\mathbb{Z}_n \rtimes_\varphi \mathbb{Z}_2 \cong D_n$: with $r=(1,0)$ and $s=(0,1)$, we have $r^n=e$, $s^2=e$ and $srs^{-1}=(\varphi_1(1),0)=(-1,0)=r^{-1}$, and the group has $2n$ elements, as in the presentation from [[Generators and Relations]].
+**The dihedral group.** Let $\varphi: \mathbb{Z}_2 \to \mathrm{Aut}(\mathbb{Z}_n)$ be the homomorphism that sends $1$ to $k \mapsto -k$. Then $\mathbb{Z}_n \rtimes_\varphi \mathbb{Z}_2 \cong D_n$: with $r=(1,0)$ and $s=(0,1)$, we have $r^n=e$, $s^2=e$ and $srs^{-1}=(\varphi_1(1),0)=(-1,0)=r^{-1}$. The group has $2n$ elements, $r$ has order $n$ and $s \notin \langle r \rangle$, so, by **groups with the same rules** from [[Groups of Small Order]], with $u=-1$ and $t=0$, it is isomorphic to $D_n$.
 
-**A nonabelian group of order 21.** The group $\mathrm{Aut}(\mathbb{Z}_7) \cong \mathbb{Z}_7^\times$ has order $6$, and the element $2$ has order $3$, because $2^3=8 \equiv 1 \pmod 7$. Let $\varphi: \mathbb{Z}_3 \to \mathrm{Aut}(\mathbb{Z}_7)$ with $\varphi_1$ = multiplication by $2$. Then $\mathbb{Z}_7 \rtimes_\varphi \mathbb{Z}_3$ is a group of order $21$ that is not abelian: with $a=(1,0)$ and $b=(0,1)$, we have $bab^{-1}=(2,0)=a^2 \neq a$. In [[Groups of Order pq]] we see that, up to isomorphism, it is the only nonabelian group of order $21$.
+Concretely, since $\varphi_j$ is multiplication by $(-1)^j$, the product is
+
+$$
+(i,j)(k,l)=\big(i+(-1)^jk,\ j+l\big).
+$$
+
+The pair $(i,j)$ is $r^is^j$, and the formula says that passing $s$ over $r^k$ changes $k$ into $-k$. For example, in $D_3$, $(1,1)(1,0)=(1-1,\ 1)=(0,1)$, which is the computation $(rs)·r=r·(sr)=r·r^{-1}s=s$.
+
+**A nonabelian group of order 21.** The group $\mathrm{Aut}(\mathbb{Z}_7) \cong \mathbb{Z}_7^\times$ has order $6$, and the element $2$ has order $3$, because $2^3=8 \equiv 1 \pmod 7$. Let $\varphi: \mathbb{Z}_3 \to \mathrm{Aut}(\mathbb{Z}_7)$ with $\varphi_1$ = multiplication by $2$. Then $\mathbb{Z}_7 \rtimes_\varphi \mathbb{Z}_3$ is a group of order $21$ that is not abelian: with $a=(1,0)$ and $b=(0,1)$, we have $bab^{-1}=(2,0)=a^2 \neq a$. Any product is computed the same way: for example, $(3,1)(2,2)=(3+2·2,\ 1+2)=(7,3)=(0,0)$, so $(3,1)$ and $(2,2)$ are inverses. In [[Groups of Order pq]] we see that, up to isomorphism, it is the only nonabelian group of order $21$.
 
 ## Exercises
 

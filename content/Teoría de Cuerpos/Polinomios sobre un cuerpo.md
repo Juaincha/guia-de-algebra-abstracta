@@ -26,7 +26,22 @@ Los polinomios se suman coeficiente a coeficiente y se multiplican distribuyendo
 >>[!demostracion] Demostración
 >> Si $f=0$ o $\deg f<\deg g$, basta $q=0$ y $r=f$. Si no, por inducción fuerte sobre $\deg f=n \geq m=\deg g$: con $a_n$ y $b_m$ los coeficientes principales, el polinomio $f_1=f-a_nb_m^{-1}x^{n-m}g$ es $0$ o tiene grado menor que $n$, porque se cancela el término $a_nx^n$. Por la hipótesis de inducción, $f_1=q_1g+r$ con $r=0$ o $\deg r<m$, y entonces $f=(a_nb_m^{-1}x^{n-m}+q_1)g+r$.
 
-Aquí se usa que $b_m$ tiene inverso, que es justo lo que da un cuerpo. Es el algoritmo de la división larga de polinomios.
+Aquí se usa que $b_m$ tiene inverso, que es justo lo que da un cuerpo. Es el algoritmo de la división larga de polinomios. Por ejemplo, para dividir $f=x^2+1$ por $g=2x+1$ en $\mathbb{Q}[x]$, el primer paso resta $\frac{1}{2}x·g=x^2+\frac{1}{2}x$ y deja $-\frac{1}{2}x+1$; el segundo resta $-\frac{1}{4}·g=-\frac{1}{2}x-\frac{1}{4}$ y deja $\frac{5}{4}$, de grado $0<1$. Luego
+
+$$
+x^2+1=\left(\tfrac{1}{2}x-\tfrac{1}{4}\right)(2x+1)+\tfrac{5}{4}.
+$$
+
+En $\mathbb{Z}[x]$ esta división no se puede hacer: para cancelar el $x^2$ hace falta multiplicar $2x+1$ por $\frac{1}{2}x$, y $\frac{1}{2}$ no es entero. Por eso la teoría de esta sección trabaja con coeficientes en un cuerpo.
+
+>[!general] Unicidad del cociente y el resto
+>>[!teorema] Teorema
+>> En la **división con resto**, el cociente $q$ y el resto $r$ son únicos.
+>
+>>[!demostracion] Demostración
+>> Sean $f=q·g+r=q'·g+r'$, con $r$ y $r'$ iguales a $0$ o de grado menor que $\deg g$. Restando, $(q-q')·g=r'-r$. Si fuera $q \neq q'$, por el **grado de un producto**, el lado izquierdo sería distinto de $0$ y de grado $\deg(q-q')+\deg g \geq \deg g$, mientras que el lado derecho es $0$ o tiene grado menor que $\deg g$. Luego $q=q'$, y entonces $r'-r=0$.
+
+Gracias a la unicidad podemos hablar de **el** resto de dividir $f$ por $g$, cosa que usaremos en [[Cuerpos finitos]] para construir cuerpos nuevos.
 
 ## Raíces
 
@@ -43,6 +58,8 @@ Aquí se usa que $b_m$ tiene inverso, que es justo lo que da un cuerpo. Es el al
 >
 >>[!demostracion] Demostración
 >> Por inducción sobre $n$. Un polinomio de grado $0$ es una constante no nula y no tiene raíces. Si $f$ tiene grado $n \geq 1$ y una raíz $c$, por el **teorema del factor**, $f=(x-c)q$ con $\deg q=n-1$. Si $f(d)=0$, entonces $(d-c)q(d)=0$, así que $d=c$ o $d$ es raíz de $q$, que por inducción tiene a lo más $n-1$ raíces.
+
+La hipótesis de que $K$ sea un cuerpo es necesaria. En $\mathbb{Z}_8$, que no es un cuerpo, el polinomio $x^2-1$, de grado $2$, tiene cuatro raíces: $[1]$, $[3]$, $[5]$ y $[7]$, porque $1$, $9$, $25$ y $49$ dejan resto $1$ al dividirlos por $8$. La demostración falla en el paso $(d-c)\,q(d)=0$: por ejemplo, $(3-1)·(3+1)=8 \equiv 0$ con ningún factor igual a $[0]$, así que en $\mathbb{Z}_8$ no se puede concluir que uno de los factores sea $0$.
 
 ## Polinomios irreducibles
 
@@ -69,7 +86,7 @@ En $\mathbb{Z}$, si un primo $p$ no divide a $a$, existen enteros con $u·a+v·p
 >> Sea $m \in K[x]$ irreducible y sea $g \in K[x]$ un polinomio que $m$ no divide. Luego existen $u,v \in K[x]$ con $u·g+v·m=1$.
 >
 >>[!demostracion] Demostración
->> Sea $S=\{u·g+v·m \mid u,v \in K[x]\}$. Contiene a $m \neq 0$, así que podemos tomar $d \in S$ distinto de $0$ de grado lo más pequeño posible. Por la **división con resto**, $m=q·d+r$ con $r=0$ o $\deg r<\deg d$. Como $d \in S$, $r=m-q·d$ también es de la forma $u·g+v·m$, así que está en $S$, y por la minimalidad de $\deg d$, $r=0$. Luego $d$ divide a $m$, y del mismo modo $d$ divide a $g$. Como $m$ es irreducible y $m=q·d$, $d$ tiene grado $0$ o $q$ tiene grado $0$. Si $q$ fuera una constante, $d=q^{-1}m$, y como $d \mid g$, también $m \mid g$, lo cual contradice la hipótesis. Luego $d$ es una constante $c \neq 0$, y multiplicando la combinación que da $d$ por $c^{-1}$, se obtiene $u·g+v·m=1$.
+>> Sea $S=\{u·g+v·m \mid u,v \in K[x]\}$. Contiene a $m \neq 0$, así que podemos tomar $d \in S$ distinto de $0$ de grado lo más pequeño posible. Por la **división con resto**, $m=q·d+r$ con $r=0$ o $\deg r<\deg d$. Como $d \in S$, $r=m-q·d$ también es de la forma $u·g+v·m$, así que está en $S$, y por la minimalidad de $\deg d$, $r=0$. Luego $d$ divide a $m$. Del mismo modo, dividiendo $g=q'·d+r'$, el resto $r'=g-q'·d$ está en $S$ y tiene grado menor que $\deg d$ si no es $0$, así que $r'=0$ y $d$ divide a $g$. Como $m$ es irreducible y $m=q·d$, $d$ tiene grado $0$ o $q$ tiene grado $0$. Si $q$ fuera una constante, $d=q^{-1}m$, y como $d \mid g$, también $m \mid g$, lo cual contradice la hipótesis. Luego $d$ es una constante $c \neq 0$, y multiplicando la combinación que da $d$ por $c^{-1}$, se obtiene $u·g+v·m=1$.
 
 Por ejemplo, en $\mathbb{Q}[x]$, con $m=x^2-2$ y $g=x+1$, que $m$ no divide: dividiendo, $x^2-2=(x-1)(x+1)-1$, así que $(x-1)·g-1·m=1$.
 

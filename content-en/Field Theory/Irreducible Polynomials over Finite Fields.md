@@ -11,7 +11,13 @@ $$
 x^8-x=x\,(x+1)\,(x^3+x+1)\,(x^3+x^2+1).
 $$
 
-The first two factors have degree $1$, and the other two are irreducible of degree $3$, by the **root criterion** from [[Polynomials over a Field]], because they have no roots in $\mathbb{Z}_2$. And they are not just any two irreducibles of degree $3$: they are **all** the monic irreducibles of degree $3$ in $\mathbb{Z}_2[x]$. The polynomials of degree $3$ without the root $0$ have constant term $1$, and those without the root $1$ have an odd number of coefficients equal to $1$; the only ones satisfying both conditions are those two.
+The first two factors have degree $1$, and the other two are irreducible of degree $3$, by the **root criterion** from [[Polynomials over a Field]], because they have no roots in $\mathbb{Z}_2$. And they are not just any two irreducibles of degree $3$: they are **all** the monic irreducibles of degree $3$ in $\mathbb{Z}_2[x]$. The polynomials of degree $3$ without the root $0$ have constant term $1$, and those without the root $1$ have an odd number of coefficients equal to $1$; the only ones satisfying both conditions are those two. The factorization can be checked by multiplying, with coefficients in $\mathbb{Z}_2$, where $1+1=0$. First,
+
+$$
+(x^3+x+1)(x^3+x^2+1)=x^6+x^5+x^3+x^4+x^3+x+x^3+x^2+1=x^6+x^5+x^4+x^3+x^2+x+1,
+$$
+
+because $x^3$ appears three times and $3 \equiv 1$. Next, $(x+1)(x^6+x^5+\cdots+x+1)=x^7+1$, because when we distribute, each intermediate power appears twice and cancels, and finally $x\,(x^7+1)=x^8+x$, which in $\mathbb{Z}_2[x]$ is $x^8-x$.
 
 Something similar happens with $x^{16}-x$:
 
@@ -51,6 +57,9 @@ Let $N_d$ be the number of monic irreducible polynomials of degree $d$ in $\math
 >> $$
 >> p^n=\sum_{d \mid n} d·N_d.
 >> $$
+>
+>>[!demostracion] Proof
+>> By **the factorization of x^(p^n) − x**, the polynomial $x^{p^n}-x$, of degree $p^n$, is the product of the $N_d$ monic irreducibles of degree $d$, for each divisor $d$ of $n$, each one once. By the **degree of a product** from [[Polynomials over a Field]], the degrees of the factors add up to $p^n$, and the factors of degree $d$ contribute $d·N_d$.
 
 With $n=1$, $N_1=p$: they are the polynomials $x-c$ with $c \in \mathbb{Z}_p$. After that, each $N_n$ is solved for once the previous ones are known. For $p=2$:
 
@@ -80,7 +89,7 @@ The values for $n=3$ and $n=4$ agree with the examples above. The formula also s
 
 ## The roots of each irreducible
 
-Inside $\mathbb{F}_{p^n}$, the theorem sorts the $p^n$ elements according to the irreducible they are a root of, that is, according to their minimal polynomial over $\mathbb{Z}_p$. For $\mathbb{F}_{16}$, let $\gamma$ be a root of $x^4+x+1$. One checks that the powers of $\gamma$ run through the $15$ elements other than $0$, and the figure groups them by their minimal polynomial.
+Inside $\mathbb{F}_{p^n}$, the theorem sorts the $p^n$ elements according to the irreducible they are a root of, that is, according to their minimal polynomial over $\mathbb{Z}_p$. For $\mathbb{F}_{16}$, let $\gamma$ be a root of $x^4+x+1$. The powers of $\gamma$ run through the $15$ elements other than $0$. To see this it is enough to know that the order of $\gamma$ in the multiplicative group, which has $15$ elements, is $15$. By **the order of an element divides the order of the group**, from [[Cosets and Lagrange's Theorem]], that order is $1$, $3$, $5$ or $15$. Since $1,\gamma,\gamma^2,\gamma^3$ form a basis of $\mathbb{F}_{16}$ over $\mathbb{Z}_2$, $\gamma \neq 1$ and $\gamma^3 \neq 1$; and using $\gamma^4=\gamma+1$, $\gamma^5=\gamma^2+\gamma \neq 1$. So the order is $15$. The figure groups these elements by their minimal polynomial.
 
 ![[cuerpos-f16-polinomios.svg|Six boxes with the sixteen elements of the field with sixteen elements: 0 in the box of x, 1 in that of x plus 1, gamma to the 5 and gamma to the 10 in that of x squared plus x plus 1, and three boxes of four elements for the three irreducibles of degree four; inside each box, arrows that square form a cycle|560]]
 

@@ -40,6 +40,12 @@ El primer pedazo cumple $A\frac{v+Av}{2}=\frac{Av+v}{2}$, así que es $0$ o un v
 
 Si $\rho$ es una representación y $g$ tiene orden $m$, entonces $\rho(g)^m=\rho(g^m)=I$, y el teorema se aplica a $\rho(g)$.
 
+**Ejemplo.** En la representación del triángulo de [[Definición de representación]], la rotación $\rho(r)$ cumple $\rho(r)^3=I$, así que sus valores propios son raíces cúbicas de la unidad. Sobre $\mathbb{R}$ no tiene vectores propios, porque gira todo vector del plano en $120^\circ$, pero sobre $\mathbb{C}$ sí. Con $\omega=e^{2\pi i/3}=-\frac{1}{2}+\frac{\sqrt{3}}{2}i$,
+$$
+\rho(r)\begin{pmatrix} 1 \\ -i \end{pmatrix}=\begin{pmatrix} -\tfrac{1}{2}+\tfrac{\sqrt{3}}{2}i \\ \tfrac{\sqrt{3}}{2}+\tfrac{1}{2}i \end{pmatrix}=\omega\begin{pmatrix} 1 \\ -i \end{pmatrix}, \qquad \rho(r)\begin{pmatrix} 1 \\ i \end{pmatrix}=\omega^2\begin{pmatrix} 1 \\ i \end{pmatrix},
+$$
+donde la segunda cuenta es la primera con todo conjugado, porque $\rho(r)$ tiene entradas reales. En la base $(1,-i)$, $(1,i)$, la rotación es la matriz diagonal con $\omega$ y $\omega^2$, y su traza es $\omega+\omega^2=-1$, la misma que la de $\rho(r)$ en la base original. Por eso conviene trabajar sobre $\mathbb{C}$: ahí toda matriz $\rho(g)$ se diagonaliza.
+
 ## El carácter
 
 >[!definicion] Definición

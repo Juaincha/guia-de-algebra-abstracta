@@ -63,6 +63,27 @@ a \otimes q=a \otimes n\frac{q}{n}=(na) \otimes \frac{q}{n}=0 \otimes \frac{q}{n
 $$
 Así, el producto tensorial puede destruir mucha información: el $n$ que anula a $\mathbb{Z}_n$ se puede "dividir" en $\mathbb{Q}$.
 
+## Sumas directas
+
+El producto tensorial se distribuye sobre las sumas directas, como la multiplicación de números sobre la suma.
+
+>[!general] Producto de una suma directa
+>>[!teorema] Teorema
+>> $(M \oplus M') \otimes N \cong (M \otimes N) \oplus (M' \otimes N)$, con $(m,m') \otimes n \mapsto (m \otimes n,\,m' \otimes n)$.
+>
+>>[!demostracion] Demostración
+>> La función $((m,m'),n) \mapsto (m \otimes n,\,m' \otimes n)$ es bilineal, porque cada coordenada lo es, así que da un homomorfismo $\Phi$. En el otro sentido, $(m,n) \mapsto (m,0) \otimes n$ es bilineal y da un homomorfismo $\iota: M \otimes N \to (M \oplus M') \otimes N$, y del mismo modo $(m',n) \mapsto (0,m') \otimes n$ da $\iota'$. Sea $\Psi(x,y)=\iota(x)+\iota'(y)$. En los tensores puros,
+>> $$
+>> \Psi(\Phi((m,m') \otimes n))=(m,0) \otimes n+(0,m') \otimes n=(m,m') \otimes n,
+>> $$
+>> y $\Phi(\Psi(m \otimes n,0))=\Phi((m,0) \otimes n)=(m \otimes n,\,0 \otimes n)=(m \otimes n,0)$, porque $0 \otimes n=(0·0) \otimes n=0(0 \otimes n)=0$; lo mismo con $(0,m' \otimes n)$. Como esos elementos generan, $\Psi \circ \Phi$ y $\Phi \circ \Psi$ son la identidad.
+
+La misma demostración funciona con cualquier cantidad de sumandos, incluso infinitos. Junto con **producto con el anillo**, da $R^m \otimes N \cong N^m$, y en particular
+$$
+R^m \otimes R^n \cong R^{mn}.
+$$
+Si $e_1,\dots,e_m$ y $e_1',\dots,e_n'$ son las bases usuales, los $mn$ tensores $e_i \otimes e_j'$ forman una base de $R^m \otimes R^n$. Para espacios vectoriales, esto dice que **las dimensiones se multiplican**: $\dim(V \otimes W)=\dim V·\dim W$, mientras que en la suma directa se suman. Por ejemplo, $\mathbb{R}^2 \otimes \mathbb{R}^3$ tiene dimensión $6$, y un elemento cualquiera es una suma $\sum a_{ij}\,e_i \otimes e_j'$, que se puede pensar como una matriz de $2 \times 3$ con entradas $a_{ij}$. Los tensores puros $u \otimes v$ corresponden a las matrices de la forma $uv^T$, que son pocas: el segundo ejercicio muestra que $e_1 \otimes e_1+e_2 \otimes e_2$ no es una de ellas.
+
 ## Exactitud a la derecha
 
 Fijado $M$, un homomorfismo $h: N \to N'$ produce $\mathrm{id} \otimes h: M \otimes N \to M \otimes N'$, con $m \otimes n \mapsto m \otimes h(n)$, que está bien definido porque $(m,n) \mapsto m \otimes h(n)$ es bilineal.
@@ -82,7 +103,7 @@ Fijado $M$, un homomorfismo $h: N \to N'$ produce $\mathrm{id} \otimes h: M \oti
 >>
 >> **$\ker \subseteq \mathrm{Im}$.** Sea $I$ la imagen de $\mathrm{id} \otimes f$. Como $\mathrm{id} \otimes g$ se anula en $I$, induce $\gamma: (M \otimes B)/I \to M \otimes C$, y basta ver que $\gamma$ es inyectivo. Construimos un inverso. Para $(m,c)$, elegimos $b$ con $g(b)=c$ y sea $\delta(m,c)=m \otimes b+I$. No depende de la elección: si $g(b)=g(b')$, entonces $b-b' \in \ker g=\mathrm{Im}\,f$, digamos $b-b'=f(a)$, y $m \otimes b-m \otimes b'=m \otimes f(a) \in I$. Es bilineal, así que da un homomorfismo $\bar{\delta}: M \otimes C \to (M \otimes B)/I$ con $\bar{\delta}(\gamma(m \otimes b+I))=\bar{\delta}(m \otimes g(b))=m \otimes b+I$. Luego $\bar{\delta} \circ \gamma$ es la identidad, y $\gamma$ es inyectivo.
 
-No es exacto a la izquierda. Aplicando $\mathbb{Z}_2 \otimes -$ a la sucesión exacta $0 \to \mathbb{Z} \xrightarrow{\cdot 2} \mathbb{Z}$ y usando $\mathbb{Z}_2 \otimes \mathbb{Z} \cong \mathbb{Z}_2$, queda $\mathbb{Z}_2 \xrightarrow{\cdot 2} \mathbb{Z}_2$, que es la función $0$ y no es inyectiva, aunque multiplicar por $2$ en $\mathbb{Z}$ sí lo era. En [[Los funtores Tor]] medimos esta falla.
+No es exacto a la izquierda. Aplicando $\mathbb{Z}_2 \otimes -$ a la sucesión exacta $0 \to \mathbb{Z} \xrightarrow{\cdot 2} \mathbb{Z}$ y usando $\mathbb{Z}_2 \otimes \mathbb{Z} \cong \mathbb{Z}_2$, con $a \otimes k \mapsto ka$, la flecha $\mathrm{id} \otimes (\cdot 2)$ manda $a \otimes 1$ en $a \otimes 2=2a \otimes 1$. Es decir, queda $\mathbb{Z}_2 \xrightarrow{\cdot 2} \mathbb{Z}_2$, que es la función $0$ y no es inyectiva, aunque multiplicar por $2$ en $\mathbb{Z}$ sí lo era. En [[Los funtores Tor]] medimos esta falla.
 
 ## Ejercicios
 

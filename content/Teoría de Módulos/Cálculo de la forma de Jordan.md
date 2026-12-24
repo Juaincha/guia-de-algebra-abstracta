@@ -65,6 +65,13 @@ $$
 \begin{pmatrix} 1 & 1 & 0 & 0 \\ 0 & 1 & 1 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix}=J_3(1) \oplus J_1(1).
 $$
 
+En general, la base se arma de la misma manera, un valor propio a la vez. Para cada $\lambda$, con $N=A-\lambda I$:
+1. Se calculan los $r_k$ hasta que dejen de crecer, y con ellos los tamaños de los bloques.
+2. Se recorren los niveles desde el más alto. En el nivel $k$, se eligen tantos vectores nuevos como bloques de tamaño exactamente $k$ haya, dentro de $\ker N^k$, de modo que ninguna combinación no trivial de ellos y de los vectores de nivel $k$ de las cadenas ya empezadas esté en $\ker N^{k-1}$.
+3. Cada vector nuevo $v$ empieza una cadena $v,\ Nv,\ N^2v,\dots,N^{k-1}v$, cuyo último vector es propio.
+
+Se puede demostrar que las cadenas de todos los valores propios, juntas, forman una base, y que en ella, ordenando cada cadena desde el vector propio hacia arriba, la matriz es la forma de Jordan. En el ejemplo, el nivel $3$ dio $e_4$, el nivel $2$ no necesitó vectores nuevos, porque no hay bloques de tamaño exactamente $2$, y el nivel $1$ dio $e_3$, que no es combinación de $e_1$, el vector de nivel $1$ de la cadena ya empezada.
+
 ## Potencias de un bloque de Jordan
 
 Una razón para buscar la forma de Jordan es calcular potencias. Si $A=PJP^{-1}$, entonces $A^m=PJ^mP^{-1}$, y las potencias de $J$ se calculan bloque por bloque. En un bloque, $J_e(\lambda)=\lambda I+N$ con $N^e=0$, y como $\lambda I$ y $N$ conmutan, vale el binomio:

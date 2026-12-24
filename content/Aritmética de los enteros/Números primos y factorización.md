@@ -56,7 +56,21 @@ Ojo: el número $N$ no tiene por qué ser primo. Con los primos $2,3,5,7,11,13$,
 >>[!demostracion] Demostración
 >> _Existencia._ Por inducción fuerte en $n$. Si $n$ es primo, ya está escrito, con un solo factor. Si no, $n=ab$ con $1<a,b<n$, y por la hipótesis de inducción $a$ y $b$ son productos de primos, así que $n$ también.
 >>
->> _Unicidad._ Supongamos que $n=p_1\cdots p_k=q_1\cdots q_l$ con todos los $p_i$ y $q_j$ primos, y hagamos inducción en $k$. Como $p_1$ divide a $q_1\cdots q_l$, por el **lema de Euclides para primos** divide a algún $q_j$, y como $q_j$ es primo y $p_1>1$, $p_1=q_j$. Cancelando ese factor en los dos lados, queda $p_2\cdots p_k=q_1\cdots q_{j-1}q_{j+1}\cdots q_l$, con un factor menos. Por la hipótesis de inducción, los factores de los dos lados son los mismos, salvo el orden. En el caso base $k=1$, $n=p_1$ es primo, y un producto de primos igual a un primo tiene un solo factor.
+>> _Unicidad._ Supongamos que $n=p_1\cdots p_k=q_1\cdots q_l$ con todos los $p_i$ y $q_j$ primos, y hagamos inducción en $k$, la cantidad de factores del lado izquierdo.
+>>
+>> En el caso base $k=1$, $n=p_1$ es primo. Si fuera $l \geq 2$, entonces $q_1$ sería un divisor de $p_1$ con $1<q_1<p_1$, porque $p_1=q_1·(q_2\cdots q_l)$ y el segundo factor es mayor que $1$. Eso no puede ser, porque $p_1$ es primo. Luego $l=1$ y $q_1=p_1$.
+>>
+>> Para el paso inductivo, sea $k \geq 2$. Como $p_1$ divide a $q_1\cdots q_l$, por el **lema de Euclides para primos** divide a algún $q_j$. Como $q_j$ es primo, sus únicos divisores positivos son $1$ y $q_j$, y como $p_1>1$, $p_1=q_j$. Cancelando ese factor en los dos lados, lo que se puede hacer porque $p_1 \neq 0$, queda
+>> $$
+>> p_2\cdots p_k=q_1\cdots q_{j-1}q_{j+1}\cdots q_l.
+>> $$
+>> El lado izquierdo es un producto de $k-1 \geq 1$ primos, así que es mayor que $1$, y entonces el lado derecho tampoco puede ser un producto vacío: $l \geq 2$. Por la hipótesis de inducción, aplicada a este producto de $k-1$ primos, los factores de los dos lados son los mismos salvo el orden. Agregando $p_1=q_j$ a cada lado, lo mismo vale para las dos factorizaciones de $n$.
+
+La unicidad no es un hecho evidente, aunque estemos acostumbrados a ella. Para ver que depende del **lema de Euclides**, imaginemos un mundo donde solo existen los números pares $2,4,6,8,\dots$. En ese mundo, llamemos "primo par" a un par que no es producto de dos pares: $2$, $6$, $10$, $14$, $18$, $30$ son primos pares, porque al escribirlos como producto de dos números, uno de los factores es impar, y en cambio $4=2·2$ y $12=2·6$ no lo son. En este mundo también todo número se factoriza en primos pares, pero no de una sola manera:
+$$
+60=6·10=2·30,
+$$
+y $2$, $6$, $10$ y $30$ son todos primos pares distintos. Lo que falla es el lema de Euclides: el primo par $6$ divide a $2·30$ dentro de ese mundo, porque $60=6·10$, pero no divide ni a $2$ ni a $30$, porque $2/6$ no es entero y $30/6=5$ no es par. En los enteros, el lema de Euclides se demostró con la identidad de Bézout, y es lo que impide que pase algo así.
 
 Agrupando los primos iguales, todo $n>1$ se escribe de manera única como
 $$
@@ -90,4 +104,4 @@ En [[Factorización única]] vemos qué anillos tienen una factorización así, 
 >[!ejercicio] Ejercicio
 > Demuestra que hay infinitos primos de la forma $4k+3$. _Pista: imita la demostración de Euclides con $N=4p_1\cdots p_k-1$._
 >>[!demostracion]- Solución
->> Supongamos que $p_1,\dots,p_k$ son todos los primos de la forma $4k+3$, y sea $N=4p_1\cdots p_k-1$, que es impar y de la forma $4k+3$. Un producto de números de la forma $4k+1$ es de la forma $4k+1$, porque $(4a+1)(4b+1)=4(4ab+a+b)+1$. Así, algún factor primo $p$ de $N$ es de la forma $4k+3$, y es uno de los $p_i$. Pero entonces $p$ divide a $4p_1\cdots p_k-N=1$, una contradicción.
+>> Supongamos que $p_1,\dots,p_k$ son todos los primos de la forma $4m+3$, y sea $N=4p_1\cdots p_k-1=4(p_1\cdots p_k-1)+3$, que es de la forma $4m+3$ y en particular es impar. Sus factores primos son impares, así que cada uno es de la forma $4m+1$ o $4m+3$. Si todos fueran de la forma $4m+1$, $N$ también lo sería, porque un producto de números de la forma $4m+1$ es de esa forma: $(4a+1)(4b+1)=4(4ab+a+b)+1$. Pero $N$ deja resto $3$ al dividirlo por $4$, no $1$. Así, algún factor primo $p$ de $N$ es de la forma $4m+3$, y es uno de los $p_i$. Pero entonces $p$ divide a $4p_1\cdots p_k-N=1$, una contradicción.

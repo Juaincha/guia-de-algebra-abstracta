@@ -20,6 +20,14 @@ Como los $\mathbb{Z}$-módulos son lo mismo que los grupos abelianos, por [[Defi
 
 Por ejemplo, los grupos abelianos de orden $12$ corresponden a las listas $d_1 \mid d_2 \mid \cdots$ con producto $12$ y $d_i \geq 2$: son $(12)$ y $(2,6)$, así que hay exactamente dos, $\mathbb{Z}_{12}$ y $\mathbb{Z}_2 \oplus \mathbb{Z}_6$.
 
+Que listas distintas den grupos que no son isomorfos se puede comprobar contando. En $\mathbb{Z}_d$, la cantidad de $x$ con $px=0$, para un primo $p$, es $\mathrm{mcd}(p,d)$: uno solo si $p \nmid d$, y $p$ si $p \mid d$, que son los múltiplos de $\frac{d}{p}$. En una suma directa, $p(x_1,\dots,x_k)=0$ pide $px_i=0$ en cada coordenada, así que las cantidades se multiplican. Para los tres grupos abelianos de orden $8$:
+
+| grupo | $\mathbb{Z}_8$ | $\mathbb{Z}_2 \oplus \mathbb{Z}_4$ | $\mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}_2$ |
+| --- | --- | --- | --- |
+| elementos con $2x=0$ | $2$ | $2·2=4$ | $2·2·2=8$ |
+
+Un isomorfismo respeta la condición $2x=0$, así que los tres son distintos. Contando, para cada primo $p$ y cada $j \geq 1$, los $x$ con $p^jx=0$, se distingue cualquier par de listas distintas, y esa es la idea de la demostración de que los factores invariantes son únicos.
+
 ## Factores invariantes y divisores elementales
 
 En [[Grupos abelianos finitos]] los grupos aparecen escritos con cíclicos de orden potencia de primo, como $\mathbb{Z}_4 \times \mathbb{Z}_3$. Esa es la forma de **divisores elementales**. Para pasar de una forma a la otra se usa el teorema chino del resto: si $\mathrm{mcd}(m,n)=1$, entonces $\mathbb{Z}_{mn} \cong \mathbb{Z}_m \oplus \mathbb{Z}_n$, por **producto de grupos cíclicos** de [[Producto directo de grupos]].

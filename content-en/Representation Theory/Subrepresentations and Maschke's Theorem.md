@@ -37,6 +37,12 @@ $$
 
 whose kernel is the line spanned by $(1,-1)$, which is invariant. The averaging corrected the bad choice of complement.
 
+![[representaciones-maschke-promedio.svg|A plane with the diagonal spanned by 1,1 in turquoise, the vertical axis in dashed gray, a curved purple arrow, labeled rho of 1, that takes it to the horizontal axis, also in dashed gray, and the antidiagonal spanned by 1,-1 in orange|420]]
+
+*The invariant line $W$, in turquoise. The first complement, the vertical axis in gray, is not invariant: the coordinate swap $\rho(1)$, the purple arrow, sends it to the horizontal axis. The average of the two projections has as kernel the line $W'$ of $(1,-1)$, in orange, which the swap leaves in place.*
+
+The new complement is invariant because the average no longer prefers either of the two axes: the swap sends $Q$ to itself, so it sends its kernel to itself. The general proof does exactly this, with $|G|$ terms instead of two.
+
 >[!general] Invariant complement
 >>[!teorema] Theorem
 >> Let $W$ be an invariant subspace of $V$. Then there is an invariant subspace $W'$ with $V=W \oplus W'$.
@@ -67,7 +73,11 @@ whose kernel is the line spanned by $(1,-1)$, which is invariant. The averaging 
 >>[!demostracion] Proof
 >> By induction on $\dim V$. If $V$ is irreducible, we are done; this includes the case $\dim V=1$. If not, it has an invariant subspace $W$ with $W \neq \{0\}$ and $W \neq V$. By the **invariant complement**, $V=W \oplus W'$ with $W'$ invariant, and both have dimension smaller than that of $V$. By the induction hypothesis, each one is a direct sum of irreducibles, and putting the two sums together we get the one for $V$.
 
-Without the finiteness of the group, the theorem fails. For example, $\mathbb{Z}$ acts on $\mathbb{C}^2$ by $\rho(n)=\begin{pmatrix} 1 & n \\ 0 & 1 \end{pmatrix}$. The line spanned by $e_1$ is invariant, but it has no invariant complement, because no vector outside it is an eigenvector of $\rho(1)$. In the language of [[Semisimple Modules]], Maschke's theorem says that the representations of a finite group are semisimple modules.
+Without the finiteness of the group, the theorem fails. For example, $\mathbb{Z}$ acts on $\mathbb{C}^2$ by $\rho(n)=\begin{pmatrix} 1 & n \\ 0 & 1 \end{pmatrix}$. The line spanned by $e_1$ is invariant, but it has no invariant complement, because no vector outside it is an eigenvector of $\rho(1)$. Here there is no way to average: the sum over $\mathbb{Z}$ has infinitely many terms.
+
+It also fails if we cannot divide by $|G|$. Over the field $\mathbb{F}_2=\mathbb{Z}_2$ with two elements, from [[Integral Domains and Fields]], let the group $\mathbb{Z}_2$ act on $\mathbb{F}_2^2$ by swapping coordinates. The line $\{(0,0),(1,1)\}$ is invariant. The only other lines of $\mathbb{F}_2^2$ are those spanned by $(1,0)$ and by $(0,1)$, and the swap sends each one to the other, so neither is an invariant complement. In the proof, the averaging required dividing by $|G|=2$, which in $\mathbb{F}_2$ is $0$.
+
+In the language of [[Semisimple Modules]], Maschke's theorem says that the representations of a finite group are semisimple modules.
 
 ## Exercises
 

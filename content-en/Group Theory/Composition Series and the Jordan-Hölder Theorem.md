@@ -47,7 +47,7 @@ Each $G_{i+1}$ only has to be normal in the previous one, $G_i$, not necessarily
 >> $$
 >> be two composition series. If $G_1=H_1$, the two series from $G_1$ on are composition series of $G_1$, which is smaller than $G$, so by induction they are equivalent, and adding the first factor $G/G_1$ to both, so are those of $G$.
 >>
->> Suppose that $G_1 \neq H_1$. Since both are normal in $G$, the product $G_1H_1$ is a normal subgroup of $G$ containing $G_1$. Its image in $G/G_1$ is a normal subgroup, and since $G/G_1$ is simple, that image is trivial or the whole quotient, so $G_1H_1$ is $G_1$ or $G$. If it were $G_1$, we would have $H_1 \subseteq G_1$, and by the same reasoning applied to $G/H_1$, $H_1=G_1$, which is not the case. Hence $G_1H_1=G$.
+>> Suppose that $G_1 \neq H_1$. Since both are normal in $G$, the product $G_1H_1$ is a normal subgroup of $G$ containing $G_1$. Its image in $G/G_1$ is a normal subgroup, and since $G/G_1$ is simple, that image is trivial or the whole quotient, so $G_1H_1$ is $G_1$ or $G$. If it were $G_1$, we would have $H_1 \subseteq G_1$, and since $H_1 \neq G_1$, the containment would be strict. Then $G_1/H_1$ would be a normal subgroup of $G/H_1$ different from the trivial one, because $H_1 \neq G_1$, and different from the whole quotient, because $G_1 \neq G$. That contradicts $G/H_1$ being simple. Hence $G_1H_1=G$.
 >>
 >> Let $K=G_1 \cap H_1$, which is normal in $G$. By the [[Second and Third Isomorphism Theorems|second isomorphism theorem]],
 >> $$
@@ -58,6 +58,12 @@ Each $G_{i+1}$ only has to be normal in the previous one, $G_i$, not necessarily
 >> G_1 \trianglerighteq K \trianglerighteq \cdots \trianglerighteq \{e\} \quad \text{and} \quad G_1 \trianglerighteq G_2 \trianglerighteq \cdots \trianglerighteq \{e\}
 >> $$
 >> are two composition series of $G_1$, so by induction they are equivalent. The same happens with $H_1$. Therefore, the original series passing through $G_1$ is equivalent to $G \trianglerighteq G_1 \trianglerighteq K \trianglerighteq \cdots$, with factors $G/G_1$, $G/H_1$ and those of $K$. The one passing through $H_1$ is equivalent to $G \trianglerighteq H_1 \trianglerighteq K \trianglerighteq \cdots$, with factors $G/H_1$, $G/G_1$ and those of $K$. They are the same factors in a different order.
+
+![[grupos-jordan-holder-diamante.svg|A diamond with G at the top, G1 on the left, H1 on the right and K at the bottom, and a dotted line from K to the identity; the sides from G to G1 and from H1 to K are orange, and those from G to H1 and from G1 to K are blue; next to the lower sides it says that G1 over K is isomorphic to G over H1, and that H1 over K is isomorphic to G over G1|460]]
+
+*The central step of the proof. The parallel sides of the diamond, of the same color, have isomorphic quotients: going down the upper orange side gives $G/G_1$, and down the lower one, $H_1/K \cong G/G_1$; the same with the blue ones. Going down on the left or on the right to $K$ passes through the same two factors in a different order, and from $K$ to $\{e\}$ the path is shared.*
+
+The idea of the proof is that, when the two series split apart at the first step, they can be brought back together at $K=G_1 \cap H_1$. The **second isomorphism theorem** says that opposite sides of the diamond give the same quotient, so the two paths from $G$ to $K$ have the same factors. From there down the same series of $K$ is used, and the induction hypothesis takes care of comparing each original series with the path through $K$, inside $G_1$ and $H_1$, which are smaller than $G$.
 
 So the composition factors are an invariant of the group: the "list of primes" of $G$. But, as in [[Exact Sequences]], **the factors don't determine the group**: $\mathbb{Z}_6$ and $S_3$ both have the factors $\mathbb{Z}_2$ and $\mathbb{Z}_3$. That is why the program of classifying finite groups has two parts: classifying the simple groups, which was completed in the twentieth century, and understanding how they are glued together, which is much harder.
 

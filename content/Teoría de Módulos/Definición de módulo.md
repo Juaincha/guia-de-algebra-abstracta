@@ -38,6 +38,8 @@ $$
 
 Es raro a primera vista que un polinomio multiplique a un vector, pero no es más que una forma compacta de escribir combinaciones de $v$, $T(v)$, $T^2(v)$, etc. Este ejemplo es el que conecta los módulos con las matrices, en [[Matrices y formas canónicas]].
 
+Este ejemplo muestra también que un módulo no es solo un grupo: es un grupo **junto con** una manera de multiplicar por escalares, y un mismo grupo puede ser módulo de varias maneras. El espacio $\mathbb{R}^2$ con $T=\mathrm{id}$ y con $T(a,b)=(2a,3b)$ son dos $\mathbb{R}[x]$-módulos distintos sobre el mismo grupo. En el primero, $x·v=v$ para todo $v$, y el polinomio $x-1$ anula a todo el módulo. En el segundo, $(x-1)·(1,1)=(2,3)-(1,1)=(1,2) \neq 0$, y lo que anula a todo el módulo es $(x-2)(x-3)$: $(x-2)(x-3)·(a,b)=(T-2)(T-3)(a,b)=(T-2)(-a,0)=(0,0)$. Así, toda la información sobre $T$ queda guardada en cómo actúa $x$, y estudiar el operador es lo mismo que estudiar su $K[x]$-módulo.
+
 ## Lo que cambia respecto de los espacios vectoriales
 
 En un espacio vectorial, si $\lambda v=0$ con $\lambda \neq 0$, entonces $v=0$, porque se puede multiplicar por $\lambda^{-1}$. En un módulo eso falla: en el $\mathbb{Z}$-módulo $\mathbb{Z}_6$, se tiene $3·[2]=[6]=[0]$, con $3 \neq 0$ y $[2] \neq [0]$.

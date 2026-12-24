@@ -39,6 +39,8 @@ Las relaciones pueden tener consecuencias que no se ven a simple vista. Un ejemp
 
 La lección es que una presentación no garantiza nada sobre el tamaño del grupo: las relaciones pueden forzar que casi todo sea igual a $e$. Por eso, para demostrar que un grupo presentado no es trivial, o que dos elementos son distintos, hace falta encontrar un grupo concreto donde se cumplan las relaciones y esos elementos sean distintos, y usar el teorema de von Dyck.
 
+Por ejemplo, si se quita la segunda regla, el grupo $\langle x,y \mid xyx^{-1}=y^2 \rangle$ ya no es trivial. En $\mathbb{Z}$, escrito con suma, los elementos $1$ y $0$ cumplen la relación, porque $1+0-1=0=2·0$, y generan $\mathbb{Z}$. Por el teorema de von Dyck hay un homomorfismo sobreyectivo hacia $\mathbb{Z}$ con $x \mapsto 1$ e $y \mapsto 0$, así que el grupo es infinito y $x$ tiene orden infinito, porque su imagen lo tiene. Esa elección manda $y$ al neutro, así que no dice nada sobre $y$. Para ver que $y \neq e$ se usa otro grupo: en $S_3$, $x=(1\,2)$ e $y=(1\,2\,3)$ cumplen $xyx^{-1}=(2\,1\,3)=(1\,3\,2)=y^2$, así que hay un homomorfismo con $y \mapsto (1\,2\,3) \neq \mathrm{id}$, y entonces $y \neq e$ en el grupo presentado.
+
 ## Distinguir grupos contando homomorfismos
 
 ¿Cómo se demuestra que dos grupos presentados **no** son isomorfos? Un método general es contar los homomorfismos hacia un grupo pequeño. Si $G \cong G'$, componer con el isomorfismo da una biyección entre los homomorfismos $G \to H$ y los homomorfismos $G' \to H$, así que hay la misma cantidad. Y, por el teorema de von Dyck, contar los homomorfismos que salen de $\langle S \mid R \rangle$ es contar las formas de asignar elementos de $H$ a las letras de manera que se cumplan las relaciones.

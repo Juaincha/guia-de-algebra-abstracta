@@ -22,7 +22,7 @@ La demostración separa dos casos según cuántos $3$-subgrupos de Sylow tiene $
 >> Si $|G|=12$ y $n_3=4$, entonces $G \cong A_4$.
 >
 >>[!demostracion] Demostración
->> $G$ actúa por conjugación sobre el conjunto de sus cuatro $3$-subgrupos de Sylow $P_1,\dots,P_4$, lo que da un homomorfismo $\psi: G \to S_4$, como en [[Acciones de grupo y teorema órbita-estabilizador]]. Un elemento está en el núcleo si deja fijo cada $P_i$ al conjugar, es decir, si está en cada normalizador $N_G(P_i)=\{g \mid gP_ig^{-1}=P_i\}$. Por el teorema órbita-estabilizador, $|N_G(P_i)|=12/4=3$, y como $P_i \subseteq N_G(P_i)$, $N_G(P_i)=P_i$. Luego el núcleo está en $P_1 \cap P_2=\{e\}$, y $\psi$ es inyectivo: $G$ es isomorfo a un subgrupo $H$ de $S_4$ de orden $12$.
+>> $G$ actúa por conjugación sobre el conjunto de sus cuatro $3$-subgrupos de Sylow $P_1,\dots,P_4$, porque conjugar un $3$-subgrupo de Sylow da otro. Así, cada $g \in G$ permuta los cuatro subgrupos, y $\psi(g)$ es la permutación de $\{1,2,3,4\}$ que manda $i$ en $j$ cuando $gP_ig^{-1}=P_j$. Como conjugar por $gh$ es conjugar por $h$ y después por $g$, $\psi$ es un homomorfismo $G \to S_4$, como en [[Acciones de grupo y teorema órbita-estabilizador]]. Un elemento está en el núcleo si deja fijo cada $P_i$ al conjugar, es decir, si está en cada normalizador $N_G(P_i)=\{g \mid gP_ig^{-1}=P_i\}$. Por el teorema órbita-estabilizador, $|N_G(P_i)|=12/4=3$, y como $P_i \subseteq N_G(P_i)$, $N_G(P_i)=P_i$. Luego el núcleo está en $P_1 \cap P_2=\{e\}$, y $\psi$ es inyectivo: $G$ es isomorfo a un subgrupo $H$ de $S_4$ de orden $12$.
 >>
 >> Falta ver que $H=A_4$. Como $H$ tiene índice $2$ en $S_4$, el cociente $S_4/H$ tiene orden $2$, así que $g^2 \in H$ para todo $g$. Todo $3$-ciclo $c$ cumple $c=c^4=(c^2)^2$, así que está en $H$. Entonces $H \cap A_4$ contiene los ocho $3$-ciclos y la identidad, así que tiene al menos $9$ elementos. Como es un subgrupo de $H$, su orden divide a $12$, y debe ser $12$: $H=A_4$.
 
@@ -42,6 +42,18 @@ Los cinco grupos no son isomorfos entre sí:
 - $\mathbb{Z}_{12}$ y $\mathbb{Z}_6 \times \mathbb{Z}_2$ son abelianos, y solo el primero tiene un elemento de orden $12$.
 - $A_4$ tiene cuatro $3$-subgrupos de Sylow, y los otros dos no abelianos tienen uno.
 - $\mathbb{Z}_3 \rtimes \mathbb{Z}_4$ tiene elementos de orden $4$, el generador de $\mathbb{Z}_4$, y $D_6$ no, porque sus rotaciones tienen orden $1$, $2$, $3$ o $6$ y sus reflexiones tienen orden $2$.
+
+Una forma de tener los cinco grupos a la vista es contar cuántos elementos de cada orden tiene cada uno. Como un isomorfismo conserva el orden de los elementos, dos grupos con filas distintas no son isomorfos.
+
+| Grupo | orden $1$ | orden $2$ | orden $3$ | orden $4$ | orden $6$ | orden $12$ |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| $\mathbb{Z}_{12}$ | $1$ | $1$ | $2$ | $2$ | $2$ | $4$ |
+| $\mathbb{Z}_6 \times \mathbb{Z}_2$ | $1$ | $3$ | $2$ | $0$ | $6$ | $0$ |
+| $A_4$ | $1$ | $3$ | $8$ | $0$ | $0$ | $0$ |
+| $D_6$ | $1$ | $7$ | $2$ | $0$ | $2$ | $0$ |
+| $\mathbb{Z}_3 \rtimes \mathbb{Z}_4$ | $1$ | $1$ | $2$ | $6$ | $2$ | $0$ |
+
+En $\mathbb{Z}_3 \rtimes \mathbb{Z}_4$, con $a=(1,0)$ y $b=(0,1)$, los elementos son los $a^ib^j$ con $0 \leq i<3$ y $0 \leq j<4$, y $bab^{-1}=a^{-1}$. Los seis con $j$ impar tienen orden $4$: su cuadrado es $a^ib^j·a^ib^j=a^i·a^{-i}·b^{2j}=b^2$, que tiene orden $2$. El único elemento de orden $2$ es $b^2$, y los de orden $6$ son $ab^2$ y $a^2b^2$.
 
 ## Ejercicios
 

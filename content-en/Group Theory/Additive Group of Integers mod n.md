@@ -81,7 +81,11 @@ When the operation of a group is an addition, it is customary to change the nota
 >
 > Having gathered the four axioms and commutativity, $(\mathbb{Z}_n,+)$ is an abelian group.
 
-Notice that each axiom is inherited from $(\mathbb{Z},+)$, which we already know is a group from [[Definitions of a Group]]. The only real work was proving that addition is well defined. Also, since $(n-a)-(-a)=n=1·n$, we have $[-a]=[n-a]$, so the inverse of $[a]$ can also be written with its canonical representative as $[n-a]$. For example, in $\mathbb{Z}_5$, $-[3]=[2]$, since $[3]+[2]=[5]=[0]$.
+Notice that each axiom is inherited from $(\mathbb{Z},+)$, which we already know is a group from [[Definitions of a Group]]. The only real work was proving that addition is well defined.
+
+This explains why we built $\mathbb{Z}_n$ with equivalence classes, instead of simply taking the set $\{0,1,\dots,n-1\}$ with the rule "add and keep the remainder". The two ideas give the same results, but with the second one associativity is not obvious: we would have to prove that the remainder of dividing by $n$ the number "remainder of $a+b$, plus $c$" is equal to the remainder of dividing by $n$ the number "$a$, plus the remainder of $b+c$", which is true but takes work. With classes, on the other hand, the computations are done in $\mathbb{Z}$, where we already know everything works, and the class is taken at the end.
+
+Also, since $(n-a)-(-a)=n=1·n$, we have $[-a]=[n-a]$, so the inverse of $[a]$ can also be written with its canonical representative as $[n-a]$. For example, in $\mathbb{Z}_5$, $-[3]=[2]$, since $[3]+[2]=[5]=[0]$.
 
 Since $\mathbb{Z}_n$ is finite, we can write all the sums in a table, putting the result of $[a]+[b]$ in the row of $[a]$ and the column of $[b]$:
 

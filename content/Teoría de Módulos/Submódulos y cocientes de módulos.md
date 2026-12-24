@@ -21,6 +21,10 @@ Como en [[Subgrupos]] y en [[Subgrupos normales y grupos cociente]], dentro de u
 - Si $R=\mathbb{Z}$, los submódulos de un grupo abeliano son sus subgrupos, porque un subgrupo ya es cerrado bajo $na=a+\cdots+a$.
 - En el $K[x]$-módulo que define un operador $T$ sobre $V$, los submódulos son los subespacios $W$ con $T(W) \subseteq W$, llamados **invariantes**: ser cerrado bajo la multiplicación por $x$ es ser cerrado bajo $T$.
 
+**No ejemplos.** Ser subgrupo no basta, porque la condición sobre los escalares depende del anillo.
+- $\mathbb{Z}^2$ es un subgrupo de $\mathbb{R}^2$, pero no un $\mathbb{R}$-submódulo: $(1,0) \in \mathbb{Z}^2$ y $\frac{1}{2}·(1,0)=\left(\frac{1}{2},0\right) \notin \mathbb{Z}^2$. Como $\mathbb{Z}$-módulo, en cambio, sí es un submódulo de $\mathbb{R}^2$.
+- Con $T(a,b)=(2a,3b)$ en $\mathbb{R}^2$, la recta $W=\{(t,t) \mid t \in \mathbb{R}\}$ es un subespacio, pero no un submódulo del $\mathbb{R}[x]$-módulo: $x·(1,1)=T(1,1)=(2,3) \notin W$. Los ejes sí lo son, porque $T$ manda $(a,0)$ en $(2a,0)$ y $(0,b)$ en $(0,3b)$.
+
 ## Generadores
 
 >[!definicion] Definición

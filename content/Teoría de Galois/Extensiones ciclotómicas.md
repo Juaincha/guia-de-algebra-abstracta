@@ -9,6 +9,25 @@ Como en el resto de la sección, $\zeta_n=e^{2\pi i/n}$. Una raíz $n$-ésima de
 
 En [[Teorema de Wedderburn]] definimos el **polinomio ciclotómico** $\Phi_n(x)$ como el producto de los $x-\zeta$, con $\zeta$ recorriendo las raíces $n$-ésimas primitivas, y vimos que es mónico, que tiene coeficientes enteros y que $x^n-1=\prod_{d \mid n}\Phi_d(x)$. Su grado es $\varphi(n)$, y $\zeta_n$ es una de sus raíces.
 
+La fórmula $x^n-1=\prod_{d \mid n}\Phi_d(x)$ dice que cada raíz $n$-ésima de la unidad es primitiva para exactamente un $d$, su orden, que divide a $n$. También da una manera de calcular los $\Phi_n$ uno tras otro, dividiendo $x^n-1$ por los $\Phi_d$ con $d \mid n$ y $d<n$, que ya se conocen. Por ejemplo,
+$$
+\Phi_4(x)=\frac{x^4-1}{\Phi_1(x)\Phi_2(x)}=\frac{x^4-1}{(x-1)(x+1)}=x^2+1, \qquad \Phi_6(x)=\frac{x^6-1}{\Phi_1(x)\Phi_2(x)\Phi_3(x)}=\frac{x^6-1}{(x^2-1)(x^2+x+1)}=x^2-x+1.
+$$
+Los primeros son:
+
+| $n$ | $\varphi(n)$ | $\Phi_n(x)$ |
+| :---: | :---: | :---: |
+| $1$ | $1$ | $x-1$ |
+| $2$ | $1$ | $x+1$ |
+| $3$ | $2$ | $x^2+x+1$ |
+| $4$ | $2$ | $x^2+1$ |
+| $5$ | $4$ | $x^4+x^3+x^2+x+1$ |
+| $6$ | $2$ | $x^2-x+1$ |
+| $8$ | $4$ | $x^4+1$ |
+| $12$ | $4$ | $x^4-x^2+1$ |
+
+Las raíces de $\Phi_4=x^2+1$ son $\pm i$, las dos raíces cuartas de la unidad de orden $4$; las de $\Phi_6$ son $\frac{1 \pm i\sqrt{3}}{2}$, las raíces sextas de orden $6$.
+
 >[!general] El ciclotómico de un primo es irreducible
 >>[!teorema] Teorema
 >> Si $p$ es primo, $\Phi_p(x)=x^{p-1}+x^{p-2}+\cdots+x+1$, y es irreducible sobre $\mathbb{Q}$.

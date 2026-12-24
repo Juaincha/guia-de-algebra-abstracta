@@ -55,6 +55,11 @@ which has real coefficients and discriminant $4a^2-4(a^2+b^2)=-4b^2<0$.
 
 **Examples.**
 - $x^3-1=(x-1)(x^2+x+1)$. The second factor has discriminant $-3$, and its roots are the nonreal cube roots of unity.
+- $x^3-2$ has the real root $a=\sqrt[3]{2}$, and dividing by $x-a$, or using $x^3-a^3=(x-a)(x^2+ax+a^2)$,
+$$
+x^3-2=\big(x-\sqrt[3]{2}\big)\big(x^2+\sqrt[3]{2}\,x+\sqrt[3]{4}\big).
+$$
+The second factor has discriminant $a^2-4a^2=-3a^2<0$, so it is irreducible in $\mathbb{R}[x]$; its roots are the two complex numbers $\sqrt[3]{2}\,e^{\pm 2\pi i/3}$, conjugate to each other. In $\mathbb{Q}[x]$, on the other hand, $x^3-2$ does not factor, as we saw in [[Algebraic Elements and Minimal Polynomial]]: the factorization depends on the field.
 - $x^4+1$ has no real roots, but it is not irreducible in $\mathbb{R}[x]$: its roots are $\frac{\pm 1 \pm i}{\sqrt{2}}$, and grouping the conjugate pairs,
 $$
 x^4+1=\big(x^2+\sqrt{2}\,x+1\big)\big(x^2-\sqrt{2}\,x+1\big).

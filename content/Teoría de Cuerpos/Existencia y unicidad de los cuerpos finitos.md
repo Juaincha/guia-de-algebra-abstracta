@@ -40,7 +40,13 @@ y las cuatro raíces son justamente los cuatro elementos de $\mathbb{F}_4$.
 
 ## Las raíces de x^q − x forman un cuerpo
 
-Lo que hace especial a $x^q-x$ es el **homomorfismo de Frobenius** de [[Característica y cuerpo primo]]: en característica $p$, $(a+b)^p=a^p+b^p$. Aplicándolo $n$ veces, $(a+b)^{p^n}=a^{p^n}+b^{p^n}$, es decir, elevar a $q$ también respeta sumas. Por eso el conjunto de raíces es cerrado bajo la suma, y no solo bajo el producto.
+Lo que hace especial a $x^q-x$ es el **homomorfismo de Frobenius** de [[Característica y cuerpo primo]]: en característica $p$, $(a+b)^p=a^p+b^p$. Aplicándolo $n$ veces, $(a+b)^{p^n}=a^{p^n}+b^{p^n}$, es decir, elevar a $q$ también respeta sumas. Por ejemplo, con $n=2$,
+
+$$
+(a+b)^{p^2}=\big((a+b)^p\big)^p=\big(a^p+b^p\big)^p=(a^p)^p+(b^p)^p=a^{p^2}+b^{p^2},
+$$
+
+y cada exponente $p$ más es una aplicación más del mismo teorema. Por eso el conjunto de raíces es cerrado bajo la suma, y no solo bajo el producto.
 
 >[!general] Las raíces de x^q − x forman un subcuerpo
 >>[!teorema] Teorema
@@ -61,7 +67,7 @@ Falta ver que $x^q-x$ tiene $q$ raíces **distintas**: un polinomio de grado $q$
 >> Sea $L$ un cuerpo de característica $p$, sea $q=p^n$, y sea $a \in L$. El polinomio $(x-a)^2$ no divide a $x^q-x$ en $L[x]$.
 >
 >>[!demostracion] Demostración
->> Supongamos que $x^q-x=(x-a)^2\,g$ con $g \in L[x]$. Evaluando en $a$, $a^q-a=0$, así que $a^q=a$. Ahora cambiemos la variable: sea $h(y)=g(y+a)$, que es un polinomio en $y$. Reemplazando $x$ por $y+a$, y usando que el **homomorfismo de Frobenius** también vale en el anillo $L[y]$, con la misma demostración,
+>> Supongamos que $x^q-x=(x-a)^2\,g$ con $g \in L[x]$. Evaluando en $a$, $a^q-a=0$, así que $a^q=a$. Ahora cambiemos la variable: sea $h(y)=g(y+a)$, que es un polinomio en $y$. Reemplazando $x$ por $y+a$, y usando que el **homomorfismo de Frobenius** también vale en el anillo $L[y]$, con la misma demostración, porque esa demostración solo usa el binomio, que vale en todo anillo conmutativo, y que $p·g=0$ para todo $g$, que vale en $L[y]$ porque los coeficientes están en $L$,
 >>
 >> $$
 >> y^2\,h(y)=(y+a)^q-(y+a)=y^q+a^q-y-a=y^q-y.

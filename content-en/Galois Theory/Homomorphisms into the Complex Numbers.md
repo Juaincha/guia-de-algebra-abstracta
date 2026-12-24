@@ -14,6 +14,8 @@ If $\tau: K \to \mathbb{C}$ is a homomorphism and $f=\sum c_ix^i \in K[x]$, we w
 
 For example, if $K=\mathbb{Q}(\sqrt{2})$, $\tau$ is the conjugation $a+b\sqrt{2} \mapsto a-b\sqrt{2}$ and $f=x^2-\sqrt{2}$, then $f^\tau=x^2+\sqrt{2}$. The roots of $f$ are $\pm\sqrt[4]{2}$ and those of $f^\tau$ are $\pm i\sqrt[4]{2}$: when the coefficients change, the roots change too, and an extension of $\tau$ has to send the former to the latter.
 
+Why extend an arbitrary $\tau$, and not just the identity of $K$? Because the count is done floor by floor. To count the homomorphisms from $\mathbb{Q}(\sqrt{2},\sqrt{3})$ into $\mathbb{C}$, we first choose where $\sqrt{2}$ goes, which gives two homomorphisms from $\mathbb{Q}(\sqrt{2})$ into $\mathbb{C}$: the identity and the conjugation. Then we have to extend **each** of them to the floor above. The conjugation no longer fixes the bottom field, $\mathbb{Q}(\sqrt{2})$, so we need a theorem that can extend homomorphisms that move the bottom field. That is the role of $\tau$.
+
 ## The case of a single element
 
 >[!general] Extensions to K(α)
@@ -26,6 +28,8 @@ For example, if $K=\mathbb{Q}(\sqrt{2})$, $\tau$ is the conjugation $a+b\sqrt{2}
 >> Conversely, let $\beta$ be a root of $m^\tau$, and define $\varphi\left(\sum_{i<n} c_i\alpha^i\right)=\sum_{i<n} \tau(c_i)\beta^i$. It is well defined because $1,\alpha,\dots,\alpha^{n-1}$ is a basis, and it respects sums and $1$. For products, if $f,g \in K[x]$ have degree less than $n$, by **division with remainder**, $fg=qm+r$ with $\deg r<n$, so $f(\alpha)g(\alpha)=r(\alpha)$. Applying $\tau$ to the coefficients, $f^\tau g^\tau=q^\tau m^\tau+r^\tau$, and evaluating at $\beta$, $f^\tau(\beta)g^\tau(\beta)=r^\tau(\beta)$, because $m^\tau(\beta)=0$. That is, $\varphi(f(\alpha))\varphi(g(\alpha))=\varphi(r(\alpha))=\varphi(f(\alpha)g(\alpha))$.
 >>
 >> It remains to count the roots of $m^\tau$. Since $\tau: K \to \tau(K)$ is an isomorphism that respects products of polynomials, $m^\tau$ is irreducible in $\tau(K)[x]$, because a factorization of $m^\tau$ would give, by applying $\tau^{-1}$, one of $m$. By **irreducibles have no repeated roots**, from [[Splitting Field]], $m^\tau$ has $n$ distinct roots. Therefore there are exactly $n$ extensions.
+
+Going back to the example of $K=\mathbb{Q}(\sqrt{2})$ with $\tau$ the conjugation: $\alpha=\sqrt[4]{2}$ has minimal polynomial $m=x^2-\sqrt{2}$ over $K$, and $m^\tau=x^2+\sqrt{2}$ has the roots $\pm i\sqrt[4]{2}$. By the theorem, the conjugation extends in exactly two ways to $K(\sqrt[4]{2})=\mathbb{Q}(\sqrt[4]{2})$: sending $\sqrt[4]{2}$ to $i\sqrt[4]{2}$ or to $-i\sqrt[4]{2}$. Neither of them can leave $\sqrt[4]{2}$ in place, and that makes sense: if $\varphi(\sqrt[4]{2})=\sqrt[4]{2}$, then $\varphi(\sqrt{2})=\varphi(\sqrt[4]{2})^2=\sqrt{2}$, and $\varphi$ would not extend the conjugation.
 
 ## The general case
 

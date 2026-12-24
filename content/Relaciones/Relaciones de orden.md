@@ -9,7 +9,9 @@ Las relaciones de orden permiten definir un sentido de orden en una estructura. 
 > 2. Para todo $a,b \in A$, $(a \preceq b$ y $b \preceq a) \implies a=b$. Esta propiedad se llama **antisimetría**.
 > 3. Para todo $a,b,c \in A$, $(a \preceq b$ y $b \preceq c) \implies a \preceq c$. Esto es **transitividad**.
 
-Comparada con las [[Relaciones de equivalencia]], la única diferencia está en el segundo punto: en vez de simetría, pedimos antisimetría. La idea de que el orden sea parcial significa que no necesariamente todos los elementos son comparables. Manteniendo el ejemplo de la familia, si introducimos a Otto, que no es hermano del resto porque es un perro, no podemos establecer Otto $\preceq$ Max o Max $\preceq$ Otto. Aun así, Otto y Max viven en la misma familia.
+Comparada con las [[Relaciones de equivalencia]], la única diferencia está en el segundo punto: en vez de simetría, pedimos antisimetría. La antisimetría dice que dos elementos **distintos** nunca están relacionados en los dos sentidos: si $a \neq b$, a lo más uno de $a \preceq b$ y $b \preceq a$ es verdadero. Es lo que hace que un orden tenga una dirección, de abajo hacia arriba.
+
+Ojo, "antisimétrica" no significa "no simétrica". Una relación puede ser las dos cosas a la vez: la igualdad es simétrica y también antisimétrica, porque $a=b$ y $b=a$ implican $a=b$. Y puede no ser ninguna: en $\{1,2,3\}$, la relación con los pares $1 \sim 2$, $2 \sim 1$ y $2 \sim 3$ no es simétrica, porque falta $3 \sim 2$, ni antisimétrica, porque $1 \sim 2$ y $2 \sim 1$ con $1 \neq 2$. La idea de que el orden sea parcial significa que no necesariamente todos los elementos son comparables. Manteniendo el ejemplo de la familia, si introducimos a Otto, que no es hermano del resto porque es un perro, no podemos establecer Otto $\preceq$ Max o Max $\preceq$ Otto. Aun así, Otto y Max viven en la misma familia.
 
 ## Ejemplos
 
@@ -158,15 +160,23 @@ En el diagrama de los divisores de $12$, no hay línea entre $2$ y $12$, aunque 
 
 >[!ejercicio] Ejercicio
 > Demuestra que la relación menor que $<$ en $\mathbb{Z}$ es una relación de orden parcial estricto.
+>>[!demostracion]- Solución
+>> Por definición, $a<b$ significa $a \leq b$ y $a \neq b$. Como $\leq$ es un orden parcial, por el punto 1 de **orden parcial y orden estricto**, $<$ es un orden parcial estricto.
 
 >[!ejercicio] Ejercicio
 > Demuestra que la relación mayor que $>$ en $\mathbb{Z}$ es una relación de orden parcial estricto.
+>>[!demostracion]- Solución
+>> $a>b$ significa $a \geq b$ y $a \neq b$. Como $\geq$ es un orden parcial, por el ejercicio de **mayor o igual**, el punto 1 de **orden parcial y orden estricto** dice que $>$ es un orden parcial estricto.
 
 >[!ejercicio] Ejercicio
 > Demuestra que la relación subconjunto propio $\subset$ en $\mathcal{P}(X)$ es una relación de orden parcial estricto.
+>>[!demostracion]- Solución
+>> Por definición, $P \subset Q$ significa $P \subseteq Q$ y $P \neq Q$. Como $\subseteq$ es un orden parcial en $\mathcal{P}(X)$, por el punto 1 de **orden parcial y orden estricto**, $\subset$ es un orden parcial estricto. Directamente: nunca $P \subset P$, porque $P=P$; y si $P \subset Q \subset R$, entonces $P \subseteq R$ por transitividad, y $P \neq R$, porque si fuera $P=R$, de $R \subseteq Q \subseteq R$ saldría $Q=R=P$, contra $P \neq Q$.
 
 >[!ejercicio] Ejercicio
 > Demuestra que la relación $\supset$ en $\mathcal{P}(X)$, donde $P \supset Q$ significa que $Q \subset P$, es una relación de orden parcial estricto.
+>>[!demostracion]- Solución
+>> Irreflexividad: $P \supset P$ significaría $P \subset P$, que es falso por el ejercicio anterior. Transitividad: si $P \supset Q$ y $Q \supset R$, entonces $R \subset Q$ y $Q \subset P$, y por la transitividad de $\subset$, $R \subset P$, es decir, $P \supset R$. En general, dar vuelta un orden estricto, leyendo $a \succ b$ como $b \prec a$, da otro orden estricto, con el mismo argumento.
 
 >[!ejercicio] Ejercicio
 > Dibuja el diagrama de Hasse de los divisores de $30$ ordenados por $\mid$. ¿Se parece a alguno de los diagramas anteriores?

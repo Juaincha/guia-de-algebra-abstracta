@@ -32,7 +32,7 @@ Por **inversos módulo $n$**, de [[Congruencias]], $[a]$ tiene un inverso para l
 - Si $p$ es primo, todos los $1,\dots,p-1$ son coprimos con $p$, así que $\varphi(p)=p-1$.
 - Si $p$ es primo, los números entre $1$ y $p^k$ que no son coprimos con $p^k$ son los múltiplos de $p$, que son $p^{k-1}$. Así, $\varphi(p^k)=p^k-p^{k-1}$. Por ejemplo, $\varphi(8)=8-4=4$ y $\varphi(9)=9-3=6$.
 
-Los dos grupos de $4$ elementos del primer ejemplo no son isomorfos, como muestran sus tablas.
+Los dos grupos de $4$ elementos del primer ejemplo no son el mismo grupo con otros nombres, como muestran sus tablas: en uno, todo elemento al cuadrado da $[1]$, y en el otro no. En [[Homomorfismos e isomorfismos]] diremos que no son isomorfos.
 
 ![[grupos-unidades-8-y-10.svg|Dos tablas de multiplicación de cuatro por cuatro. La de las unidades módulo 8, con 1, 3, 5 y 7, tiene un 1 en toda la diagonal. La de las unidades módulo 10, en el orden 1, 3, 9 y 7, tiene los colores en franjas diagonales, como la tabla de un grupo cíclico|560]]
 
@@ -60,6 +60,22 @@ Los dos grupos de $4$ elementos del primer ejemplo no son isomorfos, como muestr
 - **Un test de primalidad.** Si $n$ es primo, $2^{n-1} \equiv 1 \pmod n$. Así que si $2^{n-1} \not\equiv 1$, $n$ es compuesto, sin necesidad de encontrar un factor. Por ejemplo, $2^{14} \equiv 4 \pmod{15}$, y $15$ es compuesto. El recíproco es falso: $2^{340} \equiv 1 \pmod{341}$, pero $341=11·31$.
 
 El teorema de Euler es lo que hace funcionar el sistema de cifrado RSA, que protege buena parte de las comunicaciones en internet.
+
+## Otra demostración del teorema de Euler
+
+La demostración con el teorema de Lagrange es corta, pero esconde un poco de dónde sale el resultado. Hay otra forma de verlo, que usa solo que multiplicar por un elemento fijo reordena el grupo. Tomemos $n=7$ y $a=3$. Si multiplicamos cada elemento de $\mathbb{Z}_7^\times=\{[1],[2],\dots,[6]\}$ por $[3]$, obtenemos $[3],[6],[2],[5],[1],[4]$: los mismos seis elementos, en otro orden. Esto es la **biyectividad del producto** de [[Biyectividad del producto y orden]].
+
+![[teoremas-fermat-multiplicar-por-3-mod-7.svg|Dos filas con las clases de uno a seis en cajas de colores, unidas por flechas que llevan cada clase de arriba a su producto por tres abajo|620]]
+
+*Multiplicar por $[3]$ en $\mathbb{Z}_7^\times$. Cada clase de abajo recibe exactamente una flecha: por ejemplo, $[3]·[5]=[15]=[1]$ y $[3]·[6]=[18]=[4]$.*
+
+Como la multiplicación es conmutativa, el producto de los seis elementos no depende del orden en que se multipliquen, así que el producto de la fila de arriba es igual al de la fila de abajo:
+$$
+([3]·[1])·([3]·[2])\cdots([3]·[6])=[1]·[2]\cdots[6].
+$$
+Reordenando, el lado izquierdo es $[3]^6·([1]·[2]\cdots[6])$. Como $[1]·[2]\cdots[6]$ es un elemento del grupo, podemos cancelarlo, y obtenemos $[3]^6=[1]$, es decir, $3^6 \equiv 1 \pmod 7$. Efectivamente, $3^6=729=104·7+1$.
+
+El mismo argumento funciona para cualquier $n$ y cualquier $[a] \in \mathbb{Z}_n^\times$. Sea $P$ el producto de los $\varphi(n)$ elementos de $\mathbb{Z}_n^\times$. Multiplicar cada uno por $[a]$ los reordena, así que el producto de los $\varphi(n)$ resultados también es $P$, y por otro lado es $[a]^{\varphi(n)}·P$. Cancelando $P$, se obtiene $[a]^{\varphi(n)}=[1]$, que es el **teorema de Euler**.
 
 ## Cómo calcular φ
 

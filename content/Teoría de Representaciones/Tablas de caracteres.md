@@ -9,6 +9,8 @@ Una **función de clase** es una función $G \to \mathbb{C}$ constante en cada c
 
 ## Cuántas irreducibles hay
 
+Como los caracteres irreducibles son ortonormales, son linealmente independientes, y no puede haber más que la dimensión $k$. Lo difícil es ver que no faltan: que una función de clase perpendicular a todos ellos tiene que ser $0$. Para eso, se usan sus valores como pesos para sumar las matrices $\rho(g)$. Por el lema de Schur, esa suma es $0$ en cada irreducible, y por lo tanto en toda representación. En la representación regular, las matrices $\rho(g)$ son linealmente independientes, porque mandan $e_e$ en los vectores $e_g$, que son distintos elementos de la base, y eso obliga a que todos los pesos sean $0$.
+
 >[!general] Irreducibles y clases de conjugación
 >>[!teorema] Teorema
 >> La cantidad de representaciones irreducibles de $G$, salvo equivalencia, es igual a la cantidad $k$ de clases de conjugación de $G$, y sus caracteres son una base del espacio de funciones de clase.
@@ -77,6 +79,33 @@ $D_4$, el grupo de simetrías del cuadrado de [[Grupo diedral]], tiene cinco cla
 | $\chi_5$ | $2$ | $-2$ | $0$ | $0$ | $0$ |
 
 El grupo de los cuaterniones $Q_8$ de [[Grupos de orden pequeño]] tiene las cinco clases $\{1\}$, $\{-1\}$, $\{\pm I\}$, $\{\pm J\}$ y $\{\pm K\}$, y un razonamiento parecido da **exactamente la misma tabla**, con $-1$ en el lugar de $r^2$ e $I,J,K$ en el de $r,s,sr$. Para un homomorfismo $\lambda: Q_8 \to \mathbb{C}^{\times}$, de $JI=-IJ$ sale $\lambda(-1)=1$, y de $I^2=J^2=-1$, $\lambda(I)=\pm 1$ y $\lambda(J)=\pm 1$, lo que da cuatro caracteres de grado $1$; el de grado $2$ sale de la representación regular igual que antes. Pero $D_4$ y $Q_8$ no son isomorfos: $D_4$ tiene cinco elementos de orden $2$ y $Q_8$ tiene uno solo. La tabla de caracteres dice mucho de un grupo, pero no todo.
+
+## Cómo se llena una tabla
+
+Las tablas de caracteres se arman casi siempre con las mismas herramientas:
+1. Se cuentan las clases de conjugación y sus tamaños. Esa es la cantidad de filas.
+2. Se buscan las representaciones de grado $1$, que son los homomorfismos $G \to \mathbb{C}^{\times}$. Se encuentran con generadores y relaciones, como en $D_4$: cada generador va a un número, y esos números tienen que cumplir las relaciones.
+3. Se agregan representaciones conocidas, como las de permutación o las que vienen de la geometría, se les resta lo que ya se conoce, y se comprueba la irreducibilidad con $\langle \chi,\chi \rangle=1$.
+4. Se multiplican las filas que ya se tienen por las de grado $1$, lo que da irreducibles por el último ejercicio de [[Relaciones de ortogonalidad]].
+5. Lo que falta se completa con $\sum d_i^2=|G|$ y con las relaciones de las columnas: la del segundo ejercicio de abajo, y la siguiente.
+
+>[!general] Norma de una columna
+>>[!teorema] Teorema
+>> Sean $\chi_1,\dots,\chi_k$ los caracteres irreducibles de $G$, y sea $g \in G$ con clase de conjugación $C$. Entonces
+>> $$
+>> \sum_{i=1}^k|\chi_i(g)|^2=\frac{|G|}{|C|}.
+>> $$
+>
+>>[!demostracion] Demostración
+>> Sea $f$ la función de clase que vale $1$ en $C$ y $0$ fuera. Por el teorema de **irreducibles y clases de conjugación**, $f=\sum_i\langle f,\chi_i \rangle\chi_i$, y en la suma que define $\langle f,\chi_i \rangle$ solo aportan los $|C|$ elementos de $C$, así que $\langle f,\chi_i \rangle=\frac{|C|}{|G|}\overline{\chi_i(g)}$. Evaluando en $g$, $1=f(g)=\frac{|C|}{|G|}\sum_i\overline{\chi_i(g)}\chi_i(g)$, que es la fórmula.
+
+En la tabla de $D_4$, la columna de $r$ da $1+1+1+1+0=4=\frac{8}{2}$, y la de $r^2$ da $1+1+1+1+4=8=\frac{8}{1}$.
+
+**Ejemplo: la tabla de $S_3$ sin el triángulo.** Supongamos que solo conocemos la trivial y el signo. Como hay tres clases, falta una fila, con valores $d$, $x$ e $y$. La norma de cada columna da
+$$
+1+1+d^2=\frac{6}{1}, \qquad 1+1+|x|^2=\frac{6}{3}, \qquad 1+1+|y|^2=\frac{6}{2},
+$$
+así que $d=2$, $x=0$ y $|y|=1$. Para saber cuál número de módulo $1$ es $y$, usamos que la columna de $e$ es ortogonal a la de los $3$-ciclos, por el segundo ejercicio de abajo: $1·1+1·1+2·\bar{y}=0$, así que $y=-1$. Sale la fila $(2,0,-1)$ del triángulo, sin haber construido la representación.
 
 ## Ejercicios
 

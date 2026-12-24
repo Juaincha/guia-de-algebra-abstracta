@@ -16,9 +16,11 @@ Dicho de otra manera: cualquier asignación de los elementos de $S$ a elementos 
 
 **Anillos de polinomios.** En $\mathbf{Ring}$, el anillo $\mathbb{Z}[x_1,\dots,x_n]$ es el anillo libre sobre $\{x_1,\dots,x_n\}$: dados elementos $a_1,\dots,a_n$ de un anillo $R$, el único homomorfismo $\mathbb{Z}[x_1,\dots,x_n] \to R$ que manda cada $x_i$ en $a_i$ es **evaluar** en $(a_1,\dots,a_n)$, como en [[Teorema de la base de Hilbert]]. Es único porque un homomorfismo de anillos manda $1$ en $1$, y por lo tanto queda determinado en los enteros, en las variables y en sus sumas y productos.
 
-**Grupos libres.** En $\mathbf{Grp}$ también hay objetos libres. El grupo libre sobre $S$ está formado por las **palabras reducidas** en las letras $s$ y $s^{-1}$, con $s \in S$: sucesiones finitas en las que nunca aparece $s$ junto a $s^{-1}$. Se multiplican juntándolas y cancelando los pares $ss^{-1}$ y $s^{-1}s$ que queden juntos. Por ejemplo, con $S=\{a,b\}$, $(ab^{-1})·(ba)=ab^{-1}ba=aa$, y $(ab)·(b^{-1}a^{-1})$ es la palabra vacía, el neutro. Su propiedad universal dice que, eligiendo cualquier par de elementos $x,y$ de un grupo $X$, hay un único homomorfismo que manda $a \mapsto x$ y $b \mapsto y$: el que reemplaza cada letra por su imagen, como $ab^{-1} \mapsto xy^{-1}$. El grupo libre sobre un elemento es isomorfo a $\mathbb{Z}$, y sobre dos elementos ya no es abeliano.
+**Grupos libres.** En $\mathbf{Grp}$ también hay objetos libres. El grupo libre sobre $S$ está formado por las **palabras reducidas** en las letras $s$ y $s^{-1}$, con $s \in S$: sucesiones finitas en las que nunca aparece $s$ junto a $s^{-1}$. Se multiplican juntándolas y cancelando los pares $ss^{-1}$ y $s^{-1}s$ que queden juntos. Por ejemplo, con $S=\{a,b\}$, $(ab^{-1})·(ba)=ab^{-1}ba=aa$, y $(ab)·(b^{-1}a^{-1})$ es la palabra vacía, el neutro. Su propiedad universal dice que, eligiendo cualquier par de elementos $x,y$ de un grupo $X$, hay un único homomorfismo que manda $a \mapsto x$ y $b \mapsto y$: el que reemplaza cada letra por su imagen, como $ab^{-1} \mapsto xy^{-1}$. El grupo libre sobre un elemento es isomorfo a $\mathbb{Z}$, y sobre dos elementos ya no es abeliano. Que esta multiplicación esté bien definida y sea asociativa no es evidente, porque se puede cancelar en distinto orden; se demuestra con cuidado en [[Grupos libres]].
 
 **Abelianos.** En $\mathbf{Ab}$, el grupo libre sobre $S$ es el $\mathbb{Z}$-módulo libre $\mathbb{Z}^S$. Por ejemplo, el grupo abeliano libre sobre dos elementos es $\mathbb{Z}^2$.
+
+**Un no-ejemplo: los cuerpos.** En la categoría de los cuerpos, con los homomorfismos de cuerpos, no hay cuerpo libre sobre un elemento $s$. Si lo hubiera, la función $s \mapsto 0$ se extendería a homomorfismos de cuerpos $F(\{s\}) \to \mathbb{Q}$ y $F(\{s\}) \to \mathbb{Z}_2$. Pero un homomorfismo de cuerpos respeta la característica, por [[Característica y cuerpo primo]], así que $F(\{s\})$ tendría característica $0$ y $2$ a la vez. Una manera de pensarlo: los grupos, los anillos y los módulos se definen con ecuaciones que valen para todos los elementos, y eso es lo que permite construir sus objetos libres con palabras o polinomios; los cuerpos piden inversos solo para los elementos no nulos, y esa construcción ya no funciona.
 
 ## Adjunciones
 
@@ -32,6 +34,8 @@ Las flechas que **salen** del objeto libre corresponden a las funciones que **sa
 
 >[!definicion] Definición
 > Dos funtores $F: \mathcal{D} \to \mathcal{C}$ y $U: \mathcal{C} \to \mathcal{D}$ son **adjuntos**, con $F$ adjunto por la izquierda de $U$, si para todo $S$ en $\mathcal{D}$ y $X$ en $\mathcal{C}$ hay una biyección $\mathrm{Hom}_{\mathcal{C}}(F(S),X) \cong \mathrm{Hom}_{\mathcal{D}}(S,U(X))$ que es natural en $S$ y en $X$.
+
+Que sea **natural en $X$** quiere decir que, para una flecha $k: X \to Y$, componer con $k$ del lado izquierdo corresponde a componer con $U(k)$ del lado derecho; y **natural en $S$**, que para $u: S' \to S$, componer con $F(u)$ a la izquierda corresponde a componer con $u$ a la derecha. En palabras: la biyección no depende de cómo se llamen las cosas, y se puede trasladar a lo largo de cualquier flecha.
 
 >[!general] Lo libre es adjunto del olvido
 >>[!teorema] Teorema

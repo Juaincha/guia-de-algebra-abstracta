@@ -31,6 +31,14 @@ En el lenguaje de [[Teoría de Anillos/index|Teoría de Anillos]], un cuerpo es 
 
 Por ejemplo, en $\mathbb{Z}_7$, $[3]·[5]=[15]=[1]$, así que $[3]^{-1}=[5]$. En [[Dominios de integridad y cuerpos]] se ve además que $\mathbb{Z}_n$ es un cuerpo solo cuando $n$ es primo.
 
+**Cómo se calcula un inverso en la práctica.** En $\mathbb{Z}_7$ se puede probar con los seis candidatos, pero en $\mathbb{Z}_{101}$ ya no conviene. La demostración da un método: buscar $x,y$ con $ax+py=1$ usando el algoritmo de Euclides hacia atrás, como en [[Máximo común divisor]]. Por ejemplo, para encontrar $[5]^{-1}$ en $\mathbb{Z}_{17}$, dividimos:
+
+$$
+17=3·5+2, \qquad 5=2·2+1.
+$$
+
+Despejando los restos de abajo hacia arriba, $1=5-2·2=5-2·(17-3·5)=7·5-2·17$. Leyendo esta igualdad módulo $17$, el término $-2·17$ desaparece y queda $[7]·[5]=[1]$. Efectivamente, $7·5=35=2·17+1$, así que $[5]^{-1}=[7]$.
+
 ## Primeras propiedades
 
 En un cuerpo valen todas las reglas del álgebra escolar. Demostramos las que más se usan. En todo lo que sigue, $K$ es un cuerpo.

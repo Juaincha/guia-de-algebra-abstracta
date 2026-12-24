@@ -47,7 +47,16 @@ Cada operación de filas es multiplicar a la izquierda por una matriz invertible
 >>
 >> Las entradas de $A'$ son múltiplos de $d_1$. Por la hipótesis de inducción, $A'$ se lleva a una forma $\mathrm{diag}(d_2,\dots,d_k,0,\dots)$ con operaciones que no tocan la primera fila ni la primera columna. Esas operaciones solo suman múltiplos de filas y columnas de $A'$, cuyas entradas son múltiplos de $d_1$, así que $d_2$ sigue siendo múltiplo de $d_1$. Por lo tanto $d_1 \mid d_2 \mid \cdots \mid d_k$.
 
-Se puede demostrar que los $d_i$ quedan determinados por $A$ salvo multiplicar por unidades: se llaman los **factores invariantes** de $A$. En $\mathbb{Z}$, eligiéndolos positivos, son únicos.
+Se puede demostrar que los $d_i$ quedan determinados por $A$ salvo multiplicar por unidades: se llaman los **factores invariantes** de $A$. En $\mathbb{Z}$, eligiéndolos positivos, son únicos. Para el primero, la razón es simple.
+
+>[!general] El primer factor invariante
+>>[!teorema] Teorema
+>> Si $A \neq 0$, el ideal generado por las entradas de $A$ es $\langle d_1 \rangle$. Es decir, $d_1$ es el máximo común divisor de las entradas de $A$, salvo una unidad.
+>
+>>[!demostracion] Demostración
+>> Sea $I(A)$ el ideal generado por las entradas de $A$. Una operación elemental reemplaza cada entrada por una combinación con coeficientes en $R$ de entradas de $A$, así que la nueva matriz $A'$ cumple $I(A') \subseteq I(A)$. Como cada operación elemental se deshace con otra operación elemental, también $I(A) \subseteq I(A')$. Luego $I(A)=I(D)$, y como $d_1$ divide a todas las entradas de $D$, $I(D)=\langle d_1 \rangle$.
+
+Con un poco más de trabajo, el mismo argumento con los determinantes de las submatrices de $i \times i$ muestra que $d_1d_2\cdots d_i$ es el máximo común divisor de esos determinantes, y de ahí sale la unicidad de todos los $d_i$. En una matriz de $2 \times 2$ con determinante distinto de $0$, esto da una forma rápida de calcularlos: $d_1$ es el máximo común divisor de las entradas y $d_1d_2$ es $\det A$ salvo una unidad.
 
 ## Un ejemplo
 
@@ -65,7 +74,7 @@ $$
 \begin{pmatrix} 6 & 4 \\ 4 & 6 \end{pmatrix} \to \begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix} \to \begin{pmatrix} 4 & 2 \\ 6 & -2 \end{pmatrix} \to \begin{pmatrix} 2 & 4 \\ -2 & 6 \end{pmatrix} \to \begin{pmatrix} 2 & 4 \\ 0 & 10 \end{pmatrix} \to \begin{pmatrix} 2 & 0 \\ 0 & 10 \end{pmatrix}.
 $$
 
-Los pasos son: intercambiar columnas, restar la columna $1$ a la $2$, intercambiar columnas, sumar la fila $1$ a la $2$, y restar $2$ veces la columna $1$ a la $2$. Los factores invariantes son $2$ y $10$. Es el algoritmo de Euclides, aplicado a las entradas de la matriz. Una comprobación: las operaciones elementales cambian el determinante a lo más de signo, y en efecto $\det B=36-16=20=2·10$.
+Los pasos son: intercambiar columnas, restar la columna $1$ a la $2$, intercambiar columnas, sumar la fila $1$ a la $2$, y restar $2$ veces la columna $1$ a la $2$. Los factores invariantes son $2$ y $10$. Es el algoritmo de Euclides, aplicado a las entradas de la matriz. Una comprobación: las operaciones elementales que usamos cambian el determinante a lo más de signo, y en efecto $\det B=36-16=20=2·10$. Y por **el primer factor invariante**, $d_1$ tenía que ser $\mathrm{mcd}(6,4,4,6)=2$.
 
 ## Ejercicios
 

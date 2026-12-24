@@ -24,7 +24,7 @@ So the abelian simple groups are now all identified. The interesting ones are th
 
 ## Ruling out orders with Sylow
 
-By **a Sylow subgroup is normal if and only if it is the only one**, if for some prime $p$ dividing $|G|$ we have $n_p=1$ and $|G|$ is not a power of $p$, then the Sylow $p$-subgroup is a normal subgroup different from $\{e\}$ and from $G$, and $G$ is not simple. Moreover, by **the center of a p-group is nontrivial** from [[Class Equation and Center of a Group]], a $p$-group of order greater than $p$ is not simple either, because its center is a proper normal subgroup or the group is abelian and is not $\mathbb{Z}_p$.
+By **a Sylow subgroup is normal if and only if it is the only one**, if for some prime $p$ dividing $|G|$ we have $n_p=1$ and $|G|$ is not a power of $p$, then the Sylow $p$-subgroup is a normal subgroup different from $\{e\}$ and from $G$, and $G$ is not simple. Moreover, a $p$-group $G$ of order $p^n$ with $n \geq 2$ is not simple either. By **the center of a p-group is nontrivial** from [[Class Equation and Center of a Group]], $Z(G) \neq \{e\}$, and the center is always normal. If $Z(G) \neq G$, it is a normal subgroup different from $\{e\}$ and from $G$. If $Z(G)=G$, the group is abelian, and by the previous theorem it could only be simple if it were $\mathbb{Z}_p$, which has order $p$ and not $p^n$.
 
 >[!general] There are no simple groups of order pq
 >>[!teorema] Theorem
@@ -32,6 +32,10 @@ By **a Sylow subgroup is normal if and only if it is the only one**, if for some
 >
 >>[!demostracion] Proof
 >> By the **third Sylow theorem**, $n_q$ divides $p$ and $n_q \equiv 1 \pmod q$. The divisors of $p$ are $1$ and $p$, and since $1<p<q$, $p \not\equiv 1 \pmod q$. Hence $n_q=1$, and the Sylow $q$-subgroup, which has order $q$, is normal. Since $1<q<p·q$, it is different from $\{e\}$ and from $G$. Therefore $G$ is not simple.
+
+When the Sylow count leaves more than one possibility, sometimes we can finish by counting elements.
+
+**Example: order 56.** Let $|G|=56=2^3·7$. By the **third Sylow theorem**, $n_7$ divides $8$ and $n_7 \equiv 1 \pmod 7$, so $n_7 \in \{1,8\}$. If $n_7=1$, the Sylow $7$-subgroup is normal and $G$ is not simple. So suppose that $n_7=8$. Two distinct Sylow $7$-subgroups share only the identity, because their intersection is a subgroup of both and, by **Lagrange's theorem**, has order $1$ or $7$. Each one has $6$ elements of order $7$, so $G$ has $8·6=48$ elements of order $7$, and there are $56-48=8$ elements of other orders left. A Sylow $2$-subgroup has $8$ elements, and none of them has order $7$, because their orders divide $8$. Hence each Sylow $2$-subgroup consists of exactly those $8$ elements, so there is only one, and it is normal. In both cases, $G$ is not simple.
 
 In the exercise in [[Sylow Theorems]] we saw that every group of order $12$ has a normal Sylow subgroup, so there are no simple groups of order $12$ either. With arguments of this kind one can check that no group of order less than $60$ is simple, except those of prime order. The first nonabelian simple group has order $60$.
 
@@ -50,7 +54,7 @@ So, if $G$ is finite, the order of a normal subgroup is a sum of sizes of conjug
 
 ## Conjugating permutations
 
-To count the classes of $A_5$ we need to know how permutations are conjugated. It turns out that conjugating is renaming.
+To count the classes of $A_5$ we need to know how permutations are conjugated. As we saw in [[Conjugacy Classes of the Symmetric Group]], conjugating is renaming.
 
 >[!general] Conjugating a cycle renames its elements
 >>[!teorema] Theorem
@@ -86,6 +90,8 @@ Let's apply this to each type of even permutation of $S_5$:
 - Let $\sigma=(12345)$. Its class in $S_5$ has $24$ elements, so $|C_{S_5}(\sigma)|=\frac{120}{24}=5$. Since $\langle \sigma \rangle \subseteq C_{S_5}(\sigma)$ and it has $5$ elements, $C_{S_5}(\sigma)=\langle \sigma \rangle$, which contains only even permutations. Hence $|C_{A_5}(\sigma)|=5$, and the class of $\sigma$ in $A_5$ has $\frac{60}{5}=12$ elements. The $24$ 5-cycles split into two classes of $12$, that of $(12345)$ and that of $(12345)^2=(13524)$.
 
 Hence the conjugacy classes of $A_5$ have $1$, $15$, $20$, $12$ and $12$ elements.
+
+The idea of the proof that follows is that a normal subgroup can't take elements one at a time: if it contains an element, it contains its whole class. So a normal subgroup of $A_5$ is built from whole classes, and it is enough to see that no combination of classes has a size compatible with **Lagrange's theorem**, except the two trivial ones.
 
 ![[simples-clases-a5.svg|A grid of sixty squares painted in five colors according to the conjugacy classes of A5, with a legend giving a representative of each class, its size and the rotation of the icosahedron that corresponds to it|660]]
 

@@ -41,6 +41,8 @@ La parte 3 es la que más se usa: un divisor común de dos números divide a tod
 
 Parece evidente, y lo es: si un conjunto de naturales no tuviera mínimo, el $1$ no estaría en él (sería el mínimo), luego el $2$ tampoco, y así sucesivamente, con lo que el conjunto sería vacío. Esa explicación es una demostración por inducción, como las de [[Métodos de demostración]], y de hecho el principio del buen orden y el principio de inducción son equivalentes. Lo mismo vale para los subconjuntos no vacíos de $\{0,1,2,\dots\}$.
 
+La hipótesis de que los números sean naturales es esencial. En $\mathbb{Z}$ el principio es falso: el mismo $\mathbb{Z}$, o el conjunto de los enteros negativos, no tiene mínimo, porque debajo de cada $n$ está $n-1$. Tampoco vale en los racionales positivos: el conjunto $\{1,\frac{1}{2},\frac{1}{3},\frac{1}{4},\dots\}$ no tiene mínimo, porque debajo de cada $\frac{1}{n}$ está $\frac{1}{n+1}$. Lo que tienen de especial los naturales es que entre $0$ y cualquier natural hay solo una cantidad finita de ellos, así que no se puede bajar para siempre.
+
 Se usa así: para encontrar un número con cierta propiedad, se toma el menor número de algún conjunto, y se demuestra que tiene la propiedad, porque si no, habría uno todavía menor.
 
 ## La división con resto
@@ -56,7 +58,9 @@ Se usa así: para encontrar un número con cierta propiedad, se toma el menor n�
 >>[!demostracion] Demostración
 >> _Existencia._ Sea $S=\{a-bk \mid k \in \mathbb{Z} \text{ y } a-bk \geq 0\}$. No es vacío: con $k=-|a|$, $a-bk=a+b|a| \geq a+|a| \geq 0$, porque $b \geq 1$. Por el **principio del buen orden**, $S$ tiene un mínimo $r=a-bq$, con $r \geq 0$. Si fuera $r \geq b$, entonces $r-b=a-b(q+1)$ estaría en $S$ y sería menor que $r$, una contradicción. Luego $0 \leq r<b$.
 >>
->> _Unicidad._ Si $a=bq+r=bq'+r'$ con $0 \leq r,r'<b$, entonces $b(q-q')=r'-r$. El lado derecho está entre $-(b-1)$ y $b-1$, y es un múltiplo de $b$, así que es $0$. Luego $r=r'$ y $q=q'$.
+>> _Unicidad._ Si $a=bq+r=bq'+r'$ con $0 \leq r,r'<b$, entonces $b(q-q')=r'-r$. El lado derecho está entre $-(b-1)$ y $b-1$, así que $|r'-r|<b$. Si no fuera $0$, sería un múltiplo de $b$ distinto de $0$ con valor absoluto menor que $b$, lo que contradice la parte 4 de las **reglas de la divisibilidad**. Luego $r'-r=0$, es decir, $r=r'$, y entonces $b(q-q')=0$ con $b \neq 0$, así que $q=q'$.
+
+Veamos la demostración de la existencia en un caso concreto, con $a=-17$ y $b=5$. Los números $a-bk=-17-5k$ son $\dots,-22,-17,-12,-7,-2,3,8,13,\dots$, que van de $5$ en $5$. El conjunto $S$ se queda con los que son $\geq 0$, es decir, $S=\{3,8,13,\dots\}$, y su mínimo es $r=3$, que se obtiene con $k=q=-4$. La demostración dice que el mínimo no puede ser $5$ o más, porque restándole $5$ quedaría otro elemento de $S$, todavía no negativo y más chico. Así se llega a $-17=5·(-4)+3$.
 
 En la recta, los múltiplos de $b$ la parten en tramos de largo $b$. El cociente $q$ dice en qué tramo cae $a$, y el resto $r$ es la distancia de $a$ al múltiplo de $b$ que tiene inmediatamente a su izquierda.
 

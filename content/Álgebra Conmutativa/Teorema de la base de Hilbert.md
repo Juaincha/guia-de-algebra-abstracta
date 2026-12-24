@@ -37,6 +37,12 @@ La idea de la demostración es mirar solo los coeficientes principales, que vive
 >>
 >> está en $I$, y el coeficiente de $x^d$ se cancela, así que $h=0$ o $h$ tiene grado menor que $d$. Como $f \notin J$ y $x^{d-e}\sum r_ig_i \in J$, se tiene $h \notin J$, y en particular $h \neq 0$. Eso contradice la minimalidad de $d$. Luego $I=J$ es finitamente generado.
 
+El último paso es un algoritmo para bajar el grado, y se ve bien en el ejemplo de $I=\langle 2,x \rangle \subseteq \mathbb{Z}[x]$. Ahí $N=1$, con $L_0=\langle 2 \rangle$, generado por el coeficiente del polinomio $2$, y $L_1=\mathbb{Z}$, generado por el coeficiente principal del polinomio $x$, así que $F=\{2,x\}$. Tomemos $f=3x^2+4 \in I$. Tiene grado $d=2$, así que $e=\min(2,1)=1$, y su coeficiente principal es $3=3·1$. Restando $x^{d-e}·3·x=3x^2$ queda $4$, de grado $0$, cuyo coeficiente es $4=2·2$, y restando $2·2$ queda $0$. Así,
+$$
+f=3x·x+2·2,
+$$
+una combinación de los polinomios de $F$. En la demostración se supone que este proceso se traba en algún $f$ de grado mínimo, y se ve que eso es imposible.
+
 >[!general] Los polinomios en varias variables
 >>[!teorema] Teorema
 >> Si $K$ es un cuerpo, $K[x_1,\dots,x_n]$ es noetheriano, y también lo es todo cociente $K[x_1,\dots,x_n]/I$.

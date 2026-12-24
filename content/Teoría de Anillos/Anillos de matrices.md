@@ -44,6 +44,12 @@ Con esta regla se ven de inmediato las diferencias con los anillos conmutativos:
 
 Las unidades de $M_n(K)$, con $K$ un cuerpo, son las matrices invertibles, y forman un grupo con la multiplicación, el **grupo lineal general** $GL_n(K)$. De álgebra lineal sabemos que una matriz es invertible si y solo si su determinante no es $0$, y que si $AB=I$ entonces también $BA=I$. Esta última propiedad parece evidente, pero depende de que las matrices sean finitas: en anillos no conmutativos más generales un elemento puede tener inverso por un lado y no por el otro.
 
+Las matrices que no son invertibles, en cambio, son divisores de cero. Si $A \neq 0$ tiene determinante $0$, de álgebra lineal sabemos que existe un vector columna $v \neq 0$ con $Av=0$. Sea $B$ la matriz cuyas $n$ columnas son todas iguales a $v$. Entonces $B \neq 0$, y cada columna de $AB$ es $Av=0$, así que $AB=0$. Por ejemplo,
+$$
+\begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix}\begin{pmatrix} 2 & 2 \\ -1 & -1 \end{pmatrix}=\begin{pmatrix} 0 & 0 \\ 0 & 0 \end{pmatrix}.
+$$
+Así, en $M_n(K)$ toda matriz distinta de $0$ es una unidad o un divisor de cero, igual que en los anillos conmutativos finitos de [[Dominios de integridad y cuerpos]]. La diferencia es que en $M_n(K)$ el elemento $B$ que anula a $A$ puede tener que ir a un lado específico: $E_{12}E_{11}=0$, pero $E_{11}E_{12}=E_{12} \neq 0$.
+
 **Un inverso por un solo lado.** Sea $V$ el espacio vectorial de las sucesiones reales $(x_1,x_2,x_3,\dots)$, y sea $\mathrm{End}(V)$ el conjunto de las funciones lineales $V \to V$, con la suma de funciones y la composición como producto. Es un anillo, por la misma cuenta que para las matrices. Sean
 $$
 D(x_1,x_2,x_3,\dots)=(0,x_1,x_2,\dots), \qquad T(x_1,x_2,x_3,\dots)=(x_2,x_3,x_4,\dots),

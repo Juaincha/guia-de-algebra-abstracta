@@ -1,6 +1,8 @@
 ---
 description: "What an equivalence relation is (reflexive, symmetric and transitive), with equality, similarity of triangles and congruence modulo n as examples."
 ---
+Often two different objects "amount to the same thing" for what we care about. Two fractions like $\frac{1}{2}$ and $\frac{2}{4}$ are written differently but have the same value; two times that differ by $24$ hours show the same on the clock; two triangles of different sizes but with the same angles have the same shape. An equivalence relation is the precise way of saying "amount to the same thing", and it asks for exactly the three properties we expect of that phrase: everything amounts to the same thing as itself, if $a$ amounts to the same thing as $b$ then $b$ amounts to the same thing as $a$, and if $a$ amounts to the same thing as $b$ and $b$ as $c$, then $a$ amounts to the same thing as $c$. In this article we see the definition, examples and non-examples. In the guide they show up everywhere: the integers modulo $n$, the cosets of a subgroup and quotient groups are built by grouping elements that are equivalent.
+
 ## Definition
 
 >[!definicion] Equivalence relation
@@ -33,6 +35,9 @@ To understand a definition it helps to see what happens when each of its conditi
 - **"$a \leq b$"** is reflexive and transitive, but not symmetric: $1 \leq 2$ but not $2 \leq 1$. Relations like this are the [[Order Relations]].
 - **"$|a-b| \leq 1$"**, that is, "they are at distance at most $1$", is reflexive and symmetric, but not transitive: $0$ is close to $1$ and $1$ is close to $2$, but $0$ is not close to $2$. Relations like this are the [[Tolerance Relations]].
 - **"$a<b$"** is not reflexive, because no number is less than itself.
+- **"$ab>0$"**, that is, "$a$ and $b$ are different from $0$ and have the same sign", is symmetric, because $ab=ba$, and transitive: if $ab>0$ and $bc>0$, then $a$ and $c$ both have the sign of $b$, so $ac>0$. But it is not reflexive, because $0·0=0$ is not greater than $0$.
+
+The last example dispels a common mistake. It seems that reflexivity follows from the other two: "if $a \sim b$, by symmetry $b \sim a$, and by transitivity $a \sim a$". The argument is correct, but it only works for the $a$ that are related to **some** $b$. In the example, $0$ is not related to anything, and that is why the argument can't get started. Reflexivity is a separate condition, and it has to be checked.
 
 It is the three conditions together that let us group the elements into blocks that don't mix, as we see in [[Partitions]].
 
@@ -88,6 +93,20 @@ There are many other equivalence relations. Here are a few for you to prove on y
 
 >[!ejercicio] Exercise
 >Prove that parity is an equivalence relation. That is, if for all $a,b \in \mathbb{Z}$ we define $a \sim b \iff$ ($a$ is even and $b$ is even) or ($a$ is odd and $b$ is odd), then $\sim$ is an equivalence relation.
+>>[!demostracion]- Solution
+>> Let $a,b,c \in \mathbb{Z}$. Every integer is even or odd, but not both.
+>> 1. If $a$ is even, "$a$ is even and $a$ is even" is true; if it is odd, "$a$ is odd and $a$ is odd" is. In both cases $a \sim a$.
+>> 2. If $a \sim b$, then ($a$ and $b$ are even) or ($a$ and $b$ are odd). By the commutativity of "and", this is ($b$ and $a$ are even) or ($b$ and $a$ are odd), that is, $b \sim a$.
+>> 3. Suppose $a \sim b$ and $b \sim c$. If $b$ is even, from $a \sim b$ we get that $a$ is even, because if $a$ were odd, $b$ would have to be odd too; in the same way, from $b \sim c$ we get that $c$ is even. Hence $a$ and $c$ are even, and $a \sim c$. If $b$ is odd, the same argument gives that $a$ and $c$ are odd, and $a \sim c$.
+>>
+>> Another way to see it: $a \sim b$ if and only if $a \equiv b \pmod 2$, and congruence modulo $2$ is an equivalence relation by the last theorem.
 
 >[!ejercicio] Exercise
 >Prove that the relation $\sim$ on $\mathbb{R}^2$, defined for every pair of points $P=(p_1,p_2)$, $Q=(q_1,q_2)$ by $P \sim Q \iff \sqrt{p_1^2+p_2^2}= \sqrt{q_1^2+q_2^2}$, is an equivalence relation. Hint: $P \sim Q$ means that $P$ and $Q$ are at the same distance from the origin.
+>>[!demostracion]- Solution
+>> For each point $P=(p_1,p_2)$ let $d(P)=\sqrt{p_1^2+p_2^2}$, its distance from the origin. By definition, $P \sim Q$ if and only if $d(P)=d(Q)$. Since equality of real numbers is reflexive, symmetric and transitive, by the first theorem:
+>> 1. $d(P)=d(P)$, so $P \sim P$.
+>> 2. If $d(P)=d(Q)$, then $d(Q)=d(P)$, so $P \sim Q$ implies $Q \sim P$.
+>> 3. If $d(P)=d(Q)$ and $d(Q)=d(R)$, then $d(P)=d(R)$, so $P \sim Q$ and $Q \sim R$ imply $P \sim R$.
+>>
+>> It is the same argument as for similarity of triangles: whenever $a \sim b$ is defined as "$a$ and $b$ have the same value of something", the relation inherits the three properties of equality. The equivalence classes are the circles centered at the origin, plus the origin on its own.

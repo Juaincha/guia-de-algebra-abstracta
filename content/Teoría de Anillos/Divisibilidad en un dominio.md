@@ -61,6 +61,8 @@ $$
 
 y por ser subanillo de un cuerpo, es un dominio. Para estudiarlo usamos la **norma** $N(a+b\sqrt{-5})=a^2+5b^2$, que es el cuadrado del módulo $|a+b\sqrt{5}\,i|^2$. Como $|zw|^2=|z|^2|w|^2$ para números complejos, la norma es multiplicativa: $N(z·w)=N(z)·N(w)$.
 
+La norma convierte preguntas sobre $\mathbb{Z}[\sqrt{-5}]$ en preguntas sobre enteros, que sabemos responder. La razón es que si $z \mid w$ en $\mathbb{Z}[\sqrt{-5}]$, es decir, $w=z·c$, entonces $N(w)=N(z)·N(c)$, así que $N(z) \mid N(w)$ en $\mathbb{Z}$. Leído al revés, si $N(z)$ no divide a $N(w)$, entonces $z$ no divide a $w$. Por ejemplo, $2$ no divide a $1+\sqrt{-5}$, porque $N(2)=4$ no divide a $N(1+\sqrt{-5})=1+5=6$. Cuidado: el recíproco no vale. Que $N(z)$ divida a $N(w)$ no garantiza que $z$ divida a $w$; por ejemplo, $N(1+\sqrt{-5})=N(1-\sqrt{-5})=6$, y sin embargo ninguno divide al otro, porque $\frac{1+\sqrt{-5}}{1-\sqrt{-5}}=\frac{(1+\sqrt{-5})^2}{6}=\frac{-4+2\sqrt{-5}}{6}$ no tiene coeficientes enteros, y el cociente en el otro orden es su conjugado, $\frac{-4-2\sqrt{-5}}{6}$, que tampoco.
+
 **Las unidades son $\pm 1$.** Si $u·v=1$, entonces $N(u)·N(v)=N(1)=1$, y como las normas son enteros no negativos, $N(u)=1$. Pero $a^2+5b^2=1$ solo si $b=0$ y $a=\pm 1$.
 
 **$2$, $3$ y $1 \pm \sqrt{-5}$ son irreducibles.** Sus normas son $4$, $9$ y $6$. Si uno de ellos fuera $z·w$ sin que $z$ ni $w$ sean unidades, entonces $N(z)$ sería un divisor de la norma distinto de $1$ y de la norma misma, es decir, $N(z)=2$ o $N(z)=3$. Pero $a^2+5b^2=2$ y $a^2+5b^2=3$ no tienen soluciones enteras: si $b \neq 0$, la suma es al menos $5$, y si $b=0$, $a^2$ no puede ser $2$ ni $3$.
@@ -77,7 +79,7 @@ $$
 6=2·3=(1+\sqrt{-5})(1-\sqrt{-5}).
 $$
 
-Son dos factorizaciones de $6$ en irreducibles, y son distintas de verdad: como las únicas unidades son $\pm 1$, $2$ no es asociado de $1+\sqrt{-5}$ ni de $1-\sqrt{-5}$. En particular, **$2$ es irreducible pero no primo**: divide al producto $(1+\sqrt{-5})(1-\sqrt{-5})=6$, pero no divide a ninguno de los factores, porque $\frac{1 \pm \sqrt{-5}}{2}$ no tiene coeficientes enteros.
+Son dos factorizaciones de $6$ en irreducibles, y son distintas de verdad: como las únicas unidades son $\pm 1$, $2$ no es asociado de $1+\sqrt{-5}$ ni de $1-\sqrt{-5}$. En particular, **$2$ es irreducible pero no primo**: divide al producto $(1+\sqrt{-5})(1-\sqrt{-5})=6$, pero no divide a ninguno de los factores, porque $\frac{1 \pm \sqrt{-5}}{2}$ no tiene coeficientes enteros, o también porque $N(2)=4$ no divide a $N(1 \pm \sqrt{-5})=6$.
 
 En [[Factorización única]] veremos que esto es justo lo que falla: cuando todos los irreducibles son primos, la factorización es única.
 

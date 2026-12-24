@@ -39,6 +39,23 @@ $I(X)$ is an ideal: if $f$ and $g$ vanish on $X$, so do $f-g$ and $hf$ for any $
 
 Part 2 is **Hilbert's basis theorem** in geometry: every algebraic set is defined by finitely many equations.
 
+## The Ideal of the Parabola
+
+Computing $V(S)$ means solving equations. Computing $I(X)$ is usually harder, because we have to find **all** the polynomials that vanish on $X$, not just some. Let us see a case in which it can be done by hand.
+
+>[!general] The ideal of the parabola
+>>[!teorema] Theorem
+>> Let $X=V(y-x^2) \subseteq \mathbb{C}^2$. Then $I(X)=\langle y-x^2 \rangle$.
+>
+>>[!demostracion] Proof
+>> Every multiple of $y-x^2$ vanishes on $X$, so $\langle y-x^2 \rangle \subseteq I(X)$. Let $f \in I(X)$. Writing $y=x^2+(y-x^2)$ and expanding each power $y^k=\big(x^2+(y-x^2)\big)^k$ by the binomial theorem, all the terms except $x^{2k}$ have a factor $y-x^2$. Thus
+>> $$
+>> f(x,y)=f(x,x^2)+(y-x^2)\,q(x,y)
+>> $$
+>> for some polynomial $q$. The polynomial $r(x)=f(x,x^2)$ is in one variable, and for every $t \in \mathbb{C}$, the point $(t,t^2)$ is in $X$, so $r(t)=f(t,t^2)=0$. A nonzero polynomial in one variable has finitely many roots, by [[Polynomial Rings]], so $r=0$, and $f=(y-x^2)q \in \langle y-x^2 \rangle$.
+
+On the other hand, the ideal $J=\langle (y-x^2)^2 \rangle$ has the same zeros, $V(J)=X$, but $I(V(J))=\langle y-x^2 \rangle$ is larger than $J$: the polynomial $y-x^2$ vanishes on $X$ and is not a multiple of $(y-x^2)^2$, because it has degree $1$ in $y$. Points do not see the square, and the radical is the algebraic way of forgetting it.
+
 ## Radical Ideals
 
 $V$ does not distinguish between a polynomial and its powers: $V(x^2)=V(x)$. The ideal of a set reflects this.

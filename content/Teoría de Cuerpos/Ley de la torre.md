@@ -35,6 +35,14 @@ También vale la versión infinita: $L/K$ es finita si y solo si $L/F$ y $F/K$ l
 
 Esto da una forma rápida de demostrar que un número no está en un cuerpo. Por ejemplo, $\sqrt[3]{2} \notin \mathbb{Q}(\sqrt{2})$: su grado sobre $\mathbb{Q}$ es $3$, que no divide a $[\mathbb{Q}(\sqrt{2}):\mathbb{Q}]=2$.
 
+**Un polinomio que sigue siendo irreducible.** La ley de la torre también sirve para ver que un polinomio no se factoriza sobre un cuerpo más grande, sin buscar factores. Veamos que $x^3-2$, que es irreducible sobre $\mathbb{Q}$, sigue siéndolo sobre $F=\mathbb{Q}(\sqrt{2})$. Sea $E=\mathbb{Q}(\sqrt{2},\sqrt[3]{2})$. Como $E$ contiene a $\mathbb{Q}(\sqrt{2})$ y a $\mathbb{Q}(\sqrt[3]{2})$, de grados $2$ y $3$, por la ley de la torre los dos números dividen a $[E:\mathbb{Q}]$, así que $6 \mid [E:\mathbb{Q}]$. Por otro lado, $E=F(\sqrt[3]{2})$ y $\sqrt[3]{2}$ es raíz de $x^3-2 \in F[x]$, así que su grado sobre $F$ es a lo más $3$, y
+
+$$
+[E:\mathbb{Q}]=[E:F]·[F:\mathbb{Q}] \leq 3·2=6.
+$$
+
+Luego $[E:\mathbb{Q}]=6$ y $[E:F]=3$. El polinomio mínimo de $\sqrt[3]{2}$ sobre $F$ tiene entonces grado $3$ y divide a $x^3-2$, así que es $x^3-2$, que por lo tanto es irreducible sobre $F$. Hacer esto a mano requeriría ver que $x^3-2$ no tiene raíces de la forma $a+b\sqrt{2}$.
+
 ## El ejemplo de Q(√2, √3)
 
 Sea $L=\mathbb{Q}(\sqrt{2},\sqrt{3}) \subseteq \mathbb{R}$, el subcuerpo más pequeño que contiene a $\mathbb{Q}$, a $\sqrt{2}$ y a $\sqrt{3}$. Se puede construir en dos pasos: $L=F(\sqrt{3})$ con $F=\mathbb{Q}(\sqrt{2})$.
@@ -49,7 +57,17 @@ $$
 1,\quad \sqrt{2},\quad \sqrt{3},\quad \sqrt{2}\sqrt{3}=\sqrt{6}.
 $$
 
-Así, todo elemento de $\mathbb{Q}(\sqrt{2},\sqrt{3})$ se escribe de una única manera como $a+b\sqrt{2}+c\sqrt{3}+d\sqrt{6}$ con $a,b,c,d \in \mathbb{Q}$.
+![[cuerpos-torre-base-de-productos.svg|Una tabla de multiplicar con 1 y raíz de 2 en las filas, 1 y raíz de 3 en las columnas, y en las cuatro casillas los productos 1, raíz de 3, raíz de 2 y raíz de 6|340]]
+
+*La base de la ley de la torre como tabla de multiplicar: las filas, en azul, son la base $1,\sqrt{2}$ de $F$ sobre $\mathbb{Q}$; las columnas, en naranjo, son la base $1,\sqrt{3}$ de $L$ sobre $F$; las cuatro casillas turquesa forman la base de $L$ sobre $\mathbb{Q}$.*
+
+Así, todo elemento de $\mathbb{Q}(\sqrt{2},\sqrt{3})$ se escribe de una única manera como $a+b\sqrt{2}+c\sqrt{3}+d\sqrt{6}$ con $a,b,c,d \in \mathbb{Q}$. Por ejemplo, el elemento $w=(1+\sqrt{2})·1+(3-\sqrt{2})·\sqrt{3}$ tiene coordenadas $1+\sqrt{2}$ y $3-\sqrt{2}$ en la base $1,\sqrt{3}$ sobre $F$; desarrollando cada coordenada en la base $1,\sqrt{2}$, como en la demostración,
+
+$$
+w=1+\sqrt{2}+3\sqrt{3}-\sqrt{2}\sqrt{3}=1·1+1·\sqrt{2}+3·\sqrt{3}+(-1)·\sqrt{6},
+$$
+
+así que sus coordenadas sobre $\mathbb{Q}$ son $(1,1,3,-1)$.
 
 ![[cuerpos-torre-raiz-2-raiz-3.svg|Un diagrama con Q abajo, Q de raíz de 2, Q de raíz de 6 y Q de raíz de 3 en el medio, y Q de raíz de 2 y raíz de 3 arriba; cada línea que une dos cuerpos lleva el número 2|460]]
 
@@ -70,4 +88,4 @@ Así, todo elemento de $\mathbb{Q}(\sqrt{2},\sqrt{3})$ se escribe de una única 
 >[!ejercicio] Ejercicio
 > Sean $K \subseteq F \subseteq L$ cuerpos. Demuestra que si $[L:K]$ es finito, entonces $[L:F]$ y $[F:K]$ también lo son.
 >>[!demostracion]- Solución
->> $F$ es un subespacio de $L$ sobre $K$, y en un espacio de dimensión $[L:K]$ no hay más de $[L:K]$ vectores independientes, por el **lema del intercambio**. Tomando en $F$ una lista independiente lo más larga posible, toda otra $u \in F$ es combinación de ella, porque si no, agregando $u$ seguiría siendo independiente. Luego esa lista es una base, y $[F:K] \leq [L:K]$. Además, una base de $L$ sobre $K$ genera $L$ también sobre $F$, porque $K \subseteq F$, y por **de un generador se obtiene una base**, $[L:F] \leq [L:K]$.
+>> $F$ es un subespacio de $L$ sobre $K$, como en [[Espacios vectoriales sobre un cuerpo]], y en un espacio de dimensión $[L:K]$ no hay más de $[L:K]$ vectores independientes, por el **lema del intercambio**. Tomando en $F$ una lista independiente lo más larga posible, toda otra $u \in F$ es combinación de ella, porque si no, agregando $u$ seguiría siendo independiente. Luego esa lista es una base, y $[F:K] \leq [L:K]$. Además, una base de $L$ sobre $K$ genera $L$ también sobre $F$, porque $K \subseteq F$, y por **de un generador se obtiene una base**, $[L:F] \leq [L:K]$.

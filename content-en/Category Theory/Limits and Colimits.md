@@ -28,7 +28,20 @@ That is, the limit is the "biggest" cone: all other cones go through it in a uni
 
 *The universal property of the pullback: for every pair $u,v$ with $f \circ u=g \circ v$ there is a unique $h$ that makes the picture commute.*
 
-In $\mathbf{Set}$, the pullback is $P=\{(a,b) \in A \times B \mid f(a)=g(b)\}$, with the two projections. For example, if $f: A \to C$ and $g$ is the inclusion of a subset $B \subseteq C$, the pullback is the preimage $f^{-1}(B)$.
+In $\mathbf{Set}$, the pullback is $P=\{(a,b) \in A \times B \mid f(a)=g(b)\}$, with the two projections. For example, if $f: A \to C$ and $g$ is the inclusion of a subset $B \subseteq C$, the pullback is the preimage $f^{-1}(B)$: the pairs are the $(a,b)$ with $f(a)=b$, and each one is determined by $a$, which only has to satisfy $f(a) \in B$. If both arrows are inclusions of subsets $A,B \subseteq C$, the pairs are the $(a,a)$ with $a \in A \cap B$, and the pullback is the intersection. In the same way, in $\mathbf{Grp}$, the pullback of the inclusions of two subgroups $H,K \leq G$ is the subgroup $H \cap K$.
+
+## All limits in sets
+
+The examples above follow a single pattern: in $\mathbf{Set}$, a limit is the set of ways of choosing one element in each object of the diagram, compatibly with the arrows.
+
+>[!general] Limits in sets
+>>[!teorema] Theorem
+>> Consider a diagram in $\mathbf{Set}$ whose objects form a set, for example, one with finitely many objects. Let $L$ be the set of families $(x_D)_D$, with one $x_D \in D$ for each object $D$, such that $d(x_D)=x_{D'}$ for each arrow $d: D \to D'$ of the diagram, and let $\ell_D: L \to D$ be the function that takes the $D$ coordinate. Then $(L,\ell_D)$ is a limit of the diagram.
+>
+>>[!demostracion] Proof
+>> It is a cone, because $d(\ell_D(x))=d(x_D)=x_{D'}=\ell_{D'}(x)$ for every family $x \in L$. If $(X,x_D)$ is another cone, let $h(t)=(x_D(t))_D$ for $t \in X$. That family is in $L$, because $d(x_D(t))=x_{D'}(t)$ since we have a cone, and it satisfies $\ell_D \circ h=x_D$. It is the only one, because the condition $\ell_D \circ h=x_D$ fixes each coordinate of $h(t)$.
+
+With two objects and no arrows, the families are the pairs $(a,b)$ and we get the Cartesian product. With the empty diagram there is exactly one family, the empty one, and we get a one-element set. With $f,g: A \to B$, the families are the pairs $(a,b)$ with $f(a)=b$ and $g(a)=b$, which are determined by an $a$ with $f(a)=g(a)$, and we get the equalizer. With $f: A \to C$ and $g: B \to C$, they are the triples $(a,b,c)$ with $f(a)=c=g(b)$, which are determined by the pairs with $f(a)=g(b)$, and we get the pullback. In groups and in modules, the same set, with the operation coordinate by coordinate, is the limit.
 
 ## Colimits
 
@@ -36,7 +49,7 @@ Reversing all the arrows we get the **colimits**: a **cocone** has arrows from t
 
 - **The coproduct** is the colimit of two objects with no arrows. In $\mathbf{Set}$ it is the disjoint union, and in modules it is the direct sum, as in [[Products and Coproducts]].
 - **The initial object** is the colimit of the empty diagram: an object with a unique arrow to each $X$. In $\mathbf{Set}$ it is the empty set, in $\mathbf{Grp}$ it is the trivial group, and in $\mathbf{Ring}$ it is $\mathbb{Z}$.
-- **The coequalizer** of $f,g: A \to B$ is a universal arrow $q: B \to Q$ with $q \circ f=q \circ g$. In modules it is the quotient $B/\mathrm{Im}(f-g)$. With $g=0$, it is the **cokernel** $B/\mathrm{Im}\,f$ of [[Exact Sequences]].
+- **The coequalizer** of $f,g: A \to B$ is a universal arrow $q: B \to Q$ with $q \circ f=q \circ g$. While limits choose compatible elements, colimits **glue**: in $\mathbf{Set}$, the coequalizer is the quotient of $B$ by the smallest equivalence relation with $f(a) \sim g(a)$ for all $a \in A$. For example, with $A=B=\mathbb{R}$, $f(t)=t$ and $g(t)=t+1$, each $t$ is identified with $t+1$, and therefore with all the $t+n$ with $n \in \mathbb{Z}$: the quotient is $\mathbb{R}/\mathbb{Z}$, which can be seen as a circle, the interval $[0,1]$ with its endpoints glued together. In modules, the coequalizer is the quotient $B/\mathrm{Im}(f-g)$. With $g=0$, it is the **cokernel** $B/\mathrm{Im}\,f$ of [[Exact Sequences]].
 - **The pushout** of $f: C \to A$ and $g: C \to B$ is the colimit of the diagram with the same source. In $\mathbf{Grp}$ it is the **amalgamated product**, which glues $A$ and $B$ together along $C$, and which is built with [[Generators and Relations]].
 
 ## Exercises

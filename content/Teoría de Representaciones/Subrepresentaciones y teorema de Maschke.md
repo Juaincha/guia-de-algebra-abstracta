@@ -37,6 +37,12 @@ $$
 
 cuyo núcleo es la recta generada por $(1,-1)$, que sí es invariante. El promedio corrigió la mala elección del complemento.
 
+![[representaciones-maschke-promedio.svg|Un plano con la diagonal generada por 1,1 en turquesa, el eje vertical en gris con trazo discontinuo, una flecha curva morada, rotulada rho de 1, que lo lleva al eje horizontal, también en gris discontinuo, y la antidiagonal generada por 1,-1 en naranja|420]]
+
+*La recta invariante $W$, en turquesa. El primer complemento, el eje vertical en gris, no es invariante: el intercambio de coordenadas $\rho(1)$, la flecha morada, lo manda en el eje horizontal. El promedio de las dos proyecciones tiene como núcleo la recta $W'$ de $(1,-1)$, en naranja, que el intercambio deja en su lugar.*
+
+El nuevo complemento es invariante porque el promedio ya no prefiere ninguno de los dos ejes: el intercambio manda $Q$ en sí misma, así que manda su núcleo en sí mismo. La demostración general hace exactamente esto, con $|G|$ términos en vez de dos.
+
 >[!general] Complemento invariante
 >>[!teorema] Teorema
 >> Sea $W$ un subespacio invariante de $V$. Luego existe un subespacio invariante $W'$ con $V=W \oplus W'$.
@@ -67,7 +73,11 @@ cuyo núcleo es la recta generada por $(1,-1)$, que sí es invariante. El promed
 >>[!demostracion] Demostración
 >> Por inducción sobre $\dim V$. Si $V$ es irreducible, ya está; esto incluye el caso $\dim V=1$. Si no, tiene un subespacio invariante $W$ con $W \neq \{0\}$ y $W \neq V$. Por el **complemento invariante**, $V=W \oplus W'$ con $W'$ invariante, y ambos tienen dimensión menor que la de $V$. Por la hipótesis de inducción, cada uno es suma directa de irreducibles, y juntando las dos sumas se obtiene la de $V$.
 
-Sin la finitud del grupo, el teorema falla. Por ejemplo, $\mathbb{Z}$ actúa en $\mathbb{C}^2$ con $\rho(n)=\begin{pmatrix} 1 & n \\ 0 & 1 \end{pmatrix}$. La recta generada por $e_1$ es invariante, pero no tiene un complemento invariante, porque ningún vector fuera de ella es un vector propio de $\rho(1)$. En el lenguaje de [[Módulos semisimples]], el teorema de Maschke dice que las representaciones de un grupo finito son módulos semisimples.
+Sin la finitud del grupo, el teorema falla. Por ejemplo, $\mathbb{Z}$ actúa en $\mathbb{C}^2$ con $\rho(n)=\begin{pmatrix} 1 & n \\ 0 & 1 \end{pmatrix}$. La recta generada por $e_1$ es invariante, pero no tiene un complemento invariante, porque ningún vector fuera de ella es un vector propio de $\rho(1)$. Aquí no hay cómo promediar: la suma sobre $\mathbb{Z}$ tiene infinitos términos.
+
+También falla si no se puede dividir por $|G|$. Sobre el cuerpo $\mathbb{F}_2=\mathbb{Z}_2$ de dos elementos, de [[Dominios de integridad y cuerpos]], sea el grupo $\mathbb{Z}_2$ actuando en $\mathbb{F}_2^2$ por intercambio de coordenadas. La recta $\{(0,0),(1,1)\}$ es invariante. Las únicas otras rectas de $\mathbb{F}_2^2$ son las generadas por $(1,0)$ y por $(0,1)$, y el intercambio manda una en la otra, así que ninguna es un complemento invariante. En la demostración, el promedio pedía dividir por $|G|=2$, que en $\mathbb{F}_2$ es $0$.
+
+En el lenguaje de [[Módulos semisimples]], el teorema de Maschke dice que las representaciones de un grupo finito son módulos semisimples.
 
 ## Ejercicios
 

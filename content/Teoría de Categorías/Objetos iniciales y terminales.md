@@ -26,6 +26,8 @@ Una **categoría** tiene objetos, conjuntos de flechas $\mathrm{Hom}(A,B)$, una 
 
 **En anillos.** En $\mathbf{Ring}$, los anillos conmutativos con uno, $\mathbb{Z}$ es inicial: un homomorfismo $\varphi:\mathbb{Z} \to R$ cumple $\varphi(1)=1$, así que $\varphi(n)=1+\cdots+1$ para $n>0$ y $\varphi(-n)=-\varphi(n)$, y queda determinado. El anillo cero $\{0\}$, donde $1=0$, es terminal. Pero $\{0\}$ no es inicial, porque un homomorfismo $\{0\} \to \mathbb{Z}$ tendría que mandar $1=0$ en $1$ y en $0$ a la vez.
 
+Ser inicial depende de las flechas de la categoría, no solo del objeto. El mismo $\mathbb{Z}$, mirado en $\mathbf{Grp}$, no es inicial: un homomorfismo de grupos $\mathbb{Z} \to G$ no tiene que mandar $1$ en nada en particular, y hay uno por cada elemento de $G$, el que manda $n \mapsto g^n$. En $\mathbf{Ring}$ la condición $\varphi(1)=1$ elimina todas las opciones menos una.
+
 **En un conjunto ordenado.** Como una categoría, un conjunto ordenado tiene una flecha $a \to b$ justo cuando $a \leq b$. Un objeto inicial es un elemento que está debajo de todos, es decir, el **mínimo**, y uno terminal es el **máximo**, como en [[Elementos maximales y cadenas]]. Por ejemplo, en los divisores de $12$ ordenados por la divisibilidad, $1$ es inicial y $12$ es terminal, y en $(\mathbb{Z},\leq)$ no hay ninguno.
 
 ## Unicidad

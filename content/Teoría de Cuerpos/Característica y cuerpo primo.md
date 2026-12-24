@@ -5,7 +5,13 @@ En $\mathbb{Q}$, sumar $1$ consigo mismo nunca da $0$: $1+1+1+\cdots$ crece sin 
 
 ## La característica
 
-Para $n \in \mathbb{N}$ y $a \in K$, escribimos $n·a=a+a+\cdots+a$, con $n$ sumandos, como en la notación aditiva de [[Grupo aditivo de enteros mod n]], y $0·a=0$, $(-n)·a=-(n·a)$. Por la distributividad, $(m·1)·(n·1)=(mn)·1$ y $(n·1)·a=n·a$.
+Para $n \in \mathbb{N}$ y $a \in K$, escribimos $n·a=a+a+\cdots+a$, con $n$ sumandos, como en la notación aditiva de [[Grupo aditivo de enteros mod n]], y $0·a=0$, $(-n)·a=-(n·a)$. Por la distributividad, $(m·1)·(n·1)=(mn)·1$ y $(n·1)·a=n·a$. Por ejemplo, con $m=2$ y $n=3$,
+
+$$
+(1+1)·(1+1+1)=1·(1+1+1)+1·(1+1+1)=\underbrace{1+1+1+1+1+1}_{6}=6·1,
+$$
+
+y en general, al distribuir $(1+\cdots+1)·(1+\cdots+1)$ aparecen $m·n$ productos $1·1=1$. Esto vale también con $m$ o $n$ negativos, usando las **reglas de los signos** de [[Definición de cuerpo]].
 
 >[!definicion] Definición
 > La **característica** de $K$, escrita $\mathrm{car}(K)$, es el menor $n \in \mathbb{N}$ tal que $n·1=0$, si existe. Si $n·1 \neq 0$ para todo $n \in \mathbb{N}$, decimos que $K$ tiene característica $0$.
@@ -44,7 +50,13 @@ Por la **intersección de subcuerpos**, de [[Subcuerpos y homomorfismos de cuerp
 >> Si $\mathrm{car}(K)=0$, el cuerpo primo de $K$ es $\{(m·1)·(n·1)^{-1} \mid m,n \in \mathbb{Z},\ n \neq 0\}$, y es isomorfo a $\mathbb{Q}$.
 >
 >>[!demostracion] Demostración
->> Como la característica es $0$, $n·1 \neq 0$ para todo $n \neq 0$, así que tiene inverso. Sea $\varphi: \mathbb{Q} \to K$, $\varphi\left(\frac{m}{n}\right)=(m·1)·(n·1)^{-1}$. Está bien definida: si $\frac{m}{n}=\frac{m'}{n'}$, entonces $mn'=m'n$, así que $(m·1)(n'·1)=(m'·1)(n·1)$, y dividiendo por $(n·1)(n'·1)$, las dos imágenes coinciden. Es un homomorfismo de cuerpos, porque las fórmulas $\frac{m}{n}+\frac{m'}{n'}=\frac{mn'+m'n}{nn'}$ y $\frac{m}{n}·\frac{m'}{n'}=\frac{mm'}{nn'}$ valen igual en $K$ para los cocientes $(m·1)(n·1)^{-1}$, y $\varphi(1)=1$. Por **los homomorfismos de cuerpos son inyectivos**, su imagen es un subcuerpo isomorfo a $\mathbb{Q}$, y como todo subcuerpo contiene a los $m·1$ y a sus cocientes, esa imagen es el cuerpo primo.
+>> Como la característica es $0$, $n·1 \neq 0$ para todo $n \neq 0$, así que tiene inverso. Sea $\varphi: \mathbb{Q} \to K$, $\varphi\left(\frac{m}{n}\right)=(m·1)·(n·1)^{-1}$. Está bien definida: si $\frac{m}{n}=\frac{m'}{n'}$, entonces $mn'=m'n$, así que $(m·1)(n'·1)=(m'·1)(n·1)$, y dividiendo por $(n·1)(n'·1)$, las dos imágenes coinciden. Es un homomorfismo de cuerpos, porque las fórmulas $\frac{m}{n}+\frac{m'}{n'}=\frac{mn'+m'n}{nn'}$ y $\frac{m}{n}·\frac{m'}{n'}=\frac{mm'}{nn'}$ valen igual en $K$ para los cocientes $(m·1)(n·1)^{-1}$. Para la suma, escribiendo $\bar{k}=k·1$ y usando que $\bar{k}\,\bar{l}=\overline{kl}$ y $\bar{k}+\bar{l}=\overline{k+l}$,
+>>
+>> $$
+>> \bar{m}\,\bar{n}^{-1}+\overline{m'}\,\overline{n'}^{\,-1}=\big(\bar{m}\,\overline{n'}+\overline{m'}\,\bar{n}\big)\,(\bar{n}\,\overline{n'})^{-1}=\overline{mn'+m'n}\;\overline{nn'}^{\,-1},
+>> $$
+>>
+>> que es $\varphi\left(\frac{mn'+m'n}{nn'}\right)$, y el producto es más directo: $\bar{m}\,\bar{n}^{-1}\,\overline{m'}\,\overline{n'}^{\,-1}=\overline{mm'}\;\overline{nn'}^{\,-1}$. Además $\varphi(1)=1$. Por **los homomorfismos de cuerpos son inyectivos**, su imagen es un subcuerpo isomorfo a $\mathbb{Q}$, y como todo subcuerpo contiene a los $m·1$ y a sus cocientes, esa imagen es el cuerpo primo.
 
 Así, todo cuerpo contiene una copia de $\mathbb{Q}$ o de algún $\mathbb{Z}_p$, y cuál de las dos lo decide la característica. Por ejemplo, el cuerpo primo de $\mathbb{R}$ y de $\mathbb{Q}(\sqrt{2})$ es $\mathbb{Q}$. Como $\mathbb{Q}$ es infinito, un cuerpo finito no puede tener característica $0$:
 
@@ -71,6 +83,10 @@ En característica $p$ ocurre algo que en $\mathbb{R}$ sería un error clásico:
 >> $$
 >>
 >> Para $0<k<p$, el número $\binom{p}{k}=\frac{p!}{k!\,(p-k)!}$ es entero y $p$ divide al numerador $p!$. El primo $p$ no divide a $k!\,(p-k)!$, porque todos sus factores son menores que $p$, así que, por el **lema de Euclides** de [[Grupos cíclicos]], $p$ divide a $\binom{p}{k}$. Por **múltiplos en característica p**, esos términos son $0$, y quedan solo $k=0$ y $k=p$: $(a+b)^p=a^p+b^p$. Además, $(ab)^p=a^pb^p$ y $1^p=1$, así que $F$ es un homomorfismo de cuerpos, inyectivo por **los homomorfismos de cuerpos son inyectivos**. Si $K$ es finito, una función inyectiva de $K$ en $K$ es biyectiva, así que $F$ es un automorfismo.
+
+En $\mathbb{Z}_p$, el homomorfismo de Frobenius es la identidad, como se pide demostrar en el primer ejercicio. Se vuelve interesante en cuerpos más grandes. En el cuerpo de cuatro elementos $\{0,1,\alpha,\alpha+1\}$ de [[Polinomios irreducibles]], con la regla $\alpha^2=\alpha+1$, se tiene $F(\alpha)=\alpha^2=\alpha+1$ y $F(\alpha+1)=\alpha^2+1=\alpha$: el automorfismo intercambia $\alpha$ y $\alpha+1$ y deja fijos a $0$ y $1$, igual que la conjugación compleja intercambia $i$ y $-i$.
+
+**Característica $p$ no es lo mismo que finito.** Hay cuerpos infinitos de característica $p$, y en ellos la hipótesis "si $K$ es finito" del teorema importa. Un ejemplo es el cuerpo $\mathbb{Z}_p(t)$ de las fracciones $\frac{f}{g}$ de polinomios con coeficientes en $\mathbb{Z}_p$, con $g \neq 0$, que se suman y multiplican como las fracciones de siempre; es el **cuerpo de fracciones** de $\mathbb{Z}_p[t]$, de [[Cuerpo de fracciones]]. Tiene característica $p$, porque su $1$ es el polinomio constante $1$, y es infinito, porque contiene a $1,t,t^2,\dots$ En él, $F$ no es sobreyectivo: $t$ no es una potencia $p$-ésima. Si fuera $\left(\frac{f}{g}\right)^p=t$, entonces $f^p=t\,g^p$, y comparando grados, con el **grado de un producto** de [[Polinomios sobre un cuerpo]], $p\deg f=1+p\deg g$. El lado izquierdo es múltiplo de $p$ y el derecho deja resto $1$ al dividirlo por $p$, lo cual es imposible.
 
 ## Ejercicios
 

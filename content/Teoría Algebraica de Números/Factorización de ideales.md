@@ -10,6 +10,12 @@ En [[Unidades y factorización]] vimos que $6=2·3=(1+\sqrt{-5})(1-\sqrt{-5})$ s
 
 La segunda afirmación vale porque todo producto $ab$ es una combinación de los $a_ib_j$, y estos están en $IJ$. El producto es conmutativo y asociativo, y para ideales principales, $\langle a \rangle\langle b \rangle=\langle ab \rangle$: así, multiplicar ideales generaliza multiplicar elementos.
 
+## Los ideales como divisores que faltan
+
+¿Por qué factorizar ideales y no elementos? La idea se ve mirando el máximo común divisor. En $\mathbb{Z}$, por la identidad de Bézout, el ideal generado por dos números es el generado por su máximo común divisor: $\langle 4,6 \rangle=\langle 2 \rangle$. Y "estar contenido" es "ser múltiplo": $\langle 2 \rangle \supseteq \langle 6 \rangle$ porque $2 \mid 6$. Así, en $\mathbb{Z}$, el ideal $\langle a,b \rangle$ es una forma de hablar del máximo común divisor de $a$ y $b$ sin calcularlo.
+
+En $\mathbb{Z}[\sqrt{-5}]$ pasa algo nuevo. Un divisor común de $2$ y de $1+\sqrt{-5}$ tiene una norma que divide a $N(2)=4$ y a $N(1+\sqrt{-5})=6$, así que su norma es $1$ o $2$. Como no hay elementos de norma $2$, los únicos divisores comunes son las unidades $\pm 1$: como elementos, $2$ y $1+\sqrt{-5}$ no tienen nada en común. Pero el ideal $\langle 2,1+\sqrt{-5} \rangle$ no es todo el anillo, porque tiene norma $2$, por un ejercicio de [[Ideales y norma]]. Ese ideal se comporta como un máximo común divisor que **no existe como elemento**: contiene a $\langle 2 \rangle$ y a $\langle 1+\sqrt{-5} \rangle$, así que, en el sentido de "contener es dividir", divide a ambos. Kummer llamó a estos objetos **números ideales**, y de ahí viene el nombre de ideal. Las piezas que le faltaban a la factorización de $6$ son ideales de este tipo.
+
 ## La factorización de 6
 
 Sean
@@ -43,7 +49,7 @@ Las dos factorizaciones de $6$ en irreducibles son dos maneras de agrupar la mis
 
 ## El teorema de Dedekind
 
-Esto no es una coincidencia. Se puede demostrar que en el anillo de enteros $\mathcal{O}_K$ de **cualquier** extensión finita $K$ de $\mathbb{Q}$, todo ideal distinto de $\{0\}$ y de $\mathcal{O}_K$ se escribe como producto de ideales primos, de una única manera salvo el orden. Los anillos con esta propiedad se llaman **dominios de Dedekind**. La demostración usa tres hechos, que ya vimos para los cuerpos cuadráticos en [[Ideales y norma]]: $\mathcal{O}_K$ es noetheriano, sus ideales primos distintos de cero son maximales, y es **íntegramente cerrado**, es decir, todo elemento de $K$ que es entero algebraico ya está en $\mathcal{O}_K$, que es cierto por la definición de $\mathcal{O}_K$.
+Esto no es una coincidencia. Se puede demostrar que en el anillo de enteros $\mathcal{O}_K$ de **cualquier** extensión finita $K$ de $\mathbb{Q}$, todo ideal distinto de $\{0\}$ y de $\mathcal{O}_K$ se escribe como producto de ideales primos, de una única manera salvo el orden. Los anillos con esta propiedad se llaman **dominios de Dedekind**. En un dominio de Dedekind también vale lo que vimos en $\mathbb{Z}$: para ideales $I$ y $J$, se tiene $I \supseteq J$ si y solo si $J=IL$ para algún ideal $L$. Es decir, contener es dividir, y por eso los ideales primos que contienen a $\langle 6 \rangle$ son exactamente los que aparecen en su factorización: $P$, $Q$ y $Q'$. La demostración usa tres hechos, que ya vimos para los cuerpos cuadráticos en [[Ideales y norma]]: $\mathcal{O}_K$ es noetheriano, sus ideales primos distintos de cero son maximales, y es **íntegramente cerrado**, es decir, todo elemento de $K$ que es entero algebraico ya está en $\mathcal{O}_K$, que es cierto por la definición de $\mathcal{O}_K$.
 
 ## El grupo de clases
 

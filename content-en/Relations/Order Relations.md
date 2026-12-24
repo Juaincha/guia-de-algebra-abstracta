@@ -9,7 +9,9 @@ Order relations let us define a sense of order on a structure. Before the order 
 > 2. For all $a,b \in A$, $(a \preceq b$ and $b \preceq a) \implies a=b$. This property is called **antisymmetry**.
 > 3. For all $a,b,c \in A$, $(a \preceq b$ and $b \preceq c) \implies a \preceq c$. This is **transitivity**.
 
-Compared with [[Equivalence Relations]], the only difference is in the second point: instead of symmetry, we ask for antisymmetry. The idea that the order is partial means that not all elements are necessarily comparable. Sticking with the family example, if we introduce Otto, who is not a sibling of the others because he is a dog, we cannot establish Otto $\preceq$ Max or Max $\preceq$ Otto. Even so, Otto and Max live in the same family.
+Compared with [[Equivalence Relations]], the only difference is in the second point: instead of symmetry, we ask for antisymmetry. Antisymmetry says that two **distinct** elements are never related in both directions: if $a \neq b$, at most one of $a \preceq b$ and $b \preceq a$ is true. This is what gives an order a direction, from bottom to top.
+
+Careful: "antisymmetric" does not mean "not symmetric". A relation can be both at once: equality is symmetric and also antisymmetric, because $a=b$ and $b=a$ imply $a=b$. And it can be neither: on $\{1,2,3\}$, the relation with the pairs $1 \sim 2$, $2 \sim 1$ and $2 \sim 3$ is not symmetric, because $3 \sim 2$ is missing, nor antisymmetric, because $1 \sim 2$ and $2 \sim 1$ with $1 \neq 2$. The idea that the order is partial means that not all elements are necessarily comparable. Sticking with the family example, if we introduce Otto, who is not a sibling of the others because he is a dog, we cannot establish Otto $\preceq$ Max or Max $\preceq$ Otto. Even so, Otto and Max live in the same family.
 
 ## Examples
 
@@ -158,15 +160,23 @@ In the diagram of the divisors of $12$, there is no line between $2$ and $12$, e
 
 >[!ejercicio] Exercise
 > Prove that the relation less than $<$ on $\mathbb{Z}$ is a strict partial order relation.
+>>[!demostracion]- Solution
+>> By definition, $a<b$ means $a \leq b$ and $a \neq b$. Since $\leq$ is a partial order, by point 1 of **partial order and strict order**, $<$ is a strict partial order.
 
 >[!ejercicio] Exercise
 > Prove that the relation greater than $>$ on $\mathbb{Z}$ is a strict partial order relation.
+>>[!demostracion]- Solution
+>> $a>b$ means $a \geq b$ and $a \neq b$. Since $\geq$ is a partial order, by the **greater than or equal** exercise, point 1 of **partial order and strict order** says that $>$ is a strict partial order.
 
 >[!ejercicio] Exercise
 > Prove that the proper subset relation $\subset$ on $\mathcal{P}(X)$ is a strict partial order relation.
+>>[!demostracion]- Solution
+>> By definition, $P \subset Q$ means $P \subseteq Q$ and $P \neq Q$. Since $\subseteq$ is a partial order on $\mathcal{P}(X)$, by point 1 of **partial order and strict order**, $\subset$ is a strict partial order. Directly: never $P \subset P$, because $P=P$; and if $P \subset Q \subset R$, then $P \subseteq R$ by transitivity, and $P \neq R$, because if $P=R$, from $R \subseteq Q \subseteq R$ we would get $Q=R=P$, contradicting $P \neq Q$.
 
 >[!ejercicio] Exercise
 > Prove that the relation $\supset$ on $\mathcal{P}(X)$, where $P \supset Q$ means that $Q \subset P$, is a strict partial order relation.
+>>[!demostracion]- Solution
+>> Irreflexivity: $P \supset P$ would mean $P \subset P$, which is false by the previous exercise. Transitivity: if $P \supset Q$ and $Q \supset R$, then $R \subset Q$ and $Q \subset P$, and by the transitivity of $\subset$, $R \subset P$, that is, $P \supset R$. In general, reversing a strict order, reading $a \succ b$ as $b \prec a$, gives another strict order, by the same argument.
 
 >[!ejercicio] Exercise
 > Draw the Hasse diagram of the divisors of $30$ ordered by $\mid$. Does it look like any of the previous diagrams?

@@ -38,6 +38,8 @@ En todo el artículo, $p$ es un primo impar.
 
 Como consecuencia, el símbolo es multiplicativo: $\left(\frac{ab}{p}\right)=\left(\frac{a}{p}\right)\left(\frac{b}{p}\right)$, porque $(ab)^{(p-1)/2}=a^{(p-1)/2}b^{(p-1)/2}$ y dos números iguales a $\pm1$ que son congruentes módulo $p>2$ son iguales. En palabras: residuo por residuo es residuo, no residuo por no residuo es residuo, y residuo por no residuo es no residuo.
 
+La regla del medio es la sorprendente, y se ve bien con un generador $g$: los no residuos son las potencias impares de $g$, y la suma de dos exponentes impares es par. Por ejemplo, ¿es $10$ un cuadrado módulo $13$? Por el criterio de Euler, $2^6=64 \equiv -1$ y $5^6=(5^2)^3 \equiv (-1)^3=-1$, porque $5^2=25 \equiv -1$. Así, $2$ y $5$ son no residuos, y su producto $10$ es residuo: en efecto, $6^2=36 \equiv 10 \pmod{13}$.
+
 ## Cuándo -1 es un cuadrado
 
 >[!general] El símbolo de -1
@@ -47,7 +49,7 @@ Como consecuencia, el símbolo es multiplicativo: $\left(\frac{ab}{p}\right)=\le
 >>[!demostracion] Demostración
 >> Por el criterio de Euler, $\left(\frac{-1}{p}\right) \equiv (-1)^{(p-1)/2} \pmod p$, y como ambos lados son $\pm 1$ y $p>2$, son iguales. El exponente $\frac{p-1}{2}$ es par si y solo si $p \equiv 1 \pmod 4$.
 
-Por ejemplo, módulo $13$, $5^2=25 \equiv -1$, y módulo $11$ el $-1 \equiv 10$ no está entre los residuos de la figura. Esta es la pieza aritmética del teorema de Fermat: un primo $p \equiv 1 \pmod 4$ divide a algún $x^2+1=(x+i)(x-i)$ sin dividir a ninguno de los factores en $\mathbb{Z}[i]$, y por eso no es primo en $\mathbb{Z}[i]$.
+Por ejemplo, módulo $13$, $5^2=25 \equiv -1$, y módulo $11$ el $-1 \equiv 10$ no está entre los residuos de la figura. Esta es la pieza aritmética del teorema de Fermat. Si $p \equiv 1 \pmod 4$, hay un $x$ con $x^2 \equiv -1$, es decir, $p$ divide a $x^2+1=(x+i)(x-i)$. Pero en $\mathbb{Z}[i]$, $p$ no divide a $x+i$: si $x+i=p(a+bi)$, comparando las partes imaginarias, $1=pb$, imposible. Del mismo modo no divide a $x-i$. Así, $p$ divide a un producto sin dividir a ninguno de los factores, y por eso no es primo en $\mathbb{Z}[i]$.
 
 ## Ejercicios
 

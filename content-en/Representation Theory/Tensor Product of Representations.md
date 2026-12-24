@@ -77,6 +77,8 @@ The simplest case is when $\sigma=\lambda$ has degree $1$. Then $\rho \otimes \l
 
 Thus representations of degree $1$ can be used to move irreducibles from one place to another. Sometimes the result is new, and sometimes it is the same one: in $S_3$, the one of degree $2$ times the sign has character $2·1$, $0·(-1)$, $-1·1$, which is again that of degree $2$.
 
+Being equivalent does not mean that the matrices are equal. With the matrices of the triangle from [[Definition of a Representation]], the representation $\rho \otimes \mathrm{sgn}$ sends $r$ to $\rho(r)$, because $r$ is even, and $s$ to $-\rho(s)=\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}$, which is not $\rho(s)$. The matrix $P$ that translates one into the other is the rotation by $90^\circ$, $P=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$: it commutes with $\rho(r)$, because two rotations of the plane commute, and $P\rho(s)P^{-1}=-\rho(s)$, because turning by $90^\circ$ exchanges the horizontal axis of the reflection for the vertical one. Thus $P\rho(g)P^{-1}=\mathrm{sgn}(g)\rho(g)$ for $g=r$ and $g=s$, and therefore for all $g$, because $r$ and $s$ generate $D_3$.
+
 ## Decomposing a Product
 
 **In $S_3$.** Let $\chi_3$ be the character of degree $2$, which is $2$, $0$ and $-1$ on the identity, the transpositions and the $3$-cycles. Then $\chi_3^2$ is $4$, $0$ and $1$, and

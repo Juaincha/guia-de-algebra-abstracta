@@ -7,6 +7,16 @@ En [[Lema de Burnside]] contamos collares calculando, para cada rotación, cuán
 
 Una **coloración** es una función $c: P \to \{1,\dots,k\}$, y hay $k^{|P|}$. El grupo actúa sobre las coloraciones moviendo los colores junto con las posiciones: $(g \star c)(p)=c(g^{-1} \star p)$, es decir, $g \star c$ pone en $g \star p$ el color que $c$ ponía en $p$. Dos coloraciones son **equivalentes** si están en la misma órbita.
 
+Por ejemplo, en un collar de $4$ cuentas, sea $r$ la rotación que lleva cada posición a la siguiente, $1 \mapsto 2 \mapsto 3 \mapsto 4 \mapsto 1$. La coloración $\mathrm{NBBB}$ tiene la cuenta negra en la posición $1$, y $r \star \mathrm{NBBB}$ la tiene en $r \star 1=2$: es $\mathrm{BNBB}$. Es decir, $g \star c$ es la coloración que se ve después de mover el objeto con $g$.
+
+El $g^{-1}$ de la fórmula es lo que hace que esto sea una acción. Es claro que $e \star c=c$, y para $g,h \in G$ y $p \in P$,
+
+$$
+(g \star (h \star c))(p)=(h \star c)(g^{-1} \star p)=c\big(h^{-1} \star (g^{-1} \star p)\big)=c\big((gh)^{-1} \star p\big)=((gh) \star c)(p),
+$$
+
+usando que $(gh)^{-1}=h^{-1}g^{-1}$. Si en cambio se definiera $(g \star c)(p)=c(g \star p)$, la misma cuenta daría $c(h \star (g \star p))=((hg) \star c)(p)$, con $g$ y $h$ en el orden contrario, y en un grupo no abeliano, como el de las rotaciones del cubo, eso no es una acción.
+
 Cada $g \in G$ es una permutación de $P$, y como en [[Grupo simétrico]], se escribe como un producto de ciclos disjuntos, contando los puntos fijos como ciclos de largo $1$. Sea $\mathrm{cic}(g)$ la cantidad de ciclos.
 
 >[!general] Coloraciones fijas
@@ -66,7 +76,7 @@ Con $k=2$ da $\frac{64+48+96+32}{24}=10$ cubos, y con $k=3$, $\frac{729+243+324+
 
 ## Con una cantidad fija de cada color
 
-A veces la pregunta pone condiciones: ¿cuántos cubos hay con $3$ caras rojas y $3$ azules? El lema de Burnside sigue sirviendo, con $X$ el conjunto de las $\binom{6}{3}=20$ coloraciones con exactamente tres caras rojas. Una de ellas queda fija por $g$ si es constante en los ciclos, así que las caras rojas deben ser una unión de ciclos con $3$ caras en total.
+A veces la pregunta pone condiciones: ¿cuántos cubos hay con $3$ caras rojas y $3$ azules? El lema de Burnside sigue sirviendo, con $X$ el conjunto de las $\binom{6}{3}=20$ coloraciones con exactamente tres caras rojas. Las rotaciones actúan sobre $X$, porque mover las caras no cambia cuántas son rojas. Una de ellas queda fija por $g$ si es constante en los ciclos, así que las caras rojas deben ser una unión de ciclos con $3$ caras en total.
 - La identidad deja fijas las $20$.
 - Un giro de $90°$ tiene ciclos de largos $1$, $1$ y $4$, y ninguna unión de ellos suma $3$: deja fijas $0$.
 - Un giro de $180°$ por caras tiene ciclos $1,1,2,2$, y las uniones que suman $3$ son una cara del eje y un par: $2·2=4$.

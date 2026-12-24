@@ -57,6 +57,8 @@ Por el **teorema de correspondencia** de [[Particiones]], las clases laterales i
 >>[!demostracion] Demostración
 >> Sea $k=[G:H]$ y sean $a_1H,a_2H,\dots,a_kH$ las clases laterales izquierdas distintas de $H$. Como forman una partición de $G$, cada elemento de $G$ está en exactamente una de ellas, así que $|G|=|a_1H|+|a_2H|+\dots+|a_kH|$. Como **todas las clases laterales tienen el mismo tamaño**, cada sumando es igual a $|H|$. Luego $|G|=k·|H|=[G:H]·|H|$, y por lo tanto $|H|$ divide a $|G|$.
 
+En palabras, las clases laterales de $H$ son copias de $H$, todas del mismo tamaño, que cubren $G$ sin superponerse, como baldosas iguales que cubren un piso. Por eso el tamaño de una baldosa tiene que dividir al tamaño del piso. Por ejemplo, un grupo de $10$ elementos solo puede tener subgrupos de $1$, $2$, $5$ o $10$ elementos, y nunca uno de $4$, sin importar cómo sea su operación.
+
 El teorema de Lagrange lleva el nombre de Joseph-Louis Lagrange, que en 1771, mucho antes de que existiera la definición de grupo, estudió cómo cambia un polinomio al permutar sus variables, y encontró una versión de este resultado.
 
 ## Consecuencias
@@ -77,7 +79,7 @@ El teorema de Lagrange lleva el nombre de Joseph-Louis Lagrange, que en 1771, mu
 
 Por ejemplo, todo grupo de $5$ elementos es cíclico, y en $\mathbb{Z}_5$ cualquier clase distinta de $[0]$ es un generador.
 
-Hay que tener cuidado con la recíproca: que $d$ divida a $|G|$ **no** garantiza que $G$ tenga un subgrupo de $d$ elementos. En los grupos cíclicos sí pasa, como vimos en [[Grupos cíclicos]], pero hay un grupo de $12$ elementos, formado por las rotaciones del tetraedro de la página de [[Teoría de Grupos/index|Teoría de Grupos]], que no tiene ningún subgrupo de $6$ elementos. No lo demostraremos aquí.
+Hay que tener cuidado con la recíproca: que $d$ divida a $|G|$ **no** garantiza que $G$ tenga un subgrupo de $d$ elementos. En los grupos cíclicos sí pasa, como vimos en [[Grupos cíclicos]], pero hay un grupo de $12$ elementos, formado por las rotaciones del tetraedro de la página de [[Teoría de Grupos/index|Teoría de Grupos]], que no tiene ningún subgrupo de $6$ elementos. Lo demostramos en [[Signo de una permutación y grupo alternante]], donde ese grupo aparece con el nombre de $A_4$.
 
 ## Ejercicios
 

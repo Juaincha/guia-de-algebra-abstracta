@@ -39,6 +39,8 @@ This lets us replace a number by any other congruent one, at any point in a calc
 
 What we can't always do is **cancel**. $2·3 \equiv 2·0 \pmod 6$, but $3 \not\equiv 0 \pmod 6$. The problem is that $2$ and $6$ are not coprime, as we see now.
 
+Nor can **exponents** be reduced modulo $n$. The rule lets us replace the base of a power by a congruent one, but the exponent counts how many times we multiply, and it is not a number "modulo $n$". For example, $5 \equiv 0 \pmod 5$, but $2^5=32 \equiv 2 \pmod 5$, whereas $2^0=1$. In the example of $3^{100}$, what we used was not reducing $100$ modulo $7$, but the fact that $3^6 \equiv 1$, which lets us discard blocks of $6$ in the exponent. When that happens in general is the subject of [[Fermat's and Euler's Theorems]].
+
 ## Inverses modulo n
 
 >[!general] Inverses modulo n
@@ -70,9 +72,25 @@ In particular, if $p$ is prime, every $a \not\equiv 0 \pmod p$ has an inverse mo
 >> If $m$ and $n$ are coprime, the system $x \equiv a \pmod m$, $x \equiv b \pmod n$ has a solution, and any two solutions are congruent modulo $mn$.
 >
 >>[!demostracion] Proof
->> By **Bézout's identity**, $mu+nv=1$. Let $x=a\,nv+b\,mu$. Modulo $m$, $nv=1-mu \equiv 1$, so $x \equiv a$. Modulo $n$, $mu \equiv 1$, so $x \equiv b$. If $x$ and $x'$ are solutions, $m$ and $n$ divide $x-x'$, and since they are coprime, by **Euclid's lemma** $mn \mid x-x'$.
+>> By **Bézout's identity**, $mu+nv=1$. Let $x=a\,nv+b\,mu$. Modulo $m$, $nv=1-mu \equiv 1$, so $x \equiv a$. Modulo $n$, $mu \equiv 1$, so $x \equiv b$. If $x$ and $x'$ are solutions, $m$ and $n$ divide $x-x'$. Writing $x-x'=mk$, since $n \mid mk$ and $\gcd(n,m)=1$, by **Euclid's lemma** $n \mid k$, say $k=nt$, and then $x-x'=mnt$, that is, $mn \mid x-x'$.
 
-For example, for $x \equiv 2 \pmod 3$ and $x \equiv 3 \pmod 5$: from $3·2+5·(-1)=1$, $x=2·5·(-1)+3·3·2=8$, and indeed $8$ leaves remainder $2$ on division by $3$ and remainder $3$ on division by $5$. All the solutions are the numbers $8+15t$. The general version, with any number of moduli and in any ring, is in [[Chinese Remainder Theorem]].
+The formula $x=a\,nv+b\,mu$ has a simple idea behind it. The number $e_1=nv$ is $\equiv 1 \pmod m$ and $\equiv 0 \pmod n$, and the number $e_2=mu$ is the other way around, $\equiv 0 \pmod m$ and $\equiv 1 \pmod n$. They work like switches: $e_1$ "turns on" the first congruence without touching the second, and $e_2$ the other way around. That is why $a\,e_1+b\,e_2$ has remainder $a$ modulo $m$ and remainder $b$ modulo $n$.
+
+For example, for $x \equiv 2 \pmod 3$ and $x \equiv 3 \pmod 5$: from $3·2+5·(-1)=1$, $x=2·5·(-1)+3·3·2=8$, and indeed $8$ leaves remainder $2$ on division by $3$ and remainder $3$ on division by $5$. All the solutions are the numbers $8+15t$.
+
+One way to see the theorem is to place each number $k$ from $0$ to $mn-1$ in a table, in the row of its remainder modulo $m$ and in the column of its remainder modulo $n$. The theorem says that, when $m$ and $n$ are coprime, each of the $mn$ cells receives exactly one number: existence means that no cell is left empty, and uniqueness modulo $mn$ means that none receives two.
+
+![[anillos-teorema-chino-15.svg|Grid with 3 rows and 5 columns containing the numbers from 0 to 14, each in the row of its remainder on division by 3 and in the column of its remainder on division by 5; each cell has exactly one number|480]]
+
+*The numbers from $0$ to $14$ according to their remainder modulo $3$ (row) and modulo $5$ (column). Each cell has a single number: for example, $8$ is in row $2$ and column $3$, as in the example.*
+
+If $m$ and $n$ are not coprime, the table is only partly filled. With $m=4$ and $n=6$, the numbers from $0$ to $11$ already repeat all the possible combinations, because $12$ is a multiple of $4$ and of $6$ and behaves like $0$. Since the table has $24$ cells, half of them stay empty. For example, no number satisfies $x \equiv 0 \pmod 4$ and $x \equiv 1 \pmod 6$: the first makes it even and the second odd.
+
+![[aritmetica-chino-4-y-6.svg|Grid with 4 rows and 6 columns in which the numbers from 0 to 11 are placed in the row of their remainder on division by 4 and in the column of their remainder on division by 6; only twelve of the twenty-four cells have a number and the rest are gray|520]]
+
+*The numbers from $0$ to $11$ according to their remainder modulo $4$ (row) and modulo $6$ (column). The gray cells correspond to systems with no solution: since $4$ and $6$ are even, a number and its two remainders always have the same parity, so only the cells where row and column have the same parity are occupied.*
+
+The general version, with any number of moduli and in any ring, is in [[Chinese Remainder Theorem]].
 
 ## Exercises
 

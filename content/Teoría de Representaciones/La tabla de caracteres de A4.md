@@ -30,7 +30,7 @@ Como hay cuatro clases, hay cuatro irreducibles, y sus grados cumplen $d_1^2+d_2
 
 ## Las de grado 1
 
-Una representación de grado $1$ es un homomorfismo $\lambda:A_4 \to \mathbb{C}^\times$. Como $\mathbb{C}^\times$ es abeliano, $\lambda$ vale $1$ en los conmutadores, y los elementos de $V$ son conmutadores: por ejemplo, $(123)(124)(123)^{-1}(124)^{-1}=(12)(34)$. Así, $\lambda$ vale $1$ en todo $V$ y pasa al cociente $A_4/V$, que tiene orden $3$, y por lo tanto es $\mathbb{Z}_3$, generado por la clase de $(123)$.
+Una representación de grado $1$ es un homomorfismo $\lambda:A_4 \to \mathbb{C}^\times$. Como $\mathbb{C}^\times$ es abeliano, $\lambda$ vale $1$ en los conmutadores, y los elementos de $V$ son conmutadores: por ejemplo, $(123)(124)(123)^{-1}(124)^{-1}=(12)(34)$. Así, $\lambda$ vale $1$ en todo $V$ y pasa al cociente $A_4/V$: si $\sigma'=\sigma v$ con $v \in V$, entonces $\lambda(\sigma')=\lambda(\sigma)\lambda(v)=\lambda(\sigma)$, así que $\lambda$ solo depende de la clase lateral $\sigma V$. El cociente tiene orden $\frac{12}{4}=3$, que es primo, así que es cíclico, isomorfo a $\mathbb{Z}_3$, y está generado por la clase de $(123)$, que no es la del neutro porque $(123) \notin V$. Las tres clases laterales son $V$, $(123)V$ y $(123)^2V=(132)V$.
 
 Los homomorfismos $\mathbb{Z}_3 \to \mathbb{C}^\times$ mandan el generador en una raíz cúbica de la unidad, $1$, $\omega$ o $\omega^2$. Eso da tres representaciones de grado $1$:
 $$

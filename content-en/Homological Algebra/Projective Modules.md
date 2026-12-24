@@ -18,6 +18,8 @@ $$
 $$
 is also short exact: the only thing missing was the surjectivity of the last arrow.
 
+**A concrete lift.** Let $g: \mathbb{Z} \to \mathbb{Z}_4$ be the reduction modulo $4$, and let $\varphi: \mathbb{Z} \to \mathbb{Z}_4$ be the homomorphism with $\varphi(1)=3$, that is, $\varphi(k)=3k \bmod 4$. A lift $\psi: \mathbb{Z} \to \mathbb{Z}$ is determined by $\psi(1)$, and the only requirement is $g(\psi(1))=\varphi(1)=3$. $\psi(1)=3$ works, and then $\psi(k)=3k$, but so do $\psi(1)=7$ or $\psi(1)=-1$. So the lift is almost never unique: two lifts $\psi$ and $\psi'$ satisfy $g \circ (\psi-\psi')=0$, so they differ by something that lands in $\ker g$. The definition asks for some lift to exist. Here it worked because in $\mathbb{Z}$ it is enough to decide where $1$ goes, and nothing forces that choice to satisfy any relation; with $\mathbb{Z}_4$ in place of $P$ and $\varphi$ the identity, $1$ would have to go to an element $x$ with $4x=0$, and in $\mathbb{Z}$ the only one is $0$.
+
 ## Free modules are projective
 
 >[!general] Every free module is projective
@@ -45,6 +47,8 @@ This is the same argument with which, in [[Split Exact Sequences]], we saw that 
 Over $\mathbb{Z}$, every finitely generated projective module is free: by the characterization, it is a summand of a free module, so it is torsion-free, and by the theorem in [[Finitely Generated Abelian Groups]] such a group is $\mathbb{Z}^n$. But over other rings there are projective modules that are not free.
 
 Let $R=\mathbb{Z}_6$, as a module over itself, and let $P=\{0,3\}$ and $Q=\{0,2,4\}$. They are submodules, because multiplying a multiple of $3$ by any element gives a multiple of $3$, and the same goes for $2$. Every element of $\mathbb{Z}_6$ can be written uniquely as an element of $P$ plus one of $Q$: for example, $1=3+4$ and $5=3+2$. So $\mathbb{Z}_6=P \oplus Q$, as in the [[Chinese Remainder Theorem]], and $\mathbb{Z}_6$ is free with basis $\{1\}$. By the characterization, **$P$ is projective**.
+
+It is striking that $2·3=0$ in $P$: the scalar $2 \neq 0$ annihilates all of $P$. Over $\mathbb{Z}$ this cannot happen in a projective module, because a summand of a free module has no torsion. Over $\mathbb{Z}_6$ it is no obstacle, because the ring itself, which is free, already has elements like that: $2·3=0$ in $\mathbb{Z}_6$.
 
 But $P$ **is not free**: a free $\mathbb{Z}_6$-module with a basis of $n$ elements is isomorphic to $\mathbb{Z}_6^n$, which has $6^n$ elements, and $P$ has $2$. So projective modules are a wider class than free ones, and the difference between being projective and being free depends on the ring. Measuring how far a module is from being projective is the starting point of the $\mathrm{Ext}$ functors, which measure how much exactness is lost when we apply $\mathrm{Hom}$.
 

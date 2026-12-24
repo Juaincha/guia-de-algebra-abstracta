@@ -47,7 +47,7 @@ Un epimorfismo dice que $f$ "cubre" lo suficiente de $B$ como para que dos flech
 >>
 >> Las implicaciones contrarias son como en conjuntos.
 
-En $\mathbf{Grp}$ también vale que los monos son los inyectivos, con el mismo argumento que en $\mathbf{Set}$ usando homomorfismos desde $\mathbb{Z}$, y que los epis son los sobreyectivos, aunque esto último es más difícil, porque la imagen de $f$ puede no ser normal y no se puede tomar el cociente. Esa demostración no la incluimos.
+En $\mathbf{Grp}$ también vale que los monos son los inyectivos, con el mismo argumento que en $\mathbf{Set}$, cambiando el conjunto $\{\ast\}$ por $\mathbb{Z}$: si $f(a_1)=f(a_2)$, los homomorfismos $g_1,g_2: \mathbb{Z} \to A$ con $g_i(n)=a_i^n$ cumplen $f \circ g_1=f \circ g_2$, porque $f(a_1^n)=f(a_1)^n=f(a_2)^n=f(a_2^n)$, así que $g_1=g_2$, y evaluando en $1$, $a_1=a_2$. También vale que los epis son los sobreyectivos, aunque esto último es más difícil, porque la imagen de $f$ puede no ser normal y no se puede tomar el cociente. Esa demostración no la incluimos.
 
 ## En anillos, un epi que no es sobreyectivo
 
@@ -69,7 +69,7 @@ Hay versiones más fuertes, que en todas las categorías implican las anteriores
 >[!definicion] Definición
 > Una flecha $f:A \to B$ es un **monomorfismo que se parte** si tiene una inversa por la izquierda, $r:B \to A$ con $r \circ f=\mathrm{id}_A$, y un **epimorfismo que se parte** si tiene una inversa por la derecha, $s:B \to A$ con $f \circ s=\mathrm{id}_B$.
 
-Si $r \circ f=\mathrm{id}_A$ y $f \circ g_1=f \circ g_2$, aplicando $r$ queda $g_1=g_2$, así que un mono que se parte es mono, y lo mismo para los epis. Son los nombres de la retracción y la sección de [[Sucesiones exactas que se parten]]: en una sucesión exacta corta $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ que se parte, $f$ es un mono que se parte y $g$ un epi que se parte. En $\mathbf{Ab}$, la multiplicación por $2$ de $\mathbb{Z}$ en $\mathbb{Z}$ es mono pero no se parte, porque la sucesión $0 \to \mathbb{Z} \xrightarrow{\cdot 2} \mathbb{Z} \to \mathbb{Z}_2 \to 0$ no se parte.
+Si $r \circ f=\mathrm{id}_A$ y $f \circ g_1=f \circ g_2$, aplicando $r$ queda $g_1=g_2$, así que un mono que se parte es mono, y lo mismo para los epis. Son los nombres de la retracción y la sección de [[Sucesiones exactas que se parten]]: en una sucesión exacta corta $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ que se parte, $f$ es un mono que se parte y $g$ un epi que se parte. En $\mathbf{Ab}$, la multiplicación por $2$ de $\mathbb{Z}$ en $\mathbb{Z}$ es mono, porque es inyectiva, pero no se parte: una inversa por la izquierda $r: \mathbb{Z} \to \mathbb{Z}$ cumpliría $r(2)=1$, pero $r(2)=r(1)+r(1)=2r(1)$ es par. Es la misma razón por la que la sucesión $0 \to \mathbb{Z} \xrightarrow{\cdot 2} \mathbb{Z} \to \mathbb{Z}_2 \to 0$ no se parte.
 
 >[!general] Mono y epi que se parte es isomorfismo
 >>[!teorema] Teorema

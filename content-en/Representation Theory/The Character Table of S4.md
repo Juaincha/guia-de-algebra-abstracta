@@ -3,6 +3,12 @@ description: "The five irreducible representations of S_4, built from the sign, 
 ---
 The group $S_4$ has $24$ elements and, by [[Conjugacy Classes of the Symmetric Group]], five conjugacy classes. By the theorem **irreducibles and conjugacy classes** from [[Character Tables]], it therefore has exactly five irreducible representations, and by the **decomposition of the regular representation**, from [[The Regular Representation]], the sum of the squares of their degrees is $24$. The only way to write $24$ as a sum of five positive squares is $1+1+4+9+9$: the degrees are $1$, $1$, $2$, $3$ and $3$. This article builds all five.
 
+To see that there is no other way, note that no degree is $4$ or more: if one were, $24-16=8$ would be left for the other four squares, and four positive squares adding up to $8$ would all have to be less than $8$, that is, $1$ or $4$, but $1+1+1+1=4$, $4+1+1+1=7$, and with two $4$'s we already go past $8$. So there are $a$ degrees equal to $1$, $b$ equal to $2$ and $c$ equal to $3$, with
+$$
+a+b+c=5, \qquad a+4b+9c=24.
+$$
+Subtracting, $3b+8c=19$. With $c=0$ or $c=1$, $3b$ would be $19$ or $11$, which are not multiples of $3$, so $c=2$, $b=1$ and $a=2$.
+
 The columns of the table are the five classes, with the sizes from [[Conjugacy Classes of the Symmetric Group]]:
 
 | Class | $e$ | $(1\,2)$ | $(1\,2)(3\,4)$ | $(1\,2\,3)$ | $(1\,2\,3\,4)$ |

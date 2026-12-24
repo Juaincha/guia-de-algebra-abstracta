@@ -8,7 +8,11 @@ En $\mathbb{Z}$, si $a·b=0$ entonces $a=0$ o $b=0$. Esta propiedad es tan famil
 >[!definicion] Definición
 > Un elemento $a \in R$ con $a \neq 0$ es un **divisor de cero** si existe $b \in R$ con $b \neq 0$ y $a·b=0$. Un **dominio de integridad** es un anillo conmutativo con $1 \neq 0$ que no tiene divisores de cero. Es decir, para todo $a,b \in R$, $a·b=0$ implica $a=0$ o $b=0$.
 
-Por ejemplo, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ y $\mathbb{C}$ son dominios de integridad, y $\mathbb{Z}_6$ no lo es, porque $[2]$ y $[3]$ son divisores de cero. El nombre viene de que los dominios se parecen a los enteros, en latín _integer_: son los anillos donde la aritmética funciona como en $\mathbb{Z}$, aunque no se pueda dividir.
+Por ejemplo, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ y $\mathbb{C}$ son dominios de integridad, y $\mathbb{Z}_6$ no lo es, porque $[2]$ y $[3]$ son divisores de cero. Otros ejemplos y no ejemplos:
+
+- **Productos.** Si $R$ y $S$ son anillos no nulos, $R \times S$ nunca es un dominio, porque $(1,0)·(0,1)=(0,0)$ con ambos factores distintos de $(0,0)$. Así, $\mathbb{Z} \times \mathbb{Z}$ no es un dominio aunque $\mathbb{Z}$ lo sea.
+- **Funciones.** El anillo de las funciones $\mathbb{R} \to \mathbb{R}$ de [[Definición de anillo]] no es un dominio: dos funciones que se anulan en partes complementarias de la recta tienen producto $0$.
+- **Polinomios.** $\mathbb{Z}[x]$ y $\mathbb{R}[x]$ son dominios, porque el coeficiente principal de un producto es el producto de los coeficientes principales, como se ve en [[Anillos de polinomios]]. El nombre viene de que los dominios se parecen a los enteros, en latín _integer_: son los anillos donde la aritmética funciona como en $\mathbb{Z}$, aunque no se pueda dividir.
 
 La propiedad que hace útiles a los dominios es que en ellos se puede cancelar, aunque no se pueda dividir.
 
@@ -70,6 +74,17 @@ La figura muestra las tablas de multiplicación de $\mathbb{Z}_5$ y de $\mathbb{
 >> - $3 \Rightarrow 1$: Supongamos que $n$ no es primo. Como $n \geq 2$, $n=a·b$ con $1<a,b<n$. Luego $[a] \neq [0]$, $[b] \neq [0]$ y $[a]·[b]=[n]=[0]$, así que $[a]$ es un divisor de cero. Por **todo cuerpo es un dominio**, $\mathbb{Z}_n$ no es un cuerpo. Por contrarrecíproca, si $\mathbb{Z}_n$ es un cuerpo, $n$ es primo.
 
 Así, para cada primo $p$ hay un cuerpo con $p$ elementos, que se suele escribir $\mathbb{F}_p$.
+
+En la tabla de $\mathbb{Z}_6$ se ve algo más: cada elemento distinto de $0$ es una unidad, como $1$ y $5$, o un divisor de cero, como $2$, $3$ y $4$, y ninguno queda fuera de esas dos categorías. Esto pasa en todo anillo finito, con el mismo argumento de **todo dominio finito es un cuerpo**.
+
+>[!general] Unidades y divisores de cero en un anillo finito
+>>[!teorema] Teorema
+>> Sea $R$ un anillo conmutativo finito. Todo $a \in R$ distinto de $0$ es una unidad o un divisor de cero, y no ambas cosas.
+>
+>>[!demostracion] Demostración
+>> Sea $a \neq 0$ que no es divisor de cero, y sea $f(x)=a·x$. Si $a·x=a·y$, entonces $a·(x-y)=0$, y como $a$ no es divisor de cero, $x-y=0$. Luego $f$ es inyectiva, y por ser $R$ finito, es sobreyectiva, así que $a·b=1$ para algún $b$. Por lo tanto $a$ es una unidad. Por último, una unidad $u$ no es divisor de cero: si $u·b=0$, entonces $b=u^{-1}·u·b=u^{-1}·0=0$.
+
+En un anillo infinito esto falla: en $\mathbb{Z}$, el $2$ no es una unidad ni un divisor de cero. Por ejemplo, en $\mathbb{Z}_{12}$, por el primer ejercicio de este artículo, las unidades son $1,5,7,11$, y cada uno de los demás elementos distintos de $0$ es un divisor de cero, con un compañero que lo anula: en $\mathbb{Z}_{12}$, los productos $2·6$, $3·4$, $4·3$, $6·2$, $8·3$, $9·4$ y $10·6$ son todos $0$.
 
 ## Ejercicios
 

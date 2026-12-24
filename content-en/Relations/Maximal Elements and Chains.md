@@ -43,7 +43,7 @@ In that example, $1$ is a minimum, because it divides all of them, and therefore
 >>[!demostracion] Proof
 >> Let $a_0=a$. If $a_0$ is maximal, we are done. If not, there is an $a_1$ with $a_0 \prec a_1$. If $a_1$ is maximal, we are done, and if not, there is an $a_2$ with $a_1 \prec a_2$, and so on.
 >>
->> By transitivity, $a_i \prec a_j$ for all $i<j$. In particular, the $a_i$ are all distinct: if $a_i=a_j$ with $i<j$, we would have $a_i \prec a_j$ and $a_j \preceq a_i$, and by antisymmetry $a_i=a_j$, contradicting $a_i \neq a_j$. Since $A$ has finitely many elements, the process has to end at some maximal $a_k$, and $a \preceq a_k$.
+>> Since $\prec$ is transitive, by **partial order and strict order** in [[Order Relations]], from $a_0 \prec a_1 \prec a_2 \prec \cdots$ we get $a_i \prec a_j$ for all $i<j$. In particular, the $a_i$ are all distinct: if $a_i=a_j$ with $i<j$, we would have $a_i \prec a_j=a_i$, that is, $a_i \prec a_i$, which contradicts the irreflexivity of $\prec$. If $A$ has $n$ elements, among $a_0,a_1,\dots,a_n$ there would be $n+1$ distinct elements of $A$, which is impossible. Hence the process ends earlier, at some maximal $a_k$ with $k<n$, and $a=a_0 \preceq a_k$.
 
 In $\mathbb{N}$ the same process never ends: $0 < 1 < 2 < \cdots$ goes up forever. When the set is infinite, finding a maximal element requires another tool, which is [[Zorn's Lemma]].
 

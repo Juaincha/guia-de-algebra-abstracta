@@ -23,13 +23,23 @@ En [[Elementos algebraicos y polinomio mínimo]] calculamos dentro de un cuerpo 
 >> Sea $m \in K[x]$ irreducible de grado $n$. Sea $L$ el conjunto de los polinomios de $K[x]$ de grado menor que $n$, junto con el $0$, con la suma usual y con el producto definido como el resto de dividir el producto usual por $m$. Luego $L$ es un cuerpo, la clase $\alpha$ del polinomio $x$ cumple $m(\alpha)=0$, y $[L:K]=n$, con base $1,\alpha,\dots,\alpha^{n-1}$.
 >
 >>[!demostracion] Demostración
->> La suma y el producto son cerrados en $L$ por la **división con resto** de [[Polinomios sobre un cuerpo]]. Los axiomas de grupo de la suma y la distributividad valen porque valen para los polinomios y tomar el resto respeta sumas y productos: el resto de $f+g$ es la suma de los restos, y el resto de $f·g$ es el resto del producto de los restos, porque $f=q·m+r$ y $g=q'·m+r'$ dan $f·g=(\dots)·m+r·r'$. Por lo mismo, el producto de $L$ es asociativo y conmutativo, con neutro $1$. Falta el inverso: si $g \in L$ no es $0$, como $\deg g<n$, $m$ no divide a $g$, y por **la combinación que da uno**, $u·g+v·m=1$. Tomando restos, el resto de $u$ es un inverso de $g$ en $L$. Por último, $\alpha^n$ es el resto de $x^n$, y $m(\alpha)$ es el resto de dividir $m$ por $m$, que es $0$. Los polinomios de grado menor que $n$ son las combinaciones de $1,x,\dots,x^{n-1}$, de una única manera, así que $1,\alpha,\dots,\alpha^{n-1}$ es una base.
+>> La suma y el producto son cerrados en $L$ por la **división con resto** de [[Polinomios sobre un cuerpo]], y el producto está bien definido porque el resto es único, por la **unicidad del cociente y el resto**. Los axiomas de grupo de la suma y la distributividad valen porque valen para los polinomios y tomar el resto respeta sumas y productos: el resto de $f+g$ es la suma de los restos, y el resto de $f·g$ es el resto del producto de los restos, porque $f=q·m+r$ y $g=q'·m+r'$ dan $f·g=(\dots)·m+r·r'$. Por lo mismo, el producto de $L$ es asociativo y conmutativo, con neutro $1$. Falta el inverso: si $g \in L$ no es $0$, como $\deg g<n$, $m$ no divide a $g$, y por **la combinación que da uno**, $u·g+v·m=1$. Tomando restos, el resto de $u$ es un inverso de $g$ en $L$. Por último, $\alpha^n$ es el resto de $x^n$, y $m(\alpha)$ es el resto de dividir $m$ por $m$, que es $0$. Los polinomios de grado menor que $n$ son las combinaciones de $1,x,\dots,x^{n-1}$, de una única manera, así que $1,\alpha,\dots,\alpha^{n-1}$ es una base.
 
 En el lenguaje de la sección de anillos, $L$ es el cociente $K[x]/\langle m \rangle$, que es un cuerpo porque $\langle m \rangle$ es un ideal maximal, como se ve en [[Dominios de ideales principales]]. Con $K=\mathbb{R}$ y $m=x^2+1$, la construcción da $\mathbb{C}$. Con $K=\mathbb{Z}_p$ y $m$ de grado $n$, da un cuerpo con $p^n$ elementos.
 
 ## Ejemplos
 
 **El cuerpo de 4 elementos.** $x^2+x+1$ no tiene raíces en $\mathbb{Z}_2$, así que, por el **criterio de las raíces**, es irreducible. El cuerpo $\mathbb{F}_4=\{0,1,\alpha,\alpha+1\}$ se calcula con $\alpha^2=\alpha+1$, como en [[Polinomios irreducibles]].
+
+Veamos cómo se calcula en $\mathbb{F}_4$ siguiendo la definición del teorema: para multiplicar $\alpha·(\alpha+1)$, se multiplican los polinomios, $x·(x+1)=x^2+x$, y se toma el resto de dividir por $m=x^2+x+1$, que es $x^2+x-(x^2+x+1)=-1=1$. Así, $\alpha(\alpha+1)=1$. La regla $\alpha^2=\alpha+1$ es un atajo para lo mismo: reemplazar $\alpha^2$ por $\alpha+1$ cada vez que aparece es restar múltiplos de $m(\alpha)=0$. La tabla de multiplicar completa de los elementos distintos de $0$ es
+
+| $·$ | $1$ | $\alpha$ | $\alpha+1$ |
+| --- | --- | --- | --- |
+| $1$ | $1$ | $\alpha$ | $\alpha+1$ |
+| $\alpha$ | $\alpha$ | $\alpha+1$ | $1$ |
+| $\alpha+1$ | $\alpha+1$ | $1$ | $\alpha$ |
+
+y en cada fila aparece el $1$, así que todo elemento distinto de $0$ tiene inverso, como dice el teorema.
 
 **El cuerpo de 8 elementos.** $x^3+x+1$ es irreducible en $\mathbb{Z}_2[x]$, como vimos en un ejercicio de [[Polinomios sobre un cuerpo]]. El cuerpo $\mathbb{F}_8$ tiene los elementos $c_0+c_1\alpha+c_2\alpha^2$ con $c_i \in \mathbb{Z}_2$, y se calcula con $\alpha^3=\alpha+1$. Por ejemplo, $\alpha·(\alpha^2+1)=\alpha^3+\alpha=2\alpha+1=1$, así que $\alpha^{-1}=\alpha^2+1$.
 
@@ -56,7 +66,7 @@ La idea de la demostración se ve en un caso pequeño. Un grupo abeliano de orde
 >> Si $K$ es un cuerpo finito, el grupo $(K \setminus \{0\},·)$ es cíclico.
 >
 >>[!demostracion] Demostración
->> Sea $G=K \setminus \{0\}$, que es un grupo abeliano finito. Por el **teorema fundamental de los grupos abelianos finitos**, de [[Grupos abelianos finitos]], $G \cong \mathbb{Z}_{p_1^{n_1}} \times \cdots \times \mathbb{Z}_{p_s^{n_s}}$ con los $p_i$ primos. Supongamos que dos de esos primos fueran iguales, digamos $p_1=p_2=r$. Cada uno de esos dos factores tiene un subgrupo cíclico de orden $r$, y el producto de esos dos subgrupos da $r^2$ elementos de $G$ cuyo orden divide a $r$, es decir, $r^2$ elementos $a \in K$ con $a^r=1$. Pero esos elementos son raíces del polinomio $x^r-1$, que por la **cantidad de raíces** de [[Polinomios sobre un cuerpo]] tiene a lo más $r$ raíces, y $r^2>r$. Luego los primos $p_i$ son distintos, y aplicando varias veces **producto de grupos cíclicos**, de [[Producto directo de grupos]], el producto es cíclico. Por lo tanto $G$ es cíclico.
+>> Sea $G=K \setminus \{0\}$, que es un grupo abeliano finito. Por el **teorema fundamental de los grupos abelianos finitos**, de [[Grupos abelianos finitos]], $G \cong \mathbb{Z}_{p_1^{n_1}} \times \cdots \times \mathbb{Z}_{p_s^{n_s}}$ con los $p_i$ primos. Supongamos que dos de esos primos fueran iguales, digamos $p_1=p_2=r$. Cada uno de esos dos factores tiene un subgrupo cíclico de orden $r$, porque en $\mathbb{Z}_{r^k}$ el elemento $r^{k-1}$ tiene orden $r$, y el producto de esos dos subgrupos da $r^2$ elementos de $G$ cuyo orden divide a $r$, es decir, $r^2$ elementos $a \in K$ con $a^r=1$. Pero esos elementos son raíces del polinomio $x^r-1$, que por la **cantidad de raíces** de [[Polinomios sobre un cuerpo]] tiene a lo más $r$ raíces, y $r^2>r$. Luego los primos $p_i$ son distintos, y aplicando varias veces **producto de grupos cíclicos**, de [[Producto directo de grupos]], el producto es cíclico. Por lo tanto $G$ es cíclico.
 
 Un generador de $K \setminus \{0\}$ se llama **elemento primitivo**. En $\mathbb{F}_9$, $1+i$ es primitivo, pero $i$ no lo es, porque $i^4=1$. En $\mathbb{F}_8$, como el grupo tiene orden $7$, que es primo, todo elemento distinto de $0$ y de $1$ es primitivo, por **grupos de orden primo** de [[Clases laterales y teorema de Lagrange]].
 

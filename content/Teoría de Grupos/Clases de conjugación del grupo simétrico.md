@@ -39,6 +39,14 @@ Por ejemplo, en $S_4$, la permutación $(1\,3)$ tiene tipo $2+1+1$, porque adem�
 >> $$
 >> Como tienen el mismo tipo, en cada lista aparece cada número de $1$ a $n$ exactamente una vez, en la misma posición que su correspondiente de la otra lista. La función $\sigma(a_i)=b_i$ es entonces una permutación, y por el teorema anterior $\sigma\alpha\sigma^{-1}=\beta$.
 
+Veamos la segunda parte con un ejemplo en $S_5$. Sean $\alpha=(1\,2\,3)(4\,5)$ y $\beta=(2\,5\,4)(1\,3)$, que tienen tipo $3+2$. Escribiendo los números de los ciclos de $\alpha$ arriba y los de $\beta$ abajo, en el mismo orden,
+
+$$
+\begin{array}{ccccc} 1 & 2 & 3 & 4 & 5 \\ 2 & 5 & 4 & 1 & 3 \end{array}
+$$
+
+la permutación que manda cada número de arriba en el de abajo es $\sigma=(1\,2\,5\,3\,4)$. Por la **conjugación de un ciclo**, $\sigma\alpha\sigma^{-1}=(\sigma(1)\,\sigma(2)\,\sigma(3))(\sigma(4)\,\sigma(5))=(2\,5\,4)(1\,3)=\beta$. La $\sigma$ no es única: escribiendo $\beta$ como $(5\,4\,2)(3\,1)$, con los ciclos empezados en otro número, la misma receta da otra permutación que también sirve.
+
 ![[representaciones-young-4.svg|Cinco diagramas de casillas: una fila de cuatro, una fila de tres con una casilla debajo, dos filas de dos, una fila de dos con dos casillas debajo, y una columna de cuatro, rotulados 4, 3+1, 2+2, 2+1+1 y 1+1+1+1|560]]
 
 *Las cinco particiones de $4$, dibujadas como **diagramas de Young**: una fila de casillas por cada sumando, de la más larga a la más corta.*
@@ -69,6 +77,8 @@ Para $S_4$:
 | $4$ | $(1\,2\,3\,4)$ | $\frac{24}{4}=6$ |
 
 Los tamaños suman $1+6+3+8+6=24$, como deben.
+
+El denominador de la fórmula tiene un significado propio. Por el **tamaño de una clase de conjugación** de [[Ecuación de clases y centro de un grupo]], $|\mathrm{cl}(\alpha)|=\frac{n!}{|C_{S_n}(\alpha)|}$, así que $\prod_k k^{m_k}m_k!$ es el orden del centralizador de una permutación de ese tipo: la cantidad de permutaciones que conmutan con ella. Por ejemplo, para $\alpha=(1\,2\,3)(4\,5)$ en $S_5$ da $3·2=6$, y en efecto $\alpha$ conmuta con las seis permutaciones $\gamma\delta$ con $\gamma \in \langle(1\,2\,3)\rangle$ y $\delta \in \langle(4\,5)\rangle$: girar el ciclo de largo $3$ e intercambiar o no los dos números del otro ciclo. Son las mismas repeticiones que se dividen en la demostración.
 
 ## Ejercicios
 

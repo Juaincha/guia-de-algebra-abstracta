@@ -19,6 +19,19 @@ If $R$ is a field, these are the linear maps. If $R=\mathbb{Z}$, the second cond
 - **Multiplying by a scalar.** For $a \in R$, the map $M \to M$, $m \mapsto am$, is a homomorphism, because $a(rm)=r(am)$ since $R$ is commutative.
 - **Sending $1$ to an element.** For $m \in M$, the map $R \to M$, $r \mapsto rm$, is a homomorphism, and its image is the cyclic submodule $\langle m \rangle$.
 
+## Homomorphisms between modules of operators
+
+In modules that come from an operator, as in [[Definition of a Module]], the condition on scalars has a concrete meaning. Let $V$ and $W$ be vector spaces over $K$, with operators $T: V \to V$ and $S: W \to W$, and their $K[x]$-modules.
+
+>[!general] Homomorphisms that commute with the operator
+>>[!teorema] Theorem
+>> A map $\varphi: V \to W$ is a homomorphism of $K[x]$-modules if and only if it is linear and $\varphi \circ T=S \circ \varphi$.
+>
+>>[!demostracion] Proof
+>> If $\varphi$ is a homomorphism, it respects multiplication by the constants of $K$, so it is linear, and with $r=x$, the condition $\varphi(x·v)=x·\varphi(v)$ says $\varphi(T(v))=S(\varphi(v))$. Conversely, if $\varphi \circ T=S \circ \varphi$, then $\varphi \circ T^2=S \circ \varphi \circ T=S^2 \circ \varphi$, and so $\varphi \circ T^k=S^k \circ \varphi$ for every $k$. Since $\varphi$ is linear, for $f=\sum c_kx^k$ we get $\varphi(f(T)v)=\sum c_k\varphi(T^kv)=\sum c_kS^k(\varphi(v))=f(S)\varphi(v)$.
+
+In particular, if $V=W=K^n$ and the operators are matrices $A$ and $B$, a module isomorphism is an invertible matrix $P$ with $PA=BP$, that is, $B=PAP^{-1}$. So **the modules of $A$ and of $B$ are isomorphic if and only if $A$ and $B$ are similar**. For example, with $A=\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}$, $B=\begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ and $P=\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$, one checks that $PA=BP=\begin{pmatrix} 2 & 3 \\ 0 & 3 \end{pmatrix}$. This observation is what turns questions about similarity of matrices into questions about modules, in [[Matrices and Canonical Forms]].
+
 ## Kernel and image
 
 >[!general] The kernel and the image are submodules

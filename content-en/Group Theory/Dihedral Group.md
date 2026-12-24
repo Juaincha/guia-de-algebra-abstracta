@@ -19,9 +19,23 @@ Now, if we call $s_A$ the reflection across the axis through vertex $A$ and the 
 
 *The rotation $r$ turns the pentagon 72° counterclockwise. The reflection $s_A$ is across the axis through $A$, and $s_{AB}$ is across the one through the midpoint of $\overline{AB}$.*
 
-An important observation is that reflecting across the axis through any vertex and the center is equivalent to doing a series of rotations and then reflecting across the axis through $A$ and the center. For example, in the pentagon in the figure, $s_B = s_A \circ r^{3}$ (check it yourself!). To avoid working with so many symbols, we don't write the composition symbol, and we assume that if two elements are written next to each other, we have to compose them. This is called juxtaposition. So we have $s_B=s_A \: r^{3}$. In the same way, we can get $s_C =s_A \: r$, $s_{AB}=s_Ar^4$, and so on. This is not a proof, but it suggests that every reflection can be written as a combination of rotations and $s_A$. That is why what we usually do is forget about the other reflections and call $s_A=s$.
+An important observation is that reflecting across the axis through any vertex and the center is equivalent to doing a series of rotations and then reflecting across the axis through $A$ and the center. For example, in the pentagon in the figure, $s_B = s_A \circ r^{3}$. To check it, let's follow vertices $A$ and $B$. The rotation $r^3$ takes $A$ to the position of $D$, and $s_A$ swaps the position of $D$ with that of $C$, so $s_A \circ r^3$ leaves $A$ where $C$ was, just like $s_B$. Likewise, $r^3$ takes $B$ to the position of $E$, and $s_A$ brings it back to the position of $B$, so $B$ does not move, just like with $s_B$. Following two neighboring vertices is enough, because a symmetry is determined by where it leaves them. To avoid working with so many symbols, we don't write the composition symbol, and we assume that if two elements are written next to each other, we have to compose them. This is called juxtaposition. So we have $s_B=s_A \: r^{3}$. In the same way, we can get $s_C =s_A \: r$, $s_{AB}=s_Ar^4$, and so on. This is not a proof, but it suggests that every reflection can be written as a combination of rotations and $s_A$. That is why what we usually do is forget about the other reflections and call $s_A=s$.
 
 With all this, the set of all rotations and reflections of the $n$-gon is $\{e,r,r^2,\dots,s_A,s_{AB},\dots\}=\{e,r,r^2,\dots,r^{n-1},s,sr,sr^2,\dots,sr^{n-1}\}$. The powers of $r$ go up to $r^{n-1}$ because $r^n=e$, and therefore, for any $k$, $r^{n+k}=r^k$, so going beyond $r^{n-1}$ gives a power of $r$ that had already appeared in the set.
+
+## How many symmetries there are
+
+The list above has $2n$ names. Let's see that they correspond to $2n$ different symmetries and that there are no others, so that $D_n$ has exactly $2n$ elements.
+
+First, a symmetry is determined by where it leaves two neighboring vertices, such as $A$ and $B$. A symmetry does not deform the polygon, so two vertices joined by an edge are still joined by an edge. If we know where $A$ and $B$ end up, vertex $C$, which is the other neighbor of $B$, has to end up in the other position neighboring that of $B$. With $C$ placed, the same happens with $D$, which is the other neighbor of $C$, and so on until we go around the whole polygon.
+
+Now let's count. Vertex $A$ can end up in any of the $n$ positions. Once $A$ is placed, vertex $B$ has to end up in one of the two neighboring positions. So there are at most $n·2=2n$ symmetries.
+
+![[grupo-diedral-contar-simetrias.svg|Three pentagons with the vertices A, B, C, D and E in colored circles and a gray arrow in the center; in the second and the third, A is in the same corner and B in different neighboring corners, and the arrow of the third turns the other way|640]]
+
+*On the left, the original pentagon. In the center, after $r^2$, and on the right, after the reflection $s_B$. In both cases $A$ ended up in the same corner, but $B$ ended up in different neighbors. With $r^2$ the letters are still read counterclockwise, as the gray arrow indicates, and with $s_B$ they are read clockwise. Once $A$ and $B$ are placed, the other letters are forced.*
+
+Finally, the $2n$ elements of the list are distinct. The rotations $e,r,\dots,r^{n-1}$ are distinct from each other, because they move $A$ to different positions. Rotations keep the counterclockwise direction in which $A,B,C,\dots$ are read, while $s$ reverses it, so each $sr^k$ also reverses it, and no $sr^k$ is a rotation. And if $sr^j=sr^k$, multiplying by $s$ on the left and using $s^2=e$, we get $r^j=r^k$. Therefore $D_n$ has exactly $2n$ elements: the pentagon has $10$ symmetries and the triangle, as we saw in [[Introduction]], has $6$.
 
 ## A mixed property
 
@@ -32,6 +46,8 @@ One fundamental property of the dihedral group remains, and it is easier to expl
 *On top we apply $s$, $r$ and $s$, in that order, and below we apply $r^{-1}$. Both paths end the same way, so $srs=r^{-1}$.*
 
 Reflecting, rotating and reflecting again gives the same as rotating in the opposite direction. That is, $srs=r^{-1}$. With this we have three fundamental properties of rotations and reflections: $r^n=e$, $s^2=e$ and $srs=r^{-1}$, with which the dihedral group can be described completely. For example, in $D_3$, to compute $(sr)(sr^2)$ we don't need to move the triangle: regrouping, $(sr)(sr^2)=(srs)r^2=r^{-1}r^2=r$. The three rules let us reduce any product to the form $r^k$ or $sr^k$.
+
+An immediate consequence is that $D_n$ is not abelian when $n \geq 3$. Multiplying $srs=r^{-1}$ by $s$ on the left and using $s^2=e$, we get $rs=sr^{-1}$. If $rs=sr$, we would have $sr=sr^{-1}$, and multiplying by $s$ on the left again, $r=r^{-1}$, that is, $r^2=e$. But $r^2$ moves each vertex two positions, so it is not $e$ when $n \geq 3$. In words: rotating and then reflecting is not the same as reflecting and then rotating.
 
 ## Proof with complex numbers
 

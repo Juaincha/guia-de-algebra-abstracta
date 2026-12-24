@@ -35,6 +35,14 @@ The infinite version also holds: $L/K$ is finite if and only if $L/F$ and $F/K$ 
 
 This gives a quick way to prove that a number is not in a field. For example, $\sqrt[3]{2} \notin \mathbb{Q}(\sqrt{2})$: its degree over $\mathbb{Q}$ is $3$, which does not divide $[\mathbb{Q}(\sqrt{2}):\mathbb{Q}]=2$.
 
+**A polynomial that stays irreducible.** The tower law also helps to see that a polynomial does not factor over a larger field, without looking for factors. Let us see that $x^3-2$, which is irreducible over $\mathbb{Q}$, is still irreducible over $F=\mathbb{Q}(\sqrt{2})$. Let $E=\mathbb{Q}(\sqrt{2},\sqrt[3]{2})$. Since $E$ contains $\mathbb{Q}(\sqrt{2})$ and $\mathbb{Q}(\sqrt[3]{2})$, of degrees $2$ and $3$, by the tower law both numbers divide $[E:\mathbb{Q}]$, so $6 \mid [E:\mathbb{Q}]$. On the other hand, $E=F(\sqrt[3]{2})$ and $\sqrt[3]{2}$ is a root of $x^3-2 \in F[x]$, so its degree over $F$ is at most $3$, and
+
+$$
+[E:\mathbb{Q}]=[E:F]·[F:\mathbb{Q}] \leq 3·2=6.
+$$
+
+So $[E:\mathbb{Q}]=6$ and $[E:F]=3$. The minimal polynomial of $\sqrt[3]{2}$ over $F$ then has degree $3$ and divides $x^3-2$, so it is $x^3-2$, which is therefore irreducible over $F$. Doing this by hand would require checking that $x^3-2$ has no roots of the form $a+b\sqrt{2}$.
+
 ## The example of Q(√2, √3)
 
 Let $L=\mathbb{Q}(\sqrt{2},\sqrt{3}) \subseteq \mathbb{R}$, the smallest subfield that contains $\mathbb{Q}$, $\sqrt{2}$ and $\sqrt{3}$. It can be built in two steps: $L=F(\sqrt{3})$ with $F=\mathbb{Q}(\sqrt{2})$.
@@ -49,7 +57,17 @@ $$
 1,\quad \sqrt{2},\quad \sqrt{3},\quad \sqrt{2}\sqrt{3}=\sqrt{6}.
 $$
 
-So every element of $\mathbb{Q}(\sqrt{2},\sqrt{3})$ can be written in a unique way as $a+b\sqrt{2}+c\sqrt{3}+d\sqrt{6}$ with $a,b,c,d \in \mathbb{Q}$.
+![[cuerpos-torre-base-de-productos.svg|A multiplication table with 1 and root of 2 in the rows, 1 and root of 3 in the columns, and in the four cells the products 1, root of 3, root of 2 and root of 6|340]]
+
+*The basis from the tower law as a multiplication table: the rows, in blue, are the basis $1,\sqrt{2}$ of $F$ over $\mathbb{Q}$; the columns, in orange, are the basis $1,\sqrt{3}$ of $L$ over $F$; the four turquoise cells form the basis of $L$ over $\mathbb{Q}$.*
+
+So every element of $\mathbb{Q}(\sqrt{2},\sqrt{3})$ can be written in a unique way as $a+b\sqrt{2}+c\sqrt{3}+d\sqrt{6}$ with $a,b,c,d \in \mathbb{Q}$. For example, the element $w=(1+\sqrt{2})·1+(3-\sqrt{2})·\sqrt{3}$ has coordinates $1+\sqrt{2}$ and $3-\sqrt{2}$ in the basis $1,\sqrt{3}$ over $F$; expanding each coordinate in the basis $1,\sqrt{2}$, as in the proof,
+
+$$
+w=1+\sqrt{2}+3\sqrt{3}-\sqrt{2}\sqrt{3}=1·1+1·\sqrt{2}+3·\sqrt{3}+(-1)·\sqrt{6},
+$$
+
+so its coordinates over $\mathbb{Q}$ are $(1,1,3,-1)$.
 
 ![[cuerpos-torre-raiz-2-raiz-3.svg|A diagram with Q at the bottom, Q of root 2, Q of root 6 and Q of root 3 in the middle, and Q of root 2 and root 3 at the top; each line joining two fields carries the number 2|460]]
 
@@ -70,4 +88,4 @@ So every element of $\mathbb{Q}(\sqrt{2},\sqrt{3})$ can be written in a unique w
 >[!ejercicio] Exercise
 > Let $K \subseteq F \subseteq L$ be fields. Prove that if $[L:K]$ is finite, then $[L:F]$ and $[F:K]$ are finite too.
 >>[!demostracion]- Solution
->> $F$ is a subspace of $L$ over $K$, and a space of dimension $[L:K]$ has no more than $[L:K]$ independent vectors, by the **exchange lemma**. Taking in $F$ an independent list that is as long as possible, every other $u \in F$ is a combination of it, because otherwise, adding $u$ would keep it independent. So that list is a basis, and $[F:K] \leq [L:K]$. Moreover, a basis of $L$ over $K$ also spans $L$ over $F$, because $K \subseteq F$, and by **from a spanning list we get a basis**, $[L:F] \leq [L:K]$.
+>> $F$ is a subspace of $L$ over $K$, as in [[Vector Spaces over a Field]], and a space of dimension $[L:K]$ has no more than $[L:K]$ independent vectors, by the **exchange lemma**. Taking in $F$ an independent list that is as long as possible, every other $u \in F$ is a combination of it, because otherwise, adding $u$ would keep it independent. So that list is a basis, and $[F:K] \leq [L:K]$. Moreover, a basis of $L$ over $K$ also spans $L$ over $F$, because $K \subseteq F$, and by **from a spanning list we get a basis**, $[L:F] \leq [L:K]$.

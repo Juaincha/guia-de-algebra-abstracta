@@ -10,7 +10,7 @@ description: "The definition of a group with its four axioms, the two-sidedness 
 > 3. There exists an $e \in G$ such that, for all $a \in G$, $e·a=a$. $e$ is called the **identity element**.
 > 4. For every $a \in G$ there exists a $b \in G$ such that $b·a=e$, where $e$ is given by the previous axiom. $b$ is denoted $a^{-1}$ and is called the **inverse**. In [[Basic Properties]] we will prove that this $b$ is unique, which justifies giving it a name of its own.
 
-A binary operation is simply an operation that takes two elements and returns a result. When the group is $G$ and the operation is $·$, the group is denoted $(G,·)$. Usually, when the group is abstract, $·$ is called multiplication or simply the operation. Several properties follow from this definition. It is very important to keep in mind that if $a=b$, then we can apply the substitution rule, since they are exactly the same object, and we can also perform the same operation on both sides.
+A binary operation is simply an operation that takes two elements and returns a result. More precisely, it is a rule that assigns to each ordered pair $(a,b)$ of elements a unique result, which we write $a·b$. The order of the pair matters: $a·b$ and $b·a$ are, in principle, two different results. When the group is $G$ and the operation is $·$, the group is denoted $(G,·)$. Usually, when the group is abstract, $·$ is called multiplication or simply the operation. Several properties follow from this definition. It is very important to keep in mind that if $a=b$, then we can apply the substitution rule, since they are exactly the same object, and we can also perform the same operation on both sides.
 
 Before going on, it is worth noticing something odd about this definition: the identity and the inverse are only required on the left, with $e·a=a$ and $b·a=e$. With numbers we are used to order not mattering, but with the symmetries of the triangle it does matter: doing $r$ and then $s$ is not the same as doing $s$ and then $r$. So one may wonder whether a $b$ with $b·a=e$ also satisfies $a·b=e$. The two theorems that follow show that it does, using only the four axioms. The key idea is to apply the inverse axiom twice: once to $a$, to get $b$, and once more to $b$, to get a $c$ with $c·b=e$.
 
@@ -32,7 +32,7 @@ Before going on, it is worth noticing something odd about this definition: the i
 
 In the definition of a group given above, the inverse and the identity were defined on the left. We have just shown that with that definition one can prove the two-sidedness of both the inverse and the identity, and it is trivial that the two-sidedness of the inverse and the identity gives the one-sided property of the inverse and the identity. Hence we can state that defining groups with a left inverse and a left identity is **equivalent** to defining groups with a two-sided inverse and identity.
 
-The right-sided case remains, which for now we take for granted. That is, the axiomatization with a right inverse and a right identity also lets us prove two-sidedness. If you want more rigor, prove it yourself! *Hint: the argument is identical, but with everything done in mirror image.*
+The right-sided case remains, that is, that the axiomatization with a right inverse and a right identity also lets us prove two-sidedness. The argument is identical, but with everything done in mirror image: every time we multiplied on the left before, we now multiply on the right. I encourage you to try it before reading the solution.
 
 >[!ejercicio] Exercise
 > Define a group as a set $G$ together with a binary operation $·$ on $G$ that satisfies:
@@ -42,6 +42,13 @@ The right-sided case remains, which for now we take for granted. That is, the ax
 > 4. For every $a \in G$ there exists a $b \in G$ such that $a·b=e$.
 >
 > Show that under this definition one can prove the two-sidedness of the inverse and of the identity.
+>
+>>[!demostracion]- Solution
+>> Let $e$ be the right identity of axiom 3. Let $a \in G$, and let $b \in G$ be such that $a·b=e$, which exists by axiom 4. Applying axiom 4 to $b$, there exists a $c \in G$ such that $b·c=e$.
+>>
+>> First, the inverse. By axiom 3, $b·e=b$, and substituting $e=a·b$, we get $b·(a·b)=b$. Multiplying both sides by $c$ on the right, $(b·(a·b))·c=b·c=e$. On the other hand, using associativity twice, $(b·(a·b))·c=b·((a·b)·c)=b·(a·(b·c))$, and since $b·c=e$, this is $b·(a·e)=b·a$. Hence $b·a=e$. Since we already knew that $a·b=e$, the right inverse is also a left inverse.
+>>
+>> Now, the identity. Substituting $e=a·b$ and using associativity, $e·a=(a·b)·a=a·(b·a)$. By what we just proved, $b·a=e$, so $a·(b·a)=a·e=a$. Hence $e·a=a$, and together with $a·e=a$, the right identity is also a left identity. Since $a$ is arbitrary, we have the two-sidedness of the inverse and of the identity.
 
 With that out of the way, we can state that these three definitions of a group are equivalent, where the equivalence with the right-sided definition is precisely the previous exercise:
 
@@ -67,6 +74,19 @@ With that out of the way, we can state that these three definitions of a group a
 > 4. For every $a \in G$ there exists a $b \in G$ such that $b·a=a·b=e$.
 
 Sometimes it can be useful to use either the left-sided or the right-sided definition to identify a group, since properties are sometimes easier to spot on one side than on the other.
+
+What we cannot do is mix the sides, asking for a left identity and a right inverse. Let's look at an example. Let $G=\{p,q\}$ with the operation $x·y=y$, that is, the result is always the second factor:
+
+$$
+\begin{array}{c|cc}
+· & p & q \\
+\hline
+p & p & q \\
+q & p & q
+\end{array}
+$$
+
+This operation is associative, because $(x·y)·z=z$ and $x·(y·z)=y·z=z$. The element $p$ is a left identity, because $p·y=y$ for all $y$. And every element has a right inverse with respect to $p$, because $x·p=p$ for all $x$. However, it is not a group: if it were, it would have a two-sided identity $e$, which would satisfy $q·e=q$. But $q·e=e$, so $e=q$, and then $p·e=p·q=q \neq p$, so $e$ would not be a right identity. The proofs of two-sidedness work precisely because the identity and the inverse are on the same side.
 
 ## Examples of group proofs
 

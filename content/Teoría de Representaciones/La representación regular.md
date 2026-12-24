@@ -32,9 +32,11 @@ La **representación regular** es la de $G$ actuando sobre sí mismo por la izqu
 
 Una de las $U_i$ es siempre la representación trivial, de grado $1$, así que la suma tiene un término $1$.
 
+Que toda irreducible aparezca al menos una vez también se puede ver sin caracteres. Sea $U$ irreducible y $u \in U$ con $u \neq 0$. La función lineal $T$ de la representación regular en $U$ dada por $T(e_x)=x·u$ es un homomorfismo de representaciones, porque $T(g·e_x)=T(e_{gx})=(gx)·u=g·T(e_x)$. Su imagen es el subespacio generado por los $x·u$, que es todo $U$ por un ejercicio de [[Subrepresentaciones y teorema de Maschke]]. Su núcleo es invariante, y por el **complemento invariante** tiene un complemento invariante $W'$. En $W'$, $T$ es inyectiva y sigue llegando a todo $U$, así que $W'$ es una copia de $U$ dentro de la representación regular. Lo que agregan los caracteres es la cantidad exacta de copias, $d$.
+
 ## Ejemplos
 
-- **$S_3$.** Ya conocemos tres irreducibles: la trivial y el signo, de grado $1$, y la del triángulo, de grado $2$, que es irreducible por un ejemplo de [[Relaciones de ortogonalidad]]. Como $1^2+1^2+2^2=6=|S_3|$, no hay más.
+- **$S_3$.** Ya conocemos tres irreducibles: la trivial y el signo, de grado $1$, y la del triángulo, de grado $2$, que es irreducible por un ejemplo de [[Relaciones de ortogonalidad]]. Como $1^2+1^2+2^2=6=|S_3|$, no hay más. El teorema dice además que el carácter regular es $\chi_{\mathrm{triv}}+\chi_{\mathrm{sgn}}+2\chi_3$, y se puede comprobar clase por clase: en $e$ da $1+1+2·2=6$, en las transposiciones $1-1+2·0=0$, y en los $3$-ciclos $1+1+2·(-1)=0$, que son los valores de $\chi_{\mathrm{reg}}$.
 - **Grupos abelianos.** Por el [[Lema de Schur]], todas las irreducibles tienen grado $1$, así que hay exactamente $|G|$ de ellas.
 - **Grupos de orden $8$ no abelianos.** Si $G$ es $D_4$ o $Q_8$, los grados cumplen $\sum d_i^2=8$ con algún $d_i=1$ y no todos $1$, porque si todos fueran $1$, las matrices $\rho(g)$ de cada irreducible conmutarían entre sí, y como la representación regular es fiel y equivale a una suma de ellas, $G$ sería abeliano. La única posibilidad es $1+1+1+1+4=8$: cuatro irreducibles de grado $1$ y una de grado $2$.
 

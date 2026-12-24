@@ -22,6 +22,8 @@ $$
 
 In $\mathbb{Z}_3$, with $\omega=e^{2\pi i/3}$, the trivial character $(1,1,1)$ and the character $(1,\omega,\omega^2)$ give $\frac{1}{3}(1+\overline{\omega}+\overline{\omega^2})=0$, because the three cube roots of unity add up to $0$. The theorem says that this is no coincidence: distinct irreducible characters are always perpendicular.
 
+The idea of the proof is the averaging from [[Subrepresentations and Maschke's Theorem]]. If we take any linear map $A$ between the spaces of two representations and average it over the group, we get a homomorphism of representations. By [[Schur's Lemma]], between non-equivalent irreducibles the only homomorphism is $0$, and from an irreducible to itself there are only multiples of the identity. When we write these two statements entry by entry, sums over $G$ of products of matrix entries appear, and adding up the diagonal ones we get the traces, that is, the characters.
+
 ## The Theorem
 
 >[!general] Orthogonality of characters
@@ -75,6 +77,17 @@ $$
 $$
 
 and the representation of the triangle is irreducible. The permutation character takes the values $3,1,0$, so its product with the trivial one is $\frac{1}{6}(3+3+0)=1$ and with the triangle one it is $\frac{1}{6}(6+0+0)=1$: it contains each of them once, as we already knew.
+
+**An example without knowing the answer.** $S_3$ permutes the variables of polynomials in $x_1,x_2,x_3$, and in particular it acts on the space of dimension $6$ with basis $x_1^2,x_2^2,x_3^2,x_1x_2,x_1x_3,x_2x_3$, sending each monomial to another monomial. It is a permutation representation, so its character counts the fixed monomials:
+- The identity fixes all $6$.
+- $(1\,2)$ fixes $x_3^2$ and $x_1x_2$, and swaps $x_1^2$ with $x_2^2$ and $x_1x_3$ with $x_2x_3$: its value is $2$.
+- $(1\,2\,3)$ fixes no monomial: its value is $0$.
+
+With the character $(6,2,0)$, on classes of sizes $1,3,2$,
+$$
+\langle \chi,\chi_{\mathrm{triv}} \rangle=\tfrac{1}{6}(6+6+0)=2, \qquad \langle \chi,\chi_{\mathrm{sgn}} \rangle=\tfrac{1}{6}(6-6+0)=0, \qquad \langle \chi,\chi_3 \rangle=\tfrac{1}{6}(12+0+0)=2.
+$$
+Thus the space is two copies of the trivial representation plus two copies of the triangle one, and the degrees match: $2·1+2·2=6$. The two copies of the trivial one can be taken to be the lines spanned by $x_1^2+x_2^2+x_3^2$ and by $x_1x_2+x_1x_3+x_2x_3$, which do not change when the variables are permuted, but the computation gave the number of copies without having to find them.
 
 ## Exercises
 

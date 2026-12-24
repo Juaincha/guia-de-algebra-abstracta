@@ -21,6 +21,20 @@ Por ejemplo, $\mathbb{Q}$ es un subcuerpo de $\mathbb{R}$, y $\mathbb{R}$ es un 
 >> - _Sentido $\Rightarrow$_: Si $K$ es un subcuerpo, su $1$ es un neutro multiplicativo dentro de $L$, así que, por la unicidad del neutro en el grupo $(L \setminus \{0\},·)$, es el $1$ de $L$. Como $K$ es un cuerpo con las operaciones de $L$, es cerrado bajo la resta y bajo la división por elementos distintos de $0$.
 >> - _Sentido $\Leftarrow$_: Por la condición 2 y el **criterio en un paso** de [[Subgrupos]], en notación aditiva, $(K,+)$ es un subgrupo de $(L,+)$, porque $K$ no es vacío. Como $1 \in K$ y $1 \neq 0$, el conjunto $K \setminus \{0\}$ no es vacío, y por la condición 3 y el mismo criterio, $(K \setminus \{0\},·)$ es un subgrupo de $(L \setminus \{0\},·)$. Ambos son abelianos porque los de $L$ lo son, y la distributividad se hereda. Por lo tanto $K$ es un cuerpo con las operaciones de $L$.
 
+En el criterio no aparece el producto, pero se deduce: si $a,b \in K$ con $b \neq 0$, por la condición 3, $b^{-1}=1·b^{-1} \in K$, y otra vez por la condición 3, $a·b=a·(b^{-1})^{-1} \in K$. Si $b=0$, $a·b=0=1-1 \in K$.
+
+**Dos no-ejemplos.** El criterio sirve también para ver que algo **no** es un subcuerpo, mostrando qué condición falla.
+
+El primero es $\mathbb{Z} \subseteq \mathbb{Q}$, que cumple las condiciones 1 y 2, pero no la 3: $1·2^{-1}=\frac{1}{2} \notin \mathbb{Z}$.
+
+El segundo es más sutil. Sea $\alpha=\sqrt[3]{2}$ y sea $S=\{a+b\alpha \mid a,b \in \mathbb{Q}\} \subseteq \mathbb{R}$. Contiene a $1$ y es cerrado bajo restas, pero no bajo productos, así que, por lo anterior, tampoco cumple la condición 3. En efecto, $\alpha·\alpha=\sqrt[3]{4}$, y si fuera $\alpha^2=a+b\alpha$ con $a,b \in \mathbb{Q}$, multiplicando por $\alpha$ y usando $\alpha^3=2$,
+
+$$
+2=a\alpha+b\alpha^2=a\alpha+b(a+b\alpha)=ab+(a+b^2)\alpha.
+$$
+
+El número $\alpha$ es irracional, por un argumento como el de $\sqrt{2}$ más abajo, así que tiene que ser $a+b^2=0$, porque si no, $\alpha=\frac{2-ab}{a+b^2}$ sería racional. Entonces $a=-b^2$ y $2=ab=-b^3$, así que $(-b)^3=2$ y $\alpha=-b$ sería racional, una contradicción. Para tener un cuerpo hay que agregar también $\sqrt[3]{4}$, como veremos en [[Elementos algebraicos y polinomio mínimo]].
+
 ## El ejemplo de Q(√2)
 
 Sea $\mathbb{Q}(\sqrt{2})=\{a+b\sqrt{2} \mid a,b \in \mathbb{Q}\} \subseteq \mathbb{R}$. Es un subcuerpo de $\mathbb{R}$, y es el ejemplo más sencillo de un cuerpo estrictamente entre $\mathbb{Q}$ y $\mathbb{R}$.
@@ -85,13 +99,27 @@ Así, un homomorfismo de cuerpos $\varphi: K \to L$ siempre identifica a $K$ con
 - **Conjugación compleja.** La función $\mathbb{C} \to \mathbb{C}$, $z \mapsto \overline{z}$, es un automorfismo de $\mathbb{C}$, porque $\overline{z+w}=\overline{z}+\overline{w}$, $\overline{zw}=\overline{z}·\overline{w}$, $\overline{1}=1$, y es su propia inversa.
 - **Conjugación en $\mathbb{Q}(\sqrt{2})$.** La función $\sigma(a+b\sqrt{2})=a-b\sqrt{2}$ es un automorfismo de $\mathbb{Q}(\sqrt{2})$, como se verifica abajo.
 
-La función $\sigma$ respeta la suma claramente, y también el producto:
+Antes de verificar nada, hay que ver que $\sigma$ está bien definida: la fórmula lee los números $a$ y $b$ de la escritura $a+b\sqrt{2}$, así que esa escritura tiene que ser única. Lo es: si $a+b\sqrt{2}=c+d\sqrt{2}$ con $b \neq d$, entonces $\sqrt{2}=\frac{a-c}{d-b}$ sería racional; luego $b=d$, y entonces $a=c$. Con eso, $\sigma$ respeta la suma, porque
+
+$$
+\sigma\big((a+b\sqrt{2})+(c+d\sqrt{2})\big)=(a+c)-(b+d)\sqrt{2}=(a-b\sqrt{2})+(c-d\sqrt{2}),
+$$
+
+y también el producto:
 
 $$
 \sigma\big((a+b\sqrt{2})(c+d\sqrt{2})\big)=(ac+2bd)-(ad+bc)\sqrt{2}=(a-b\sqrt{2})(c-d\sqrt{2}).
 $$
 
 Además $\sigma(1)=1$ y $\sigma(\sigma(x))=x$, así que es biyectiva. Notemos que $\sigma$ intercambia $\sqrt{2}$ y $-\sqrt{2}$, las dos raíces de $x^2-2$: desde $\mathbb{Q}$, son indistinguibles.
+
+**Los homomorfismos mandan raíces en raíces.** Esto no es una casualidad de $\sigma$. Sea $\varphi: \mathbb{Q}(\sqrt{2}) \to \mathbb{R}$ cualquier homomorfismo de cuerpos. Con la misma demostración del segundo ejercicio de abajo, $\varphi$ deja fijo a cada racional: $\varphi(1)=1$ obliga a $\varphi(n)=n$ para los enteros, y luego $\varphi\left(\frac{m}{n}\right)=\frac{m}{n}$. Entonces
+
+$$
+\varphi(\sqrt{2})^2=\varphi(\sqrt{2}·\sqrt{2})=\varphi(2)=2,
+$$
+
+así que $\varphi(\sqrt{2})$ es una raíz de $x^2-2$, es decir, $\sqrt{2}$ o $-\sqrt{2}$. Y como $\varphi(a+b\sqrt{2})=a+b\,\varphi(\sqrt{2})$, el homomorfismo queda determinado por esa elección: es la identidad o es $\sigma$. Así, hay exactamente dos homomorfismos de $\mathbb{Q}(\sqrt{2})$ en $\mathbb{R}$. Contar los homomorfismos de un cuerpo mirando a dónde pueden ir las raíces es la idea de partida de la [[Teoría de Galois/index|Teoría de Galois]].
 
 ## Ejercicios
 

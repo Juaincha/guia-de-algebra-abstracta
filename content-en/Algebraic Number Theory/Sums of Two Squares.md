@@ -20,6 +20,14 @@ n \text{ is a sum of two squares} \iff n=N(\alpha) \text{ for some } \alpha \in 
 $$
 Writing $n=a^2+b^2$ is the same as finding $\alpha=a+bi$ of norm $n$.
 
+So the multiplicativity of the norm says that **the product of two sums of two squares is a sum of two squares**. Written in coordinates, with $(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, it is the identity
+
+$$
+(a^2+b^2)(c^2+d^2)=(ac-bd)^2+(ad+bc)^2,
+$$
+
+which can be checked by expanding, but which with $\mathbb{Z}[i]$ there is no need to guess. For example, $5=1^2+2^2$ and $13=2^2+3^2$, and the identity gives $65=(2-6)^2+(3+4)^2=4^2+7^2$. Using $c-di$ instead of $c+di$, which also has norm $13$, we get another one: $65=(2+6)^2+(4-3)^2=8^2+1^2$. This is the underlying reason why a number with several prime factors has several representations, as we will see when we count them.
+
 ## Which ones are sums of two squares
 
 >[!general] The numbers that are sums of two squares

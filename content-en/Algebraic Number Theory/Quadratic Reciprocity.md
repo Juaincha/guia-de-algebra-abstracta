@@ -31,6 +31,8 @@ For example, is $7$ a square modulo $11$? Since $7$ and $11$ are both $\equiv 3 
 >> $$
 >> Since $h!$ is not a multiple of $p$, it can be canceled: $a^h \equiv (-1)^\mu$. By Euler's criterion, $\left(\frac{a}{p}\right)=(-1)^\mu$.
 
+An example before going on: for $\left(\frac{5}{11}\right)$, with $h=5$, the numbers are $5,10,15,20,25$, with remainders $5,10,4,9,3$ modulo $11$. Those greater than $5.5$ are $10$ and $9$, so $\mu=2$ and $\left(\frac{5}{11}\right)=1$. Indeed, $4^2=16 \equiv 5 \pmod{11}$. The idea of the proof is that the $h$ remainders, after replacing the large ones by $p-r_j$, are a rearrangement of $1,\dots,h$, and each replacement contributes a sign.
+
 **The rule for 2.** With $a=2$, the numbers are $2,4,\dots,p-1$, which are already their own remainders, and $\mu$ counts those greater than $\frac{p}{2}$. Going through the four cases of $p$ modulo $8$ we get:
 
 >[!general] The symbol of 2
@@ -71,7 +73,7 @@ Eisenstein's idea is to count $\mu$ in another way, as a number of points with i
 Consider the points $(x,y)$ with integer coordinates, $1 \leq x \leq \frac{p-1}{2}$ and $1 \leq y \leq \frac{q-1}{2}$. There are $\frac{p-1}{2}·\frac{q-1}{2}$ of them, and none lies on the line $y=\frac{q}{p}x$, because $py=qx$ with $p \nmid x$ is impossible.
 
 - For each $x=j$, the points below the line are the $y$ with $1 \leq y<\frac{jq}{p}$, of which there are $\left\lfloor \frac{jq}{p} \right\rfloor$, and $\frac{jq}{p}<\frac{q}{2}$, so they all fit in the rectangle. In total there are $\sum_j \lfloor jq/p \rfloor$ points below, which by Eisenstein's lemma has the parity of the $\mu$ of $\left(\frac{q}{p}\right)$.
-- In the same way, exchanging the roles of the axes, the points above the line number $\sum_k \lfloor kp/q \rfloor$, with the parity of the $\mu$ of $\left(\frac{p}{q}\right)$.
+- In the same way, exchanging the roles of the axes: for each height $y=k$, the points above the line are the $x$ with $1 \leq x<\frac{kp}{q}$, which number $\left\lfloor \frac{kp}{q} \right\rfloor$, and $\frac{kp}{q}<\frac{p}{2}$ because $k \leq \frac{q-1}{2}$. In total there are $\sum_k \lfloor kp/q \rfloor$ points above, with the parity of the $\mu$ of $\left(\frac{p}{q}\right)$, by Eisenstein's lemma with the roles of $p$ and $q$ exchanged.
 
 Adding up, $\mu_q+\mu_p \equiv \frac{p-1}{2}·\frac{q-1}{2} \pmod 2$, and by Gauss's lemma,
 $$
@@ -85,6 +87,14 @@ $$
 \left(\frac{37}{103}\right)=\left(\frac{103}{37}\right)=\left(\frac{29}{37}\right)=\left(\frac{37}{29}\right)=\left(\frac{8}{29}\right)=\left(\frac{2}{29}\right)^3.
 $$
 Since $29 \equiv 5 \pmod 8$, $\left(\frac{2}{29}\right)=-1$, and the result is $-1$: $37$ is not a square modulo $103$. Each step either uses reciprocity or reduces the top number modulo the bottom one, and the last one uses multiplicativity and the rule for $2$.
+
+One caution: the reciprocity law talks about two **primes**, so before inverting a symbol, the top number must be factored. For example, to find out whether $15$ is a square modulo $17$, since $17 \equiv 1 \pmod 4$,
+
+$$
+\left(\frac{15}{17}\right)=\left(\frac{3}{17}\right)\left(\frac{5}{17}\right)=\left(\frac{17}{3}\right)\left(\frac{17}{5}\right)=\left(\frac{2}{3}\right)\left(\frac{2}{5}\right)=(-1)(-1)=1,
+$$
+
+and indeed $7^2=49 \equiv 15 \pmod{17}$. In the computation with $37$ and $103$, on the other hand, each top number that was inverted, $37$ and $29$, was prime.
 
 ## Exercises
 

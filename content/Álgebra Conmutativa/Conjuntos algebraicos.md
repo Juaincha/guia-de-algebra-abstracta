@@ -39,6 +39,23 @@ $I(X)$ es un ideal: si $f$ y $g$ se anulan en $X$, también $f-g$ y $hf$ para cu
 
 La parte 2 es el **teorema de la base de Hilbert** en geometría: todo conjunto algebraico está definido por una cantidad finita de ecuaciones.
 
+## El ideal de la parábola
+
+Calcular $V(S)$ es resolver ecuaciones. Calcular $I(X)$ suele ser más difícil, porque hay que encontrar **todos** los polinomios que se anulan en $X$, no solo algunos. Veamos un caso en que se puede hacer a mano.
+
+>[!general] El ideal de la parábola
+>>[!teorema] Teorema
+>> Sea $X=V(y-x^2) \subseteq \mathbb{C}^2$. Entonces $I(X)=\langle y-x^2 \rangle$.
+>
+>>[!demostracion] Demostración
+>> Todo múltiplo de $y-x^2$ se anula en $X$, así que $\langle y-x^2 \rangle \subseteq I(X)$. Sea $f \in I(X)$. Escribiendo $y=x^2+(y-x^2)$ y desarrollando cada potencia $y^k=\big(x^2+(y-x^2)\big)^k$ por el binomio, todos los términos salvo $x^{2k}$ tienen un factor $y-x^2$. Así,
+>> $$
+>> f(x,y)=f(x,x^2)+(y-x^2)\,q(x,y)
+>> $$
+>> para algún polinomio $q$. El polinomio $r(x)=f(x,x^2)$ es de una variable, y para todo $t \in \mathbb{C}$, el punto $(t,t^2)$ está en $X$, así que $r(t)=f(t,t^2)=0$. Un polinomio no nulo de una variable tiene finitas raíces, por [[Anillos de polinomios]], así que $r=0$, y $f=(y-x^2)q \in \langle y-x^2 \rangle$.
+
+En cambio, el ideal $J=\langle (y-x^2)^2 \rangle$ tiene los mismos ceros, $V(J)=X$, pero $I(V(J))=\langle y-x^2 \rangle$ es más grande que $J$: el polinomio $y-x^2$ se anula en $X$ y no es múltiplo de $(y-x^2)^2$, porque tiene grado $1$ en $y$. Los puntos no ven el cuadrado, y el radical es la manera algebraica de olvidarlo.
+
 ## Ideales radicales
 
 $V$ no distingue entre un polinomio y sus potencias: $V(x^2)=V(x)$. El ideal de un conjunto refleja esto.

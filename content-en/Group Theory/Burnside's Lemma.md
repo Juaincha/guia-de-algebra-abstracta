@@ -58,6 +58,14 @@ Let's count how many paintings each rotation fixes.
 
 By the lemma, there are $\frac{16+2+4+2}{4}=6$ necklaces, just as when we counted by hand.
 
+In this example we can see the whole proof at work. In the following table there is one row for each rotation, one column for each painting, and a large dot at each pair $(g,x)$ with $g \star x=x$, that is, at each element of the set $F$ from the proof.
+
+![[grupos-burnside-pares.svg|A table with four rows, e, r, r squared and r cubed, and sixteen columns headed by the four-bead necklaces, grouped into six colored bands according to their orbit; a large black dot marks each pair in which the rotation fixes the painting; on the right the row sums, 16, 2, 4 and 2, and below the column sums, which add up to 4 in each band|720]]
+
+*The pairs $(g,x)$ with $g \star x=x$ for the necklaces of $4$ beads. Each colored band is an orbit: turquoise for the two one-color paintings, blue for one black bead, green for one white bead, orange for two adjacent black beads and purple for two separated black beads. On the right, the sum of each row is $|\mathrm{Fix}(g)|$; below, the sum of each column is $|G_x|$.*
+
+Adding up by rows we get $16+2+4+2=24$. Adding up by columns, each column counts the elements of the stabilizer of its painting, and here is the key point: within each band, the columns add up to exactly $4=|G|$. An orbit with many paintings has small stabilizers, and one with few paintings has large ones. The blue orbit has $4$ paintings, each fixed only by $e$, and the purple one has $2$, each fixed by $e$ and by $r^2$. That is the **orbit-stabilizer theorem**: $|G \star x|·|G_x|=|G|$. So each orbit contributes $|G|$ dots to the table, the table has $|G|$ times the number of orbits, $24=4·6$, and dividing by $|G|$ leaves the number of orbits.
+
 With $3$ colors, without listing anything: $e$ fixes all $3^4=81$ paintings, $r$ and $r^3$ fix $3$, and $r^2$ fixes $3^2=9$. There are $\frac{81+3+9+3}{4}=24$ necklaces.
 
 ## Bracelets: they can be flipped over

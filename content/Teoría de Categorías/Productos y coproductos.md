@@ -20,6 +20,10 @@ La definición se lee así: $P$ es un objeto que "contiene" información de $A$ 
 
 **En un conjunto ordenado.** Una flecha $h: X \to P$ existe si $X \leq P$, y es única cuando existe. Así, $P$ es un producto de $a$ y $b$ si $P \leq a$, $P \leq b$, y todo $x$ con $x \leq a$ y $x \leq b$ cumple $x \leq P$: el producto es el **ínfimo**. Por ejemplo, en los enteros positivos ordenados por la divisibilidad, el producto de $a$ y $b$ es $\mathrm{mcd}(a,b)$.
 
+**Un objeto con flechas a $A$ y $B$ que no es el producto.** En $\mathbf{Ab}$, sean $p_1=p_2: \mathbb{Z}_4 \to \mathbb{Z}_2$ la reducción módulo $2$. ¿Es $(\mathbb{Z}_4,p_1,p_2)$ un producto de $\mathbb{Z}_2$ y $\mathbb{Z}_2$? Tomemos $X=\mathbb{Z}_2$, con $f=\mathrm{id}$ y $g=0$. Una $h: \mathbb{Z}_2 \to \mathbb{Z}_4$ con $p_1 \circ h=f$ y $p_2 \circ h=g$ tendría que mandar $1$ en un elemento que módulo $2$ es a la vez $1$ y $0$, lo que es imposible. Tener flechas hacia $A$ y $B$ no basta: lo que define al producto es que **todo** par $f,g$ pase por él, y aquí $p_1$ y $p_2$ son iguales, así que solo pasan los pares con $f=g$.
+
+**No siempre existe.** En la categoría de los cuerpos con los homomorfismos de cuerpos, $\mathbb{Q}$ y $\mathbb{Z}_2$ no tienen producto: un producto $P$ tendría flechas hacia $\mathbb{Q}$ y hacia $\mathbb{Z}_2$, pero un homomorfismo de cuerpos respeta la característica, por [[Característica y cuerpo primo]], así que ningún cuerpo tiene flechas hacia los dos. La definición dice qué propiedad tiene el producto **si existe**; en cada categoría hay que construirlo.
+
 ## Unicidad
 
 >[!general] Unicidad del producto

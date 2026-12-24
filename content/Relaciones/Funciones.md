@@ -43,6 +43,8 @@ En los diagramas de flechas: $f$ es inyectiva si a cada punto de la derecha lleg
 
 Con este teorema, en un grupo finito basta ver que una función del grupo en sí mismo es inyectiva para saber que es biyectiva. Por ejemplo, la multiplicación por un elemento fijo, que en [[Biyectividad del producto y orden]] vimos que es biyectiva, es inyectiva por las leyes de cancelación, y con eso ya bastaría. Para conjuntos infinitos es falso: $n \mapsto 2n$ de $\mathbb{Z}$ en $\mathbb{Z}$ es inyectiva y no sobreyectiva.
 
+**Una forma práctica de decidir.** Para ver si $f$ es inyectiva o sobreyectiva, conviene plantear la ecuación $f(a)=b$ con $b$ fijo y preguntar cuántas soluciones $a$ tiene. La función es inyectiva si para cada $b$ hay **a lo más** una solución, sobreyectiva si hay **al menos** una, y biyectiva si hay **exactamente** una. Por ejemplo, para $f:\mathbb{R} \to \mathbb{R}$, $f(x)=3x-2$, la ecuación $3x-2=b$ tiene la única solución $x=\frac{b+2}{3}$ para cada $b$, así que $f$ es biyectiva. Con $f:\mathbb{Z} \to \mathbb{Z}$ y la misma fórmula, la solución $\frac{b+2}{3}$ es entera solo cuando $3 \mid b+2$, así que $f$ sigue siendo inyectiva pero ya no es sobreyectiva: $b=0$ no tiene solución.
+
 ## Composición
 
 >[!definicion] Definición
@@ -83,7 +85,7 @@ En particular, las biyecciones de un conjunto $A$ en sí mismo, con la composici
 >[!ejercicio] Ejercicio
 > Decide si $f:\mathbb{Z} \to \mathbb{Z}$, $f(n)=n+5$, y $g:\mathbb{N} \to \mathbb{N}$, $g(n)=n+5$, son inyectivas, sobreyectivas o biyectivas.
 >>[!demostracion]- Solución
->> Las dos son inyectivas, porque $n_1+5=n_2+5$ implica $n_1=n_2$. $f$ es sobreyectiva, porque $m=f(m-5)$, así que es biyectiva. $g$ no es sobreyectiva, porque $0,1,2,3,4$ no son de la forma $n+5$ con $n \in \mathbb{N}$.
+>> Las dos son inyectivas, porque $n_1+5=n_2+5$ implica $n_1=n_2$. $f$ es sobreyectiva, porque $m=f(m-5)$, así que es biyectiva. $g$ no es sobreyectiva, porque los naturales menores que $6$ no son de la forma $n+5$ con $n \in \mathbb{N}=\{1,2,3,\dots\}$. Si se cuenta el $0$ como natural, el menor valor de $g$ es $5$, y los que faltan son $0,1,2,3,4$. En los dos casos $g$ no es biyectiva.
 
 >[!ejercicio] Ejercicio
 > Demuestra que si $g \circ f$ es inyectiva, entonces $f$ es inyectiva, y que si $g \circ f$ es sobreyectiva, entonces $g$ es sobreyectiva.

@@ -43,6 +43,18 @@ For $d=2$ the solution is found by trial, but for $d=61$ the smallest one is $x=
 >> |x-y\sqrt{d}|=|r_k-r_l|<\frac{1}{N}.
 >> $$
 
+Let us see the argument with $d=2$ and $N=5$. The fractional parts of $k\sqrt{2}$, for $k=0,\dots,5$, are approximately
+
+$$
+r_0=0,\quad r_1=0.414,\quad r_2=0.828,\quad r_3=0.243,\quad r_4=0.657,\quad r_5=0.071.
+$$
+
+These are six numbers spread over five intervals of length $\frac{1}{5}$, and $r_0$ and $r_5$ fall in the same one, $\left[0,\frac{1}{5}\right)$. With $y=5-0=5$ and $x=\lfloor 5\sqrt{2} \rfloor-\lfloor 0 \rfloor=7$, we get $|7-5\sqrt{2}| \approx 0.071<\frac{1}{5}$. Incidentally, $N(7+5\sqrt{2})=49-50=-1$, a very small norm.
+
+![[numeros-dirichlet-raiz-2.svg|The interval from 0 to 1 split into five pieces of length one fifth, with six marked points r0 to r5; r0 and r5 fall in the first piece, which is shaded, and the other four each fall in a different piece|620]]
+
+*The fractional parts $r_k$ of $k\sqrt{2}$ for $k=0,\dots,5$. Since there are six points and five pieces, two fall in the same one; here they are $r_0$ and $r_5$, in orange, and their difference gives the approximation $7-5\sqrt{2}$.*
+
 With these approximations, the norm of $x+y\sqrt{d}$ is bounded: since $|x-y\sqrt{d}|<\frac{1}{N} \leq \frac{1}{y}$ and $x+y\sqrt{d}<2y\sqrt{d}+1$,
 
 $$
@@ -50,6 +62,8 @@ $$
 $$
 
 Moreover, there are infinitely many such pairs. Given one, since $\sqrt{d}$ is irrational, $|x-y\sqrt{d}|>0$, and choosing $N$ with $\frac{1}{N}<|x-y\sqrt{d}|$, Dirichlet's approximation gives a new, closer pair. All of them have $x \geq 1$, because $x>y\sqrt{d}-1>0$.
+
+So we have infinitely many elements of small norm, but we want one of norm exactly $1$. The strategy is to divide: if $\alpha_1$ and $\alpha_2$ have the same norm, the quotient $\frac{\alpha_1}{\alpha_2}$ has norm $1$, by multiplicativity. The problem is that the quotient may not have integer coefficients, and for that we choose $\alpha_1$ and $\alpha_2$ "alike" modulo the norm, so that the division is exact.
 
 >[!general] Pell's equation has a solution
 >>[!teorema] Theorem

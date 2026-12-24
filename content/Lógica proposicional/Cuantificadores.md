@@ -27,6 +27,11 @@ $$
 
 En conjuntos infinitos no se puede escribir así, pero la idea es la misma: $\forall$ es un "y" sobre todos los elementos, y $\exists$ es un "o".
 
+Dos detalles de notación que se usan sin decirlo en toda la guía:
+
+- **La letra no importa.** En $\forall x \in X,\ P(x)$, la letra $x$ es solo un nombre para "un elemento cualquiera", y se puede cambiar por otra que no esté en uso: $\forall x \in \mathbb{Z},\ x^2 \geq 0$ y $\forall t \in \mathbb{Z},\ t^2 \geq 0$ dicen exactamente lo mismo. Por eso se dice que $x$ es una **variable muda**, como el índice de una suma, $\sum_{i=1}^n i=\sum_{j=1}^n j$. En cambio, en "$x^2 \geq 4$" sin cuantificador, la letra $x$ sí importa: es una incógnita, y la afirmación depende de quién sea.
+- **El dominio es parte del cuantificador.** $\forall x \in X,\ P(x)$ es una abreviación de $\forall x,\ (x \in X \Rightarrow P(x))$, y $\exists x \in X,\ P(x)$ es una abreviación de $\exists x,\ (x \in X \land P(x))$. El dominio importa: $\exists x \in \mathbb{Z},\ 2x=1$ es falsa, pero $\exists x \in \mathbb{Q},\ 2x=1$ es verdadera, con $x=\frac{1}{2}$.
+
 La unicidad se puede escribir con los otros dos cuantificadores. "Existe un único $x$ con $P(x)$" dice que existe uno, y que dos que cumplan $P$ son iguales:
 
 $$
@@ -52,6 +57,18 @@ $$
 
 Por eso, para demostrar que una afirmación "para todo" es falsa, basta un **contraejemplo**: un solo elemento para el que falla. Así se demostró en [[Definiciones de grupo]] que el cubo de Rubik no es abeliano, mostrando dos movimientos que no conmutan.
 
+Cuando hay varios cuantificadores, se niega uno por uno, de afuera hacia adentro. Por ejemplo, el axioma del neutro dice que $\exists e \in G\ \forall a \in G,\ (a·e=a \land e·a=a)$. Su negación se calcula así:
+
+$$
+\begin{aligned}
+\neg\big(\exists e \in G\ \forall a \in G,\ (a·e=a \land e·a=a)\big) &\equiv \forall e \in G\ \neg\big(\forall a \in G,\ (a·e=a \land e·a=a)\big) \\
+&\equiv \forall e \in G\ \exists a \in G,\ \neg(a·e=a \land e·a=a) \\
+&\equiv \forall e \in G\ \exists a \in G,\ (a·e \neq a \lor e·a \neq a).
+\end{aligned}
+$$
+
+En el primer paso se niega el $\exists$ de afuera, en el segundo el $\forall$ que queda, y en el tercero se usa **De Morgan**. En palabras: $G$ no tiene neutro si, para cada candidato $e$, hay algún $a$ que lo delata, porque $a·e \neq a$ o $e·a \neq a$. El $a$ que delata a cada candidato puede ser distinto.
+
 Para negar una implicación dentro de un cuantificador se usa que $\neg(A \Rightarrow B) \equiv A \land \neg B$, que es un ejercicio de [[Teoremas básicos de la lógica]]. Por ejemplo, $A \subseteq B$ significa $\forall x,\ (x \in A \Rightarrow x \in B)$, así que $A \not\subseteq B$ significa $\exists x,\ (x \in A \land x \notin B)$: hay un elemento de $A$ que no está en $B$.
 
 ## El orden importa
@@ -61,7 +78,13 @@ Dos cuantificadores del mismo tipo se pueden intercambiar: $\forall x\, \forall 
 - $\forall x\ \exists y,\ x<y$: "para cada entero hay uno mayor". Es verdadera, porque dado $x$ basta tomar $y=x+1$.
 - $\exists y\ \forall x,\ x<y$: "hay un entero mayor que todos". Es falsa, porque ningún $y$ es mayor que $y+1$.
 
-En la primera, $y$ puede depender de $x$. En la segunda, el mismo $y$ tiene que servir para todos. Esta diferencia aparece en los axiomas de grupo de [[Definiciones de grupo]]:
+En la primera, $y$ puede depender de $x$. En la segunda, el mismo $y$ tiene que servir para todos.
+
+Cuando $X$ e $Y$ son finitos, la diferencia se ve en una tabla con una fila por cada $x$ y una columna por cada $y$, donde se pinta la casilla $(x,y)$ si $P(x,y)$ es verdadera. Leyendo $\forall x\ \exists y$ como "para todo $x$, alguno de los $y$", dice que **cada fila** tiene al menos una casilla pintada. En cambio, $\exists y\ \forall x$ dice que **alguna columna** está pintada entera.
+
+![[logica-orden-de-cuantificadores.svg|Dos tablas de cinco por cinco con filas x1 a x5 y columnas y1 a y5. En la de la izquierda cada fila tiene exactamente una casilla verde, cada una en una columna distinta. En la de la derecha la columna y3 está entera verde y marcada con un borde naranjo. Debajo de cada tabla se indica cuál de las dos afirmaciones cuantificadas es verdadera|640]]
+
+*Las casillas verdes son los pares con $P(x,y)$ verdadera. A la izquierda, cada fila tiene una casilla verde, así que $\forall x\ \exists y,\ P(x,y)$ es verdadera, pero ninguna columna está completa, así que $\exists y\ \forall x,\ P(x,y)$ es falsa. A la derecha, la columna de $y_3$, con borde naranjo, está completa, y las dos afirmaciones son verdaderas. Una columna completa siempre da una casilla en cada fila, por eso $\exists y\ \forall x$ implica $\forall x\ \exists y$, pero no al revés.* Esta diferencia aparece en los axiomas de grupo de [[Definiciones de grupo]]:
 
 - **Neutro:** $\exists e \in G\ \forall a \in G,\ a·e=e·a=a$. Hay un mismo $e$ que sirve para todos los elementos.
 - **Inverso:** $\forall a \in G\ \exists b \in G,\ a·b=b·a=e$. Cada elemento tiene su propio inverso, que depende de $a$.

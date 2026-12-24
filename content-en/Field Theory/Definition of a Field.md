@@ -31,6 +31,14 @@ In the language of [[Ring Theory/index|Ring Theory]], a field is a commutative r
 
 For example, in $\mathbb{Z}_7$, $[3]·[5]=[15]=[1]$, so $[3]^{-1}=[5]$. In [[Integral Domains and Fields]] we also see that $\mathbb{Z}_n$ is a field only when $n$ is prime.
 
+**How to compute an inverse in practice.** In $\mathbb{Z}_7$ we can try all six candidates, but in $\mathbb{Z}_{101}$ that is no longer convenient. The proof gives a method: find $x,y$ with $ax+py=1$ by running the Euclidean algorithm backward, as in [[Greatest Common Divisor]]. For example, to find $[5]^{-1}$ in $\mathbb{Z}_{17}$, we divide:
+
+$$
+17=3·5+2, \qquad 5=2·2+1.
+$$
+
+Solving for the remainders from the bottom up, $1=5-2·2=5-2·(17-3·5)=7·5-2·17$. Reading this equation modulo $17$, the term $-2·17$ disappears and we are left with $[7]·[5]=[1]$. Indeed, $7·5=35=2·17+1$, so $[5]^{-1}=[7]$.
+
 ## First properties
 
 All the rules of school algebra hold in a field. We prove the ones used most often. Throughout what follows, $K$ is a field.

@@ -41,6 +41,8 @@ De ahora en adelante, se obviarán la clausura y la asociatividad, y no se pondr
 
 *Para deshacer $R$ seguido de $U$, primero se aplica $U'$ y luego $R'$, es decir, se deshace primero el último giro.*
 
+El orden invertido no es un detalle. Es lo mismo que pasa al vestirse: si uno se pone primero los calcetines y después los zapatos, para desvestirse se saca primero los zapatos. En un grupo que no es abeliano, $(a·b)^{-1}$ y $a^{-1}·b^{-1}$ pueden ser distintos. En el cubo de Rubik, el inverso de "$R$ y luego $U$" es "$U'$ y luego $R'$". Si también fuera "$R'$ y luego $U'$", entonces "$U'$ y luego $R'$" y "$R'$ y luego $U'$" serían el mismo movimiento, y tomando el inverso de ambos, también lo serían "$R$ y luego $U$" y "$U$ y luego $R$". Pero en [[Definiciones de grupo]] vimos que estos dos movimientos dejan el cubo distinto.
+
 ## Potencias
 
 Para hablar de una multiplicación iterada de un mismo elemento, podemos definir exponentes de la siguiente manera:
@@ -81,14 +83,38 @@ Con estas dos propiedades es natural extender los exponentes a todos los enteros
 
 *Las potencias de $a=2$ en $(\mathbb{R}^+,·)$. Cada salto azul multiplica por $a$ y cada salto naranja multiplica por $a^{-1}=\frac{1}{2}$, así que los saltos naranjas se acercan al $0$ sin llegar nunca a él.*
 
-De este modo, con $n=-1$, obtenemos $a^{-1+1}=a·a^{-1}$, por lo que $a^0=e$. Además, te invito a verificar y a demostrar que las propiedades anteriores se extienden a todo $n\in \mathbb{Z}$. Seguimos con las propiedades:
+De este modo, con $n=-1$, obtenemos $a^{-1+1}=a·a^{-1}$, por lo que $a^0=e$. Es decir, $a^n$ con $n>0$ es multiplicar $n$ veces por $a$, $a^{-n}$ es multiplicar $n$ veces por $a^{-1}$, y $a^0$ es no multiplicar nada. Por ejemplo, $a^{-3}=a^{-1}·a^{-1}·a^{-1}$, y la definición dice que esto coincide con $(a^3)^{-1}$, como ya demostramos en **inversos con exponentes**.
+
+Las propiedades anteriores se extienden a todo $n \in \mathbb{Z}$. La idea es que multiplicar por $a$ sube el exponente en $1$, y multiplicar por $a^{-1}$ lo baja en $1$, también cuando el exponente es negativo. Por ejemplo, $a^2·a^{-3}=a·a·a^{-1}·a^{-1}·a^{-1}=a^{-1}$, porque cada $a$ se cancela con un $a^{-1}$, y efectivamente $2+(-3)=-1$. Lo demostramos en dos pasos.
+
+>[!general] Subir y bajar un exponente
+>>[!teorema] Teorema
+>> Para todo $a \in G$, $n \in \mathbb{Z}$, se cumple $a·a^n=a^{n+1}$ y $a^{-1}·a^n=a^{n-1}$.
+>
+>>[!demostracion] Demostración
+>> Sean $a \in G$ y $n \in \mathbb{Z}$. Para $n \geq 1$, $a·a^n=a^{n+1}$ es la definición. Para $n=0$, $a·a^0=a·e=a=a^1$. Para $n<0$, escribamos $n=-k$ con $k \in \mathbb{N}$. Por definición, $a^{-k}=(a^{-1})^k$. Si $k=1$, $a·a^{-1}=e=a^0$. Si $k \geq 2$, por definición de potencia, $(a^{-1})^k=a^{-1}·(a^{-1})^{k-1}$, así que $a·a^{-k}=a·a^{-1}·(a^{-1})^{k-1}=(a^{-1})^{k-1}=a^{-(k-1)}=a^{n+1}$. Luego $a·a^n=a^{n+1}$ para todo $n \in \mathbb{Z}$.
+>>
+>> Para la segunda igualdad, sea $m=n-1$. Por la primera, $a·a^{m}=a^{m+1}=a^n$. Multiplicando a ambos lados por $a^{-1}$ por la izquierda, $a^{m}=a^{-1}·a^n$, es decir, $a^{-1}·a^n=a^{n-1}$.
+
+>[!general] Suma de exponentes enteros
+>>[!teorema] Teorema
+>> Para todo $a \in G$, $m,n \in \mathbb{Z}$, $a^m·a^n=a^{m+n}$.
+>
+>>[!demostracion] Demostración
+>> Sean $a \in G$ y $n \in \mathbb{Z}$, y sea $P(m): a^m·a^n=a^{m+n}$. Haremos inducción hacia arriba y hacia abajo desde $m=0$. Primero, $P(0)$ es verdadera, porque $a^0·a^n=e·a^n=a^n=a^{0+n}$.
+>>
+>> Sea $P(k)$ verdadera, con $k \in \mathbb{Z}$. Por **subir y bajar un exponente**, $a^{k+1}=a·a^k$, así que $a^{k+1}·a^n=a·a^k·a^n=a·a^{k+n}=a^{k+n+1}$, donde en el último paso usamos de nuevo **subir y bajar un exponente**. Luego $P(k+1)$ es verdadera. Del mismo modo, $a^{k-1}=a^{-1}·a^k$, así que $a^{k-1}·a^n=a^{-1}·a^k·a^n=a^{-1}·a^{k+n}=a^{k+n-1}$, y $P(k-1)$ es verdadera.
+>>
+>> Como $P(0)$ es verdadera y cada $P(k)$ implica $P(k+1)$, por inducción $P(m)$ vale para todo $m \geq 0$. Como además cada $P(k)$ implica $P(k-1)$, partiendo de $P(0)$ y bajando de a uno, $P(m)$ vale para todo $m<0$. Por lo tanto, para todo $m,n \in \mathbb{Z}$, $a^m·a^n=a^{m+n}$.
+
+De la misma forma, **inversos con exponentes** vale para todo $n \in \mathbb{Z}$: para $n>0$ es el teorema que ya demostramos, para $n=0$ ambos lados son $e$, y para $n=-k$ con $k>0$, $(a^{-1})^{-k}=((a^{-1})^k)^{-1}=((a^k)^{-1})^{-1}=a^k=(a^{-k})^{-1}$, usando la definición, **inversos con exponentes** e **inverso del inverso**. Seguimos con las propiedades:
 
 >[!general] Producto de exponentes
 >> [!teorema] Teorema
 >> Para todo $a \in G$, $m,n \in \mathbb{Z}$, se cumple $(a^m)^n=a^{mn}$.
 >
 >> [!demostracion] Demostración
->> Sean $a\in G$, $m \in \mathbb{Z}$. Sea $P(n): (a^m)^n=a^{mn}$. $P(1): (a^m)^1=a^{m·1}$, es decir, $a^m=a^m$. Luego $P(1)$ es verdadera. Ahora, sea $P(k)$ verdadera. Luego $(a^m)^k=a^{mk}$. Multiplicando por $a^m$ por la izquierda a ambos lados: $a^m·(a^m)^k=a^m·a^{mk}$. Por suma de exponentes, extendida a exponentes enteros: $a^m·(a^m)^k=(a^m)^1·(a^m)^k=(a^m)^{k+1}$ en la izquierda, $a^m·a^{mk}=a^{mk+m}=a^{m(k+1)}$ en la derecha. Luego obtenemos $(a^m)^{k+1}= a^{m(k+1)}$, es decir, $P(k+1)$ es verdadera. Como $P(1)$ es verdadera y $P(k) \implies P(k+1)$, por inducción, para todo $n\in \mathbb{N}$ se cumple $(a^m)^n=a^{mn}$.
+>> Sean $a\in G$, $m \in \mathbb{Z}$. Sea $P(n): (a^m)^n=a^{mn}$. $P(1): (a^m)^1=a^{m·1}$, es decir, $a^m=a^m$. Luego $P(1)$ es verdadera. Ahora, sea $P(k)$ verdadera. Luego $(a^m)^k=a^{mk}$. Multiplicando por $a^m$ por la izquierda a ambos lados: $a^m·(a^m)^k=a^m·a^{mk}$. Por **suma de exponentes enteros**: $a^m·(a^m)^k=(a^m)^1·(a^m)^k=(a^m)^{k+1}$ en la izquierda, $a^m·a^{mk}=a^{mk+m}=a^{m(k+1)}$ en la derecha. Luego obtenemos $(a^m)^{k+1}= a^{m(k+1)}$, es decir, $P(k+1)$ es verdadera. Como $P(1)$ es verdadera y $P(k) \implies P(k+1)$, por inducción, para todo $n\in \mathbb{N}$ se cumple $(a^m)^n=a^{mn}$.
 >>
 >> Ahora, sea $s \in \mathbb{Z}^-$ tal que $s=-n$, donde $n\in \mathbb{N}$. Luego, $(a^m)^s=(a^m)^{-n}=((a^m)^n)^{-1}$. Como ya se demostró $(a^m)^n=a^{mn}$, sustituyendo: $((a^m)^n)^{-1}=(a^{mn})^{-1}=a^{-mn}$. Sustituyendo $-n=s$: $a^{-mn}=a^{ms}$. Por lo tanto $(a^m)^s=a^{ms}$, por lo que la propiedad se cumple para los exponentes negativos. Para incluir el $0$, notamos que $(a^m)^0=e=a^0=a^{m0}$, por lo que $(a^m)^0=a^{m0}$ y por lo tanto la propiedad se cumple para todo $n \in \mathbb{Z}$. Como $a\in G$ y $m\in \mathbb{Z}$ son arbitrarios, para todo $a\in G$, $m,n\in \mathbb{Z}$ se cumple $(a^m)^n=a^{mn}$.
 

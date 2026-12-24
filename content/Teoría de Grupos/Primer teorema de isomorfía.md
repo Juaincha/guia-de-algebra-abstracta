@@ -39,6 +39,16 @@ Notemos que el teorema anterior se usó dos veces, en sentidos opuestos: la dire
 >>[!demostracion] Demostración
 >> Por el **primer teorema de isomorfía**, $|G/\ker \varphi|=|\mathrm{Im}\,\varphi|$, y por **el cociente es un grupo**, $|G/\ker \varphi|=\frac{|G|}{|\ker \varphi|}$. Igualando, $|G|=|\ker \varphi|·|\mathrm{Im}\,\varphi|$.
 
+## Cómo se usa
+
+El teorema sirve sobre todo para identificar cocientes. Si queremos demostrar que $G/N$ es isomorfo a un grupo conocido $Q$, construir a mano una función entre las clases de $N$ y $Q$ obliga a verificar que está bien definida, que es inyectiva y que es un homomorfismo, lo que puede ser engorroso. El teorema reduce el trabajo a tres pasos:
+
+1. Encontrar un homomorfismo $\varphi: G \to Q$, que es una función entre elementos, no entre clases, así que no hay nada que verificar sobre representantes.
+2. Ver que $\varphi$ es sobreyectivo, de modo que $\mathrm{Im}\,\varphi=Q$.
+3. Ver que $\ker \varphi=N$.
+
+Con esto, el teorema da $G/N \cong Q$. Lo difícil queda en elegir bien el homomorfismo, que suele ser la función que "olvida" justamente lo que $N$ mide.
+
 ## Ejemplos
 
 **De $\mathbb{Z}$ a $\mathbb{Z}_n$.** El homomorfismo $\pi: \mathbb{Z} \to \mathbb{Z}_n$, $\pi(k)=[k]$, es sobreyectivo y tiene núcleo $n\mathbb{Z}$. El teorema dice que $\mathbb{Z}/n\mathbb{Z} \cong \mathbb{Z}_n$, lo que ya habíamos visto directamente en [[Subgrupos normales y grupos cociente]].

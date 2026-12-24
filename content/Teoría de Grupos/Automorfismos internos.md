@@ -1,7 +1,7 @@
 ---
 description: "Los automorfismos de un grupo, los internos, que son las conjugaciones, el isomorfismo entre los automorfismos internos y el cociente por el centro, y los grupos de automorfismos de S_3, D_4 y el grupo de Klein."
 ---
-Un automorfismo de un grupo es una forma de renombrar sus elementos sin cambiar la tabla de multiplicación. En [[Productos semidirectos]] usamos los automorfismos de $\mathbb{Z}_n$ para armar grupos nuevos. En este artículo vemos que todo grupo trae algunos automorfismos de fábrica, las conjugaciones, cuántos son, y cómo se compara eso con todos los automorfismos en tres ejemplos.
+Un automorfismo de un grupo es una forma de renombrar sus elementos sin cambiar la tabla de multiplicación. En [[Productos semidirectos]] usaremos los automorfismos de $\mathbb{Z}_n$ para armar grupos nuevos. En este artículo vemos que todo grupo trae algunos automorfismos de fábrica, las conjugaciones, cuántos son, y cómo se compara eso con todos los automorfismos en tres ejemplos.
 
 En todo el artículo, $(G,·)$ es un grupo con neutro $e$.
 
@@ -30,11 +30,19 @@ En todo el artículo, $(G,·)$ es un grupo con neutro $e$.
 >[!definicion] Definición
 > Los automorfismos de la forma $c_a$ se llaman **internos**, y forman el conjunto $\mathrm{Inn}(G)=\{c_a : a \in G\}$.
 
+Por ejemplo, en $D_4$, la conjugación por $r$ deja fijas las rotaciones, porque conmutan con $r$, y mueve las reflexiones: usando $s·r^{-1}=r·s$,
+
+$$
+c_r(s)=r·s·r^{-1}=r·r·s=r^2s.
+$$
+
+Geométricamente, $c_r$ gira el cuadrado un cuarto de vuelta y mira dónde quedan los ejes de reflexión: el eje de $s$ pasa a ser el de $r^2s$. Elementos distintos pueden dar la misma conjugación. Por ejemplo, $c_{r^3}=c_r \circ c_{r^2}$, y $c_{r^2}$ es la identidad porque $r^2$ conmuta con todo, así que $c_{r^3}=c_r$.
+
 La conjugación ya apareció varias veces: en la definición de subgrupo normal, en [[Subgrupos normales y grupos cociente]], que dice que $a·N·a^{-1}=N$ para todo $a$, y en las clases de conjugación de [[Ecuación de clases y centro de un grupo]]. Lo nuevo es mirar cada $c_a$ como un objeto en sí mismo.
 
 ## Cuántos automorfismos internos hay
 
-Elementos distintos pueden dar la misma conjugación. En un grupo abeliano, $c_a(x)=a·x·a^{-1}=x$ para todo $a$, así que todas las conjugaciones son la identidad. El teorema siguiente dice exactamente cuántas hay.
+En un grupo abeliano, $c_a(x)=a·x·a^{-1}=x$ para todo $a$, así que todas las conjugaciones son la identidad. El teorema siguiente dice exactamente cuántas hay.
 
 >[!general] Automorfismos internos y centro
 >>[!teorema] Teorema
@@ -61,7 +69,7 @@ El cociente $\mathrm{Out}(G)=\mathrm{Aut}(G)/\mathrm{Inn}(G)$ se llama el grupo 
 
 ## Tres ejemplos
 
-**El grupo de Klein.** Sea $V=\{e,a,b,c\}$, donde cada elemento distinto de $e$ tiene orden $2$ y el producto de dos distintos es el tercero, como en [[Grupos de orden pequeño]]. Como $V$ es abeliano, $\mathrm{Inn}(V)$ es trivial. Pero hay muchos automorfismos:
+**El grupo de Klein.** Sea $V=\{e,a,b,c\}$, donde cada elemento distinto de $e$ tiene orden $2$ y el producto de dos distintos es el tercero. Por ejemplo, $\mathbb{Z}_2 \times \mathbb{Z}_2$, con $a=(1,0)$, $b=(0,1)$ y $c=(1,1)$. Como $V$ es abeliano, $\mathrm{Inn}(V)$ es trivial. Pero hay muchos automorfismos:
 
 >[!general] Los automorfismos del grupo de Klein
 >>[!teorema] Teorema
@@ -90,7 +98,13 @@ Así, el grupo de Klein, que es abeliano y muy pequeño, tiene un grupo de autom
 >[!ejercicio] Ejercicio
 > Demuestra que la función $\varphi:D_4 \to D_4$ con $\varphi(r^k)=r^k$ y $\varphi(s·r^k)=s·r^{k+1}$ es un automorfismo que no es interno.
 >>[!demostracion]- Solución
->> Las imágenes $\varphi(r)=r$ y $\varphi(s)=s·r$ cumplen las mismas relaciones que $r$ y $s$: $r^4=e$, $(s·r)^2=e$, porque $s·r$ es una reflexión, y $(s·r)·r·(s·r)=s·r·r·s·r=s·r^2·s·r=r^{-2}·r=r^{-1}$, usando $s·r^2·s=r^{-2}$. Con eso, $\varphi$ es un homomorfismo, y es biyectiva porque solo desplaza las reflexiones. No es interno: una conjugación lleva cada elemento a uno de su misma clase de conjugación, y en $D_4$ las clases de $s$ y de $s·r$ son distintas, $\{s,s·r^2\}$ y $\{s·r,s·r^3\}$. Pero $\varphi(s)=s·r$.
+>> Usamos que $s·r^a·s=r^{-a}$ y que $r^a·s=s·r^{-a}$. Hay que revisar $\varphi(x·y)=\varphi(x)·\varphi(y)$ según si $x$ e $y$ son rotaciones o reflexiones:
+>> - $x=r^a$, $y=r^b$: ambos lados son $r^{a+b}$.
+>> - $x=r^a$, $y=s·r^b$: $x·y=s·r^{b-a}$, cuya imagen es $s·r^{b-a+1}$, y $\varphi(x)·\varphi(y)=r^a·s·r^{b+1}=s·r^{b+1-a}$.
+>> - $x=s·r^a$, $y=r^b$: $x·y=s·r^{a+b}$, cuya imagen es $s·r^{a+b+1}$, igual que $\varphi(x)·\varphi(y)=s·r^{a+1}·r^b$.
+>> - $x=s·r^a$, $y=s·r^b$: $x·y=r^{-a}·r^b=r^{b-a}$, que $\varphi$ deja igual, y $\varphi(x)·\varphi(y)=s·r^{a+1}·s·r^{b+1}=r^{-a-1}·r^{b+1}=r^{b-a}$.
+>>
+>> Luego $\varphi$ es un homomorfismo, y es biyectiva porque deja fijas las rotaciones y permuta las reflexiones. No es interno: una conjugación lleva cada elemento a uno de su misma clase de conjugación, y en $D_4$ las clases de $s$ y de $s·r$ son distintas, $\{s,s·r^2\}$ y $\{s·r,s·r^3\}$. Pero $\varphi(s)=s·r$.
 
 >[!ejercicio] Ejercicio
 > Calcula $|\mathrm{Inn}(G)|$ para $G=Q_8$, el grupo de los cuaterniones, sabiendo que $Z(Q_8)=\{\pm 1\}$.

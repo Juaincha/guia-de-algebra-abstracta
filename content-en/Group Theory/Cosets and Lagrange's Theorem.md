@@ -57,6 +57,8 @@ By the **correspondence theorem** from [[Partitions]], the left cosets of $H$ fo
 >>[!demostracion] Proof
 >> Let $k=[G:H]$ and let $a_1H,a_2H,\dots,a_kH$ be the distinct left cosets of $H$. Since they form a partition of $G$, each element of $G$ lies in exactly one of them, so $|G|=|a_1H|+|a_2H|+\dots+|a_kH|$. Since **all cosets have the same size**, each term equals $|H|$. So $|G|=k·|H|=[G:H]·|H|$, and therefore $|H|$ divides $|G|$.
 
+In words, the cosets of $H$ are copies of $H$, all the same size, that cover $G$ without overlapping, like identical tiles covering a floor. That is why the size of a tile has to divide the size of the floor. For example, a group with $10$ elements can only have subgroups with $1$, $2$, $5$ or $10$ elements, and never one with $4$, no matter what its operation is like.
+
 Lagrange's theorem is named after Joseph-Louis Lagrange, who in 1771, long before the definition of a group existed, studied how a polynomial changes when its variables are permuted, and found a version of this result.
 
 ## Consequences
@@ -77,7 +79,7 @@ Lagrange's theorem is named after Joseph-Louis Lagrange, who in 1771, long befor
 
 For example, every group with $5$ elements is cyclic, and in $\mathbb{Z}_5$ any class other than $[0]$ is a generator.
 
-We must be careful with the converse: $d$ dividing $|G|$ does **not** guarantee that $G$ has a subgroup with $d$ elements. In cyclic groups it does happen, as we saw in [[Cyclic Groups]], but there is a group with $12$ elements, made up of the rotations of the tetrahedron on the [[Group Theory/index|Group Theory]] page, that has no subgroup with $6$ elements. We will not prove it here.
+We must be careful with the converse: $d$ dividing $|G|$ does **not** guarantee that $G$ has a subgroup with $d$ elements. In cyclic groups it does happen, as we saw in [[Cyclic Groups]], but there is a group with $12$ elements, made up of the rotations of the tetrahedron on the [[Group Theory/index|Group Theory]] page, that has no subgroup with $6$ elements. We prove it in [[Sign of a Permutation and the Alternating Group]], where that group appears under the name $A_4$.
 
 ## Exercises
 

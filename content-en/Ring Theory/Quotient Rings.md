@@ -58,6 +58,16 @@ This explains, for example, the rule of nines: since $10-1=9 \in 9\mathbb{Z}$, i
 - **The trivial quotients.** $R/R$ has a single element, so it is the zero ring, and $R/\{0\}$ has one class for each element, so it is a copy of $R$.
 - **Polynomials.** In $\mathbb{R}[x]$, the ideal $\langle x^2+1 \rangle$ gives a quotient in which $x^2+1$ is zero, that is, in which the class of $x$ satisfies $x^2=-1$. This quotient is a copy of $\mathbb{C}$, as we will see in [[Polynomial Rings]].
 
+## How to compute in a quotient
+
+In practice, to operate in $R/I$ we choose representatives, operate with them in $R$, and at the end replace the result with a simpler representative of the same class, by adding or subtracting elements of $I$. The theorem that **the multiplication of the quotient is well defined** guarantees that the result does not depend on the representatives chosen.
+
+Let us see it in $\mathbb{R}[x]/\langle x^2+1 \rangle$, writing $\overline{f}$ for the class of $f$. Since $x^2+1$ is in the ideal, $\overline{x^2}=\overline{x^2-(x^2+1)}=\overline{-1}$: in the quotient, $x^2$ can be replaced by $-1$. For example,
+$$
+\overline{2+3x}·\overline{1-x}=\overline{2+x-3x^2}=\overline{2+x-3x^2+3(x^2+1)}=\overline{5+x}.
+$$
+If instead of $2+3x$ we use another representative of the same class, such as $2+3x+x(x^2+1)=x^3+4x+2$, the product in $\mathbb{R}[x]$ is a different polynomial, $(x^3+4x+2)(1-x)=-x^4+x^3-4x^2+2x+2$. But when we replace $x^2$ by $-1$, and therefore $x^3=x·x^2$ by $-x$ and $x^4=(x^2)^2$ by $1$, we get $-1-x+4+2x+2=5+x$, the same class. Notice also that the computation is the one for complex numbers: $(2+3i)(1-i)=2+i-3i^2=5+i$.
+
 ## Exercises
 
 >[!ejercicio] Exercise

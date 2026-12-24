@@ -35,6 +35,10 @@ Se dice "colección" y no "conjunto" porque, por ejemplo, no existe el conjunto 
 
 Los dos últimos ejemplos muestran que las flechas no tienen por qué ser funciones.
 
+Para que algo sea una categoría hay que revisar las cuatro piezas, y es fácil que falle alguna. Dos no-ejemplos:
+- **Los enteros con el orden estricto.** Si ponemos una flecha $a \to b$ cuando $a<b$, la composición existe, porque $a<b$ y $b<c$ dan $a<c$. Pero no hay identidades: necesitaríamos una flecha $a \to a$, es decir, $a<a$, que es falso. Por eso en el ejemplo de los conjuntos ordenados se usa $\leq$ y no $<$.
+- **Los grupos con los homomorfismos que no son isomorfismos.** Tampoco hay identidades, porque $\mathrm{id}_G$ es un isomorfismo. Y además la composición puede salirse: la inclusión $i: \mathbb{Z} \to \mathbb{Z} \times \mathbb{Z}$, $i(n)=(n,0)$, y la proyección $p: \mathbb{Z} \times \mathbb{Z} \to \mathbb{Z}$, $p(m,n)=m$, no son isomorfismos, pero $p \circ i=\mathrm{id}_{\mathbb{Z}}$ sí lo es.
+
 ## Isomorfismos
 
 >[!definicion] Definición

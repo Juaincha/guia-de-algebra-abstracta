@@ -41,6 +41,18 @@ An example of an ideal that is not principal: in $K[x,y]$, the ideal $\langle x,
 >>
 >> _If every chain stabilizes._ Let $I$ be an ideal, and suppose it is not finitely generated. Let $a_1 \in I$. Since $\langle a_1 \rangle \neq I$, there is an $a_2 \in I$ outside $\langle a_1 \rangle$; since $\langle a_1,a_2 \rangle \neq I$, there is an $a_3$ outside it, and so on. The chain $\langle a_1 \rangle \subsetneq \langle a_1,a_2 \rangle \subsetneq \cdots$ does not stabilize, a contradiction. Hence $I$ is finitely generated.
 
+In polynomials in infinitely many variables, the chain
+$$
+\langle x_1 \rangle \subsetneq \langle x_1,x_2 \rangle \subsetneq \langle x_1,x_2,x_3 \rangle \subsetneq \cdots
+$$
+does not stabilize: each step is strict because $x_{n+1} \notin \langle x_1,\dots,x_n \rangle$, by the same evaluation argument as in the example above. It is the other side of the fact that the ideal $\langle x_1,x_2,\dots \rangle$ is not finitely generated.
+
+The condition is only about chains that go **up**. Chains that go down may fail to stabilize, even in $\mathbb{Z}$, which is Noetherian:
+$$
+\mathbb{Z} \supsetneq \langle 2 \rangle \supsetneq \langle 4 \rangle \supsetneq \langle 8 \rangle \supsetneq \cdots
+$$
+Going up in $\mathbb{Z}$ means passing to a divisor, and a number has finitely many divisors. Going down means passing to a multiple, and that can be done forever.
+
 This form of the definition is used as follows: to prove something in a Noetherian ring, we take an ideal that is "as large as possible" with some property, and the chain condition guarantees that it exists.
 
 >[!general] Maximal elements

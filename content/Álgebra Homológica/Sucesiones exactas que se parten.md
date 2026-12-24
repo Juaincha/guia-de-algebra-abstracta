@@ -24,9 +24,13 @@ En [[Sucesiones exactas]] vimos que $\mathbb{Z}_4$ y $\mathbb{Z}_2 \times \mathb
 
 La sección $s$ es la forma de "volver a meter" el cociente dentro de $B$: elige, para cada $c \in C$, un elemento de $B$ que se proyecta en $c$, y lo hace de manera compatible con la suma. Siempre se puede elegir **algún** $b$ con $g(b)=c$, porque $g$ es sobreyectivo; lo difícil es que esa elección sea un homomorfismo.
 
+La retracción $r$ hace lo mismo desde el otro lado: es una forma de "proyectar" $B$ sobre la copia de $A$ que vive adentro, sin mover los elementos de esa copia. Y la condición 3 dice que, con cualquiera de las dos, $B$ es la suma directa de la copia de $A$ y una copia de $C$, de modo que $f$ es "meter $A$ como primera coordenada" y $g$ es "quedarse con la segunda coordenada".
+
+La condición 3 pide más que $B \cong A \oplus C$: pide un isomorfismo que respete $f$ y $g$. La diferencia importa. Hay sucesiones que no se parten aunque $B$ sea isomorfo a $A \oplus C$ por algún otro isomorfismo, como en el último ejercicio; lo que no puede pasar es que $B$ **no** sea isomorfo a $A \oplus C$ y la sucesión se parta.
+
 ## Ejemplos
 
-**$\mathbb{Z}_2 \times \mathbb{Z}_2$ se parte.** En $0 \to \mathbb{Z}_2 \to \mathbb{Z}_2 \times \mathbb{Z}_2 \to \mathbb{Z}_2 \to 0$, la función $s(b)=(0,b)$ es una sección.
+**$\mathbb{Z}_2 \times \mathbb{Z}_2$ se parte.** En $0 \to \mathbb{Z}_2 \to \mathbb{Z}_2 \times \mathbb{Z}_2 \to \mathbb{Z}_2 \to 0$, la función $s(b)=(0,b)$ es una sección. No es la única: $s'(b)=(b,b)$ también lo es, porque $(1,1)$ tiene segunda coordenada $1$ y $2·(1,1)=(0,0)$. Cada sección da un complemento distinto de la copia $\{(0,0),(1,0)\}$ de $\mathbb{Z}_2$: la primera da $\{(0,0),(0,1)\}$ y la segunda $\{(0,0),(1,1)\}$. Para que la sucesión se parta basta que haya una.
 
 **$\mathbb{Z}_4$ no se parte.** En $0 \to \mathbb{Z}_2 \to \mathbb{Z}_4 \to \mathbb{Z}_2 \to 0$, una sección tendría que mandar $1$ en un elemento impar de $\mathbb{Z}_4$, para que al reducir módulo $2$ dé $1$. Pero un homomorfismo $s: \mathbb{Z}_2 \to \mathbb{Z}_4$ cumple $2s(1)=s(1+1)=s(0)=0$, y los únicos elementos de $\mathbb{Z}_4$ con $2x=0$ son $0$ y $2$, que son pares. Luego no hay sección. Es lo que esperábamos: si se partiera, $\mathbb{Z}_4$ sería isomorfo a $\mathbb{Z}_2 \oplus \mathbb{Z}_2$.
 
@@ -61,3 +65,10 @@ En particular, como todo espacio vectorial tiene una base, **toda sucesión exac
 > Demuestra que si una sucesión exacta corta $0 \to A \to B \to C \to 0$ de grupos abelianos se parte y $A$ y $C$ no tienen torsión, entonces $B$ tampoco.
 >>[!demostracion]- Solución
 >> Si se parte, $B \cong A \oplus C$. Si $n(a,c)=0$ con $n \geq 1$, entonces $na=0$ y $nc=0$, y como $A$ y $C$ no tienen torsión, $a=0$ y $c=0$. Luego $A \oplus C$ no tiene torsión, y $B$ tampoco.
+
+>[!ejercicio] Ejercicio
+> Sea $B=\mathbb{Z}_4 \oplus \mathbb{Z}_4 \oplus \cdots \oplus \mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \cdots$, la suma directa de infinitas copias de $\mathbb{Z}_4$ y de infinitas copias de $\mathbb{Z}_2$, y sea $f: \mathbb{Z}_2 \to B$ el homomorfismo que manda $1$ en $2$ en la primera copia de $\mathbb{Z}_4$, y $0$ en las demás. Sea $C=B/f(\mathbb{Z}_2)$. Demuestra que $B \cong \mathbb{Z}_2 \oplus C$, pero que la sucesión $0 \to \mathbb{Z}_2 \xrightarrow{f} B \to C \to 0$ no se parte.
+>>[!demostracion]- Solución
+>> Al cocientar por $\{0,2\}$ en la primera copia de $\mathbb{Z}_4$, esa copia se convierte en $\mathbb{Z}_4/\{0,2\} \cong \mathbb{Z}_2$ y las demás quedan igual, así que $C$ es una suma de infinitas copias de $\mathbb{Z}_4$ y de infinitas copias de $\mathbb{Z}_2$, es decir, $C \cong B$. Agregar una copia más de $\mathbb{Z}_2$ a infinitas no cambia nada, así que $\mathbb{Z}_2 \oplus C \cong B$.
+>>
+>> Si la sucesión se partiera, habría un isomorfismo $\varphi: B \to \mathbb{Z}_2 \oplus C$ con $\varphi(f(1))=(1,0)$. Pero $f(1)$ es el doble de un elemento de $B$, el $1$ de la primera copia de $\mathbb{Z}_4$, así que $\varphi(f(1))$ también es el doble de algo. Y $(1,0)$ no lo es: el doble de $(x,c)$ es $(2x,2c)=(0,2c)$. Luego no se parte. La razón es que la copia de $\mathbb{Z}_2$ que mete $f$ está "pegada" a un $\mathbb{Z}_4$, como en el ejemplo de $\mathbb{Z}_4$, aunque en otro lugar de $B$ sobren copias sueltas de $\mathbb{Z}_2$.

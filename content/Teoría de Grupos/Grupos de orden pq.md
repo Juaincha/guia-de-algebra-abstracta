@@ -16,6 +16,8 @@ Distintos homomorfismos $\varphi: H \to \mathrm{Aut}(N)$ pueden dar grupos isomo
 
 Es decir, lo que importa no es cuál elemento de $H$ actúa de qué manera, sino la forma de la acción salvo renombrar los elementos de $H$.
 
+Por ejemplo, en el grupo no abeliano $\mathbb{Z}_7 \rtimes_\varphi \mathbb{Z}_3$ de [[Productos semidirectos]], el generador $1$ de $\mathbb{Z}_3$ actúa multiplicando por $2$. También se podría haber elegido que actuara multiplicando por $4$, que tiene orden $3$ módulo $7$, porque $4^3=64=9·7+1$. Llamemos $\varphi'$ a esa acción. Como $\varphi_2$ es multiplicar por $2^2=4$, se tiene $\varphi'=\varphi \circ \alpha$, con $\alpha(k)=2k$, que es un automorfismo de $\mathbb{Z}_3$. Por el teorema, los dos grupos son isomorfos: elegir $4$ en vez de $2$ solo cambia el nombre del generador $b$ por $b^2$.
+
 ## La clasificación
 
 >[!general] Grupos de orden pq
@@ -25,15 +27,17 @@ Es decir, lo que importa no es cuál elemento de $H$ actúa de qué manera, sino
 >> 2. Si $p \mid q-1$, entonces $G$ es isomorfo a $\mathbb{Z}_{pq}$ o a un único grupo no abeliano $\mathbb{Z}_q \rtimes \mathbb{Z}_p$.
 >
 >>[!demostracion] Demostración
->> **El $q$-subgrupo de Sylow es normal.** Por los teoremas de Sylow, la cantidad $n_q$ de $q$-subgrupos de Sylow divide a $p$ y cumple $n_q \equiv 1 \pmod q$. Como $p<q$, el único divisor de $p$ que es $\equiv 1 \pmod q$ es $1$. Luego hay un único $q$-subgrupo de Sylow $Q$, y es normal. Tiene orden $q$, así que $Q \cong \mathbb{Z}_q$.
+>> **El $q$-subgrupo de Sylow es normal.** Por los teoremas de Sylow, la cantidad $n_q$ de $q$-subgrupos de Sylow divide a $p$ y cumple $n_q \equiv 1 \pmod q$. Los divisores de $p$ son $1$ y $p$, y como $1<p<q$, $p \not\equiv 1 \pmod q$. Luego hay un único $q$-subgrupo de Sylow $Q$, y es normal. Tiene orden $q$, así que $Q \cong \mathbb{Z}_q$.
 >>
 >> **Hay un complemento.** Sea $P$ un $p$-subgrupo de Sylow, de orden $p$, así que $P \cong \mathbb{Z}_p$. Como $|P \cap Q|$ divide a $p$ y a $q$, $P \cap Q=\{e\}$, y entonces $|PQ|=pq$, así que $PQ=G$. Por el **producto semidirecto interno**, $G \cong \mathbb{Z}_q \rtimes_\varphi \mathbb{Z}_p$ para algún homomorfismo $\varphi: \mathbb{Z}_p \to \mathrm{Aut}(\mathbb{Z}_q)$.
 >>
 >> **Las acciones posibles.** $\mathrm{Aut}(\mathbb{Z}_q) \cong \mathbb{Z}_q^\times$ es cíclico de orden $q-1$. La imagen de $\varphi$ tiene orden que divide a $p$, así que es $1$ o $p$.
 >> 1. Si $p \nmid q-1$, la imagen no puede tener orden $p$, así que $\varphi$ es trivial, y $G \cong \mathbb{Z}_q \times \mathbb{Z}_p \cong \mathbb{Z}_{pq}$, por el [[Teorema chino del resto]].
->> 2. Si $p \mid q-1$, puede ser trivial, que da $\mathbb{Z}_{pq}$, o inyectivo. Un grupo cíclico tiene un único subgrupo de cada orden que divide a su orden, como en [[Grupos cíclicos]], así que todos los $\varphi$ inyectivos tienen la misma imagen $A$, de orden $p$. Si $\varphi$ y $\varphi'$ son dos de ellos, $\alpha=\varphi^{-1} \circ \varphi'$, tomando $\varphi^{-1}: A \to \mathbb{Z}_p$, es un automorfismo de $\mathbb{Z}_p$ con $\varphi'=\varphi \circ \alpha$, y por el teorema anterior los dos productos son isomorfos. Ese producto no es abeliano, porque $\mathbb{Z}_p$ actúa sobre $\mathbb{Z}_q$ de manera no trivial, así que no es isomorfo a $\mathbb{Z}_{pq}$.
+>> 2. Si $p \mid q-1$, puede ser trivial, que da $\mathbb{Z}_{pq}$, o tener imagen de orden $p$, y en ese caso es inyectivo, porque por el [[Primer teorema de isomorfía]] su núcleo tiene orden $\frac{p}{p}=1$. Un grupo cíclico tiene un único subgrupo de cada orden que divide a su orden, como en [[Grupos cíclicos]], así que todos los $\varphi$ inyectivos tienen la misma imagen $A$, de orden $p$. Si $\varphi$ y $\varphi'$ son dos de ellos, $\alpha=\varphi^{-1} \circ \varphi'$, tomando $\varphi^{-1}: A \to \mathbb{Z}_p$, es un automorfismo de $\mathbb{Z}_p$ con $\varphi'=\varphi \circ \alpha$, y por el teorema anterior los dos productos son isomorfos. Ese producto no es abeliano, porque $\mathbb{Z}_p$ actúa sobre $\mathbb{Z}_q$ de manera no trivial, así que no es isomorfo a $\mathbb{Z}_{pq}$.
 
 ## Ejemplos
+
+Concretamente, si $p \mid q-1$, sea $u$ un elemento de orden $p$ en $\mathbb{Z}_q^\times$. El grupo no abeliano está generado por un elemento $a$ de orden $q$ y uno $b$ de orden $p$ que cumplen $bab^{-1}=a^u$, y sus $pq$ elementos son los $a^ib^j$ con $0 \leq i<q$ y $0 \leq j<p$.
 
 | Orden | $p \mid q-1$? | Grupos |
 | --- | :---: | --- |

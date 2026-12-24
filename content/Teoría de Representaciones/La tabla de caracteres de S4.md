@@ -3,6 +3,12 @@ description: "Las cinco representaciones irreducibles de S_4, construidas con el
 ---
 El grupo $S_4$ tiene $24$ elementos y, por [[Clases de conjugación del grupo simétrico]], cinco clases de conjugación. Por el teorema **irreducibles y clases de conjugación** de [[Tablas de caracteres]], tiene entonces exactamente cinco representaciones irreducibles, y por la **descomposición de la representación regular**, de [[La representación regular]], la suma de los cuadrados de sus grados es $24$. La única forma de escribir $24$ como suma de cinco cuadrados positivos es $1+1+4+9+9$: los grados son $1$, $1$, $2$, $3$ y $3$. Este artículo construye las cinco.
 
+Para ver que no hay otra forma, notemos que ningún grado es $4$ o más: si uno lo fuera, quedaría $24-16=8$ para los otros cuatro cuadrados, y cuatro cuadrados positivos que suman $8$ tendrían que ser todos menores que $8$, es decir, $1$ o $4$, pero $1+1+1+1=4$, $4+1+1+1=7$ y con dos $4$ ya se pasa de $8$. Así, hay $a$ grados iguales a $1$, $b$ iguales a $2$ y $c$ iguales a $3$, con
+$$
+a+b+c=5, \qquad a+4b+9c=24.
+$$
+Restando, $3b+8c=19$. Con $c=0$ o $c=1$, $3b$ sería $19$ u $11$, que no son múltiplos de $3$, así que $c=2$, $b=1$ y $a=2$.
+
 Las columnas de la tabla son las cinco clases, con los tamaños de [[Clases de conjugación del grupo simétrico]]:
 
 | Clase | $e$ | $(1\,2)$ | $(1\,2)(3\,4)$ | $(1\,2\,3)$ | $(1\,2\,3\,4)$ |

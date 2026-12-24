@@ -23,7 +23,7 @@ En todo el artículo, $R$ es un anillo conmutativo y $K$ es un cuerpo.
 > \Big(\sum a_nx^n\Big)\Big(\sum b_nx^n\Big)=\sum_{n=0}^{\infty}c_nx^n, \qquad c_n=\sum_{i+j=n}a_ib_j.
 > $$
 
-Cada $c_n$ es una suma finita, de $n+1$ términos, así que el producto tiene sentido sin hablar de convergencia. Con estas operaciones $R[\![x]\!]$ es un anillo conmutativo, y la verificación de los axiomas es la misma que para $R[x]$. Los polinomios son las series con una cantidad finita de coeficientes distintos de $0$, así que $R[x] \subseteq R[\![x]\!]$.
+Cada $c_n$ es una suma finita, de $n+1$ términos, así que el producto tiene sentido sin hablar de convergencia. Con estas operaciones $R[\![x]\!]$ es un anillo conmutativo, y la verificación de los axiomas es la misma que para $R[x]$ en [[Anillos de polinomios]]: cada axioma es una igualdad entre coeficientes, y el coeficiente de $x^k$ solo depende de los coeficientes de grado a lo más $k$, así que las cuentas son finitas aunque las series no lo sean. Los polinomios son las series con una cantidad finita de coeficientes distintos de $0$, así que $R[x] \subseteq R[\![x]\!]$.
 
 ## Las unidades
 
@@ -44,7 +44,11 @@ En $K[x]$, las únicas unidades son las constantes distintas de $0$, porque el g
 
 **Ejemplos.**
 - $1-x$ es una unidad de $R[\![x]\!]$, con inversa $1+x+x^2+x^3+\cdots$. En efecto, el producto es $1+(x-x)+(x^2-x^2)+\cdots=1$: todos los términos se cancelan menos el primero. Es la serie geométrica, que aquí es una igualdad exacta, sin pedir $|x|<1$.
-- $1-x-x^2$ es una unidad. Si su inversa es $\sum F_nx^n$, la fórmula da $F_0=1$, $F_1=1$ y $F_n=F_{n-1}+F_{n-2}$, así que
+- $1-x-x^2$ es una unidad. Sus coeficientes son $a_0=1$, $a_1=-1$, $a_2=-1$ y $a_n=0$ para $n \geq 3$. Si su inversa es $\sum F_nx^n$, la fórmula da $F_0=a_0^{-1}=1$, $F_1=-(a_1F_0)=1$, y para $n \geq 2$, como solo $a_1$ y $a_2$ aportan,
+$$
+F_n=-\big(a_1F_{n-1}+a_2F_{n-2}\big)=F_{n-1}+F_{n-2}.
+$$
+Es la recurrencia de Fibonacci, así que
 $$
 \frac{1}{1-x-x^2}=1+x+2x^2+3x^3+5x^4+8x^5+\cdots,
 $$
@@ -99,4 +103,10 @@ Así, $K[\![x]\!]$ es un anillo muy simple: lo único que importa de una serie, 
 >[!ejercicio] Ejercicio
 > Usa la función generadora de los números de Fibonacci para demostrar que $F_0+F_1+\cdots+F_n=F_{n+2}-1$, con $F_0=F_1=1$.
 >>[!demostracion]- Solución
->> Si $F=\sum F_nx^n=\frac{1}{1-x-x^2}$, las sumas parciales $S_n=F_0+\cdots+F_n$ son los coeficientes de $\frac{F}{1-x}$, por la serie geométrica. Ahora, $\frac{1}{(1-x)(1-x-x^2)}$ y $\frac{F-1-x}{x^2}-\frac{1}{1-x}$ son iguales: multiplicando por $(1-x)(1-x-x^2)x^2$, los dos lados dan $x^2$, usando $F(1-x-x^2)=1$. El coeficiente de $x^n$ en el segundo es $F_{n+2}-1$. Luego $S_n=F_{n+2}-1$.
+>> Sea $F=\sum F_nx^n=\frac{1}{1-x-x^2}$. Las sumas parciales $S_n=F_0+\cdots+F_n$ son los coeficientes de $S=\frac{F}{1-x}=F·(1+x+x^2+\cdots)$, porque el coeficiente de $x^n$ en ese producto es $\sum_{i+j=n}F_i·1=F_0+\cdots+F_n$.
+>>
+>> Por otro lado, como $F_0=F_1=1$, la serie $F-1-x=F_2x^2+F_3x^3+\cdots$ es $x^2·G$, con $G=\sum_{n \geq 0}F_{n+2}x^n$. Sea $T=G-\frac{1}{1-x}$, cuyo coeficiente de $x^n$ es $F_{n+2}-1$. Queremos ver que $S=T$. Multiplicamos ambos por la serie $x^2(1-x)(1-x-x^2)$. Por un lado, $S·x^2(1-x)(1-x-x^2)=x^2·F(1-x-x^2)=x^2$. Por otro,
+>> $$
+>> T·x^2(1-x)(1-x-x^2)=(F-1-x)(1-x)(1-x-x^2)-x^2(1-x-x^2)=(1-x)-(1+x)(1-x)(1-x-x^2)-x^2(1-x-x^2),
+>> $$
+>> usando $F(1-x-x^2)=1$. Como $(1+x)(1-x)=1-x^2$, los dos últimos términos suman $-(1-x^2+x^2)(1-x-x^2)=-(1-x-x^2)$, y el total es $(1-x)-(1-x-x^2)=x^2$. Luego $S·h=T·h$ con $h=x^2(1-x)(1-x-x^2) \neq 0$, y como $\mathbb{Z}[\![x]\!]$ es un dominio, por el mismo argumento del orden que para $K[\![x]\!]$, se puede cancelar $h$. Por lo tanto $S=T$, es decir, $S_n=F_{n+2}-1$. Por ejemplo, $1+1+2+3+5=12=13-1=F_6-1$.

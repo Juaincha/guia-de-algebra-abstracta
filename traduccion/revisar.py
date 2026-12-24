@@ -26,6 +26,12 @@ if os.path.exists(ruta_glos):
         if "\t" in l:
             a, b = l.rstrip("\n").split("\t")
             glosario[a] = b
+# Para revisar una traducción a medias: un glosario extra con los títulos nuevos.
+for extra in filter(os.path.exists, os.environ.get("GLOSARIO_EXTRA", "").split(os.pathsep)):
+    for l in open(extra, encoding="utf-8"):
+        if "\t" in l:
+            a, b = l.rstrip("\n").split("\t")
+            glosario[a] = b
 glos_en = set(glosario.values())
 
 TIPOS = {"definicion", "general", "teorema", "demostracion", "ejercicio"}

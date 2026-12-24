@@ -32,6 +32,16 @@ Una permutación de las raíces cambia cada factor de $\delta$ por otro, con un 
 >>[!demostracion] Demostración
 >> $\sigma(\delta)=\prod_{i<j}(\alpha_{\pi(j)}-\alpha_{\pi(i)})$. Como $\pi$ es biyectiva, cuando $\{i,j\}$ recorre todos los pares, $\{\pi(i),\pi(j)\}$ también, así que cada factor es $\pm(\alpha_l-\alpha_k)$ con $k<l$, y cada par aparece una vez. El signo es $-$ exactamente cuando $\pi(i)>\pi(j)$, es decir, en cada inversión de $\pi$. Luego $\sigma(\delta)=(-1)^{N(\pi)}\delta=\mathrm{sgn}(\pi)\,\delta$.
 
+Con tres raíces, $\delta=(\alpha_2-\alpha_1)(\alpha_3-\alpha_1)(\alpha_3-\alpha_2)$. Si $\sigma$ intercambia $\alpha_1$ y $\alpha_2$ y deja fija $\alpha_3$,
+$$
+\sigma(\delta)=(\alpha_1-\alpha_2)(\alpha_3-\alpha_2)(\alpha_3-\alpha_1)=-\delta,
+$$
+porque el primer factor cambió de signo y los otros dos solo cambiaron de lugar. Si en cambio $\sigma$ gira las raíces, $\alpha_1 \mapsto \alpha_2 \mapsto \alpha_3 \mapsto \alpha_1$,
+$$
+\sigma(\delta)=(\alpha_3-\alpha_2)(\alpha_1-\alpha_2)(\alpha_1-\alpha_3)=\delta,
+$$
+porque dos factores cambiaron de signo. Así, $\delta$ funciona como una "orientación" de las raíces: las permutaciones pares la conservan y las impares la invierten.
+
 >[!general] El discriminante y el grupo alternante
 >>[!teorema] Teorema
 >> El grupo de Galois $G$, visto como subgrupo de $S_n$, está contenido en $A_n$ si y solo si $\delta \in K$, es decir, si y solo si $\Delta$ es el cuadrado de un elemento de $K$.
@@ -41,7 +51,7 @@ Una permutación de las raíces cambia cada factor de $\delta$ por otro, con un 
 
 ## La cúbica
 
-Para una cúbica sin término en $x^2$, que es el caso general después de cambiar $x$ por $x-\frac{a}{3}$, hay una fórmula.
+Primero, una simplificación. Si $f=x^3+ax^2+bx+c$, el polinomio $g(x)=f\left(x-\frac{a}{3}\right)$ no tiene término en $x^2$: al desarrollar, el $x^2$ de $\left(x-\frac{a}{3}\right)^3$ es $-ax^2$, y se cancela con el $ax^2$ de $a\left(x-\frac{a}{3}\right)^2$. Las raíces de $g$ son los $\alpha_i+\frac{a}{3}$, así que no cambia ninguna de las diferencias $\alpha_j-\alpha_i$, y $g$ tiene el mismo discriminante que $f$. Tampoco cambia el cuerpo de descomposición, porque $\frac{a}{3} \in K$, ni el grupo de Galois. Por eso basta estudiar las cúbicas sin término en $x^2$, y para ellas hay una fórmula.
 
 >[!general] Discriminante de la cúbica
 >>[!teorema] Teorema

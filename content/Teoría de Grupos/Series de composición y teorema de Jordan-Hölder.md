@@ -47,7 +47,7 @@ Cada $G_{i+1}$ solo tiene que ser normal en el anterior, $G_i$, no necesariament
 >> $$
 >> dos series de composición. Si $G_1=H_1$, las dos series a partir de $G_1$ son series de composición de $G_1$, que es más chico que $G$, así que por inducción son equivalentes, y agregando el primer factor $G/G_1$ a ambas, también lo son las de $G$.
 >>
->> Supongamos que $G_1 \neq H_1$. Como ambos son normales en $G$, el producto $G_1H_1$ es un subgrupo normal de $G$ que contiene a $G_1$. Su imagen en $G/G_1$ es un subgrupo normal, y como $G/G_1$ es simple, esa imagen es trivial o todo el cociente, así que $G_1H_1$ es $G_1$ o $G$. Si fuera $G_1$, tendríamos $H_1 \subseteq G_1$, y por la misma razón aplicada a $G/H_1$, $H_1=G_1$, que no es el caso. Luego $G_1H_1=G$.
+>> Supongamos que $G_1 \neq H_1$. Como ambos son normales en $G$, el producto $G_1H_1$ es un subgrupo normal de $G$ que contiene a $G_1$. Su imagen en $G/G_1$ es un subgrupo normal, y como $G/G_1$ es simple, esa imagen es trivial o todo el cociente, así que $G_1H_1$ es $G_1$ o $G$. Si fuera $G_1$, tendríamos $H_1 \subseteq G_1$, y como $H_1 \neq G_1$, la contención sería estricta. Entonces $G_1/H_1$ sería un subgrupo normal de $G/H_1$ distinto del trivial, porque $H_1 \neq G_1$, y distinto de todo el cociente, porque $G_1 \neq G$. Eso contradice que $G/H_1$ es simple. Luego $G_1H_1=G$.
 >>
 >> Sea $K=G_1 \cap H_1$, que es normal en $G$. Por el [[Segundo y tercer teoremas de isomorfía|segundo teorema de isomorfía]],
 >> $$
@@ -58,6 +58,12 @@ Cada $G_{i+1}$ solo tiene que ser normal en el anterior, $G_i$, no necesariament
 >> G_1 \trianglerighteq K \trianglerighteq \cdots \trianglerighteq \{e\} \quad \text{y} \quad G_1 \trianglerighteq G_2 \trianglerighteq \cdots \trianglerighteq \{e\}
 >> $$
 >> son dos series de composición de $G_1$, así que por inducción son equivalentes. Lo mismo pasa con $H_1$. Por lo tanto, la serie original que pasa por $G_1$ es equivalente a $G \trianglerighteq G_1 \trianglerighteq K \trianglerighteq \cdots$, con factores $G/G_1$, $G/H_1$ y los de $K$. La que pasa por $H_1$ es equivalente a $G \trianglerighteq H_1 \trianglerighteq K \trianglerighteq \cdots$, con factores $G/H_1$, $G/G_1$ y los de $K$. Son los mismos factores en otro orden.
+
+![[grupos-jordan-holder-diamante.svg|Un rombo con G arriba, G1 a la izquierda, H1 a la derecha y K abajo, y una línea punteada de K a la identidad; los lados de G a G1 y de H1 a K son naranjas, y los de G a H1 y de G1 a K son azules; junto a los lados de abajo dice que G1 sobre K es isomorfo a G sobre H1, y que H1 sobre K es isomorfo a G sobre G1|460]]
+
+*El paso central de la demostración. Los lados paralelos del rombo, del mismo color, tienen cocientes isomorfos: bajar por el lado naranjo de arriba da $G/G_1$, y por el de abajo, $H_1/K \cong G/G_1$; lo mismo con los azules. Bajando por la izquierda o por la derecha hasta $K$ se pasa por los mismos dos factores en distinto orden, y de $K$ hacia $\{e\}$ el camino es común.*
+
+La idea de la demostración es que, cuando las dos series se separan en el primer paso, se pueden volver a juntar en $K=G_1 \cap H_1$. El **segundo teorema de isomorfía** dice que los lados opuestos del rombo dan el mismo cociente, así que los dos caminos de $G$ a $K$ tienen los mismos factores. De ahí hacia abajo se usa la misma serie de $K$, y la hipótesis de inducción se encarga de comparar cada serie original con el camino que pasa por $K$, dentro de $G_1$ y de $H_1$, que son más chicos que $G$.
 
 Así, los factores de composición son un invariante del grupo: la "lista de primos" de $G$. Pero, como en [[Sucesiones exactas]], **los factores no determinan el grupo**: $\mathbb{Z}_6$ y $S_3$ tienen ambos los factores $\mathbb{Z}_2$ y $\mathbb{Z}_3$. Por eso el programa de clasificar los grupos finitos tiene dos partes: clasificar los grupos simples, que se terminó en el siglo XX, y entender cómo se pegan, que es mucho más difícil.
 

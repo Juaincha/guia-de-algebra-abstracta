@@ -18,6 +18,25 @@ Un número $\alpha \in \mathbb{C}$ es **algebraico** si es raíz de un polinomio
 - $\sqrt{-5}$, raíz de $x^2+5$, y la raíz cúbica de la unidad $\omega=\frac{-1+\sqrt{-3}}{2}$, raíz de $x^2+x+1$.
 - $\varphi=\frac{1+\sqrt{5}}{2}$, la razón áurea, raíz de $x^2-x-1$, aunque tiene un $2$ en el denominador.
 
+**¿Por qué mónico?** Todo número algebraico es raíz de un polinomio con coeficientes enteros, porque basta multiplicar el polinomio por un denominador común. Por ejemplo, $\frac{1}{2}$ es raíz de $2x-1$. Si en la definición pidiéramos solo coeficientes enteros, todo número algebraico sería "entero", incluido $\frac{1}{2}$, y la palabra no diría nada. Pedir coeficiente principal $1$ es lo que impide dividir: en $x^n+a_{n-1}x^{n-1}+\cdots+a_0=0$, la potencia más alta de $\alpha$ se escribe con las más bajas usando solo sumas y productos de enteros, sin divisiones. Esa es la propiedad que usan todas las demostraciones de este artículo.
+
+La diferencia entre los algebraicos y los enteros algebraicos es solo un denominador, como entre $\mathbb{Q}$ y $\mathbb{Z}$:
+
+>[!general] Limpiar denominadores
+>>[!teorema] Teorema
+>> Si $\alpha$ es raíz de $a_nx^n+a_{n-1}x^{n-1}+\cdots+a_0 \in \mathbb{Z}[x]$ con $a_n \neq 0$, entonces $a_n\alpha$ es un entero algebraico.
+>
+>>[!demostracion] Demostración
+>> Multiplicamos la igualdad $a_n\alpha^n+a_{n-1}\alpha^{n-1}+\cdots+a_1\alpha+a_0=0$ por $a_n^{n-1}$ y escribimos $\beta=a_n\alpha$:
+>>
+>> $$
+>> \beta^n+a_{n-1}\beta^{n-1}+a_{n-2}a_n\,\beta^{n-2}+\cdots+a_1a_n^{n-2}\,\beta+a_0a_n^{n-1}=0.
+>> $$
+>>
+>> Así, $\beta$ es raíz de un polinomio mónico con coeficientes enteros.
+
+Por ejemplo, $\alpha=\frac{1+\sqrt{3}}{2}$ es raíz de $2x^2-2x-1$, y el teorema dice que $2\alpha=1+\sqrt{3}$ es raíz de $x^2-2x-2$. En efecto, $(1+\sqrt{3})^2-2(1+\sqrt{3})-2=4+2\sqrt{3}-2-2\sqrt{3}-2=0$.
+
 >[!general] Los enteros algebraicos racionales son enteros
 >>[!teorema] Teorema
 >> Si $r \in \mathbb{Q}$ es un entero algebraico, entonces $r \in \mathbb{Z}$.
@@ -47,7 +66,27 @@ La idea se ve con la razón áurea $\varphi$, que cumple $\varphi^2=\varphi+1$. 
 >> Si $\alpha$ y $\beta$ son enteros algebraicos, también lo son $\alpha+\beta$, $\alpha-\beta$ y $\alpha\beta$.
 >
 >>[!demostracion] Demostración
->> Sean $n$ y $m$ los grados de polinomios mónicos con coeficientes enteros de los que $\alpha$ y $\beta$ son raíces. Sea $M$ el $\mathbb{Z}$-submódulo generado por los $nm$ productos $\alpha^i\beta^j$ con $0 \leq i<n$ y $0 \leq j<m$, que contiene a $1$. Como en la primera parte del **criterio del módulo**, $\alpha·\alpha^i\beta^j$ es combinación entera de los $\alpha^{i'}\beta^j$, y lo mismo con $\beta$. Luego $\alpha M \subseteq M$ y $\beta M \subseteq M$, y por lo tanto $(\alpha \pm \beta)M \subseteq M$ y $\alpha\beta M \subseteq M$. Por el **criterio del módulo**, los tres son enteros algebraicos.
+>> Sean $n$ y $m$ los grados de polinomios mónicos con coeficientes enteros de los que $\alpha$ y $\beta$ son raíces. Sea $M$ el $\mathbb{Z}$-submódulo generado por los $nm$ productos $\alpha^i\beta^j$ con $0 \leq i<n$ y $0 \leq j<m$, que contiene a $1$. Veamos que multiplicar un generador por $\alpha$ no se sale de $M$. Si $i<n-1$, entonces $\alpha·\alpha^i\beta^j=\alpha^{i+1}\beta^j$ es otro generador. Si $i=n-1$, escribiendo el polinomio de $\alpha$ como $x^n+a_{n-1}x^{n-1}+\cdots+a_0$,
+>>
+>> $$
+>> \alpha·\alpha^{n-1}\beta^j=\alpha^n\beta^j=-a_{n-1}\alpha^{n-1}\beta^j-\cdots-a_1\alpha\beta^j-a_0\beta^j,
+>> $$
+>>
+>> que es una combinación entera de generadores. Lo mismo vale con $\beta$, usando su polinomio. Luego $\alpha M \subseteq M$ y $\beta M \subseteq M$, y por lo tanto $(\alpha \pm \beta)M \subseteq M$ y $\alpha\beta M \subseteq M$. Por el **criterio del módulo**, los tres son enteros algebraicos.
+
+La demostración da un método para encontrar el polinomio, aunque no lo conozcamos. Por ejemplo, para $\gamma=i+\sqrt{2}$, el módulo es $M=\mathbb{Z}+\mathbb{Z}i+\mathbb{Z}\sqrt{2}+\mathbb{Z}i\sqrt{2}$, y multiplicando cada generador por $\gamma$:
+
+$$
+\gamma·1=i+\sqrt{2},\qquad \gamma·i=-1+i\sqrt{2},\qquad \gamma·\sqrt{2}=2+i\sqrt{2},\qquad \gamma·i\sqrt{2}=2i-\sqrt{2}.
+$$
+
+Escribiendo los coeficientes en filas, en el orden $1,i,\sqrt{2},i\sqrt{2}$, se obtiene la matriz $A$ de la segunda parte del **criterio del módulo**, y
+
+$$
+A=\begin{pmatrix} 0 & 1 & 1 & 0 \\ -1 & 0 & 0 & 1 \\ 2 & 0 & 0 & 1 \\ 0 & 2 & -1 & 0 \end{pmatrix}, \qquad \det(xI-A)=x^4-2x^2+9.
+$$
+
+Se puede comprobar directamente: $\gamma^2=1+2\sqrt{2}\,i$, así que $(\gamma^2-1)^2=-8$, es decir, $\gamma^4-2\gamma^2+9=0$.
 
 Así, para cada cuerpo $K$ que es una extensión finita de $\mathbb{Q}$, el conjunto $\mathcal{O}_K$ de los enteros algebraicos que están en $K$ es un subanillo de $K$. Se llama el **anillo de enteros** de $K$, y es el protagonista de la sección. Por el primer teorema, $\mathcal{O}_{\mathbb{Q}}=\mathbb{Z}$.
 

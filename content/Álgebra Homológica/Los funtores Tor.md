@@ -56,12 +56,41 @@ La conexión con el ejemplo del final de [[Producto tensorial]] es directa: al t
 >[!definicion] Definición
 > Un módulo $M$ es **plano** si $M \otimes -$ conserva la inyectividad: si $f: A \to B$ es inyectivo, entonces $\mathrm{id} \otimes f: M \otimes A \to M \otimes B$ también lo es.
 
-Para un módulo plano, el producto tensorial conserva todas las sucesiones exactas, y los $\mathrm{Tor}_n(A,M)$ con $n \geq 1$ son $0$. Por ejemplo:
+La definición solo pide conservar la inyectividad, pero eso basta para conservar todas las sucesiones exactas.
+
+>[!general] Los planos conservan la exactitud
+>>[!teorema] Teorema
+>> Si $M$ es plano y $A \xrightarrow{f} B \xrightarrow{g} C$ es exacta, entonces $M \otimes A \xrightarrow{\mathrm{id} \otimes f} M \otimes B \xrightarrow{\mathrm{id} \otimes g} M \otimes C$ es exacta. En consecuencia, $\mathrm{Tor}_n(A,M)=0$ para todo $A$ y todo $n \geq 1$.
+>
+>>[!demostracion] Demostración
+>> La idea es partir la sucesión en piezas donde ya sabemos qué pasa. Sea $K=\mathrm{Im}\,f=\ker g$ y sea $I=\mathrm{Im}\,g \subseteq C$. Entonces $f$ es la composición de $f_1: A \to K$, que es sobreyectiva, con la inclusión $K \to B$, y $g$ es la composición de $g_1: B \to I$, que es sobreyectiva, con la inclusión $j: I \to C$. Además $0 \to K \to B \xrightarrow{g_1} I \to 0$ es exacta corta.
+>>
+>> Al tensorizar por $M$, y como $\mathrm{id} \otimes (h \circ k)=(\mathrm{id} \otimes h) \circ (\mathrm{id} \otimes k)$, que se comprueba en los tensores puros:
+>> - $\mathrm{id} \otimes f_1$ es sobreyectiva, como en la primera parte de la demostración de **el producto tensorial es exacto a la derecha**.
+>> - $0 \to M \otimes K \to M \otimes B \to M \otimes I \to 0$ es exacta: en $M \otimes B$ y en $M \otimes I$ por **el producto tensorial es exacto a la derecha**, y en $M \otimes K$ porque $M$ es plano y $K \to B$ es inyectiva.
+>> - $\mathrm{id} \otimes j$ es inyectiva, porque $M$ es plano.
+>>
+>> Como $\mathrm{id} \otimes f_1$ es sobreyectiva, la imagen de $\mathrm{id} \otimes f$ es la imagen de $M \otimes K \to M \otimes B$, que es el núcleo de $\mathrm{id} \otimes g_1$. Como $\mathrm{id} \otimes j$ es inyectiva, el núcleo de $\mathrm{id} \otimes g=(\mathrm{id} \otimes j) \circ (\mathrm{id} \otimes g_1)$ es el mismo que el de $\mathrm{id} \otimes g_1$. Luego $\mathrm{Im}(\mathrm{id} \otimes f)=\ker(\mathrm{id} \otimes g)$.
+>>
+>> Para los $\mathrm{Tor}$: la resolución $\cdots \to P_1 \to P_0 \to A \to 0$ es exacta, así que, usando $X \otimes M \cong M \otimes X$, también lo es $\cdots \to P_1 \otimes M \to P_0 \otimes M \to A \otimes M \to 0$. Al borrar $A \otimes M$, la exactitud en cada $P_n \otimes M$ con $n \geq 1$ no cambia, así que la homología ahí, $\mathrm{Tor}_n(A,M)$, es $0$.
+
+Algunos ejemplos:
 - **$R$ es plano**, porque $R \otimes A \cong A$, y con esa identificación $\mathrm{id} \otimes f$ es el mismo $f$.
 - **$\mathbb{Z}_n$ no es plano** sobre $\mathbb{Z}$, con $n \geq 2$: el ejemplo del final de [[Producto tensorial]] muestra que $\mathbb{Z}_2 \otimes -$ convierte la inyección $\cdot 2: \mathbb{Z} \to \mathbb{Z}$ en la función $0$.
 - **$\mathbb{Q}$ es plano** sobre $\mathbb{Z}$. No lo demostramos, pero es coherente con que $\mathrm{Tor}_1(\mathbb{Z}_n,\mathbb{Q})=0$.
 
-Todo módulo proyectivo es plano, pero no al revés: $\mathbb{Q}$ es plano y no es proyectivo. Para ver que no es proyectivo, supongamos que $\mathbb{Q} \oplus Q$ es libre, como en la caracterización de [[Módulos proyectivos]], con base $\{e_i\}$. Cada coordenada $\pi_i$ en esa base, restringida a $\mathbb{Q}$, es un homomorfismo $\mathbb{Q} \to \mathbb{Z}$. Pero el único homomorfismo $\varphi: \mathbb{Q} \to \mathbb{Z}$ es $0$: si $\varphi(q)=k \neq 0$, sea $x=\varphi\left(\frac{q}{2k}\right) \in \mathbb{Z}$. Entonces $2k·x=\varphi(q)=k$, así que $2x=1$, lo que es imposible para un entero. Luego todas las coordenadas de cada $(q,0)$ son $0$, así que $(q,0)=0$ para todo $q \in \mathbb{Q}$, una contradicción.
+Los proyectivos dan muchos más ejemplos.
+
+>[!general] Los proyectivos son planos
+>>[!teorema] Teorema
+>> Todo módulo proyectivo es plano.
+>
+>>[!demostracion] Demostración
+>> **Libres.** Sea $F$ libre con base $\{e_i\}$, es decir, una suma directa de copias de $R$, y sea $f: A \to B$ inyectivo. Por el teorema **producto de una suma directa** de [[Producto tensorial]] y por **producto con el anillo**, $F \otimes A$ es la suma directa de copias de $A$, una por cada $e_i$, con $e_i \otimes a$ correspondiendo a $a$ en la copia $i$, y lo mismo para $B$. Con esa identificación, $\mathrm{id} \otimes f$ manda $e_i \otimes a$ en $e_i \otimes f(a)$, es decir, aplica $f$ en cada coordenada. Como $f$ es inyectivo, eso es inyectivo.
+>>
+>> **Proyectivos.** Sea $P$ proyectivo, y sea $Q$ con $F=P \oplus Q$ libre, como en [[Módulos proyectivos]]. Por **producto de una suma directa**, $F \otimes A \cong (P \otimes A) \oplus (Q \otimes A)$, y con esa identificación $\mathrm{id}_F \otimes f$ es $\mathrm{id}_P \otimes f$ en la primera coordenada y $\mathrm{id}_Q \otimes f$ en la segunda. Si $x \in P \otimes A$ cumple $(\mathrm{id}_P \otimes f)(x)=0$, entonces $(x,0)$ va a $0$ por $\mathrm{id}_F \otimes f$, que es inyectivo porque $F$ es libre. Luego $x=0$.
+
+En particular, $\mathrm{Tor}_n(A,P)=0$ para $n \geq 1$ cuando $P$ es proyectivo. El recíproco es falso: $\mathbb{Q}$ es plano y no es proyectivo. Para ver que no es proyectivo, supongamos que $\mathbb{Q} \oplus Q$ es libre, como en la caracterización de [[Módulos proyectivos]], con base $\{e_i\}$. Cada coordenada $\pi_i$ en esa base, restringida a $\mathbb{Q}$, es un homomorfismo $\mathbb{Q} \to \mathbb{Z}$. Pero el único homomorfismo $\varphi: \mathbb{Q} \to \mathbb{Z}$ es $0$: si $\varphi(q)=k \neq 0$, sea $x=\varphi\left(\frac{q}{2k}\right) \in \mathbb{Z}$. Entonces $2k·x=\varphi(q)=k$, así que $2x=1$, lo que es imposible para un entero. Luego todas las coordenadas de cada $(q,0)$ son $0$, así que $(q,0)=0$ para todo $q \in \mathbb{Q}$, una contradicción.
 
 ## Ejercicios
 

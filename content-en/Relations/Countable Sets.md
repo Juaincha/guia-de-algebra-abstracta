@@ -53,7 +53,7 @@ Equinumerosity is an equivalence relation, as in [[Equivalence Relations]]: the 
 >> The set $\mathbb{Q}$ of rational numbers is countable.
 >
 >>[!demostracion] Proof
->> For each integer $q \geq 1$, the set $A_q=\big\{\frac{p}{q} : p \in \mathbb{Z}\big\}$ is countable, because $p \mapsto \frac{p}{q}$ is a bijection from $\mathbb{Z}$ to $A_q$. Every rational number is in some $A_q$, so $\mathbb{Q}$ is the union of the $A_q$, and by **countable unions**, it is countable.
+>> For each integer $q \geq 1$, the set $A_q=\big\{\frac{p}{q} : p \in \mathbb{Z}\big\}$ is countable, because $p \mapsto \frac{p}{q}$ is a bijection from $\mathbb{Z}$ to $A_q$. Every rational number is in some $A_q$, so $\mathbb{Q}$ is the union of the $A_q$, and by **countable unions**, it is countable. The $A_q$ overlap, for example $\frac{1}{2} \in A_2$ and $\frac{2}{4} \in A_4$ are the same number, but that doesn't matter, because the proof of **countable unions** removes the repetitions.
 
 This is surprising: between any two rational numbers there are infinitely many rational numbers, and yet they can be put in a list. The list doesn't order them from smallest to largest, because there is no "next" rational number; instead, it goes through them in a different order.
 
@@ -65,6 +65,14 @@ This is surprising: between any two rational numbers there are infinitely many r
 >
 >>[!demostracion] Proof
 >> Suppose there is a list $x_0,x_1,x_2,\dots$ of all the numbers in $[0,1)$, and let's write each one in decimal, $x_n=0.d_{n0}d_{n1}d_{n2}\dots$, not ending in infinitely many $9$s. We build a number $y=0.e_0e_1e_2\dots$ by changing the diagonal: $e_n=5$ if $d_{nn} \neq 5$, and $e_n=4$ if $d_{nn}=5$. Then $y \in [0,1)$, it doesn't end in $9$s, and its $n$-th decimal digit is different from that of $x_n$, so $y \neq x_n$ for all $n$. That contradicts the list containing all the numbers in $[0,1)$. If $\mathbb{R}$ were countable, its subset $[0,1)$ would be too, by **countable unions**.
+
+![[relaciones-diagonal-de-cantor.svg|A table with the decimal digits of x0 to x5, one row per number, with the first digit of x0, the second of x1, the third of x2 and so on highlighted in orange, forming a diagonal. Below, separated by a line, the number y with the digits 5, 4, 5, 5, 5, 5 in turquoise|520]]
+
+*The beginning of an arbitrary list of numbers in $[0,1)$, with the diagonal in orange. The number $y$, in turquoise, has a $5$ in place $n$, except where the diagonal has a $5$, where it puts a $4$. So $y$ differs from $x_0$ in the first decimal digit, from $x_1$ in the second, and in general from $x_n$ in decimal digit $n+1$, and it can't be in any row.*
+
+Two details of the proof deserve an explanation. The first is why we require decimal expansions that don't end in infinitely many $9$s: the same number can have two expansions, like $0.1999\ldots=0.2000\ldots$, and if both were allowed, $y$ could differ from $x_n$ in a digit and still be the same number. With the condition, each number in $[0,1)$ has a single expansion, and two different expansions are two different numbers. The second is why the new digits are $4$ and $5$: this way $y$ has no $9$, and no $0$ either, and its expansion is one of the allowed ones, so differing in a digit really does mean being a different number.
+
+The proof doesn't say that the list is missing **one** number: it says that **any** list is missing some number. If we add $y$ at the start of the list, the argument applied to the new list produces another missing number.
 
 This is **Cantor's diagonal argument**. Together with the fact that the algebraic numbers are countable, it gives the existence of transcendental numbers, as we see in [[Transcendental Numbers]].
 

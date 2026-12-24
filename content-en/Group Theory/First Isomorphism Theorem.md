@@ -39,6 +39,16 @@ Notice that the previous theorem was used twice, in opposite directions: the dir
 >>[!demostracion] Proof
 >> By the **first isomorphism theorem**, $|G/\ker \varphi|=|\mathrm{Im}\,\varphi|$, and since **the quotient is a group**, $|G/\ker \varphi|=\frac{|G|}{|\ker \varphi|}$. Equating, $|G|=|\ker \varphi|·|\mathrm{Im}\,\varphi|$.
 
+## How it is used
+
+The theorem is useful above all for identifying quotients. If we want to show that $G/N$ is isomorphic to a known group $Q$, building by hand a function between the classes of $N$ and $Q$ forces us to check that it is well defined, that it is injective and that it is a homomorphism, which can be tedious. The theorem reduces the work to three steps:
+
+1. Find a homomorphism $\varphi: G \to Q$, which is a function between elements, not between classes, so there is nothing to check about representatives.
+2. Check that $\varphi$ is surjective, so that $\mathrm{Im}\,\varphi=Q$.
+3. Check that $\ker \varphi=N$.
+
+With this, the theorem gives $G/N \cong Q$. The hard part is choosing the homomorphism well, which is usually the function that "forgets" exactly what $N$ measures.
+
 ## Examples
 
 **From $\mathbb{Z}$ to $\mathbb{Z}_n$.** The homomorphism $\pi: \mathbb{Z} \to \mathbb{Z}_n$, $\pi(k)=[k]$, is surjective and has kernel $n\mathbb{Z}$. The theorem says that $\mathbb{Z}/n\mathbb{Z} \cong \mathbb{Z}_n$, which we had already seen directly in [[Normal Subgroups and Quotient Groups]].

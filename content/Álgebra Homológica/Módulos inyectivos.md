@@ -32,11 +32,45 @@ Para los proyectivos, la sección venía de levantar la identidad del módulo de
 >>[!demostracion] Demostración
 >> Sea $I$ inyectivo, $x \in I$ y $n \geq 1$. Sea $f: \mathbb{Z} \to \mathbb{Z}$ multiplicar por $n$, que es inyectivo, y sea $\varphi: \mathbb{Z} \to I$ el homomorfismo con $\varphi(1)=x$. Por ser inyectivo, existe $\psi: \mathbb{Z} \to I$ con $\psi(n)=\psi(f(1))=\varphi(1)=x$. Con $y=\psi(1)$ se tiene $ny=\psi(n)=x$.
 
-El recíproco también es cierto: todo grupo abeliano divisible es inyectivo. Se demuestra con el **criterio de Baer**, que dice que, para que un módulo $I$ sea inyectivo, basta poder extender los homomorfismos definidos en los ideales de $R$ a todo $R$. Sobre $\mathbb{Z}$, los ideales son los $n\mathbb{Z}$, y extender un homomorfismo $n\mathbb{Z} \to I$ es exactamente dividir por $n$ en $I$. La demostración del criterio de Baer usa el [[Lema de Zorn]] de una forma más delicada, así que no la incluimos. Con él:
+El recíproco también es cierto: todo grupo abeliano divisible es inyectivo. El problema es que la definición pide extender homomorfismos desde **cualquier** submódulo de **cualquier** módulo, y eso es mucho para comprobar. El **criterio de Baer** dice que basta un caso muy particular: los submódulos de $R$, es decir, sus ideales.
+
+## El criterio de Baer
+
+>[!general] Criterio de Baer
+>>[!teorema] Teorema
+>> Un módulo $I$ es inyectivo si y solo si, para todo ideal $J$ de $R$, todo homomorfismo $J \to I$ se extiende a un homomorfismo $R \to I$.
+>
+>>[!demostracion] Demostración
+>> **$\Rightarrow$.** Es la definición aplicada a la inclusión $J \to R$, que es inyectiva.
+>>
+>> **$\Leftarrow$.** Sea $f: A \to B$ inyectivo y sea $\varphi: A \to I$. Identificando $A$ con su imagen $f(A)$, podemos suponer que $A$ es un submódulo de $B$ y que $f$ es la inclusión. La idea es extender $\varphi$ de a un elemento a la vez, y usar el [[Lema de Zorn]] para llegar a todo $B$.
+>>
+>> Sea $\mathcal{E}$ el conjunto de los pares $(A',\varphi')$, con $A'$ un submódulo de $B$ que contiene a $A$ y $\varphi': A' \to I$ un homomorfismo que extiende a $\varphi$. Lo ordenamos diciendo que $(A',\varphi') \preceq (A'',\varphi'')$ si $A' \subseteq A''$ y $\varphi''$ extiende a $\varphi'$. No es vacío, porque contiene a $(A,\varphi)$. Si $\mathcal{C}$ es una cadena no vacía, la unión $U$ de sus submódulos es un submódulo, porque dos elementos de $U$ están en un mismo $A'$ de la cadena, y en $U$ se define $\varphi_U(x)=\varphi'(x)$ para cualquier $(A',\varphi')$ de la cadena con $x \in A'$. No depende de cuál, porque de dos pares de la cadena uno extiende al otro. Así, $(U,\varphi_U)$ es una cota superior. Por el lema de Zorn, hay un par maximal $(A_0,\varphi_0)$.
+>>
+>> Falta ver que $A_0=B$. Supongamos que no, y sea $b \in B$ con $b \notin A_0$. Sea
+>> $$
+>> J=\{r \in R \mid rb \in A_0\},
+>> $$
+>> que es un ideal de $R$, y sea $h: J \to I$, $h(r)=\varphi_0(rb)$, que es un homomorfismo. Por la hipótesis, $h$ se extiende a $H: R \to I$. Sea $x=H(1)$, de modo que $h(r)=H(r·1)=rx$ para todo $r \in J$. Definimos en el submódulo $A_0+Rb$
+>> $$
+>> \varphi_1(a+rb)=\varphi_0(a)+rx.
+>> $$
+>> Está bien definido: si $a+rb=a'+r'b$, entonces $(r-r')b=a'-a \in A_0$, así que $r-r' \in J$, y
+>> $$
+>> \varphi_0(a')-\varphi_0(a)=\varphi_0((r-r')b)=h(r-r')=(r-r')x,
+>> $$
+>> es decir, $\varphi_0(a)+rx=\varphi_0(a')+r'x$. Es un homomorfismo y extiende a $\varphi_0$, pero $A_0+Rb$ es más grande que $A_0$, lo que contradice que $(A_0,\varphi_0)$ sea maximal. Luego $A_0=B$, y $\psi=\varphi_0$ es la extensión buscada.
+
+El paso clave es el último: para extender $\varphi_0$ a un elemento nuevo $b$, hay que decidir a dónde va $b$, y la única restricción es que los múltiplos $rb$ que ya estaban en $A_0$ vayan a donde ya iban. Esa restricción es un homomorfismo definido en el ideal $J$, y la hipótesis de Baer es justo lo que permite cumplirla.
+
+Sobre $\mathbb{Z}$, los ideales son los $n\mathbb{Z}$, y extender un homomorfismo $n\mathbb{Z} \to I$ es exactamente dividir por $n$ en $I$. Eso da la caracterización completa.
 
 >[!general] Inyectivos sobre los enteros
 >>[!teorema] Teorema
 >> Un grupo abeliano es inyectivo si y solo si es divisible.
+>
+>>[!demostracion] Demostración
+>> Que los inyectivos son divisibles es el teorema **los inyectivos sobre Z son divisibles**. Al revés, sea $I$ divisible. Por el criterio de Baer, basta extender cada homomorfismo $h: n\mathbb{Z} \to I$ a $\mathbb{Z}$. Si $n=0$, el homomorfismo $0$ sirve. Si $n \geq 1$, sea $x=h(n)$ y, como $I$ es divisible, sea $y$ con $ny=x$. Entonces $H(k)=ky$ es un homomorfismo $\mathbb{Z} \to I$, y $H(nk)=nky=kx=k\,h(n)=h(nk)$, así que $H$ extiende a $h$.
 
 Los ejemplos de [[Grupos divisibles]], como $\mathbb{Q}$ y $\mathbb{Q}/\mathbb{Z}$, son entonces grupos inyectivos. Los grupos finitos distintos de $0$ nunca lo son: en $\mathbb{Z}_n$, el $1$ no es $n$ veces nada, porque $n·y=0$ para todo $y$.
 

@@ -30,6 +30,8 @@ The elementary polynomials appear when we multiply linear factors. Expanding $(t
 >> (t-x_1)(t-x_2)\cdots(t-x_n)=t^n-e_1t^{n-1}+e_2t^{n-2}-\cdots+(-1)^ne_n.
 >> $$
 
+For example, with $x_1=1$, $x_2=2$ and $x_3=3$, we have $e_1=6$, $e_2=1·2+1·3+2·3=11$ and $e_3=6$, and indeed $(t-1)(t-2)(t-3)=t^3-6t^2+11t-6$.
+
 Evaluating at the roots of a polynomial, this says: if $f=t^n+c_{n-1}t^{n-1}+\cdots+c_0$ factors as $(t-\alpha_1)\cdots(t-\alpha_n)$, then $e_k(\alpha_1,\dots,\alpha_n)=(-1)^kc_{n-k}$. For example, for $t^3+pt+q$, the sum of the roots is $0$, the sum of the products of pairs is $p$, and the product is $-q$.
 
 ## The Fundamental Theorem
@@ -40,13 +42,19 @@ Evaluating at the roots of a polynomial, this says: if $f=t^n+c_{n-1}t^{n-1}+\cd
 
 The proof is an algorithm, and it helps to see it first in an example. We order the monomials as in a dictionary, the **lexicographic order**: $x_1^{a_1}\cdots x_n^{a_n}$ comes before $x_1^{b_1}\cdots x_n^{b_n}$ if, at the first index where the exponents differ, $a_i>b_i$. For example, $x^3$ comes before $x^2y$, which comes before $xyz$. The **leading monomial** of a polynomial is the first one in this order.
 
-**Example.** Let $f=x^3+y^3+z^3$. Its leading monomial is $x^3$, with exponents $(3,0,0)$. The product $e_1^3$ also starts with $x^3$, so we subtract:
+**Example.** Let $f=x^3+y^3+z^3$. Its leading monomial is $x^3$, with exponents $(3,0,0)$. The product $e_1^3$ also starts with $x^3$. To subtract it we have to expand it: choosing one term from each of the three factors $x+y+z$, we get $x^3$ in only one way, $x^2y$ in three ways, depending on which factor we choose the $y$ from, and $xyz$ in $3!=6$ ways. Writing $\sum x^2y$ for the sum of the six monomials $x^2y+x^2z+y^2x+y^2z+z^2x+z^2y$, which are obtained from one another by permuting the variables,
 
 $$
-f-e_1^3=-3(x^2y+x^2z+xy^2+\cdots)-6xyz.
+e_1^3=\sum x^3+3\sum x^2y+6xyz, \qquad f-e_1^3=-3\sum x^2y-6xyz.
 $$
 
-The new leading monomial is $-3x^2y$, with exponents $(2,1,0)$. The product $e_1e_2$ starts with $x·xy=x^2y$, so we add $3e_1e_2$. When we expand, all the terms like $x^2y$ cancel and we are left with $3xyz$, which is $3e_3$. Altogether,
+The new leading monomial is $-3x^2y$, with exponents $(2,1,0)$. The product $e_1e_2$ starts with $x·xy=x^2y$. Expanding it in the same way, each $x^2y$ appears once, as $x·xy$, and $xyz$ appears three times, as $x·yz$, $y·zx$ and $z·xy$, so $e_1e_2=\sum x^2y+3xyz$. Adding $3e_1e_2$,
+
+$$
+f-e_1^3+3e_1e_2=-3\sum x^2y-6xyz+3\sum x^2y+9xyz=3xyz=3e_3.
+$$
+
+Altogether,
 
 $$
 x^3+y^3+z^3=e_1^3-3e_1e_2+3e_3.

@@ -56,7 +56,7 @@ The step that uses $1$ is essential: if we required $U$ not to contain some arbi
 
 ## Every vector space has a basis
 
-In [[Vector Spaces over a Field]] we saw that from a finite spanning set we get a basis. But a space such as $\mathbb{R}$ over $\mathbb{Q}$ has no finite spanning set, not even a countable one: the linear combinations with rational coefficients of countably many vectors form a countable set, and $\mathbb{R}$ is not countable, as we saw in [[Transcendental Numbers]]. Zorn's lemma gives a basis anyway.
+In [[Vector Spaces over a Field]] we saw that from a finite spanning set we get a basis. But a space such as $\mathbb{R}$ over $\mathbb{Q}$ has no finite spanning set, not even a countable one: the linear combinations with rational coefficients of countably many vectors form a countable set, and $\mathbb{R}$ is not countable, as we saw in [[Countable Sets]]. Zorn's lemma gives a basis anyway.
 
 >[!general] Existence of bases
 >>[!teorema] Theorem

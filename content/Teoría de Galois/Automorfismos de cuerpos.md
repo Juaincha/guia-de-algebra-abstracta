@@ -44,12 +44,16 @@ La propiedad que hace funcionar toda la teoría es esta.
 >> f(\sigma(\alpha))=\sum_i c_i\,\sigma(\alpha)^i=\sum_i \sigma(c_i)\,\sigma(\alpha^i)=\sigma\left(\sum_i c_i\alpha^i\right)=\sigma(f(\alpha))=\sigma(0)=0.
 >> $$
 
+El teorema sirve sobre todo para descartar candidatos. Por ejemplo, no hay ningún automorfismo de $\mathbb{Q}(\sqrt{2},\sqrt{3})$ con $\sigma(\sqrt{2})=\sqrt{3}$, aunque los dos números "se parecen": como $\sqrt{2}$ es raíz de $x^2-2$, su imagen también tiene que serlo, y $\sqrt{3}$ no lo es. Directamente, $\sigma(\sqrt{2})^2=\sigma(\sqrt{2}^2)=\sigma(2)=2$, mientras que $\sqrt{3}^2=3$. Un automorfismo puede mover un número, pero solo a otro que cumpla exactamente las mismas ecuaciones con coeficientes en $K$.
+
 >[!general] Automorfismos de K(α)
 >>[!teorema] Teorema
 >> Sea $\alpha$ algebraico sobre $K$ con polinomio mínimo $m$. Todo $\sigma \in \mathrm{Aut}(K(\alpha)/K)$ queda determinado por $\sigma(\alpha)$, que es una raíz de $m$ en $K(\alpha)$. En particular, $|\mathrm{Aut}(K(\alpha)/K)| \leq \deg m=[K(\alpha):K]$.
 >
 >>[!demostracion] Demostración
->> Por la **base de $K(\alpha)$**, todo elemento de $K(\alpha)$ es $c_0+c_1\alpha+\cdots+c_{n-1}\alpha^{n-1}$ con $c_i \in K$, y $\sigma$ lo manda en $c_0+c_1\sigma(\alpha)+\cdots+c_{n-1}\sigma(\alpha)^{n-1}$. Así, $\sigma$ queda determinado por $\sigma(\alpha)$, que por el teorema anterior es raíz de $m$. Como $m$ tiene a lo más $n=\deg m$ raíces, por la **cantidad de raíces**, hay a lo más $n$ automorfismos.
+>> Por la **base de $K(\alpha)$**, de [[Elementos algebraicos y polinomio mínimo]], todo elemento de $K(\alpha)$ es $c_0+c_1\alpha+\cdots+c_{n-1}\alpha^{n-1}$ con $c_i \in K$, y $\sigma$ lo manda en $c_0+c_1\sigma(\alpha)+\cdots+c_{n-1}\sigma(\alpha)^{n-1}$. Así, $\sigma$ queda determinado por $\sigma(\alpha)$, que por el teorema anterior es raíz de $m$. Como $m$ tiene a lo más $n=\deg m$ raíces, por la **cantidad de raíces** de [[Polinomios sobre un cuerpo]], hay a lo más $n$ automorfismos.
+
+El teorema da una lista de candidatos, uno por cada raíz de $m$, pero la desigualdad puede ser estricta por una razón concreta: $\sigma(\alpha)$ tiene que ser una raíz de $m$ que **esté en $K(\alpha)$**, porque $\sigma$ va de $K(\alpha)$ en sí mismo. Si algunas raíces de $m$ quedan fuera de $K(\alpha)$, esos candidatos se pierden. Los ejemplos que siguen muestran los dos casos: en el primero todas las raíces están en el cuerpo, y en el último faltan dos de las tres.
 
 ## Ejemplos
 

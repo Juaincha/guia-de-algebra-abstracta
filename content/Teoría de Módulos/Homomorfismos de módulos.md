@@ -19,6 +19,19 @@ Si $R$ es un cuerpo, son las funciones lineales. Si $R=\mathbb{Z}$, la segunda c
 - **Multiplicar por un escalar.** Para $a \in R$, la función $M \to M$, $m \mapsto am$, es un homomorfismo, porque $a(rm)=r(am)$ al ser $R$ conmutativo.
 - **Mandar $1$ a un elemento.** Para $m \in M$, la función $R \to M$, $r \mapsto rm$, es un homomorfismo, y su imagen es el submódulo cíclico $\langle m \rangle$.
 
+## Homomorfismos entre módulos de operadores
+
+En los módulos que vienen de un operador, como en [[Definición de módulo]], la condición sobre los escalares tiene un significado concreto. Sean $V$ y $W$ espacios vectoriales sobre $K$, con operadores $T: V \to V$ y $S: W \to W$, y sus $K[x]$-módulos.
+
+>[!general] Homomorfismos que conmutan con el operador
+>>[!teorema] Teorema
+>> Una función $\varphi: V \to W$ es un homomorfismo de $K[x]$-módulos si y solo si es lineal y $\varphi \circ T=S \circ \varphi$.
+>
+>>[!demostracion] Demostración
+>> Si $\varphi$ es un homomorfismo, respeta la multiplicación por las constantes de $K$, así que es lineal, y con $r=x$, la condición $\varphi(x·v)=x·\varphi(v)$ dice $\varphi(T(v))=S(\varphi(v))$. Al revés, si $\varphi \circ T=S \circ \varphi$, entonces $\varphi \circ T^2=S \circ \varphi \circ T=S^2 \circ \varphi$, y así $\varphi \circ T^k=S^k \circ \varphi$ para todo $k$. Como $\varphi$ es lineal, para $f=\sum c_kx^k$ se obtiene $\varphi(f(T)v)=\sum c_k\varphi(T^kv)=\sum c_kS^k(\varphi(v))=f(S)\varphi(v)$.
+
+En particular, si $V=W=K^n$ y los operadores son matrices $A$ y $B$, un isomorfismo de módulos es una matriz invertible $P$ con $PA=BP$, es decir, $B=PAP^{-1}$. Así, **los módulos de $A$ y de $B$ son isomorfos si y solo si $A$ y $B$ son semejantes**. Por ejemplo, con $A=\begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}$, $B=\begin{pmatrix} 2 & 1 \\ 0 & 3 \end{pmatrix}$ y $P=\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$, se comprueba que $PA=BP=\begin{pmatrix} 2 & 3 \\ 0 & 3 \end{pmatrix}$. Esta observación es la que convierte las preguntas sobre semejanza de matrices en preguntas sobre módulos, en [[Matrices y formas canónicas]].
+
 ## Núcleo e imagen
 
 >[!general] El núcleo y la imagen son submódulos

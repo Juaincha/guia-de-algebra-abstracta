@@ -9,6 +9,25 @@ As in the rest of the section, $\zeta_n=e^{2\pi i/n}$. An $n$-th root of unity $
 
 In [[Wedderburn's Theorem]] we defined the **cyclotomic polynomial** $\Phi_n(x)$ as the product of the $x-\zeta$, with $\zeta$ running over the primitive $n$-th roots of unity, and we saw that it is monic, that it has integer coefficients and that $x^n-1=\prod_{d \mid n}\Phi_d(x)$. Its degree is $\varphi(n)$, and $\zeta_n$ is one of its roots.
 
+The formula $x^n-1=\prod_{d \mid n}\Phi_d(x)$ says that each $n$-th root of unity is primitive for exactly one $d$, its order, which divides $n$. It also gives a way to compute the $\Phi_n$ one after another, dividing $x^n-1$ by the $\Phi_d$ with $d \mid n$ and $d<n$, which are already known. For example,
+$$
+\Phi_4(x)=\frac{x^4-1}{\Phi_1(x)\Phi_2(x)}=\frac{x^4-1}{(x-1)(x+1)}=x^2+1, \qquad \Phi_6(x)=\frac{x^6-1}{\Phi_1(x)\Phi_2(x)\Phi_3(x)}=\frac{x^6-1}{(x^2-1)(x^2+x+1)}=x^2-x+1.
+$$
+The first few are:
+
+| $n$ | $\varphi(n)$ | $\Phi_n(x)$ |
+| :---: | :---: | :---: |
+| $1$ | $1$ | $x-1$ |
+| $2$ | $1$ | $x+1$ |
+| $3$ | $2$ | $x^2+x+1$ |
+| $4$ | $2$ | $x^2+1$ |
+| $5$ | $4$ | $x^4+x^3+x^2+x+1$ |
+| $6$ | $2$ | $x^2-x+1$ |
+| $8$ | $4$ | $x^4+1$ |
+| $12$ | $4$ | $x^4-x^2+1$ |
+
+The roots of $\Phi_4=x^2+1$ are $\pm i$, the two fourth roots of unity of order $4$; those of $\Phi_6$ are $\frac{1 \pm i\sqrt{3}}{2}$, the sixth roots of order $6$.
+
 >[!general] The cyclotomic polynomial of a prime is irreducible
 >>[!teorema] Theorem
 >> If $p$ is prime, $\Phi_p(x)=x^{p-1}+x^{p-2}+\cdots+x+1$, and it is irreducible over $\mathbb{Q}$.

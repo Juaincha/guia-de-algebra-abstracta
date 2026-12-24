@@ -15,11 +15,31 @@ Como las unidades de $K[x]$ son las constantes distintas de $0$, un polinomio $f
 >> - _Sentido $\Rightarrow$_: Si $f$ tiene una raíz $c$, por el **teorema del factor**, $f=(x-c)·q$, y por el **grado de un producto**, $\deg q=\deg f-1 \geq 1$. Luego $f$ es producto de dos polinomios de grado al menos $1$, y no es irreducible.
 >> - _Sentido $\Leftarrow$_: Si $f$ no es irreducible, $f=g·h$ con $\deg g,\deg h \geq 1$ y $\deg g+\deg h=\deg f \leq 3$. Luego uno de los dos tiene grado $1$, digamos $g=a·x+b$ con $a \neq 0$, y $c=-a^{-1}b$ es raíz de $g$, y por lo tanto de $f$.
 
-Por ejemplo, $x^2-2$ es irreducible en $\mathbb{Q}[x]$ porque $\sqrt{2}$ es irracional, y $x^3-2$ es irreducible en $\mathbb{Q}[x]$ porque $\sqrt[3]{2}$ es irracional. El criterio falla desde grado $4$: el polinomio $x^4+4$ no tiene raíces reales, y sin embargo
+Por ejemplo, $x^2-2$ es irreducible en $\mathbb{Q}[x]$ porque $\sqrt{2}$ es irracional, y $x^3-2$ es irreducible en $\mathbb{Q}[x]$ porque $\sqrt[3]{2}$ es irracional. Para usar el criterio en $\mathbb{Q}[x]$ hace falta saber cuándo un polinomio tiene raíces racionales, y para eso hay una prueba que solo requiere revisar una lista finita de candidatos.
+
+>[!general] Raíces racionales
+>>[!teorema] Teorema
+>> Sea $f=a_nx^n+\cdots+a_1x+a_0 \in \mathbb{Z}[x]$ con $a_n \neq 0$, y sea $\frac{r}{s}$ una raíz racional de $f$ escrita como fracción irreducible, es decir, con $r,s \in \mathbb{Z}$, $s \geq 1$ y $\mathrm{mcd}(r,s)=1$. Luego $r \mid a_0$ y $s \mid a_n$.
+>
+>>[!demostracion] Demostración
+>> Multiplicando $f\left(\frac{r}{s}\right)=0$ por $s^n$,
+>> $$
+>> a_nr^n+a_{n-1}r^{n-1}s+\cdots+a_1rs^{n-1}+a_0s^n=0.
+>> $$
+>> Todos los términos salvo el último son múltiplos de $r$, así que $r \mid a_0s^n$. Como $\mathrm{mcd}(r,s)=1$, también $\mathrm{mcd}(r,s^n)=1$, porque un primo que divide a $r$ y a $s^n$ divide a $s$. Por el **lema de Euclides** de [[Grupos cíclicos]], $r \mid a_0$. Del mismo modo, todos los términos salvo el primero son múltiplos de $s$, así que $s \mid a_nr^n$, y como $\mathrm{mcd}(s,r^n)=1$, $s \mid a_n$.
+
+Así, las únicas raíces racionales posibles son las fracciones $\frac{r}{s}$ con $r$ un divisor de $a_0$ y $s$ un divisor positivo de $a_n$, que son finitas. Por ejemplo:
+- Para $x^2-2$, los candidatos son $\pm 1$ y $\pm 2$, y ninguno cumple $c^2=2$. Así se demuestra que $\sqrt{2}$ es irracional: si fuera racional, sería una raíz racional de $x^2-2$.
+- Para $x^3-3x+1$, los candidatos son $\pm 1$, y $f(1)=-1$, $f(-1)=3$. Como no tiene raíces racionales y tiene grado $3$, es irreducible en $\mathbb{Q}[x]$.
+- Para $2x^3-x^2+4x-2$, los candidatos son $\pm 1$, $\pm 2$ y $\pm \frac{1}{2}$. Probando, $f\left(\frac{1}{2}\right)=\frac{2}{8}-\frac{1}{4}+2-2=0$, así que no es irreducible: $2x^3-x^2+4x-2=(2x-1)(x^2+2)$.
+
+El criterio de las raíces falla desde grado $4$: el polinomio $x^4+4$ no tiene raíces reales, y sin embargo
 
 $$
 x^4+4=(x^2+2x+2)(x^2-2x+2).
 $$
+
+Lo que sí se puede decir en grado $4$ es que, si $f$ no tiene raíces, la única forma de factorizarlo es como producto de dos polinomios de grado $2$, porque un factor de grado $1$ daría una raíz. Sobre un cuerpo finito eso deja una lista finita de casos. Por ejemplo, en $\mathbb{Z}_2[x]$, los polinomios de grado $2$ son $x^2$, $x^2+1$, $x^2+x$ y $x^2+x+1$, y los tres primeros tienen raíces, porque $0$ es raíz de $x^2$ y de $x^2+x$, y $1$ es raíz de $x^2+1=(x+1)^2$. Así, el único irreducible de grado $2$ es $x^2+x+1$, y un polinomio de grado $4$ sin raíces en $\mathbb{Z}_2$ es reducible solo si es $(x^2+x+1)^2=x^4+x^2+1$. Por ejemplo, $x^4+x+1$ no tiene raíces, porque vale $1$ en $0$ y en $1$, y no es $x^4+x^2+1$, así que es irreducible en $\mathbb{Z}_2[x]$.
 
 ## El lema de Gauss
 

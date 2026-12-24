@@ -5,9 +5,11 @@ La teoría de grupos es un área de las matemáticas que estudia estructuras lla
 
 ## Las simetrías del triángulo
 
-Al estudiar las simetrías de un triángulo equilátero notamos que podemos rotarlo 120° en sentido antihorario, rotarlo 840° en sentido horario, reflejarlo respecto al eje vertical, etc. Todas estas transformaciones son simetrías porque, después de aplicarlas, el triángulo vuelve a ocupar exactamente el mismo lugar. Aun así, podemos distinguir una transformación de otra si numeramos los vértices.
+Al estudiar las simetrías de un triángulo equilátero notamos que podemos rotarlo 120° en sentido antihorario, rotarlo 840° en sentido horario, reflejarlo respecto al eje vertical, etc. Todas estas transformaciones son simetrías porque, después de aplicarlas, el triángulo vuelve a ocupar exactamente el mismo lugar. Aun así, podemos distinguir una transformación de otra si numeramos los vértices. Lo único que importa de una simetría es dónde quedan los vértices al final, no el camino que hicieron para llegar ahí. Por ejemplo, rotar 840° en sentido horario es dar dos vueltas completas y luego rotar 120° más, así que deja los vértices igual que rotar 120° en sentido horario, y para nosotros son la misma simetría.
 
-En general, nos gusta ponerle nombre a las transformaciones válidas. En este caso, llamamos $r$ a la rotación de 120° en sentido antihorario y $s$ a la reflexión respecto al eje vertical. Se puede demostrar que todas las simetrías posibles del triángulo equilátero se pueden escribir como una combinación de $s$ y $r$. De hecho, son exactamente seis: no hacer nada, $r$, $r^2$, $s$, $rs$ y $r^2s$, como muestra la imagen. En [[Grupo diedral]] profundizaremos en este tipo de grupos.
+En general, nos gusta ponerle nombre a las transformaciones válidas. En este caso, llamamos $r$ a la rotación de 120° en sentido antihorario y $s$ a la reflexión respecto al eje vertical. Escribimos $r^2$ para hacer $r$ dos veces, y $rs$ para hacer primero $s$ y después $r$: igual que al componer funciones, se lee de derecha a izquierda.
+
+¿Cuántas simetrías tiene el triángulo? Como una simetría queda determinada por dónde deja los vértices, basta contar las posiciones posibles. El vértice $1$ puede terminar en cualquiera de las tres esquinas. Una vez ubicado, los vértices $2$ y $3$ ocupan las dos esquinas que quedan, y solo hay dos formas de hacerlo: manteniendo el sentido en que se leían $1$, $2$, $3$ alrededor del triángulo, o invirtiéndolo. Luego hay a lo más $3·2=6$ simetrías. Por otro lado, no hacer nada, $r$, $r^2$, $s$, $rs$ y $r^2s$ dejan los vértices en seis posiciones distintas, como muestra la imagen. Por lo tanto el triángulo tiene exactamente seis simetrías, y todas se escriben como una combinación de $s$ y $r$. En [[Grupo diedral]] profundizaremos en este tipo de grupos.
 
 ![[introduccion-simetrias-del-triangulo.svg|Seis triángulos equiláteros con los vértices 1, 2 y 3 en distintas posiciones, dos con una flecha de giro y tres con un eje punteado|560]]
 
@@ -21,7 +23,9 @@ Lo central en los grupos es que tienen cuatro propiedades:
 3. Tienen un elemento que deja todo como estaba. Por ejemplo, en el triángulo es la simetría de no hacer nada. A este elemento se le conoce como **elemento neutro**.
 4. Cada elemento tiene un inverso que deshace la transformación. Por ejemplo, en el triángulo el inverso de una rotación de 120° en sentido antihorario es una rotación de 120° en sentido horario. A este elemento se le conoce como **inverso**.
 
-Cualquier conjunto que tenga una operación y cumpla estas cuatro propiedades es un grupo, aunque no sea tan evidente que tenga que ver con simetrías.
+Cualquier conjunto que tenga una operación y cumpla estas cuatro propiedades es un grupo, aunque no sea tan evidente que tenga que ver con simetrías. Por ejemplo, los números enteros con la suma: sumar dos enteros da un entero, $(a+b)+c=a+(b+c)$, sumar $0$ deja todo como estaba, y sumar $a$ se deshace sumando $-a$.
+
+La ventaja de quedarse solo con las cuatro propiedades es que todo lo que demostremos a partir de ellas valdrá al mismo tiempo para las simetrías del triángulo, para los movimientos del cubo de Rubik, para los enteros y para cualquier otro grupo. En vez de repetir el mismo argumento en cada caso, lo hacemos una sola vez.
 
 ## El cubo de Rubik
 

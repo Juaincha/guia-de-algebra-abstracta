@@ -39,6 +39,8 @@ Therefore, no group that is not abelian can be cyclic. For example, $D_3$ is not
 
 ## Subgroups of a cyclic group
 
+The idea of this result can be seen in $\mathbb{Z}$. Take a subgroup, such as $H=\{\dots,-12,-6,0,6,12,\dots\}$, and look at its smallest positive element, which is $6$. Every element of $H$ has to be a multiple of $6$: if there were one that is not, say $t$, the remainder $r$ of dividing $t$ by $6$ would satisfy $0<r<6$, and since $r=t-6q$ is a difference of elements of $H$, it would also be in $H$. That contradicts $6$ being the smallest positive element. The general proof is the same, replacing "multiples of $m$" with "powers of $a^m$".
+
 >[!general] Subgroups of a cyclic group are cyclic
 >>[!teorema] Theorem
 >> Let $G=\langle a \rangle$ and let $H \leq G$. Then $H$ is cyclic.

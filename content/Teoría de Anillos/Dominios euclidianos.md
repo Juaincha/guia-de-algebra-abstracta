@@ -75,6 +75,14 @@ $$
 
 El último resto distinto de $0$ es $18$, así que $\langle 252 \rangle+\langle 198 \rangle=\langle 18 \rangle$. Recorriendo las divisiones hacia atrás se obtiene la combinación: $18=54-36=54-(198-3·54)=4·54-198=4·(252-198)-198=4·252-5·198$.
 
+**Ejemplo en $\mathbb{Z}[i]$.** El algoritmo funciona igual con los enteros de Gauss, usando en cada paso la división de la demostración de **$\mathbb{Z}[i]$ es euclidiano**: se calcula $\frac{a}{b}$ en $\mathbb{C}$ y se redondea cada coordenada al entero más cercano. Sean $a=4+7i$ y $b=8-i$.
+
+1. $\frac{4+7i}{8-i}=\frac{(4+7i)(8+i)}{65}=\frac{25+60i}{65} \approx 0{,}38+0{,}92i$, que se redondea a $q=i$. El resto es $4+7i-i(8-i)=4+7i-(1+8i)=3-i$, de norma $10<65$.
+2. $\frac{8-i}{3-i}=\frac{(8-i)(3+i)}{10}=\frac{25+5i}{10}=2{,}5+0{,}5i$. Aquí hay empate al redondear, y cualquier elección sirve; con $q=2$, el resto es $8-i-2(3-i)=2+i$, de norma $5<10$.
+3. $\frac{3-i}{2+i}=\frac{(3-i)(2-i)}{5}=\frac{5-5i}{5}=1-i$, exacto, así que el resto es $0$.
+
+El último resto distinto de $0$ es $2+i$, así que $\langle 4+7i \rangle+\langle 8-i \rangle=\langle 2+i \rangle$. Hacia atrás: $2+i=(8-i)-2(3-i)=(8-i)-2\big((4+7i)-i(8-i)\big)=(1+2i)(8-i)-2(4+7i)$. Se puede comprobar: $(1+2i)(8-i)=10+15i$, y $10+15i-(8+14i)=2+i$.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

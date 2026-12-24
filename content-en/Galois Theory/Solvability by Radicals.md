@@ -35,6 +35,18 @@ The idea of the proof is simple: each radical we adjoin is an abelian step, by t
 1. **Roots of unity are missing.** The step $\mathbb{Q} \subseteq \mathbb{Q}(\sqrt[3]{2})$ is not Galois, because it is missing the roots $\sqrt[3]{2}\,\omega$ and $\sqrt[3]{2}\,\omega^2$. We fix this by first adjoining the roots of unity that will be needed: that way every later radical is a step of the second kind.
 2. **The tower is not Galois over $K$.** The fundamental theorem requires us to work inside a Galois extension of $K$. We fix this by adjoining, together with each radical $a_i$, all its images $\sigma(a_i)$ under the automorphisms, which are also radicals.
 
+Recall, from [[Solvable Groups]], that a group $G$ is **solvable** if it has a chain of subgroups $\{e\}=G_t \trianglelefteq \cdots \trianglelefteq G_1 \trianglelefteq G_0=G$, each one normal in the previous one, with all the quotients $G_k/G_{k+1}$ abelian. (Here we number the chain from the top, because that way it matches a tower of fields that grows.)
+
+Before the proof, let us look at the case of $x^3-2$, where neither of the two obstacles appears if the radicals are adjoined in the right order. The tower
+$$
+\mathbb{Q} \subseteq \mathbb{Q}(\omega) \subseteq \mathbb{Q}(\omega,\sqrt[3]{2})=L
+$$
+first adjoins the root of unity $\omega$, with $\omega^3=1$, and then $\sqrt[3]{2}$, with $(\sqrt[3]{2})^3=2$. By the [[Fundamental Theorem of Galois Theory]], this tower corresponds to the chain of subgroups
+$$
+S_3=\mathrm{Gal}(L/\mathbb{Q}) \ \trianglerighteq\ \mathrm{Gal}(L/\mathbb{Q}(\omega))=A_3 \ \trianglerighteq\ \mathrm{Gal}(L/L)=\{\mathrm{id}\},
+$$
+as we saw in [[The Galois Group of x³-2]], and the quotients are $S_3/A_3 \cong \mathbb{Z}_2 \cong \mathrm{Gal}(\mathbb{Q}(\omega)/\mathbb{Q})$ and $A_3 \cong \mathbb{Z}_3 \cong \mathrm{Gal}(L/\mathbb{Q}(\omega))$, both abelian. Each floor of the tower of radicals became an abelian floor of the chain of subgroups. The proof does exactly this in general, after fixing the two obstacles.
+
 >[!general] Galois's Theorem on Solvability
 >>[!teorema] Theorem
 >> If $f \in K[x]$ is solvable by radicals, then the Galois group of $f$ over $K$ is solvable.
@@ -79,7 +91,7 @@ Let $f=x^5-6x+3 \in \mathbb{Q}[x]$.
 >> A subgroup $G \leq S_5$ that contains a cycle of length $5$ and a transposition is all of $S_5$.
 >
 >>[!demostracion] Proof
->> Let $(a\ b)$ be the transposition and $c$ the $5$-cycle. Some power $d=c^k$ sends $a$ to $b$, and since $5$ is prime, $d$ is also a $5$-cycle. Renaming the numbers, we may assume that $a=1$, $b=2$ and $d=(1\,2\,3\,4\,5)$. By **conjugating a cycle renames its elements**, from [[Simple Groups]], $d^k(1\,2)d^{-k}=(k+1\ \ k+2)$, so $G$ contains $(1\,2)$, $(2\,3)$, $(3\,4)$ and $(4\,5)$. Conjugating, $(j\ \ j+1)(i\ \ j)(j\ \ j+1)=(i\ \ j+1)$, so, by induction, $G$ contains all the transpositions $(i\ j)$. Since every cycle is a product of transpositions, by [[Sign of a Permutation and the Alternating Group]], and every permutation is a product of cycles, by [[Symmetric Group]], $G=S_5$.
+>> Let $(a\ b)$ be the transposition and $c$ the $5$-cycle. Since $c$ is a cycle of length $5$, it runs through the five numbers: $a,c(a),c^2(a),c^3(a),c^4(a)$ are all distinct. Hence some power $d=c^k$, with $1 \leq k \leq 4$, sends $a$ to $b$, and since $5$ is prime, $d$ is also a $5$-cycle: it has order $5/\gcd(k,5)=5$. Renaming the numbers, we may assume that $a=1$, $b=2$ and $d=(1\,2\,3\,4\,5)$. By **conjugating a cycle renames its elements**, from [[Simple Groups]], $d^k(1\,2)d^{-k}=(k+1\ \ k+2)$, so $G$ contains $(1\,2)$, $(2\,3)$, $(3\,4)$ and $(4\,5)$. Conjugating, $(j\ \ j+1)(i\ \ j)(j\ \ j+1)=(i\ \ j+1)$, so, by induction, $G$ contains all the transpositions $(i\ j)$. Since every cycle is a product of transpositions, by [[Sign of a Permutation and the Alternating Group]], and every permutation is a product of cycles, by [[Symmetric Group]], $G=S_5$.
 
 Therefore $G=S_5$, which is not solvable, by **$S_n$ is not solvable for $n \geq 5$**, from [[Solvable Groups]]. By **Galois's theorem on solvability**, $x^5-6x+3$ is not solvable by radicals: there is no formula with sums, products, quotients and roots that gives its roots starting from rational numbers. In particular, there cannot be a general formula for equations of degree $5$.
 

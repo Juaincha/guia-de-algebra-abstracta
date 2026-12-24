@@ -21,7 +21,9 @@ Es la misma demostración que vimos para $\mathbb{Z}$ y para $K[x]$, ahora de un
 
 ## Un dominio que no es DIP
 
-En $\mathbb{Z}[x]$, los polinomios con coeficientes enteros, el ideal $\langle 2,x \rangle$ no es principal. Este ideal está formado por los polinomios $2·g+x·h$, que son exactamente los polinomios con término constante par.
+En $\mathbb{Z}[x]$, los polinomios con coeficientes enteros, el ideal $\langle 2,x \rangle$ no es principal. Este ideal está formado por los polinomios $2·g+x·h$, que son exactamente los polinomios con término constante par. En efecto, el término constante de $2·g+x·h$ es $2·g(0)$, porque $x·h$ no tiene término constante. Recíprocamente, si $f=a_0+a_1x+\cdots+a_nx^n$ con $a_0=2k$, entonces $f=2·k+x·(a_1+a_2x+\cdots+a_nx^{n-1})$.
+
+La idea de lo que sigue es que para generar este ideal hacen falta dos elementos. En $\mathbb{Z}$, el ideal $\langle a,b \rangle$ siempre está generado por un solo número, el máximo común divisor de $a$ y $b$. Aquí, los únicos divisores comunes de $2$ y $x$ son $\pm 1$, pero $\langle 1 \rangle$ es todo $\mathbb{Z}[x]$, que es más grande que $\langle 2,x \rangle$.
 
 Supongamos que $\langle 2,x \rangle=\langle f \rangle$. Como $2 \in \langle f \rangle$, $f \mid 2$, y por el **grado de un producto**, $f$ tiene grado $0$, es decir, es un entero que divide a $2$: $f \in \{\pm 1,\pm 2\}$. Si $f=\pm 1$, entonces $1 \in \langle 2,x \rangle$, pero $1$ tiene término constante impar. Si $f=\pm 2$, entonces $x \in \langle 2 \rangle$, es decir, $x=2·g$ con $g \in \mathbb{Z}[x]$, pero el coeficiente de $x$ en $2·g$ es par. En ambos casos llegamos a una contradicción, así que $\langle 2,x \rangle$ no es principal.
 

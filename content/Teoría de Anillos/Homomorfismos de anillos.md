@@ -15,12 +15,35 @@ En [[Homomorfismos e isomorfismos]] vimos que un homomorfismo de grupos es una f
 
 Por la primera condición, $\varphi$ es un homomorfismo de $(R,+)$ en $(S,+)$, así que, por las **propiedades de los homomorfismos**, $\varphi(0)=0$ y $\varphi(-a)=-\varphi(a)$. La tercera condición no se deduce de las otras dos: la función $\varphi: \mathbb{Z} \to \mathbb{Z} \times \mathbb{Z}$ con $\varphi(n)=(n,0)$ respeta la suma y la multiplicación, pero $\varphi(1)=(1,0)$ no es el neutro $(1,1)$.
 
+Tampoco basta respetar la suma. La función $f: \mathbb{Z} \to \mathbb{Z}$, $f(a)=2a$, es un homomorfismo de grupos aditivos, pero no de anillos: $f(2·3)=12$, mientras que $f(2)·f(3)=4·6=24$, y además $f(1)=2 \neq 1$. La multiplicación es una restricción fuerte, y por eso hay muchos menos homomorfismos de anillos que de grupos, como muestra el teorema de la sección siguiente.
+
+Un isomorfismo de anillos es un renombramiento: si $\varphi: R \to S$ es un isomorfismo, las tablas de suma y de multiplicación de $S$ son las de $R$ con cada $a$ cambiado por $\varphi(a)$. Por eso dos anillos isomorfos tienen las mismas propiedades algebraicas: si uno es un dominio o un cuerpo, el otro también, y $\varphi$ manda unidades en unidades, porque $a·b=1$ implica $\varphi(a)·\varphi(b)=\varphi(1)=1$.
+
 ## Ejemplos
 
 - **Reducción módulo $n$.** La función $\pi: \mathbb{Z} \to \mathbb{Z}_n$, $\pi(a)=[a]$, es un homomorfismo de anillos, porque $[a+b]=[a]+[b]$, $[a·b]=[a]·[b]$ y $\pi(1)=[1]$.
 - **La proyección al cociente.** Más en general, si $I \trianglelefteq R$, la función $\pi: R \to R/I$, $\pi(a)=a+I$, es un homomorfismo de anillos, por la definición de las operaciones de [[Anillos cociente]].
 - **Evaluar un polinomio.** Sea $c \in \mathbb{R}$. La función $\mathrm{ev}_c: \mathbb{R}[x] \to \mathbb{R}$ que manda cada polinomio $p$ a su valor $p(c)$ es un homomorfismo de anillos, porque el valor de una suma o de un producto de polinomios en $c$ es la suma o el producto de los valores, y el polinomio constante $1$ vale $1$. Por ejemplo, con $p=x+1$, $q=x-1$ y $c=2$: $pq=x^2-1$ vale $3$ en $2$, que es $p(2)·q(2)=3·1$.
 - **Conjugación compleja.** La función $\mathbb{C} \to \mathbb{C}$, $z \mapsto \overline{z}$, es un isomorfismo de anillos, porque $\overline{z+w}=\overline{z}+\overline{w}$, $\overline{zw}=\overline{z}·\overline{w}$ y $\overline{1}=1$.
+
+## El homomorfismo que sale de Z
+
+Para $n \in \mathbb{N}$ y $a$ en un anillo $S$, escribimos $n·a=a+\cdots+a$, con $n$ sumandos, $0·a=0$ y $(-n)·a=-(n·a)$, como en la notación aditiva de [[Grupo aditivo de enteros mod n]]. Por ejemplo, en $\mathbb{Z}_6$, $4·[1]=[4]$, y en $M_2(\mathbb{R})$, $3·I=\begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix}$.
+
+>[!general] El único homomorfismo que sale de Z
+>>[!teorema] Teorema
+>> Sea $S$ un anillo. Existe un único homomorfismo de anillos $\mathbb{Z} \to S$, que es $n \mapsto n·1$.
+>
+>>[!demostracion] Demostración
+>> _Unicidad._ Sea $\varphi: \mathbb{Z} \to S$ un homomorfismo. Como $\varphi(1)=1$ y $\varphi$ respeta la suma, para $n \in \mathbb{N}$, $\varphi(n)=\varphi(1+\cdots+1)=\varphi(1)+\cdots+\varphi(1)=n·1$. Además, $\varphi(0)=0$ y $\varphi(-n)=-\varphi(n)=(-n)·1$. Luego $\varphi$ está obligada a ser $n \mapsto n·1$.
+>>
+>> _Existencia._ La función $n \mapsto n·1$ respeta la suma, porque $(m+n)·1=m·1+n·1$, que es la **suma de exponentes enteros** de [[Propiedades básicas]] escrita en notación aditiva. Manda $1$ en $1$. Para el producto, si $m,n \geq 0$, por la distributividad,
+>> $$
+>> (m·1)·(n·1)=(1+\cdots+1)·(1+\cdots+1)=\underbrace{1·1+\cdots+1·1}_{mn \text{ sumandos}}=(mn)·1,
+>> $$
+>> y si alguno es negativo, se usan las **reglas de los signos** de [[Definición de anillo]]: por ejemplo, $((-m)·1)·(n·1)=-((m·1)·(n·1))=-((mn)·1)=(-mn)·1$.
+
+Por ejemplo, el único homomorfismo $\mathbb{Z} \to \mathbb{Z}_n$ es la reducción módulo $n$, porque $a·[1]=[a]$. Este homomorfismo es el que define la característica de un cuerpo, en [[Característica y cuerpo primo]].
 
 ## El núcleo es un ideal
 

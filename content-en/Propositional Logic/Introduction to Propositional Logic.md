@@ -72,6 +72,16 @@ The table of $A \Rightarrow B$ is the least intuitive one. Let's think of $A \Ri
 | F | T | T | T | F | F |
 | F | F | T | T | T | T |
 
+The two rows where $A$ is false are the hardest to accept, but they are the ones that make mathematical statements work. Let's think about "if $n$ is a multiple of $4$, then $n$ is even", which we want to be true **for every** integer $n$. Let's try three values:
+
+- With $n=8$, the hypothesis is T and the conclusion is T. This is the first row.
+- With $n=6$, the hypothesis is F and the conclusion is T. This is the third row.
+- With $n=3$, the hypothesis is F and the conclusion is F. This is the fourth row.
+
+If the third and fourth rows gave F, the statement would be false for $n=6$ and for $n=3$, and we couldn't say that "every multiple of $4$ is even". The only thing that never happens is the second row: a multiple of $4$ that is not even. That is exactly what the implication states.
+
+Notice also that $A \Rightarrow B$ does not say that $A$ is the cause of $B$, or that they have anything to do with each other: "if $2+2=4$, then $7$ is prime" is true, because both parts are. The implication only talks about truth values.
+
 The table shows that $A \Rightarrow B \equiv \neg A \lor B$ and that $A \Leftarrow B \equiv A \lor \neg B$. The converse implication $A \Leftarrow B$ is simply $B \Rightarrow A$. Finally, "$A$ if and only if $B$" means that $A$ implies $B$ and that $A$ follows from $B$, so $A \Leftrightarrow B$ is $(A \Rightarrow B) \land (A \Leftarrow B)$.
 
 ## The axioms
@@ -127,6 +137,8 @@ The fifth and sixth columns are equal, so we can define equivalence with the bas
 
 >[!definicion] Definition
 > $A \equiv B \coloneqq (A \land B) \lor (\neg A \land \neg B)$.
+
+Comparing with the table of the implication, the column of $A \equiv B$ is T in the rows $(\mathrm{T},\mathrm{T})$ and $(\mathrm{F},\mathrm{F})$, just like the column of $A \Leftrightarrow B$: both are true when $A$ and $B$ "go together". In [[Basic Theorems of Logic]] we prove, without tables, that $(A \equiv B) \equiv (A \Leftrightarrow B)$. That is why in practice they are used almost as synonyms.
 
 With the axioms and these definitions, every property of propositional logic can be proved with chains of equivalences, without making tables again. That is what we do in [[Basic Theorems of Logic]].
 

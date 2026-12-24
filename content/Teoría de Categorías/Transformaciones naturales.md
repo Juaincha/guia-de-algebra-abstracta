@@ -47,6 +47,12 @@ La condición dice que el cuadrado
 
 En cambio, para construir un isomorfismo $V \to V^{\ast}$ hay que elegir una base, como la $\lambda_i$ de la demostración, y se puede demostrar que no hay ninguna manera de elegirlo que sea compatible con todas las funciones lineales. Ni siquiera se puede plantear como una transformación natural, porque el dual invierte el sentido de las flechas y el funtor identidad no.
 
+Lo que sí se puede plantear, y falla, es una versión más débil. Si $T: V \to W$ es un isomorfismo, $W$ es una copia de $V$ con otros nombres, y una regla que no depende de elecciones debería dar en $W$ lo mismo que en $V$, traducido por $T$. Para una regla que asigna a cada espacio $V$ un isomorfismo $\varphi_V: V \to V^{\ast}$, eso significa
+$$
+\varphi_W(T(v))\big(T(w)\big)=\varphi_V(v)(w) \qquad \text{para todos } v,w \in V,
+$$
+es decir, $T^{\ast} \circ \varphi_W \circ T=\varphi_V$. Veamos que ninguna regla cumple esto, ya con $K=\mathbb{R}$ y $V=W=\mathbb{R}$. Una función lineal $\varphi_{\mathbb{R}}: \mathbb{R} \to \mathbb{R}^{\ast}$ es de la forma $\varphi_{\mathbb{R}}(v)(w)=c\,vw$ para algún $c \in \mathbb{R}$, con $c \neq 0$ para que sea un isomorfismo. Con el isomorfismo $T(v)=2v$, la condición dice $c\,(2v)(2w)=c\,vw$, es decir, $4c=c$, y entonces $c=0$, una contradicción. En cambio, para el doble dual la condición correspondiente se cumple con todas las funciones lineales, y eso es lo que dice el teorema.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

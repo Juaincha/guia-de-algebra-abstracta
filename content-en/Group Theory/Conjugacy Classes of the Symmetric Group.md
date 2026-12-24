@@ -39,6 +39,14 @@ For example, in $S_4$, the permutation $(1\,3)$ has type $2+1+1$, because beside
 >> $$
 >> Since they have the same type, each number from $1$ to $n$ appears exactly once in each list, in the same position as its counterpart in the other list. The function $\sigma(a_i)=b_i$ is then a permutation, and by the previous theorem $\sigma\alpha\sigma^{-1}=\beta$.
 
+Let's see the second part with an example in $S_5$. Let $\alpha=(1\,2\,3)(4\,5)$ and $\beta=(2\,5\,4)(1\,3)$, which have type $3+2$. Writing the numbers in the cycles of $\alpha$ on top and those of $\beta$ below, in the same order,
+
+$$
+\begin{array}{ccccc} 1 & 2 & 3 & 4 & 5 \\ 2 & 5 & 4 & 1 & 3 \end{array}
+$$
+
+the permutation that sends each number on top to the one below it is $\sigma=(1\,2\,5\,3\,4)$. By the **conjugate of a cycle**, $\sigma\alpha\sigma^{-1}=(\sigma(1)\,\sigma(2)\,\sigma(3))(\sigma(4)\,\sigma(5))=(2\,5\,4)(1\,3)=\beta$. This $\sigma$ is not unique: writing $\beta$ as $(5\,4\,2)(3\,1)$, with the cycles starting at another number, the same recipe gives another permutation that also works.
+
 ![[representaciones-young-4.svg|Five diagrams of boxes: a row of four, a row of three with one box below, two rows of two, a row of two with two boxes below, and a column of four, labeled 4, 3+1, 2+2, 2+1+1 and 1+1+1+1|560]]
 
 *The five partitions of $4$, drawn as **Young diagrams**: one row of boxes for each summand, from the longest to the shortest.*
@@ -69,6 +77,8 @@ For $S_4$:
 | $4$ | $(1\,2\,3\,4)$ | $\frac{24}{4}=6$ |
 
 The sizes add up to $1+6+3+8+6=24$, as they should.
+
+The denominator of the formula has a meaning of its own. By the **size of a conjugacy class** from [[Class Equation and Center of a Group]], $|\mathrm{cl}(\alpha)|=\frac{n!}{|C_{S_n}(\alpha)|}$, so $\prod_k k^{m_k}m_k!$ is the order of the centralizer of a permutation of that type: the number of permutations that commute with it. For example, for $\alpha=(1\,2\,3)(4\,5)$ in $S_5$ it gives $3·2=6$, and indeed $\alpha$ commutes with the six permutations $\gamma\delta$ with $\gamma \in \langle(1\,2\,3)\rangle$ and $\delta \in \langle(4\,5)\rangle$: rotating the cycle of length $3$ and swapping or not the two numbers of the other cycle. They are the same repetitions that we divide by in the proof.
 
 ## Exercises
 

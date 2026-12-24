@@ -21,6 +21,10 @@ As in [[Subgroups]] and in [[Normal Subgroups and Quotient Groups]], inside a mo
 - If $R=\mathbb{Z}$, the submodules of an abelian group are its subgroups, because a subgroup is already closed under $na=a+\cdots+a$.
 - In the $K[x]$-module defined by an operator $T$ on $V$, the submodules are the subspaces $W$ with $T(W) \subseteq W$, called **invariant** subspaces: being closed under multiplication by $x$ means being closed under $T$.
 
+**Non-examples.** Being a subgroup is not enough, because the condition on scalars depends on the ring.
+- $\mathbb{Z}^2$ is a subgroup of $\mathbb{R}^2$, but not an $\mathbb{R}$-submodule: $(1,0) \in \mathbb{Z}^2$ and $\frac{1}{2}·(1,0)=\left(\frac{1}{2},0\right) \notin \mathbb{Z}^2$. As a $\mathbb{Z}$-module, on the other hand, it is a submodule of $\mathbb{R}^2$.
+- With $T(a,b)=(2a,3b)$ on $\mathbb{R}^2$, the line $W=\{(t,t) \mid t \in \mathbb{R}\}$ is a subspace, but not a submodule of the $\mathbb{R}[x]$-module: $x·(1,1)=T(1,1)=(2,3) \notin W$. The axes are, because $T$ sends $(a,0)$ to $(2a,0)$ and $(0,b)$ to $(0,3b)$.
+
 ## Generators
 
 >[!definicion] Definition

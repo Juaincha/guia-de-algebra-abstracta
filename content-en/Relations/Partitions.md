@@ -98,6 +98,25 @@ With this intuition, we can talk about the equivalence relation determined by a 
 
 To make this concrete, we can think about the equivalence relation $\equiv \pmod{5}$. Since $0 \equiv 5 \pmod{5}$, $0 \equiv 10 \pmod{5}$, $0 \equiv 15 \pmod{5}$, etc., we can establish: $[0]= \{\dots,-10,-5,0,5,10,15,\dots\}$. Moreover, $0 \equiv 5k \pmod{5}$, $1 \equiv 5k+1 \pmod{5}$, $2 \equiv 5k+2 \pmod{5}$, $3 \equiv 5k+3 \pmod{5}$ and $4 \equiv 5k+4 \pmod{5}$ for all $k\in \mathbb{Z}$, and every integer can be written in one of these five forms. Hence every integer belongs to $[0],[1],[2],[3]$ or $[4]$. From this we conclude that the partition determined by $\equiv \pmod{5}$ is $\{ [0],[1],[2],[3],[4] \}$.
 
+Notice that the same class has many names: $[2]$, $[7]$ and $[-3]$ are the same set $\{\dots,-8,-3,2,7,12,\dots\}$. Any element of a class can be used to name it, and it is called a **representative** of the class. The following theorem gathers what is used in practice to work with classes, and it is hidden in step 1.3 of the previous proof.
+
+>[!general] Equal classes
+>>[!teorema] Theorem
+>> Let $\sim$ be an equivalence relation on $A$ and let $x,y \in A$. The following statements are equivalent:
+>> 1. $x \sim y$.
+>> 2. $y \in [x]$.
+>> 3. $[x]=[y]$.
+>> 4. $[x] \cap [y] \neq \emptyset$.
+>
+>>[!demostracion] Proof
+>> We prove the cycle $1 \Rightarrow 2 \Rightarrow 3 \Rightarrow 4 \Rightarrow 1$, as in [[Proof Methods]].
+>> - $1 \Rightarrow 2$: this is the definition of $[x]=\{y \in A \mid x \sim y\}$.
+>> - $2 \Rightarrow 3$: if $y \in [x]$, then $x \sim y$. Let $z \in [y]$, that is, $y \sim z$. By transitivity, $x \sim z$, so $z \in [x]$. Hence $[y] \subseteq [x]$. By symmetry, $y \sim x$, and the same argument with the roles of $x$ and $y$ swapped gives $[x] \subseteq [y]$. By double inclusion, $[x]=[y]$.
+>> - $3 \Rightarrow 4$: by reflexivity, $y \in [y]=[x]$, so $y \in [x] \cap [y]$.
+>> - $4 \Rightarrow 1$: if $z \in [x] \cap [y]$, then $x \sim z$ and $y \sim z$. By symmetry, $z \sim y$, and by transitivity, $x \sim y$.
+
+In particular, two classes are either equal or disjoint, with no middle ground: if they share a single element, they are the same. And to decide whether two classes are equal there is no need to compare infinite sets: it is enough to check whether their representatives are related. For example, $[7]=[-3]$ in the previous example because $7 \equiv -3 \pmod 5$, and $[7] \neq [9]$ because $7 \not\equiv 9 \pmod 5$. This theorem is used every time the guide works with classes, as in [[Additive Group of Integers mod n]].
+
 ## Quotient set
 
 >[!definicion] Definition
@@ -108,3 +127,15 @@ That is, $A/\sim$ is the partition of $A$ given by $\sim$. In the previous examp
 ![[particiones-modulo-5.svg|The integers separated into five colored classes according to their remainder on division by 5, all inside an ellipse that represents the integers|420]]
 
 *The quotient set $\mathbb{Z}/\equiv_5\ = \{[0],[1],[2],[3],[4]\}$.*
+
+## Exercises
+
+>[!ejercicio] Exercise
+> In $\mathbb{Z}$, let $a \sim b$ if $a^2=b^2$. Prove that it is an equivalence relation and describe its quotient set.
+>>[!demostracion]- Solution
+>> The relation says that $a$ and $b$ have the same square, so it inherits reflexivity, symmetry and transitivity from equality, as in the exercises of [[Equivalence Relations]]. Since $a^2=b^2$ if and only if $(a-b)(a+b)=0$, that is, if and only if $b=a$ or $b=-a$, the class of $a$ is $[a]=\{a,-a\}$. So $[0]=\{0\}$ has one element and the other classes have two, like $[3]=[-3]=\{3,-3\}$. The quotient set is $\{[0],[1],[2],[3],\dots\}$, and each class has exactly one representative in $\{0,1,2,\dots\}$.
+
+>[!ejercicio] Exercise
+> How many equivalence relations are there on the set $\{a,b,c\}$? Write their partitions.
+>>[!demostracion]- Solution
+>> By the **correspondence theorem**, there are as many equivalence relations as partitions. The partitions of $\{a,b,c\}$ are five: $\{\{a,b,c\}\}$; the three of the form a pair and a single element, $\{\{a,b\},\{c\}\}$, $\{\{a,c\},\{b\}\}$ and $\{\{b,c\},\{a\}\}$; and $\{\{a\},\{b\},\{c\}\}$. The first corresponds to the relation in which everything is related to everything, and the last to equality. Hence there are $5$ equivalence relations, out of the $2^9=512$ relations there are in total on a set with $3$ elements.

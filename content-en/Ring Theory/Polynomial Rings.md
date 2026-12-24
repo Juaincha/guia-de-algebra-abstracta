@@ -8,7 +8,13 @@ Polynomials are the second most important example of a ring, after the integers,
 >[!definicion] Definition
 > A **polynomial** with coefficients in $R$ is an expression $f=a_0+a_1x+a_2x^2+\cdots+a_nx^n$ with $a_i \in R$. Two polynomials are equal if they have the same coefficients. The set of polynomials is denoted $R[x]$. If $a_n \neq 0$, we say that $f$ has **degree** $n$, written $\deg f=n$, and that $a_n$ is its **leading coefficient**. The polynomial $0$ has no degree.
 
-Addition is done coefficient by coefficient, and the product is obtained by distributing and using $x^i·x^j=x^{i+j}$: the coefficient of $x^k$ in $f·g$ is $\sum_{i+j=k} a_i b_j$. With these operations, $R[x]$ is a commutative ring, with the constant polynomials $0$ and $1$ as its zero and one. Checking the axioms is a long but direct computation with coefficients, which we omit. The elements of $R$ are seen inside $R[x]$ as the constant polynomials.
+Addition is done coefficient by coefficient, and the product is obtained by distributing and using $x^i·x^j=x^{i+j}$: the coefficient of $x^k$ in $f·g$ is $\sum_{i+j=k} a_i b_j$. For example, in $\mathbb{Z}[x]$, with $f=1+2x$ and $g=3-x+x^2$, the coefficient of $x^2$ in $f·g$ is $a_0b_2+a_1b_1+a_2b_0=1·1+2·(-1)+0·3=-1$, and the full product is $3+5x-x^2+2x^3$.
+
+With these operations, $R[x]$ is a commutative ring, with the constant polynomials $0$ and $1$ as its zero and one. Checking the axioms is a computation with coefficients. Addition is that of an abelian group because it is done coefficient by coefficient. Commutativity of the product comes from the fact that the formula $\sum_{i+j=k}a_ib_j$ is symmetric in the two polynomials. Associativity is the most interesting one: if $h=\sum c_lx^l$, the coefficient of $x^k$ in $(f·g)·h$ is
+$$
+\sum_{m+l=k}\Big(\sum_{i+j=m}a_ib_j\Big)c_l=\sum_{i+j+l=k}a_ib_jc_l,
+$$
+the sum of the products $a_ib_jc_l$ over all triples of exponents that add up to $k$, and the one for $f·(g·h)$ gives the same sum grouped differently. Distributivity comes from $\sum_{i+j=k}a_i(b_j+b'_j)=\sum_{i+j=k}a_ib_j+\sum_{i+j=k}a_ib'_j$. The elements of $R$ are seen inside $R[x]$ as the constant polynomials.
 
 Notice that a polynomial is a formal expression, not a function. For example, in $\mathbb{Z}_2[x]$, the polynomials $x$ and $x^2$ are different, even though they take the same values at $[0]$ and at $[1]$.
 
@@ -34,7 +40,13 @@ Just as with the integers, over a field we can divide one polynomial by another 
 >>[!demostracion] Proof
 >> Let $m=\deg g$, with leading coefficient $b_m$, which has an inverse because $K$ is a field. If $f=0$ or $\deg f<m$, it is enough to take $q=0$ and $r=f$. Otherwise, we prove it by strong induction on $n=\deg f \geq m$. Let $a_n$ be the leading coefficient of $f$, and let $f_1=f-a_n b_m^{-1}x^{n-m}·g$. The term of degree $n$ of $a_n b_m^{-1}x^{n-m}·g$ is $a_n b_m^{-1}b_m x^n=a_n x^n$, so it cancels with that of $f$, and $f_1=0$ or $\deg f_1<n$. By the induction hypothesis, or by the previous case, $f_1=q_1·g+r$ with $r=0$ or $\deg r<m$. Then $f=(a_n b_m^{-1}x^{n-m}+q_1)·g+r$, which has the desired form.
 
-The proof is the long division algorithm for polynomials: at each step the term of highest degree is eliminated. One can also prove that $q$ and $r$ are unique.
+The proof is the long division algorithm for polynomials: at each step the term of highest degree is eliminated. For example, in $\mathbb{Q}[x]$, to divide $f=x^3+1$ by $g=2x^2+1$, the first term of the quotient is $\frac{1}{2}x$, because $\frac{1}{2}x·2x^2=x^3$. Subtracting, $f-\frac{1}{2}x·g=1-\frac{1}{2}x$, which already has degree less than $2$. Hence
+$$
+x^3+1=\tfrac{1}{2}x·(2x^2+1)+\left(1-\tfrac{1}{2}x\right).
+$$
+The fraction $\frac{1}{2}$ appears, the inverse of the leading coefficient of $g$. That is why the theorem asks for a field: in $\mathbb{Z}[x]$ we cannot divide $x$ by $2x$ with a remainder of smaller degree. Indeed, the remainder would have to be a constant $r$, and $x-r=2x·q$ is impossible, because the coefficient of $x$ is $1$ on the left and even on the right. What does work in any ring is dividing by a polynomial whose leading coefficient is a unit, such as a **monic** polynomial, with leading coefficient $1$: the proof only used the inverse of $b_m$.
+
+The quotient and the remainder are unique. If $f=q·g+r=q'·g+r'$, with $r$ and $r'$ equal to $0$ or of degree less than $\deg g$, then $(q-q')·g=r'-r$. If $q \neq q'$, by the **degree of a product**, the left-hand side would have degree at least $\deg g$, while the right-hand side is $0$ or has degree less than $\deg g$. Hence $q=q'$, and then $r=r'$.
 
 ## Roots
 

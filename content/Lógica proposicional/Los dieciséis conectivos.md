@@ -43,6 +43,33 @@ Este procedimiento funciona para cualquier tabla, con cualquier cantidad de prop
 
 La proposición que construye la demostración se llama la **forma normal disyuntiva** de la tabla. Este teorema justifica la elección de la [[Introducción a la lógica proposicional|introducción]]: con $\neg$, $\land$ y $\lor$ se puede escribir cualquier conectivo, así que no se pierde nada al tomarlos como básicos.
 
+**Ejemplo con tres letras.** Tres jueces votan, y $A$, $B$ y $C$ dicen si cada uno vota a favor. La propuesta se aprueba si al menos dos votan a favor. La tabla de "se aprueba" tiene $8$ filas, y vale V en cuatro de ellas:
+
+| $A$ | $B$ | $C$ | Se aprueba | $P_f$ |
+| :---: | :---: | :---: | :---: | :---: |
+| V | V | V | V | $A \land B \land C$ |
+| V | V | F | V | $A \land B \land \neg C$ |
+| V | F | V | V | $A \land \neg B \land C$ |
+| V | F | F | F | |
+| F | V | V | V | $\neg A \land B \land C$ |
+| F | V | F | F | |
+| F | F | V | F | |
+| F | F | F | F | |
+
+La forma normal disyuntiva es la disyunción de los cuatro $P_f$:
+
+$$
+(A \land B \land C) \lor (A \land B \land \neg C) \lor (A \land \neg B \land C) \lor (\neg A \land B \land C).
+$$
+
+Es larga, pero se obtuvo sin pensar, leyendo la tabla. Con los teoremas básicos se puede simplificar. Por la **idempotencia**, podemos escribir tres veces el primer término, $A \land B \land C$, y juntar una copia con cada uno de los otros tres. Por la distributividad, el complemento y el neutro:
+
+- $(A \land B \land C) \lor (A \land B \land \neg C) \equiv (A \land B) \land (C \lor \neg C) \equiv A \land B$.
+- $(A \land B \land C) \lor (A \land \neg B \land C) \equiv (A \land C) \land (B \lor \neg B) \equiv A \land C$.
+- $(A \land B \land C) \lor (\neg A \land B \land C) \equiv (B \land C) \land (A \lor \neg A) \equiv B \land C$.
+
+Luego toda la proposición es equivalente a $(A \land B) \lor (A \land C) \lor (B \land C)$, que dice justamente "algún par de jueces vota a favor".
+
 ## Conjuntos completos de conectivos
 
 >[!definicion] Definición

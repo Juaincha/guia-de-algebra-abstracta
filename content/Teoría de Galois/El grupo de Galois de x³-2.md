@@ -12,6 +12,19 @@ Como $L$ es un cuerpo de descomposición, $L/\mathbb{Q}$ es de Galois, por la **
 
 Sobre las raíces, $\sigma$ hace $r_0 \mapsto r_1$, $r_1=r_0\omega \mapsto r_1\omega=r_2$ y $r_2 \mapsto r_0$: es el ciclo $(r_0\ r_1\ r_2)$. Y $\tau$ deja fija $r_0$ e intercambia $r_1$ y $r_2$: es la transposición $(r_1\ r_2)$. Así, $\sigma$ tiene orden $3$, $\tau$ tiene orden $2$, y como el grupo de Galois es isomorfo a un subgrupo de $S_3$ de orden $6$, es todo el [[Grupo simétrico]] $S_3$. También es el grupo diedral $D_3$ de [[Grupo diedral]]: en la figura de [[Cuerpo de descomposición]], $\sigma$ gira el triángulo de las raíces y $\tau$ lo refleja en el eje real.
 
+Conviene tener los seis elementos a la vista. Para saber cómo permuta las raíces un automorfismo $\rho$, basta usar que $r_j=\sqrt[3]{2}\,\omega^j$, así que $\rho(r_j)=\rho(\sqrt[3]{2})\,\rho(\omega)^j$. Por ejemplo, $\sigma\tau$ manda $\sqrt[3]{2} \mapsto \sigma(\sqrt[3]{2})=\sqrt[3]{2}\,\omega$ y $\omega \mapsto \sigma(\omega^2)=\omega^2$, así que $r_1=\sqrt[3]{2}\,\omega \mapsto \sqrt[3]{2}\,\omega·\omega^2=r_0$. Haciendo la misma cuenta con todos:
+
+| Automorfismo | $\sqrt[3]{2} \mapsto$ | $\omega \mapsto$ | Permutación de las raíces |
+| --- | :---: | :---: | :---: |
+| $\mathrm{id}$ | $\sqrt[3]{2}$ | $\omega$ | identidad |
+| $\sigma$ | $\sqrt[3]{2}\,\omega$ | $\omega$ | $(r_0\ r_1\ r_2)$ |
+| $\sigma^2$ | $\sqrt[3]{2}\,\omega^2$ | $\omega$ | $(r_0\ r_2\ r_1)$ |
+| $\tau$ | $\sqrt[3]{2}$ | $\omega^2$ | $(r_1\ r_2)$ |
+| $\sigma\tau$ | $\sqrt[3]{2}\,\omega$ | $\omega^2$ | $(r_0\ r_1)$ |
+| $\sigma^2\tau$ | $\sqrt[3]{2}\,\omega^2$ | $\omega^2$ | $(r_0\ r_2)$ |
+
+Las tres rotaciones dejan fijo a $\omega$, y las tres reflexiones lo mandan en $\omega^2$. Cada reflexión deja fija exactamente una raíz, y eso es lo que se usa en la tabla que sigue.
+
 ## Los cuerpos intermedios
 
 $S_3$ tiene seis subgrupos: el trivial, los tres de orden $2$ generados por las transposiciones, el de orden $3$ generado por $\sigma$, y el grupo completo. Para cada uno, el cuerpo fijo se encuentra buscando un elemento que el subgrupo no mueva y que tenga el grado correcto:

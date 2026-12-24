@@ -8,7 +8,13 @@ Los polinomios son el segundo ejemplo más importante de anillo, después de los
 >[!definicion] Definición
 > Un **polinomio** con coeficientes en $R$ es una expresión $f=a_0+a_1x+a_2x^2+\cdots+a_nx^n$ con $a_i \in R$. Dos polinomios son iguales si tienen los mismos coeficientes. El conjunto de los polinomios se denota $R[x]$. Si $a_n \neq 0$, decimos que $f$ tiene **grado** $n$, escrito $\deg f=n$, y que $a_n$ es su **coeficiente principal**. El polinomio $0$ no tiene grado.
 
-La suma se hace coeficiente a coeficiente, y el producto se obtiene distribuyendo y usando $x^i·x^j=x^{i+j}$: el coeficiente de $x^k$ en $f·g$ es $\sum_{i+j=k} a_i b_j$. Con estas operaciones, $R[x]$ es un anillo conmutativo, con $0$ y $1$ los polinomios constantes. Verificar los axiomas es una cuenta larga pero directa con coeficientes, que omitimos. Los elementos de $R$ se ven dentro de $R[x]$ como los polinomios constantes.
+La suma se hace coeficiente a coeficiente, y el producto se obtiene distribuyendo y usando $x^i·x^j=x^{i+j}$: el coeficiente de $x^k$ en $f·g$ es $\sum_{i+j=k} a_i b_j$. Por ejemplo, en $\mathbb{Z}[x]$, con $f=1+2x$ y $g=3-x+x^2$, el coeficiente de $x^2$ en $f·g$ es $a_0b_2+a_1b_1+a_2b_0=1·1+2·(-1)+0·3=-1$, y el producto completo es $3+5x-x^2+2x^3$.
+
+Con estas operaciones, $R[x]$ es un anillo conmutativo, con $0$ y $1$ los polinomios constantes. Verificar los axiomas es una cuenta con coeficientes. La suma es la de un grupo abeliano porque se hace coeficiente a coeficiente. La conmutatividad del producto sale de que la fórmula $\sum_{i+j=k}a_ib_j$ es simétrica en los dos polinomios. La asociatividad es la más interesante: si $h=\sum c_lx^l$, el coeficiente de $x^k$ en $(f·g)·h$ es
+$$
+\sum_{m+l=k}\Big(\sum_{i+j=m}a_ib_j\Big)c_l=\sum_{i+j+l=k}a_ib_jc_l,
+$$
+la suma de los productos $a_ib_jc_l$ sobre todas las ternas de exponentes que suman $k$, y el de $f·(g·h)$ da la misma suma agrupada de otra forma. La distributividad sale de que $\sum_{i+j=k}a_i(b_j+b'_j)=\sum_{i+j=k}a_ib_j+\sum_{i+j=k}a_ib'_j$. Los elementos de $R$ se ven dentro de $R[x]$ como los polinomios constantes.
 
 Notemos que un polinomio es una expresión formal, no una función. Por ejemplo, en $\mathbb{Z}_2[x]$, los polinomios $x$ y $x^2$ son distintos, aunque valen lo mismo en $[0]$ y en $[1]$.
 
@@ -34,7 +40,13 @@ Igual que con los enteros, sobre un cuerpo se puede dividir un polinomio por otr
 >>[!demostracion] Demostración
 >> Sea $m=\deg g$, con coeficiente principal $b_m$, que tiene inverso porque $K$ es un cuerpo. Si $f=0$ o $\deg f<m$, basta tomar $q=0$ y $r=f$. Si no, lo demostramos por inducción fuerte sobre $n=\deg f \geq m$. Sea $a_n$ el coeficiente principal de $f$, y sea $f_1=f-a_n b_m^{-1}x^{n-m}·g$. El término de grado $n$ de $a_n b_m^{-1}x^{n-m}·g$ es $a_n b_m^{-1}b_m x^n=a_n x^n$, así que se cancela con el de $f$, y $f_1=0$ o $\deg f_1<n$. Por la hipótesis de inducción, o por el caso anterior, $f_1=q_1·g+r$ con $r=0$ o $\deg r<m$. Luego $f=(a_n b_m^{-1}x^{n-m}+q_1)·g+r$, que tiene la forma buscada.
 
-La demostración es el algoritmo de la división larga de polinomios: en cada paso se elimina el término de mayor grado. Se puede demostrar además que $q$ y $r$ son únicos.
+La demostración es el algoritmo de la división larga de polinomios: en cada paso se elimina el término de mayor grado. Por ejemplo, en $\mathbb{Q}[x]$, para dividir $f=x^3+1$ por $g=2x^2+1$, el primer término del cociente es $\frac{1}{2}x$, porque $\frac{1}{2}x·2x^2=x^3$. Restando, $f-\frac{1}{2}x·g=1-\frac{1}{2}x$, que ya tiene grado menor que $2$. Luego
+$$
+x^3+1=\tfrac{1}{2}x·(2x^2+1)+\left(1-\tfrac{1}{2}x\right).
+$$
+Aparece la fracción $\frac{1}{2}$, el inverso del coeficiente principal de $g$. Por eso el teorema pide un cuerpo: en $\mathbb{Z}[x]$ no se puede dividir $x$ por $2x$ con un resto de grado menor. En efecto, el resto tendría que ser una constante $r$, y $x-r=2x·q$ es imposible, porque el coeficiente de $x$ es $1$ a la izquierda y par a la derecha. Lo que sí funciona en cualquier anillo es dividir por un polinomio cuyo coeficiente principal sea una unidad, como un polinomio **mónico**, con coeficiente principal $1$: la demostración solo usó el inverso de $b_m$.
+
+El cociente y el resto son únicos. Si $f=q·g+r=q'·g+r'$, con $r$ y $r'$ iguales a $0$ o de grado menor que $\deg g$, entonces $(q-q')·g=r'-r$. Si fuera $q \neq q'$, por el **grado de un producto**, el lado izquierdo tendría grado al menos $\deg g$, mientras que el lado derecho es $0$ o tiene grado menor que $\deg g$. Luego $q=q'$, y entonces $r=r'$.
 
 ## Raíces
 

@@ -19,12 +19,33 @@ Es la versión para módulos del [[Producto directo de grupos]]. Por ejemplo, $R
 
 En ese caso decimos que $M$ es la **suma directa interna** de los $N_i$, y escribimos $M=N_1 \oplus \cdots \oplus N_k$.
 
+Con dos submódulos, la condición se revisa fácil: $M=N \oplus N'$ si y solo si $N+N'=M$ y $N \cap N'=\{0\}$. La primera condición es que la escritura exista. La segunda es que sea única: si $n+n'=m+m'$ con $n,m \in N$ y $n',m' \in N'$, entonces $n-m=m'-n'$ está en $N \cap N'$, y si esa intersección es $\{0\}$, las dos escrituras coinciden.
+
+**Un no ejemplo.** En $\mathbb{Z}$, los submódulos $2\mathbb{Z}$ y $3\mathbb{Z}$ cumplen $2\mathbb{Z}+3\mathbb{Z}=\mathbb{Z}$, porque $1=3-2$, pero $2\mathbb{Z} \cap 3\mathbb{Z}=6\mathbb{Z}$, y la escritura no es única: $6=6+0=0+6$. De hecho, $\mathbb{Z}$ no es suma directa de dos submódulos distintos de $\{0\}$, porque dos de ellos, $a\mathbb{Z}$ y $b\mathbb{Z}$ con $a,b \neq 0$, siempre comparten el elemento $ab \neq 0$.
+
 ## Módulos libres
 
 >[!definicion] Definición
 > Una **base** de un $R$-módulo $M$ es una lista $m_1,\dots,m_n$ que genera $M$ y es **linealmente independiente**: si $r_1m_1+\cdots+r_nm_n=0$, entonces $r_1=\cdots=r_n=0$. Un módulo con una base finita es **libre**.
 
 Como en [[Espacios vectoriales sobre un cuerpo]], una base da coordenadas únicas, y la función $R^n \to M$, $(r_1,\dots,r_n) \mapsto \sum r_im_i$, es un isomorfismo. Así, **un módulo libre con una base de $n$ elementos es isomorfo a $R^n$**, y la base de $R^n$ más simple es $e_1,\dots,e_n$.
+
+Una base de $R^n$ no tiene por qué ser $e_1,\dots,e_n$. En $\mathbb{Z}^2$, por ejemplo, $(1,0),(1,1)$ también es una base, mientras que $(2,0),(0,1)$ es linealmente independiente pero no genera, como muestran los ejercicios.
+
+![[modulos-bases-de-z2.svg|Dos copias de la cuadrícula de puntos enteros del plano. A la izquierda, todos los puntos en azul, con los vectores 1 0 y 1 1 y una red de paralelogramos generada por ellos que pasa por todos los puntos. A la derecha, los vectores 2 0 y 0 1; los puntos con primera coordenada par están en naranjo y los demás son pequeños y grises|620]]
+
+*A la izquierda, las combinaciones enteras de $(1,0)$ y $(1,1)$ llegan a todos los puntos de $\mathbb{Z}^2$: los paralelogramos que forman cubren la cuadrícula. A la derecha, las de $(2,0)$ y $(0,1)$ llegan solo a los puntos naranjos, los de primera coordenada par, así que no son una base.*
+
+Lo que hace especiales a los módulos libres es que, para definir un homomorfismo que sale de ellos, basta decir a dónde va cada elemento de la base, y esa elección es completamente libre. De ahí el nombre.
+
+>[!general] Homomorfismos desde un módulo libre
+>>[!teorema] Teorema
+>> Sean $M$ un $R$-módulo y $m_1,\dots,m_n \in M$ elementos cualesquiera. Existe un único homomorfismo $\varphi: R^n \to M$ con $\varphi(e_i)=m_i$ para cada $i$, que es $\varphi(r_1,\dots,r_n)=r_1m_1+\cdots+r_nm_n$.
+>
+>>[!demostracion] Demostración
+>> La fórmula respeta sumas y escalares, por los axiomas de módulo, y manda $e_i$ en $m_i$. Es la única: si $\psi$ es otro homomorfismo con $\psi(e_i)=m_i$, entonces $\psi(r_1,\dots,r_n)=\psi\left(\sum r_ie_i\right)=\sum r_i\psi(e_i)=\sum r_im_i$.
+
+En un módulo que no es libre no hay tanta libertad. En $\mathbb{Z}_6$, un homomorfismo $\psi: \mathbb{Z}_6 \to \mathbb{Z}$ tiene que cumplir $6\psi([1])=\psi([6])=\psi([0])=0$, así que $\psi([1])=0$: la relación $6·[1]=0$ restringe a dónde puede ir el generador.
 
 **Módulos que no son libres.** El $\mathbb{Z}$-módulo $\mathbb{Z}_6$ no es libre: todo $m \in \mathbb{Z}_6$ cumple $6m=0$ con $6 \neq 0$, así que ningún elemento, ni ninguna lista no vacía, es linealmente independiente, y $\mathbb{Z}_6 \neq \{0\}$ no tiene base. Más en general, un módulo libre sobre un dominio de integridad es libre de torsión, porque una combinación $r\sum c_im_i=0$ con $r \neq 0$ obliga a $rc_i=0$ y a $c_i=0$.
 

@@ -16,6 +16,14 @@ Recordemos de [[Ecuación de clases y centro de un grupo]] que el centro $Z(G)$ 
 
 En particular, $Z_1=Z(G)$. Cada $Z_i$ es normal en $G$, por inducción: $Z_{i+1}$ es la preimagen del centro de $G/Z_i$, que es normal, por la proyección $G \to G/Z_i$.
 
+Para entender qué elementos están en $Z_{i+1}$, notemos que $gZ_i$ conmuta con $xZ_i$ si y solo si $gxZ_i=xgZ_i$, es decir, si $gx=xg·z$ para algún $z \in Z_i$. Así, $Z_{i+1}$ está formado por los $g$ que conmutan con todos los elementos de $G$ **salvo un error que está en $Z_i$**. El centro $Z_1$ son los que conmutan con todo sin error; $Z_2$ son los que conmutan con todo salvo un error central, y así. Por ejemplo, en $D_4$, con $Z_1=\{e,r^2\}$, la rotación $r$ no conmuta con $s$, pero
+
+$$
+r·s=s·r^{-1}=(s·r)·r^2,
+$$
+
+y el error $r^2$ está en $Z_1$. En $D_4$ pasa lo mismo con cualquier par de elementos, porque $D_4/Z_1$ tiene orden $4$ y es abeliano, y por eso $Z_2=D_4$.
+
 **Ejemplos.**
 - Un grupo abeliano es nilpotente con $c=1$, porque $Z_1=Z(G)=G$.
 - En $D_4$, el centro es $\{e,r^2\}$, y el cociente $D_4/\{e,r^2\}$ tiene orden $4$, así que es abeliano y su centro es todo. Luego $Z_2=D_4$, y $D_4$ es nilpotente.
