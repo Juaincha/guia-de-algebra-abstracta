@@ -25,6 +25,7 @@ Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: la
 - [[Subgrupos]]
 - [[Grupos cíclicos]]
 - [[Clases laterales y teorema de Lagrange]]
+- [[Teoremas de Fermat y Euler]]
 
 ### Parte 5: Homomorfismos y cocientes
 - [[Homomorfismos e isomorfismos]]

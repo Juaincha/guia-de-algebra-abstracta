@@ -40,6 +40,11 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Relaciones de tolerancia | ☑ | ☑ | Escrito (#25): bloques, cuándo una tolerancia es equivalencia y clausura transitiva. |
 | Funciones | ☑ | ☑ | Funciones como relaciones (figura), inyectiva, sobreyectiva, biyectiva, composición, inversa. |
 | Conjuntos numerables | ☑ | ☑ | Equipotencia, Z, N×N por diagonales (figura), uniones numerables, Q numerable, diagonal de Cantor. |
+| Aritmética de los enteros (índice) | ⧗ | ⧗ | Sección nueva de Fundamentos, después de Relaciones. Figura del rectángulo de Euclides. |
+| Divisibilidad y división con resto | ⧗ | ⧗ | Reglas de divisibilidad, buen orden, división con resto con demostración (figura de la recta), casos por resto. |
+| Máximo común divisor | ⧗ | ⧗ | Algoritmo de Euclides (figura del rectángulo 42×30), Bézout por buen orden, coeficientes hacia atrás, lema de Euclides, mcm. |
+| Números primos y factorización | ⧗ | ⧗ | Divisor primo ≤ √n, criba (figura hasta 100), infinitud, lema de Euclides para primos, teorema fundamental, divisores, mcd por exponentes. |
+| Congruencias | ⧗ | — | Mismo resto, suma y producto, potencias, regla del 9, inversos por Bézout, ax ≡ b, chino para dos módulos. |
 | Teoría de Grupos (índice) | ☑ | ☑ | Revisión de texto (#15). |
 | Introducción | ☑ | ☑ | |
 | Definiciones de grupo | ☑ | ☑ | Revisión de texto (#15). |
@@ -52,6 +57,7 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Subgrupos | ☑ | ☑ | Escrito (#18), con diagramas de subgrupos de $\mathbb{Z}_{12}$ y $D_3$. |
 | Grupos cíclicos | ☑ | ☑ | Escrito (#18). |
 | Clases laterales y teorema de Lagrange | ☑ | ☑ | Escrito (#18). |
+| Teoremas de Fermat y Euler | ⧗ | ⧗ | Producto en Z_n, grupo de unidades, φ, tablas de Z_8^× y Z_10^× (figura), Euler y Fermat por Lagrange, test de primalidad, fórmula de φ. |
 | Homomorfismos e isomorfismos | ☑ | ☑ | Escrito (#18), con la clasificación de los grupos cíclicos. |
 | Teorema de Cayley | ☑ | ☑ | Escrito (#19). |
 | Subgrupos normales y grupos cociente | ☑ | ☑ | Escrito (#19). Muestra que $\mathbb{Z}_n=\mathbb{Z}/n\mathbb{Z}$. |

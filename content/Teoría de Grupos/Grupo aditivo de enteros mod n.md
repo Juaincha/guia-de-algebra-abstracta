@@ -5,7 +5,7 @@ Si son las 9 y pasan 5 horas, el reloj marca las 2, no las 14. En un reloj, suma
 
 ## Los enteros módulo n
 
-Recordemos que, para $n \in \mathbb{N}$, definimos $a \equiv b \pmod{n} \iff$ existe un $k \in \mathbb{Z}$ tal que $b-a=kn$, y que esta relación es una relación de equivalencia en $\mathbb{Z}$. La clase de equivalencia de $a$ es $[a]=\{y\in \mathbb{Z} \mid a \equiv y \pmod{n}\}$.
+Recordemos que, para $n \in \mathbb{N}$, definimos $a \equiv b \pmod{n} \iff$ existe un $k \in \mathbb{Z}$ tal que $b-a=kn$, y que esta relación es una relación de equivalencia en $\mathbb{Z}$. Las reglas para calcular con congruencias están en [[Congruencias]]. La clase de equivalencia de $a$ es $[a]=\{y\in \mathbb{Z} \mid a \equiv y \pmod{n}\}$.
 
 >[!definicion] Definición
 > Para $n \in \mathbb{N}$, el conjunto de los **enteros módulo $n$** es el conjunto cociente $\mathbb{Z}_n \coloneqq \mathbb{Z}/\equiv_n\ =\{[a] \mid a \in \mathbb{Z}\}$.

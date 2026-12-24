@@ -52,7 +52,7 @@ Por ejemplo, los subgrupos de $\mathbb{Z}$ son exactamente los $n\mathbb{Z}=\lan
 
 ## El orden de las potencias
 
-Para estudiar los generadores de un grupo cíclico finito, usaremos dos hechos de aritmética. El primero lo aceptaremos sin demostración: la **identidad de Bézout**, que dice que para todo $a,b \in \mathbb{Z}$, no ambos cero, existen $x,y \in \mathbb{Z}$ tales que $ax+by=\mathrm{mcd}(a,b)$. El segundo se desprende del primero:
+Para estudiar los generadores de un grupo cíclico finito, usaremos dos hechos de aritmética. El primero es la **identidad de Bézout**, que dice que para todo $a,b \in \mathbb{Z}$, no ambos cero, existen $x,y \in \mathbb{Z}$ tales que $ax+by=\mathrm{mcd}(a,b)$. Su demostración está en [[Máximo común divisor]]. El segundo se desprende del primero:
 
 >[!general] Lema de Euclides
 >>[!teorema] Teorema
