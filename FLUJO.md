@@ -164,6 +164,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Residuos cuadráticos | ☑ | ☑ | Mitad son residuos, Legendre, criterio de Euler, $(-1/p)$; figura módulo 11. |
 | Reciprocidad cuadrática | ☑ | ☑ | Lema de Gauss, regla del 2, demostración de Eisenstein con figura de la red. |
 | Primos en anillos cuadráticos | ☑ | — | Inerte, se parte, se ramifica en $\mathbb{Z}[\sqrt d]$; $\mathbb{Z}[i]$ y $\mathbb{Z}[\sqrt{-5}]$. |
+| La ecuación de Pell | ⧗ | ⧗ | $d=2$ con figura de la hipérbola, aproximación de Dirichlet, existencia con el palomar, soluciones = potencias de la fundamental, tabla. |
+| El número de clases es finito | ⧗ | ⧗ | Elemento de norma $\le M·N(I)$ (palomar, con figura), $I\bar I=\langle N(I)\rangle$ sin demostración, cota de clases, $h=1$ para $\mathbb{Z}[\sqrt{-2}]$ y $h=2$ para $\mathbb{Z}[\sqrt{-5}]$. |
 | Grupos libres | ☑ | ☑ | Palabras reducidas, asociatividad con la acción sobre las palabras, propiedad universal; figura del árbol de $F_2$. |
 | Generadores y relaciones | ☑ | — | Subgrupo normal generado, teorema de von Dyck, presentaciones de $\mathbb{Z}_n$, $\mathbb{Z}^2$ y $D_n$. |
 | Grafos de Cayley | ☑ | ☑ | Relaciones como caminos cerrados; figuras de $D_4$ y $\mathbb{Z}^2$. |

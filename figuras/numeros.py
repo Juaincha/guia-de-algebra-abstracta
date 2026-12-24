@@ -1,7 +1,7 @@
 """Figuras de la sección «Teoría Algebraica de Números»."""
 import math
 
-from matplotlib.patches import Circle, Rectangle
+from matplotlib.patches import Circle, FancyArrowPatch, Rectangle
 
 from estilo import AZUL, GRIS, LINEA, NARANJA, TINTA, TURQUESA, VERDE, guardar, lienzo
 
@@ -101,7 +101,79 @@ def red_eisenstein():
     guardar(fig, "numeros-red-eisenstein.svg")
 
 
+def pell_2():
+    u = 0.42
+    fig, ax = lienzo(8.8, 6.3)
+    ox, oy = 0.55, 0.6
+
+    def P(x, y):
+        return (ox + u * x, oy + u * y)
+
+    ax.annotate("", xy=P(19.6, 0), xytext=P(-0.3, 0),
+                arrowprops=dict(arrowstyle="-|>", color=LINEA, lw=1.0))
+    ax.annotate("", xy=P(0, 13.2), xytext=P(0, -0.3),
+                arrowprops=dict(arrowstyle="-|>", color=LINEA, lw=1.0))
+    ax.text(*P(19.5, -0.7), r"$x$", fontsize=14, color=TINTA, ha="center", va="center")
+    ax.text(*P(-0.7, 13.0), r"$y$", fontsize=14, color=TINTA, ha="center", va="center")
+    for y in range(0, 13):
+        for x in range(0, 19):
+            ax.add_patch(Circle(P(x, y), 0.025, fc=GRIS, ec="none", alpha=0.5, zorder=1))
+    ys = [k / 50 for k in range(0, 50 * 13 + 1)]
+    xs = [math.sqrt(1 + 2 * y * y) for y in ys]
+    pts = [P(x, y) for x, y in zip(xs, ys) if x <= 19.3]
+    ax.plot([q[0] for q in pts], [q[1] for q in pts], color=AZUL, lw=1.8, zorder=2)
+    sol = [(1, 0), (3, 2), (17, 12)]
+    etq = [r"$(1,0)$", r"$(3,2)$", r"$(17,12)$"]
+    desp = [(0.25, 0.32), (0.28, -0.05), (-0.25, 0.3)]
+    alin = ["left", "left", "right"]
+    for (x, y), e, (dx, dy), al in zip(sol, etq, desp, alin):
+        q = P(x, y)
+        ax.add_patch(Circle(q, 0.11, fc=NARANJA, ec="none", zorder=5))
+        ax.text(q[0] + dx, q[1] + dy, e, fontsize=14, color=TINTA, ha=al, va="center", zorder=6)
+    for a, b in [(sol[0], sol[1]), (sol[1], sol[2])]:
+        ax.add_patch(FancyArrowPatch(P(*a), P(*b), arrowstyle="-|>", mutation_scale=14,
+                                     color=NARANJA, lw=1.4, shrinkA=9, shrinkB=9,
+                                     connectionstyle="arc3,rad=-0.3", zorder=4))
+    ax.text(*P(0.4, 3.3), r"$\cdot(3+2\sqrt{2})$", fontsize=13, color=NARANJA,
+            ha="left", va="center")
+    ax.text(*P(6.0, 9.2), r"$\cdot(3+2\sqrt{2})$", fontsize=13, color=NARANJA,
+            ha="right", va="center")
+    ax.text(*P(13.5, 4.2), r"$x^2-2y^2=1$", fontsize=15, color=AZUL, ha="left", va="center")
+    guardar(fig, "numeros-pell-2.svg")
+
+
+def palomar_p():
+    r5 = math.sqrt(5)
+    u = 0.95
+    fig, ax = lienzo(8.2, 6.2)
+    ox, oy = 3.4, 3.35
+
+    def P(a, b):
+        return (ox + u * a, oy + u * r5 * b)
+
+    rect = Rectangle((P(0, 0)[0] - 0.45, P(0, 0)[1] - 0.3), u + 0.9, u * r5 + 0.85,
+                     fc="none", ec=GRIS, lw=1.4, ls=(0, (5, 3)), zorder=1)
+    ax.add_patch(rect)
+    for a in range(-3, 5):
+        for b in range(-1, 2):
+            enP = (a - b) % 2 == 0
+            col = NARANJA if enP else AZUL
+            ax.add_patch(Circle(P(a, b), 0.14, fc=col, ec="none", alpha=0.85, zorder=3))
+    etiquetas = {(0, 0): r"$0$", (1, 0): r"$1$", (0, 1): r"$\sqrt{-5}$",
+                 (1, 1): r"$1+\sqrt{-5}$"}
+    for (a, b), e in etiquetas.items():
+        x, y = P(a, b)
+        ax.text(x, y + 0.34, e, fontsize=13, color=TINTA, ha="center", va="center", zorder=4)
+    ax.add_patch(Circle((0.55, 0.42), 0.11, fc=NARANJA, ec="none"))
+    ax.text(0.75, 0.42, r"en $P$", fontsize=12, color=TINTA, ha="left", va="center")
+    ax.add_patch(Circle((2.05, 0.42), 0.11, fc=AZUL, ec="none"))
+    ax.text(2.25, 0.42, r"fuera de $P$", fontsize=12, color=TINTA, ha="left", va="center")
+    guardar(fig, "numeros-palomar-p.svg")
+
+
 if __name__ == "__main__":
     residuos_mod_11()
     red_eisenstein()
     redes_cuadraticas()
+    pell_2()
+    palomar_p()

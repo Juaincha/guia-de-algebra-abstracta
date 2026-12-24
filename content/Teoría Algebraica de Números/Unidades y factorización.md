@@ -24,7 +24,7 @@ En un dominio, un elemento distinto de $0$ y no unidad es **irreducible** si no 
 >> - Si $d=-2$: $a^2+2b^2=4$ con $b \neq 0$ obliga a $2b^2 \leq 4$, $b=\pm 1$ y $a^2=2$, que no tiene solución.
 >> - Si $d=-3$: $a^2+3b^2=4$ con $b \neq 0$ da $b=\pm 1$, $a=\pm 1$, que son los cuatro números $\frac{\pm 1 \pm \sqrt{-3}}{2}$, es decir, $\pm\omega$ y $\pm\omega^2$.
 
-En los cuerpos cuadráticos reales pasa lo contrario: siempre hay infinitas unidades. Por ejemplo, las de $\mathbb{Z}[\sqrt{2}]$ son exactamente los $\pm(1+\sqrt{2})^n$ con $n \in \mathbb{Z}$. Que existan unidades distintas de $\pm 1$ equivale a que la **ecuación de Pell** $a^2-db^2=\pm 1$ tenga soluciones con $b \neq 0$, y se puede demostrar que siempre las tiene, aunque la más pequeña puede ser enorme: para $d=61$, es $a=29718$, $b=3805$, con norma $-1$.
+En los cuerpos cuadráticos reales pasa lo contrario: siempre hay infinitas unidades. Por ejemplo, las de $\mathbb{Z}[\sqrt{2}]$ son exactamente los $\pm(1+\sqrt{2})^n$ con $n \in \mathbb{Z}$. Que existan unidades distintas de $\pm 1$ equivale a que la **ecuación de Pell** $a^2-db^2=\pm 1$ tenga soluciones con $b \neq 0$, y en [[La ecuación de Pell]] demostramos que siempre las tiene, aunque la más pequeña puede ser enorme: para $d=61$, es $a=29718$, $b=3805$, con norma $-1$.
 
 ## Factorización en irreducibles
 

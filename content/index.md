@@ -39,4 +39,4 @@ Temas que usan el nivel anterior como base y llevan a la matemática de investig
 - **[[Álgebra Conmutativa/index|Álgebra Conmutativa]]:** los anillos noetherianos, los dos teoremas de Hilbert, que unen los ideales de polinomios con la geometría, y la localización.
 - **[[Teoría de Categorías/index|Teoría de Categorías]]:** el lenguaje común de toda la guía, con funtores, propiedades universales, adjunciones, el lema de Yoneda y los límites.
 - **[[Álgebra Homológica/index|Álgebra Homológica]]:** las sucesiones exactas, cuándo se parten, los funtores Hom, los módulos proyectivos, el producto tensorial, los funtores Ext y Tor, y los módulos inyectivos.
-- **[[Teoría Algebraica de Números/index|Teoría Algebraica de Números]]:** los enteros algebraicos, los cuerpos cuadráticos y la factorización de ideales que recupera la unicidad perdida en $\mathbb{Z}[\sqrt{-5}]$.
+- **[[Teoría Algebraica de Números/index|Teoría Algebraica de Números]]:** los enteros algebraicos, los cuerpos cuadráticos, la factorización de ideales que recupera la unicidad perdida en $\mathbb{Z}[\sqrt{-5}]$, la reciprocidad cuadrática, la ecuación de Pell y el número de clases.

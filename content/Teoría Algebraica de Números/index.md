@@ -23,3 +23,7 @@ Casi todos los ejemplos son cuerpos cuadráticos, donde todo se puede calcular a
 - [[Residuos cuadráticos]]
 - [[Reciprocidad cuadrática]]
 - [[Primos en anillos cuadráticos]]
+
+### Parte 4: Unidades y clases
+- [[La ecuación de Pell]]
+- [[El número de clases es finito]]
