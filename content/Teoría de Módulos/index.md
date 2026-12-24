@@ -1,6 +1,6 @@
 ---
 title: Teoría de Módulos
-description: "Los módulos, que son espacios vectoriales con escalares en un anillo, desde su definición hasta el teorema de estructura sobre un dominio euclidiano, con sus dos grandes aplicaciones: los grupos abelianos finitamente generados y las formas canónicas de matrices."
+description: "Los módulos, que son espacios vectoriales con escalares en un anillo, desde su definición hasta el teorema de estructura sobre un dominio euclidiano, con sus dos grandes aplicaciones: los grupos abelianos finitamente generados y las formas canónicas de matrices, más los módulos noetherianos y semisimples."
 ---
 Un módulo es lo que se obtiene al reemplazar, en la definición de espacio vectorial, el cuerpo de escalares por un anillo. La idea parece pequeña, pero junta en un solo lenguaje cosas que la guía había visto por separado: los grupos abelianos son módulos sobre $\mathbb{Z}$, los ideales son módulos sobre su anillo, y un operador lineal convierte a su espacio en un módulo sobre los polinomios. El resultado central es el teorema de estructura, que describe todos los módulos finitamente generados sobre un dominio euclidiano, y de él salen a la vez la clasificación de los grupos abelianos y las formas canónicas del álgebra lineal.
 
@@ -27,3 +27,7 @@ Todos los anillos son conmutativos.
 - [[Matrices y formas canónicas]]
 - [[Factores invariantes de una matriz]]
 - [[Cálculo de la forma de Jordan]]
+
+### Parte 5: Cadenas y descomposiciones
+- [[Módulos noetherianos]]
+- [[Módulos semisimples]]

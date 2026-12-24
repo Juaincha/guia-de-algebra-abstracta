@@ -220,6 +220,67 @@ def unidades_9_y_8():
     guardar(fig, "numeros-unidades-9-y-8.svg")
 
 
+def sumas_dos_cuadrados():
+    fig, ax = lienzo(11.0, 4.6)
+    paneles = [(1.9, 21), (5.5, 25), (9.1, 65)]
+    cy = 2.6
+    for cx, n in paneles:
+        R = math.sqrt(n)
+        m = int(math.ceil(R))
+        u = 1.5 / m
+        puntos = [(cx + u * a, cy + u * b) for a in range(-m, m + 1) for b in range(-m, m + 1)]
+        ax.plot([p[0] for p in puntos], [p[1] for p in puntos], "o", ms=2.6, color=GRIS,
+                mec="none", zorder=1)
+        for d in [(1, 0), (0, 1)]:
+            ax.plot([cx - (m + 0.4) * u * d[0], cx + (m + 0.4) * u * d[0]],
+                    [cy - (m + 0.4) * u * d[1], cy + (m + 0.4) * u * d[1]],
+                    color=LINEA, lw=0.8, zorder=1)
+        ax.add_patch(Circle((cx, cy), R * u, fc="none", ec=TINTA, lw=1.3, zorder=2))
+        cuenta = 0
+        for a in range(-m, m + 1):
+            for b in range(-m, m + 1):
+                if a * a + b * b == n:
+                    cuenta += 1
+                    color = NARANJA if a == 0 or b == 0 else AZUL
+                    ax.add_patch(Circle((cx + u * a, cy + u * b), 0.075, fc=color,
+                                        ec="none", zorder=3))
+        ax.text(cx, 0.55, rf"$a^2+b^2={n}$", ha="center", va="center", fontsize=15,
+                color=TINTA)
+        ax.text(cx, 0.22, rf"$r_2({n})={cuenta}$", ha="center", va="center", fontsize=13,
+                color=GRIS)
+    guardar(fig, "numeros-sumas-dos-cuadrados.svg")
+
+
+def _cuadrados_minimos(n):
+    from itertools import product
+    raiz = int(math.isqrt(n))
+    for k in range(1, 5):
+        for c in product(range(1, raiz + 1), repeat=k):
+            if sum(x * x for x in c) == n:
+                return k
+    return None
+
+
+def cuatro_cuadrados():
+    fig, ax = lienzo(11.0, 5.5)
+    colores = {1: TURQUESA, 2: AZUL, 3: VERDE, 4: NARANJA}
+    lado = 0.95
+    x0, y0 = 0.55, 5.23
+    for n in range(1, 49):
+        f, c = divmod(n - 1, 8)
+        x, y = x0 + c * (lado + 0.12), y0 - (f + 1) * (lado * 0.78 + 0.08)
+        ax.add_patch(Rectangle((x, y), lado, lado * 0.78, fc=colores[_cuadrados_minimos(n)],
+                               ec="none", alpha=0.85, zorder=2))
+        ax.text(x + lado / 2, y + lado * 0.39, rf"${n}$", ha="center", va="center",
+                fontsize=14, color=TINTA, zorder=3)
+    for k, (color, texto) in enumerate([(TURQUESA, "un cuadrado"), (AZUL, "dos"),
+                                        (VERDE, "tres"), (NARANJA, "cuatro")]):
+        y = 3.6 - k * 0.6
+        ax.add_patch(Rectangle((9.15, y), 0.35, 0.3, fc=color, ec="none", alpha=0.85))
+        ax.text(9.6, y + 0.15, texto, ha="left", va="center", fontsize=12, color=TINTA)
+    guardar(fig, "numeros-cuatro-cuadrados.svg")
+
+
 if __name__ == "__main__":
     residuos_mod_11()
     red_eisenstein()
@@ -228,3 +289,5 @@ if __name__ == "__main__":
     palomar_p()
     raiz_primitiva_7()
     unidades_9_y_8()
+    sumas_dos_cuadrados()
+    cuatro_cuadrados()

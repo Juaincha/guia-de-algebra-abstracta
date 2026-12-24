@@ -1,7 +1,7 @@
 ---
 description: Los dominios de factorización única, por qué la factorización es única cuando los irreducibles son primos, por qué todo dominio de ideales principales tiene factorización única, y el teorema fundamental de la aritmética como consecuencia.
 ---
-El **teorema fundamental de la aritmética** dice que todo entero mayor que $1$ es un producto de primos, de una sola manera salvo el orden. En [[Divisibilidad en un dominio]] vimos que en $\mathbb{Z}[\sqrt{-5}]$ esto falla, porque $6=2·3=(1+\sqrt{-5})(1-\sqrt{-5})$. En este artículo vemos qué hace falta para que funcione, y demostramos que funciona en todo dominio de ideales principales, con el teorema fundamental de la aritmética como caso particular. En todo el artículo, $R$ es un dominio de integridad.
+El **teorema fundamental de la aritmética** dice que todo entero mayor que $1$ es un producto de primos, de una sola manera salvo el orden, como vimos en [[Números primos y factorización]]. En [[Divisibilidad en un dominio]] vimos que en $\mathbb{Z}[\sqrt{-5}]$ esto falla, porque $6=2·3=(1+\sqrt{-5})(1-\sqrt{-5})$. En este artículo vemos qué hace falta para que funcione, y demostramos que funciona en todo dominio de ideales principales, con el teorema fundamental de la aritmética como caso particular. En todo el artículo, $R$ es un dominio de integridad.
 
 ## Definición
 

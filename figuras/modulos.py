@@ -1,5 +1,5 @@
 """Figuras de la sección «Teoría de Módulos»."""
-from matplotlib.patches import Circle, FancyArrowPatch, Polygon, Rectangle
+from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 
 from estilo import (AZUL, GRIS, LINEA, MORADO, NARANJA, ROJO, TINTA, TURQUESA, VERDE,
                     guardar, lienzo)
@@ -103,7 +103,75 @@ def cadenas_jordan():
     guardar(fig, "modulos-cadenas-jordan.svg")
 
 
+def _nodo(ax, xy, texto, color=None):
+    ax.add_patch(FancyBboxPatch((xy[0] - 0.42, xy[1] - 0.2), 0.84, 0.4,
+                                boxstyle="round,pad=0,rounding_size=0.12",
+                                fc=color or "#eeeeee", ec=LINEA if color is None else color,
+                                lw=1.0, alpha=0.9, zorder=3))
+    ax.text(xy[0], xy[1], texto, ha="center", va="center", fontsize=13, color=TINTA, zorder=4)
+
+
+def _arista(ax, a, b):
+    ax.plot([a[0], b[0]], [a[1] + 0.2, b[1] - 0.2], color=LINEA, lw=1.1, zorder=2)
+
+
+def cadenas_z_prufer():
+    fig, ax = lienzo(8.0, 5.6)
+    x = 2.2
+    izq = [r"$\mathbb{Z}$", r"$2\mathbb{Z}$", r"$4\mathbb{Z}$", r"$8\mathbb{Z}$"]
+    ys = [4.75, 3.85, 2.95, 2.05]
+    for k, (t, y) in enumerate(zip(izq, ys)):
+        _nodo(ax, (x, y), t, AZUL if k == 0 else None)
+        if k:
+            _arista(ax, (x, y), (x, ys[k - 1]))
+    ax.plot([x, x], [ys[-1] - 0.2, 1.45], color=LINEA, lw=1.1, ls=(0, (2, 3)), zorder=2)
+    ax.text(x, 1.15, r"$\vdots$", ha="center", va="center", fontsize=15, color=GRIS)
+    ax.text(x, 0.45, "baja sin fin", ha="center", va="center", fontsize=12, color=GRIS)
+
+    x = 5.8
+    der = [r"$0$", r"$C_1$", r"$C_2$", r"$C_3$"]
+    ys = [1.0, 1.9, 2.8, 3.7]
+    for k, (t, y) in enumerate(zip(der, ys)):
+        _nodo(ax, (x, y), t)
+        if k:
+            _arista(ax, (x, ys[k - 1]), (x, y))
+    ax.plot([x, x], [ys[-1] + 0.2, 4.25], color=LINEA, lw=1.1, ls=(0, (2, 3)), zorder=2)
+    _nodo(ax, (x, 4.85), r"$\mathbb{Z}(2^\infty)$", NARANJA)
+    ax.text(x, 0.45, "sube sin fin", ha="center", va="center", fontsize=12, color=GRIS)
+    guardar(fig, "modulos-cadenas-z-prufer.svg")
+
+
+def reticulos_z30_z12():
+    fig, ax = lienzo(10.0, 5.0)
+    # Z_30: un cubo
+    c, dx, dy = 2.6, 1.35, 1.15
+    pos = {30: (c, 0.85), 15: (c - dx, 0.85 + dy), 10: (c, 0.85 + dy), 6: (c + dx, 0.85 + dy),
+           5: (c - dx, 0.85 + 2 * dy), 3: (c, 0.85 + 2 * dy), 2: (c + dx, 0.85 + 2 * dy),
+           1: (c, 0.85 + 3 * dy)}
+    for a in pos:
+        for b in pos:
+            if a != b and a % b == 0 and (a // b) in (2, 3, 5):
+                _arista(ax, pos[a], pos[b])
+    for d, p in pos.items():
+        t = r"$0$" if d == 30 else (r"$\mathbb{Z}_{30}$" if d == 1 else rf"$\langle {d} \rangle$")
+        _nodo(ax, p, t, AZUL if d in (15, 10, 6) else None)
+    # Z_12
+    c = 7.6
+    pos = {12: (c, 0.85), 6: (c - 0.75, 0.85 + dy), 4: (c + 0.75, 0.85 + dy),
+           3: (c - 0.75, 0.85 + 2 * dy), 2: (c + 0.75, 0.85 + 2 * dy), 1: (c, 0.85 + 3 * dy)}
+    for a in pos:
+        for b in pos:
+            if a != b and a % b == 0 and (a // b) in (2, 3):
+                _arista(ax, pos[a], pos[b])
+    for d, p in pos.items():
+        t = r"$0$" if d == 12 else (r"$\mathbb{Z}_{12}$" if d == 1 else rf"$\langle {d} \rangle$")
+        _nodo(ax, p, t, NARANJA if d == 6 else (AZUL if d == 4 else None))
+    guardar(fig, "modulos-reticulos-z30-z12.svg")
+
+
 if __name__ == "__main__":
     red_cociente_z5()
     red_cociente_z2_z3()
     cadenas_jordan()
+    cadenas_z_prufer()
+    reticulos_z30_z12()

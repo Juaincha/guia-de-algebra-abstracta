@@ -67,7 +67,7 @@ cuyo núcleo es la recta generada por $(1,-1)$, que sí es invariante. El promed
 >>[!demostracion] Demostración
 >> Por inducción sobre $\dim V$. Si $V$ es irreducible, ya está; esto incluye el caso $\dim V=1$. Si no, tiene un subespacio invariante $W$ con $W \neq \{0\}$ y $W \neq V$. Por el **complemento invariante**, $V=W \oplus W'$ con $W'$ invariante, y ambos tienen dimensión menor que la de $V$. Por la hipótesis de inducción, cada uno es suma directa de irreducibles, y juntando las dos sumas se obtiene la de $V$.
 
-Sin la finitud del grupo, el teorema falla. Por ejemplo, $\mathbb{Z}$ actúa en $\mathbb{C}^2$ con $\rho(n)=\begin{pmatrix} 1 & n \\ 0 & 1 \end{pmatrix}$. La recta generada por $e_1$ es invariante, pero no tiene un complemento invariante, porque ningún vector fuera de ella es un vector propio de $\rho(1)$.
+Sin la finitud del grupo, el teorema falla. Por ejemplo, $\mathbb{Z}$ actúa en $\mathbb{C}^2$ con $\rho(n)=\begin{pmatrix} 1 & n \\ 0 & 1 \end{pmatrix}$. La recta generada por $e_1$ es invariante, pero no tiene un complemento invariante, porque ningún vector fuera de ella es un vector propio de $\rho(1)$. En el lenguaje de [[Módulos semisimples]], el teorema de Maschke dice que las representaciones de un grupo finito son módulos semisimples.
 
 ## Ejercicios
 

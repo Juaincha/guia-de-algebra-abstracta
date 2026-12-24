@@ -70,7 +70,7 @@ Por ejemplo, con $p=13$, $n=6!=720=55·13+5$, y $5^2=25=2·13-1 \equiv -1 \pmod{
 >>[!demostracion] Demostración
 >> Por el teorema anterior, existe $n \in \mathbb{Z}$ con $p \mid n^2+1$. En $\mathbb{Z}[i]$, $n^2+1=(n+i)(n-i)$, así que $p \mid (n+i)(n-i)$. Pero $p$ no divide a $n+i$ ni a $n-i$, porque $\frac{n \pm i}{p}=\frac{n}{p} \pm \frac{1}{p}i$ no tiene parte imaginaria entera. Luego $p$ no es primo en $\mathbb{Z}[i]$, y como irreducible y primo son lo mismo, $p$ no es irreducible: $p=v·w$ con $v,w$ no unidades. Como en la demostración anterior, $N(v)·N(w)=p^2$ obliga a $N(v)=p$, y si $v=a+bi$, entonces $p=a^2+b^2=(a+bi)(a-bi)$.
 
-Este teorema lo enunció Fermat en 1640, y la primera demostración publicada es de Euler, más de cien años después. Con los enteros de Gauss cabe en unas líneas. Por ejemplo, $13=9+4=(3+2i)(3-2i)$ y $29=25+4=(5+2i)(5-2i)$.
+Este teorema lo enunció Fermat en 1640, y la primera demostración publicada es de Euler, más de cien años después. Con los enteros de Gauss cabe en unas líneas. Por ejemplo, $13=9+4=(3+2i)(3-2i)$ y $29=25+4=(5+2i)(5-2i)$. En [[Sumas de dos cuadrados]] usamos la misma idea para ver qué enteros cualesquiera son suma de dos cuadrados, y de cuántas maneras.
 
 ## Todos los primos de Gauss
 

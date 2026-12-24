@@ -1,6 +1,6 @@
 ---
 title: Teoría Algebraica de Números
-description: "La aritmética de los cuerpos de números: enteros algebraicos, cuerpos cuadráticos y sus anillos de enteros, unidades, la pérdida de la factorización única en Z[√-5] y cómo los ideales la recuperan."
+description: "La aritmética de los cuerpos de números: enteros algebraicos, cuerpos cuadráticos y sus anillos de enteros, unidades, la pérdida de la factorización única en Z[√-5] y cómo los ideales la recuperan, con la reciprocidad cuadrática, las raíces primitivas y las sumas de cuadrados."
 ---
 La teoría algebraica de números estudia los enteros que viven dentro de cuerpos como $\mathbb{Q}(i)$ o $\mathbb{Q}(\sqrt{-5})$. Allí se puede hablar de divisibilidad, de primos y de factorizaciones, igual que en $\mathbb{Z}$, pero aparece un fenómeno nuevo: la factorización en irreducibles puede dejar de ser única. La respuesta de Dedekind fue factorizar ideales en vez de elementos, y con eso la unicidad vuelve.
 
@@ -31,3 +31,7 @@ Casi todos los ejemplos son cuerpos cuadráticos, donde todo se puede calcular a
 ### Parte 5: Raíces primitivas
 - [[Raíces primitivas]]
 - [[El grupo de unidades módulo n]]
+
+### Parte 6: Sumas de cuadrados
+- [[Sumas de dos cuadrados]]
+- [[Teorema de los cuatro cuadrados]]

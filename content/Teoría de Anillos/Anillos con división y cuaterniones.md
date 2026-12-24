@@ -58,7 +58,7 @@ En la notación $q=a+bi+cj+dk$, el elemento $\overline{q}=a-bi-cj-dk$ es el **co
 $$
 N(q)=q\overline{q}=|z|^2+|w|^2=a^2+b^2+c^2+d^2
 $$
-es su **norma**. La norma es el determinante de la matriz $q$, así que, como el determinante es multiplicativo, $N(pq)=N(p)N(q)$. Escrito con coordenadas, esto dice que el producto de dos sumas de cuatro cuadrados es otra suma de cuatro cuadrados, como en los [[Enteros de Gauss]] el producto de dos sumas de dos cuadrados lo es.
+es su **norma**. La norma es el determinante de la matriz $q$, así que, como el determinante es multiplicativo, $N(pq)=N(p)N(q)$. Escrito con coordenadas, esto dice que el producto de dos sumas de cuatro cuadrados es otra suma de cuatro cuadrados, como en los [[Enteros de Gauss]] el producto de dos sumas de dos cuadrados lo es. Con esta identidad se demuestra que todo entero positivo es suma de cuatro cuadrados, en [[Teorema de los cuatro cuadrados]].
 
 ## Un polinomio con infinitas raíces
 
