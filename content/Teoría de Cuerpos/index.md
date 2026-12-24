@@ -27,3 +27,7 @@ Un cuerpo es un conjunto donde se puede sumar, restar, multiplicar y dividir por
 - [[Cuerpos finitos]]
 - [[Existencia y unicidad de los cuerpos finitos]]
 - [[Polinomios irreducibles sobre cuerpos finitos]]
+
+### Parte 5: Números algebraicos y trascendentes
+- [[Los números algebraicos]]
+- [[Números trascendentes]]

@@ -8,7 +8,7 @@ En [[Extensiones y grado]] vimos que $[\mathbb{Q}(\sqrt{2}):\mathbb{Q}]=2$. El n
 >[!definicion] Definición
 > Decimos que $\alpha$ es **algebraico** sobre $K$ si existe un polinomio $f \in K[x]$ distinto de $0$ con $f(\alpha)=0$. Si no, decimos que es **trascendente** sobre $K$.
 
-Por ejemplo, $\sqrt{2}$, $i$ y $\sqrt[3]{2}$ son algebraicos sobre $\mathbb{Q}$, como raíces de $x^2-2$, $x^2+1$ y $x^3-2$. Todo $c \in K$ es algebraico sobre $K$, como raíz de $x-c$. Los números $\pi$ y $e$ son trascendentes sobre $\mathbb{Q}$, aunque demostrarlo es difícil. Y todo número complejo $z=a+bi$ es algebraico sobre $\mathbb{R}$, como raíz de $(x-z)(x-\overline{z})=x^2-2ax+(a^2+b^2)$, que tiene coeficientes reales.
+Por ejemplo, $\sqrt{2}$, $i$ y $\sqrt[3]{2}$ son algebraicos sobre $\mathbb{Q}$, como raíces de $x^2-2$, $x^2+1$ y $x^3-2$. Todo $c \in K$ es algebraico sobre $K$, como raíz de $x-c$. Los números $\pi$ y $e$ son trascendentes sobre $\mathbb{Q}$, aunque demostrarlo es difícil; en [[Números trascendentes]] vemos un ejemplo más sencillo. Y todo número complejo $z=a+bi$ es algebraico sobre $\mathbb{R}$, como raíz de $(x-z)(x-\overline{z})=x^2-2ax+(a^2+b^2)$, que tiene coeficientes reales.
 
 >[!general] Las extensiones finitas son algebraicas
 >>[!teorema] Teorema

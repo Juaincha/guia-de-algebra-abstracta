@@ -70,8 +70,59 @@ def pullback():
     guardar(fig, "categorias-pullback.svg")
 
 
+def adjuntos_limites():
+    from estilo import GRIS
+    fig, ax = lienzo(10.0, 3.6)
+
+    def columna(cx, arriba, abajo, funtor, cat_arriba, cat_abajo, color):
+        ya, yb = 2.75, 0.85
+        ax.text(cx, ya, arriba, ha="center", va="center", fontsize=16, color=TINTA)
+        ax.text(cx, yb, abajo, ha="center", va="center", fontsize=16, color=TINTA)
+        ax.add_patch(FancyArrowPatch((cx, ya - 0.32), (cx, yb + 0.32), arrowstyle="-|>",
+                                     mutation_scale=16, color=color, lw=1.8, zorder=3))
+        ax.text(cx + 0.18, (ya + yb) / 2, funtor, ha="left", va="center", fontsize=16,
+                color=color)
+        ax.text(cx - 1.75, ya, cat_arriba, ha="right", va="center", fontsize=13, color=GRIS)
+        ax.text(cx - 1.75, yb, cat_abajo, ha="right", va="center", fontsize=13, color=GRIS)
+
+    columna(3.2, r"$G \times H$", r"$U(G) \times U(H)$", r"$U$", r"$\mathbf{Grp}$",
+            r"$\mathbf{Set}$", AZUL)
+    columna(7.9, r"$S \sqcup T$", r"$F(S) * F(T)$", r"$F$", r"$\mathbf{Set}$",
+            r"$\mathbf{Grp}$", NARANJA)
+    guardar(fig, "categorias-adjuntos-limites.svg")
+
+
+def equivalencia_matrices():
+    from matplotlib.patches import Circle, Ellipse
+    from estilo import GRIS, TURQUESA
+    fig, ax = lienzo(9.4, 4.2)
+    # nube de espacios de dimensión 3
+    ax.add_patch(Ellipse((2.6, 2.1), 3.6, 2.6, fc=TURQUESA, alpha=0.12, ec=GRIS, lw=1.0))
+    puntos = [((1.65, 2.75), r"$K^3$"), ((2.95, 3.0), r"$K[x]_{<3}$"),
+              ((3.35, 1.85), r"$U$"), ((1.9, 1.45), r"$V$"),
+              ((2.7, 1.05), r"$W$")]
+    for (x, y), t in puntos:
+        ax.add_patch(Circle((x, y), 0.06, fc=TINTA, ec="none", zorder=3))
+        ax.text(x + 0.12, y + 0.16, t, ha="left", va="center", fontsize=13, color=TINTA)
+    ax.text(2.6, 0.45, r"espacios de dimensión $3$", ha="center", va="center",
+            fontsize=12, color=GRIS)
+    ax.add_patch(Circle((7.6, 2.1), 0.09, fc=TINTA, ec="none", zorder=3))
+    ax.text(7.6, 2.5, r"$3$", ha="center", va="center", fontsize=16, color=TINTA)
+    ax.text(7.6, 0.45, r"$\mathbf{Mat}$", ha="center", va="center", fontsize=13, color=GRIS)
+    ax.add_patch(FancyArrowPatch((4.55, 2.35), (7.35, 2.2), arrowstyle="-|>", mutation_scale=16,
+                                 color=AZUL, lw=1.8, connectionstyle="arc3,rad=-0.15"))
+    ax.text(6.0, 2.95, r"$G=\dim$", ha="center", va="center", fontsize=15, color=AZUL)
+    ax.add_patch(FancyArrowPatch((7.35, 1.95), (1.85, 2.65), arrowstyle="-|>", mutation_scale=16,
+                                 color=NARANJA, lw=1.8, connectionstyle="arc3,rad=-0.35",
+                                 shrinkB=6))
+    ax.text(5.5, 1.05, r"$F(3)=K^3$", ha="center", va="center", fontsize=15, color=NARANJA)
+    guardar(fig, "categorias-equivalencia-matrices.svg")
+
+
 if __name__ == "__main__":
     pullback()
     cuadrado_natural()
     producto()
     composicion()
+    adjuntos_limites()
+    equivalencia_matrices()
