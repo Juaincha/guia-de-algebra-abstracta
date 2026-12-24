@@ -66,6 +66,8 @@ El resultado central es que un conjunto independiente nunca tiene más vectores 
 >>
 >> Si fuera $n>m$, con $k=m$ obtendríamos que $w_1,\dots,w_m$ generan $V$. Entonces $w_{m+1}$ sería una combinación de $w_1,\dots,w_m$, lo cual contradice la independencia. Por lo tanto $n \leq m$.
 
+La demostración cambia los $v$ por los $w$ de a uno, sin perder la propiedad de generar. Veámosla en $\mathbb{R}^2$, con los generadores $v_1=(1,0)$, $v_2=(0,1)$ y los independientes $w_1=(1,1)$, $w_2=(1,-1)$. Como $w_1=1·v_1+1·v_2$ tiene coeficiente distinto de $0$ en $v_1$, despejamos $v_1=w_1-v_2$, y la lista $w_1,v_2$ genera. Después, $w_2=1·w_1-2·v_2$ tiene coeficiente $-2 \neq 0$ en $v_2$, así que $v_2=\frac{1}{2}(w_1-w_2)$, y la lista $w_1,w_2$ genera. Si hubiera un tercer independiente $w_3$, sería combinación de $w_1,w_2$, lo que es imposible: por eso en el plano no hay tres vectores independientes.
+
 >[!general] Invariancia de la dimensión
 >>[!teorema] Teorema
 >> Si $V$ tiene una base con $n$ vectores, entonces toda base de $V$ tiene $n$ vectores.

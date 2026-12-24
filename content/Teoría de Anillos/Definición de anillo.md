@@ -20,11 +20,17 @@ Como en los grupos, muchas veces escribimos $ab$ en vez de $a·b$, y $a-b$ en ve
 
 - **Los enteros.** $(\mathbb{Z},+,·)$ es un anillo conmutativo. Es el ejemplo modelo: casi todo lo que se estudia de anillos generaliza alguna propiedad de $\mathbb{Z}$.
 - **Los números.** $\mathbb{Q}$, $\mathbb{R}$ y $\mathbb{C}$ son anillos conmutativos con la suma y la multiplicación usuales.
-- **Los enteros módulo $n$.** En [[Grupo aditivo de enteros mod n]] vimos que $(\mathbb{Z}_n,+)$ es un grupo abeliano. Definiendo $[a]·[b] \coloneqq [a·b]$, que está bien definida por el mismo argumento que la suma, $\mathbb{Z}_n$ es un anillo conmutativo, con neutro multiplicativo $[1]$.
-- **Las matrices.** El conjunto $M_2(\mathbb{R})$ de las matrices de $2 \times 2$ con entradas reales, con la suma y el producto de matrices, es un anillo con neutro la matriz identidad. No es conmutativo: por ejemplo, $\begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}\begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$, mientras que en el otro orden se obtiene $\begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}$.
+- **Los enteros módulo $n$.** En [[Grupo aditivo de enteros mod n]] vimos que $(\mathbb{Z}_n,+)$ es un grupo abeliano. Ahora también multiplicamos: $[a]·[b] \coloneqq [a·b]$. Hay que verificar que el resultado no depende de los representantes elegidos. Si $[a]=[a']$ y $[b]=[b']$, entonces $a'=a+kn$ y $b'=b+ln$, y $a'b'=ab+(al+kb+kln)n$, que es $ab$ más un múltiplo de $n$, así que $[a'b']=[ab]$. Las propiedades de la multiplicación se heredan de las de $\mathbb{Z}$, y $\mathbb{Z}_n$ es un anillo conmutativo, con neutro multiplicativo $[1]$.
+- **Las matrices.** El conjunto $M_2(\mathbb{R})$ de las matrices de $2 \times 2$ con entradas reales, con la suma entrada por entrada y el producto de matrices, es un anillo con neutro la matriz identidad $I=\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$. Recordemos que el producto se calcula fila por columna: $\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} e & f \\ g & h \end{pmatrix}=\begin{pmatrix} ae+bg & af+bh \\ ce+dg & cf+dh \end{pmatrix}$. Este anillo no es conmutativo: por ejemplo, $\begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}\begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$, mientras que en el otro orden se obtiene $\begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}$.
 - **Los polinomios.** El conjunto $\mathbb{R}[x]$ de los polinomios con coeficientes reales, con la suma y el producto usuales, es un anillo conmutativo. Lo estudiamos en [[Anillos de polinomios]].
 - **El anillo cero.** El conjunto $\{0\}$, con $0+0=0$ y $0·0=0$, es un anillo en el que $1=0$. Es el único anillo con esa propiedad, como veremos enseguida.
 - **Producto de anillos.** Si $R$ y $S$ son anillos, $R \times S$ con las operaciones componente a componente, $(r,s)+(r',s')=(r+r',s+s')$ y $(r,s)·(r',s')=(rr',ss')$, es un anillo con neutro $(1,1)$. Es la versión para anillos del [[Producto directo de grupos]].
+
+Las tablas de $\mathbb{Z}_4$ muestran las dos operaciones a la vez. En la suma, cada fila es una permutación de $0,1,2,3$, como en todo grupo. En el producto no pasa lo mismo: la fila del $0$ es toda de ceros, y la del $2$ solo toma los valores $0$ y $2$.
+
+![[anillos-suma-y-producto-z4.svg|Dos tablas de cuatro por cuatro: a la izquierda la suma de Z4, donde cada fila contiene 0, 1, 2 y 3 en colores distintos; a la derecha el producto de Z4, con los unos marcados en azul y el producto 2 por 2 igual a 0 marcado en rojo|520]]
+
+*La suma y el producto de $\mathbb{Z}_4$. En azul, los productos que dan $1$; en rojo, $2·2=0$, un producto de dos elementos distintos de $0$ que da $0$.*
 
 En cambio, $(\mathbb{N}_0,+,·)$ no es un anillo, porque no tiene inversos aditivos, y $2\mathbb{Z}$, los enteros pares, cumple todo salvo que no tiene neutro multiplicativo.
 
@@ -46,7 +52,7 @@ Notemos que la demostración usa la distributividad. Es ella la que obliga a que
 >> $(-a)·b=a·(-b)=-(a·b)$ y $(-a)·(-b)=a·b$.
 >
 >>[!demostracion] Demostración
->> Por la distributividad y **multiplicar por cero**, $a·b+(-a)·b=(a+(-a))·b=0·b=0$. Luego $(-a)·b$ es el inverso aditivo de $a·b$, y por la **unicidad del inverso**, $(-a)·b=-(a·b)$. Del mismo modo, $a·b+a·(-b)=a·(b+(-b))=a·0=0$, así que $a·(-b)=-(a·b)$. Por último, aplicando lo anterior dos veces, $(-a)·(-b)=-(a·(-b))=-(-(a·b))=a·b$.
+>> Por la distributividad y **multiplicar por cero**, $a·b+(-a)·b=(a+(-a))·b=0·b=0$. Luego $(-a)·b$ es el inverso aditivo de $a·b$, y por la **unicidad del inverso** de [[Propiedades básicas]], que dice que un elemento de un grupo tiene un solo inverso, $(-a)·b=-(a·b)$. Del mismo modo, $a·b+a·(-b)=a·(b+(-b))=a·0=0$, así que $a·(-b)=-(a·b)$. Por último, aplicando lo anterior dos veces, $(-a)·(-b)=-(a·(-b))=-(-(a·b))=a·b$.
 
 En particular, $(-1)·a=-a$. Así, "menos por menos es más" no es una convención, sino una consecuencia de los axiomas.
 

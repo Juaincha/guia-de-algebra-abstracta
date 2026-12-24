@@ -59,6 +59,8 @@ Para los primos $p \equiv 1 \pmod 4$ necesitamos un hecho sobre $\mathbb{Z}_p$.
 >>
 >> Como $p \equiv 1 \pmod 4$, $\frac{p-1}{2}$ es par, así que $(-1)^{\frac{p-1}{2}}=1$. Por lo tanto $n^2 \equiv -1 \pmod p$.
 
+La idea del teorema de Wilson se ve bien con $p=7$. En $\mathbb{Z}_7$, los inversos van en pares: $2·4=8 \equiv 1$ y $3·5=15 \equiv 1$. Así, en $6!=1·2·3·4·5·6$, los pares $(2,4)$ y $(3,5)$ dan $1$ cada uno, y queda $1·6=6 \equiv -1 \pmod 7$. Efectivamente, $6!=720=103·7-1$. El segundo paso de la demostración divide los factores en dos mitades, $1,\dots,\frac{p-1}{2}$ y sus opuestos, para convertir el producto en un cuadrado.
+
 Por ejemplo, con $p=13$, $n=6!=720=55·13+5$, y $5^2=25=2·13-1 \equiv -1 \pmod{13}$.
 
 >[!general] Teorema de Fermat sobre sumas de dos cuadrados

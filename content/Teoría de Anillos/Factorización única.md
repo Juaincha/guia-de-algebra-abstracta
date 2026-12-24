@@ -35,7 +35,7 @@ El recíproco también vale: en un DFU, todo irreducible es primo, como se pide 
 
 ## La existencia en un DIP
 
-Para la existencia hay que evitar que un elemento se pueda partir para siempre: $a=a_1·b_1$, $a_1=a_2·b_2$, y así sin terminar. En un DIP eso no puede pasar, por la siguiente propiedad de las cadenas de ideales.
+Para la existencia hay que evitar que un elemento se pueda partir para siempre: $a=a_1·b_1$, $a_1=a_2·b_2$, y así sin terminar. En $\mathbb{Z}$ es claro por qué no pasa: si partimos $60=2·30$, luego $30=2·15$ y $15=3·5$, cada factor que seguimos partiendo es más chico en valor absoluto, así que el proceso termina. En el lenguaje de ideales, cada paso agranda el ideal: $\langle 60 \rangle \subsetneq \langle 30 \rangle \subsetneq \langle 15 \rangle \subsetneq \langle 5 \rangle$, porque dividir por un factor que no es unidad da un generador del que el anterior es múltiplo. En un anillo cualquiera no hay un "tamaño" que baje, pero en un DIP las cadenas de ideales cumplen la siguiente propiedad, que hace el mismo trabajo.
 
 >[!general] Cadenas de ideales en un DIP
 >>[!teorema] Teorema

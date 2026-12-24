@@ -44,6 +44,8 @@ Sea $\mathbb{Q}(\sqrt{2})=\{a+b\sqrt{2} \mid a,b \in \mathbb{Q}\} \subseteq \mat
 >>
 >> Por lo tanto $\mathbb{Q}(\sqrt{2})$ es un subcuerpo de $\mathbb{R}$.
 
+Recordemos por qué $\sqrt{2}$ es irracional: si $\sqrt{2}=\frac{m}{n}$ con la fracción simplificada, entonces $m^2=2n^2$, así que $m^2$ es par y $m$ también, $m=2k$; luego $4k^2=2n^2$, $n^2=2k^2$ y $n$ también es par, lo que contradice que la fracción estaba simplificada. Esta es una demostración por contradicción, como en [[Métodos de demostración]].
+
 Por ejemplo, $\frac{1}{1+\sqrt{2}}=\frac{1-\sqrt{2}}{1-2}=-1+\sqrt{2}$. Del mismo modo, $\mathbb{Q}(i)=\{a+bi \mid a,b \in \mathbb{Q}\}$ es un subcuerpo de $\mathbb{C}$, con $(a+bi)^{-1}=\frac{a-bi}{a^2+b^2}$.
 
 ## Intersecciones

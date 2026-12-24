@@ -31,7 +31,7 @@ con la suma $(a+I)+(b+I)=(a+b)+I$, el neutro $0+I=I$ y los inversos $-(a+I)=(-a)
 >>
 >> Por la absorción, $a·j$, $i·b$ e $i·j$ están en $I$, y como $I$ es un subgrupo aditivo, su suma también. Luego $a'·b'-a·b \in I$, así que $a'·b'+I=a·b+I$.
 
-En la demostración, la absorción se usó para tres productos de un elemento cualquiera por uno de $I$. Si $I$ fuera solo un subgrupo aditivo, sin absorber, la multiplicación no estaría bien definida.
+En la demostración, la absorción se usó para tres productos de un elemento cualquiera por uno de $I$. Si $I$ fuera solo un subgrupo aditivo, sin absorber, la multiplicación no estaría bien definida. Por ejemplo, $\mathbb{Z}$ es un subgrupo aditivo de $\mathbb{Q}$ que no absorbe. Las clases $\frac{1}{2}+\mathbb{Z}$ y $\frac{3}{2}+\mathbb{Z}$ son iguales, porque $\frac{3}{2}-\frac{1}{2}=1 \in \mathbb{Z}$, pero al multiplicarlas por $\frac{1}{2}+\mathbb{Z}$ se obtendría $\frac{1}{4}+\mathbb{Z}$ con un representante y $\frac{3}{4}+\mathbb{Z}$ con el otro, que son clases distintas, porque $\frac{3}{4}-\frac{1}{4}=\frac{1}{2} \notin \mathbb{Z}$. El resultado dependería de cómo se escribe la clase, y eso no es una operación.
 
 >[!general] El cociente es un anillo
 >>[!teorema] Teorema

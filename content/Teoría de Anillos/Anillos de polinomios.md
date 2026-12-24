@@ -81,6 +81,14 @@ En $\mathbb{R}$, el polinomio $x^2+1$ no tiene raíces. Los números complejos s
 >>[!demostracion] Demostración
 >> Sea $\mathrm{ev}_i: \mathbb{R}[x] \to \mathbb{C}$ la evaluación en $i$, que es un homomorfismo de anillos por el mismo argumento que la evaluación en un número real. Es sobreyectiva, porque $a+bi=\mathrm{ev}_i(a+bx)$. Su núcleo contiene a $x^2+1$, porque $i^2+1=0$, y por la absorción, contiene a $\langle x^2+1 \rangle$. Recíprocamente, sea $f$ con $f(i)=0$. Por la **división con resto**, $f=q·(x^2+1)+r$ con $r=a+bx$ para algunos $a,b \in \mathbb{R}$. Evaluando en $i$, $0=q(i)·0+a+bi$, así que $a=b=0$ y $f=q·(x^2+1)$. Luego $\ker \mathrm{ev}_i=\langle x^2+1 \rangle$, y por el **primer teorema de isomorfía para anillos**, $\mathbb{R}[x]/\langle x^2+1 \rangle \cong \mathbb{C}$.
 
+Para ver por qué el resultado no es mágico, miremos el cociente por dentro. Por la división con resto, cada clase tiene un único representante de la forma $a+bx$, y la clase de $x^2$ es la de $-1$, porque $x^2-(-1)=x^2+1$ está en el ideal. Al multiplicar dos clases,
+
+$$
+(a+bx)(c+dx)=ac+(ad+bc)x+bd\,x^2,
+$$
+
+y reemplazando $x^2$ por $-1$ queda $(ac-bd)+(ad+bc)x$. Es exactamente la fórmula $(a+bi)(c+di)=(ac-bd)+(ad+bc)i$ de los complejos, con $x$ en el papel de $i$. El cociente es una manera de definir $\mathbb{C}$ sin suponer de antemano que existe un número con $i^2=-1$.
+
 Como $\mathbb{C}$ es un cuerpo, por **ideales maximales y cuerpos** de [[Ideales primos y maximales]], $\langle x^2+1 \rangle$ es un ideal maximal de $\mathbb{R}[x]$.
 
 ## Ejercicios

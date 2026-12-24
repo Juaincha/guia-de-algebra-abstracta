@@ -10,6 +10,8 @@ En [[Anillos cociente]] vimos que cada ideal $I$ de un anillo $R$ da un anillo n
 > 1. $I$ es **primo** si, para todo $a,b \in R$, $a·b \in I$ implica $a \in I$ o $b \in I$.
 > 2. $I$ es **maximal** si no hay ningún ideal estrictamente entre $I$ y $R$. Es decir, si $J \trianglelefteq R$ e $I \subseteq J$, entonces $J=I$ o $J=R$.
 
+Para tener una imagen de la inclusión de ideales, en $\mathbb{Z}$ se cumple $m\mathbb{Z} \subseteq k\mathbb{Z}$ si y solo si $k$ divide a $m$: por ejemplo, $12\mathbb{Z} \subsetneq 6\mathbb{Z} \subsetneq 2\mathbb{Z} \subsetneq \mathbb{Z}$. Un ideal más grande corresponde a un generador con menos factores, y un ideal maximal es uno al que ya no se le puede quitar ningún factor sin llegar a todo $\mathbb{Z}$, como $2\mathbb{Z}$.
+
 El nombre de "primo" viene de los enteros: un entero $p>1$ es primo si y solo si, cada vez que $p$ divide a un producto $a·b$, divide a $a$ o a $b$. En el lenguaje de ideales, eso dice que $a·b \in p\mathbb{Z}$ implica $a \in p\mathbb{Z}$ o $b \in p\mathbb{Z}$.
 
 ## Los cocientes

@@ -1,7 +1,7 @@
 """Figuras de la parte «Factorización» de Teoría de Anillos."""
 from matplotlib.patches import Circle, FancyArrowPatch, Rectangle
 
-from estilo import (AZUL, GRIS, LINEA, MORADO, NARANJA, TINTA, TURQUESA, VERDE,
+from estilo import (AZUL, GRIS, LINEA, MORADO, NARANJA, ROJO, TINTA, TURQUESA, VERDE,
                     guardar, lienzo, tabla)
 
 
@@ -135,7 +135,42 @@ def cuerpo_de_cuatro():
     guardar(fig, "anillos-cuerpo-de-cuatro.svg")
 
 
+def normas_z_raiz_menos_5():
+    import math
+    from matplotlib.patches import Circle as Circ
+    fig, ax = lienzo(6.4, 6.2)
+    u = 0.55
+    o = (3.2, 3.1)
+    r5 = math.sqrt(5)
+
+    def p(a, b):
+        return (o[0] + u * a, o[1] + u * b * r5)
+
+    ax.annotate("", xy=(o[0] + 2.95, o[1]), xytext=(o[0] - 2.95, o[1]),
+                arrowprops=dict(arrowstyle="-|>", color=LINEA, lw=0.9))
+    ax.annotate("", xy=(o[0], o[1] + 2.85), xytext=(o[0], o[1] - 2.85),
+                arrowprops=dict(arrowstyle="-|>", color=LINEA, lw=0.9))
+    estilos = {2: (ROJO, (0, (3, 3))), 3: (ROJO, (0, (3, 3))), 4: (AZUL, "-"),
+               6: (VERDE, "-"), 9: (NARANJA, "-")}
+    for n, (col, ls) in estilos.items():
+        ax.add_patch(Circ(o, u * math.sqrt(n), fill=False, ec=col, lw=1.6, ls=ls,
+                          alpha=0.85, zorder=2))
+    for a in range(-5, 6):
+        for b in range(-2, 3):
+            x, y = p(a, b)
+            if abs(x - o[0]) > 2.85 or abs(y - o[1]) > 2.75:
+                continue
+            ax.add_patch(Circ((x, y), 0.07, fc=TINTA, ec="none", zorder=4))
+    for (a, b, t, dx, dy) in [(2, 0, r"$2$", 0.12, -0.28), (3, 0, r"$3$", 0.12, -0.28),
+                              (1, 1, r"$1+\sqrt{-5}$", 0.12, 0.12),
+                              (1, -1, r"$1-\sqrt{-5}$", 0.12, -0.3)]:
+        x, y = p(a, b)
+        ax.text(x + dx, y + dy, t, fontsize=12, color=TINTA)
+    guardar(fig, "anillos-normas-z-raiz-menos-5.svg")
+
+
 if __name__ == "__main__":
+    normas_z_raiz_menos_5()
     division_gauss()
     primos_gauss()
     cuerpo_de_cuatro()
