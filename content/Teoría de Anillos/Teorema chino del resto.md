@@ -41,7 +41,7 @@ La sobreyectividad de $\varphi$ dice que, dados $b$ y $c$, existe un $x$ con $[x
 >> Sean $m,n$ con $\mathrm{mcd}(m,n)=1$, y sean $u,v \in \mathbb{Z}$ con $u·m+v·n=1$. Luego, para todo $b,c \in \mathbb{Z}$, el entero $x=c·u·m+b·v·n$ cumple $x \equiv b \pmod m$ y $x \equiv c \pmod n$, y toda otra solución es congruente con $x$ módulo $mn$.
 >
 >>[!demostracion] Demostración
->> Los enteros $u$ y $v$ existen por la **identidad de Bézout** de [[Grupos cíclicos]]. Módulo $m$, el término $c·u·m$ es $0$ y $v·n=1-u·m \equiv 1$, así que $x \equiv b$. Módulo $n$, el término $b·v·n$ es $0$ y $u·m=1-v·n \equiv 1$, así que $x \equiv c$. Si $y$ es otra solución, entonces $\varphi([x]_{mn})=\varphi([y]_{mn})$, y como $\varphi$ es inyectiva, $[x]_{mn}=[y]_{mn}$.
+>> Los enteros $u$ y $v$ existen por la **identidad de Bézout** de [[Máximo común divisor]]. Módulo $m$, el término $c·u·m$ es $0$ y $v·n=1-u·m \equiv 1$, así que $x \equiv b$. Módulo $n$, el término $b·v·n$ es $0$ y $u·m=1-v·n \equiv 1$, así que $x \equiv c$. Si $y$ es otra solución, entonces $\varphi([x]_{mn})=\varphi([y]_{mn})$, y como $\varphi$ es inyectiva, $[x]_{mn}=[y]_{mn}$.
 
 En el lenguaje de anillos, $e_1=[v·n]_{mn}$ y $e_2=[u·m]_{mn}$ son los elementos de $\mathbb{Z}_{mn}$ que corresponden a $(1,0)$ y $(0,1)$, y la solución es $x=b·e_1+c·e_2$.
 
@@ -63,7 +63,7 @@ Por ejemplo, $\mathbb{Z}_3$ tiene $2$ unidades y $\mathbb{Z}_5$ tiene $4$, así 
 ## Ejercicios
 
 >[!ejercicio] Ejercicio
-> En [[Grupos cíclicos]] aceptamos sin demostración la identidad de Bézout. Demuéstrala para $\mathrm{mcd}(m,n)=1$ usando ideales: prueba que $m\mathbb{Z}+n\mathbb{Z}=\mathbb{Z}$.
+> En [[Máximo común divisor]] demostramos la identidad de Bézout con el algoritmo de Euclides. Demuéstrala de otra manera para $\mathrm{mcd}(m,n)=1$ usando ideales: prueba que $m\mathbb{Z}+n\mathbb{Z}=\mathbb{Z}$.
 >>[!demostracion]- Solución
 >> Por el ejercicio de [[Subanillos e ideales]], $m\mathbb{Z}+n\mathbb{Z}$ es un ideal de $\mathbb{Z}$, y por **los ideales de Z**, es $k\mathbb{Z}$ para algún $k \in \mathbb{N}_0$. Como $m=m·1+n·0$ y $n=m·0+n·1$ están en $k\mathbb{Z}$, $k$ divide a $m$ y a $n$, así que divide a $\mathrm{mcd}(m,n)=1$, y $k=1$. Luego $1 \in m\mathbb{Z}+n\mathbb{Z}$, es decir, $1=u·m+v·n$ para algunos $u,v \in \mathbb{Z}$. En general, el mismo argumento muestra que $k$ divide a $\mathrm{mcd}(m,n)$, y como $\mathrm{mcd}(m,n)$ divide a todo elemento de $m\mathbb{Z}+n\mathbb{Z}$, en particular a $k$, se tiene $k=\mathrm{mcd}(m,n)$, que es la identidad de Bézout.
 

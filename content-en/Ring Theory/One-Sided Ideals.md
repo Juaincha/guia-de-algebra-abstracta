@@ -72,17 +72,17 @@ So in $M_n(K)$ there are many left ideals, such as $L$, but no proper two-sided 
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Let $L_1 \subseteq M_2(K)$ be the set of matrices whose first column is $0$. Prove that it is a left ideal and that $L \cap L_1=\{0\}$ and $L+L_1=M_2(K)$, with $L$ the ideal of matrices whose second column is $0$.
 >>[!demostracion]- Solution
 >> It is a left ideal by the same argument as for $L$: the first column of $AX$ is $A$ times the first column of $X$. A matrix in $L \cap L_1$ has both its columns equal to $0$. And every matrix is the sum of its first column, with the second set to $0$, which is in $L$, and its second column, with the first set to $0$, which is in $L_1$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $Z(R)$ is a subring of $R$, and that if $R$ is a division ring, $Z(R)$ is a field.
 >>[!demostracion]- Solution
 >> $0$ and $1$ commute with everything. If $z,w \in Z(R)$, then $(z-w)r=zr-wr=rz-rw=r(z-w)$ and $(zw)r=z(rw)=r(zw)$, so $Z(R)$ is a subring, and it is commutative by definition. If $R$ is a division ring and $z \in Z(R)$ with $z \neq 0$, from $zr=rz$ we get, multiplying by $z^{-1}$ on both sides, $rz^{-1}=z^{-1}r$. So $z^{-1} \in Z(R)$, and $Z(R)$ is a field.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that the set of strictly upper triangular matrices $\begin{pmatrix} 0 & b \\ 0 & 0 \end{pmatrix}$ is a two-sided ideal of the ring of upper triangular matrices $\begin{pmatrix} a & b \\ 0 & c \end{pmatrix}$. Why does this not contradict the fact that $M_2(K)$ is simple?
 >>[!demostracion]- Solution
 >> It is a subgroup, and multiplying,

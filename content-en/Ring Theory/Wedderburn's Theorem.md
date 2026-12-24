@@ -86,17 +86,17 @@ Combined with [[Finite Fields]], the theorem says that the finite division rings
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute $\Phi_6(x)$ using that $x^6-1=\Phi_1\Phi_2\Phi_3\Phi_6$, and check that $\Phi_6(2)$ divides $\dfrac{2^6-1}{2^2-1}$ and $\dfrac{2^6-1}{2^3-1}$.
 >>[!demostracion]- Solution
 >> $\Phi_1\Phi_2\Phi_3=(x-1)(x+1)(x^2+x+1)=(x^2-1)(x^2+x+1)=x^4+x^3-x-1$. Dividing, $x^6-1=(x^4+x^3-x-1)(x^2-x+1)$, so $\Phi_6(x)=x^2-x+1$. So $\Phi_6(2)=3$, which divides $63/3=21$ and $63/7=9$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that every finite ring without zero divisors, with $1 \neq 0$, is a field.
 >>[!demostracion]- Solution
 >> Let $a \neq 0$. The function $r \mapsto ra$ is injective, because if $ra=sa$ then $(r-s)a=0$ and, since there are no zero divisors, $r=s$. Since the ring is finite, it is bijective, so there exists $b$ with $ba=1$. So every element other than $0$ has a left inverse, and the argument of the theorem **division rings and left ideals**, from [[One-Sided Ideals]], shows that it is also a right inverse. So the ring is a finite division ring, and by Wedderburn's theorem it is a field.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > The quaternions $\mathbb{H}$ form a division ring that is not commutative, and their center is $\mathbb{R}$. At what step does the proof of Wedderburn's theorem fail for $\mathbb{H}$?
 >>[!demostracion]- Solution
 >> It fails from the very beginning: the class equation counts the elements of a finite group, and $\mathbb{H}^\times$ is infinite. Nor does $|D|=q^n$ make sense, because $\mathbb{H}$ is a vector space of dimension $4$ over its center $\mathbb{R}$, which is infinite. The whole proof is a count of elements, and that is why it needs finiteness.

@@ -41,17 +41,17 @@ Dando vuelta todas las flechas se obtienen los **colímites**: un **cocono** tie
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que en $\mathbf{Set}$ el pullback de $f: A \to C$ y $g: B \to C$ es $P=\{(a,b) \mid f(a)=g(b)\}$.
 >>[!demostracion]- Solución
 >> Con las proyecciones $p_A(a,b)=a$ y $p_B(a,b)=b$, se cumple $f \circ p_A=g \circ p_B$ por la definición de $P$. Si $u: X \to A$ y $v: X \to B$ cumplen $f \circ u=g \circ v$, entonces $h(x)=(u(x),v(x))$ está en $P$, y cumple $p_A \circ h=u$ y $p_B \circ h=v$. Es la única, porque las dos coordenadas de $h(x)$ están obligadas a ser $u(x)$ y $v(x)$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > En $\mathbf{Ring}$, demuestra que $\mathbb{Z}$ es el objeto inicial y que el anillo $\{0\}$ es el objeto terminal.
 >>[!demostracion]- Solución
 >> Un homomorfismo de anillos $\mathbb{Z} \to R$ tiene que mandar $1$ en $1$, y entonces $n \mapsto n·1$; es único, como en [[Característica y cuerpo primo]]. Hacia $\{0\}$ hay exactamente una función desde cualquier anillo, la constante $0$, y es un homomorfismo porque en $\{0\}$ se cumple $1=0$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Describe el igualador de $f,g: \mathbb{Z} \to \mathbb{Z}_6$, con $f(n)=n \bmod 6$ y $g(n)=3n \bmod 6$, en la categoría de los grupos abelianos.
 >>[!demostracion]- Solución
 >> Es $\{n \mid n \equiv 3n \pmod 6\}=\{n \mid 2n \equiv 0 \pmod 6\}=\{n \mid 3 \mid n\}=3\mathbb{Z}$, con la inclusión en $\mathbb{Z}$. Es también el núcleo de $f-g$, que es $n \mapsto -2n \bmod 6$.

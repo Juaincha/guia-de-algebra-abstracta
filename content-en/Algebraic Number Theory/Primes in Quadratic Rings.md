@@ -48,17 +48,17 @@ With [[Quadratic Reciprocity]], deciding what a prime does is a quick computatio
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Decide what happens to $p=13$ and $p=19$ in $\mathbb{Z}[\sqrt{2}]$.
 >>[!demostracion]- Solution
 >> By the rule for $2$ from [[Quadratic Reciprocity]]: $13 \equiv 5 \pmod 8$, so $\left(\frac{2}{13}\right)=-1$ and $13$ is inert. $19 \equiv 3 \pmod 8$, so $19$ is inert too. On the other hand, $7 \equiv 7 \pmod 8$ splits: $3^2=9 \equiv 2 \pmod 7$, and $7=(3+\sqrt{2})(3-\sqrt{2})$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > In $\mathbb{Z}[\sqrt{-5}]$, write $\langle 7 \rangle$ as a product of two ideals.
 >>[!demostracion]- Solution
 >> Since $3^2=9 \equiv -5 \pmod 7$, by the theorem $\langle 7 \rangle=\langle 7,3+\sqrt{-5} \rangle\langle 7,3-\sqrt{-5} \rangle$. These ideals are not principal: a generator would have norm $7$, and $a^2+5b^2=7$ has no integer solutions.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that if $p$ is inert in $\mathbb{Z}[\sqrt{d}]$, the field $\mathbb{Z}[\sqrt{d}]/\langle p \rangle$ has $p^2$ elements.
 >>[!demostracion]- Solution
 >> By the first theorem, it is $\mathbb{Z}_p[x]/\langle x^2-d \rangle$, whose elements are the classes of the polynomials $a+bx$ with $a,b \in \mathbb{Z}_p$, of degree less than $2$. There are $p^2$ of them, as in [[Finite Fields]].

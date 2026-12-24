@@ -57,17 +57,17 @@ In 1955 and 1958, Novikov and Boone proved independently that, in general, such 
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $\langle a,b \mid a^2, b^3, ab=ba \rangle$ and $\langle a,b \mid a^2, b^3, aba^{-1}=b^{-1} \rangle$ are not isomorphic, by counting the homomorphisms into $\mathbb{Z}_3$.
 >>[!demostracion]- Solution
 >> In both cases, $2a=0$ in $\mathbb{Z}_3$ forces $a=0$, and $3b=0$ holds for every $b$. In the first, $a+b=b+a$ always holds, so there are $3$ homomorphisms. In the second, the relation $aba^{-1}=b^{-1}$ becomes $a+b-a=-b$, that is, $2b=0$, and then $b=0$: there is $1$ homomorphism. Hence they are not isomorphic. The first is $\mathbb{Z}_6$ and the second is $D_3$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $\langle a,b \mid a^2, b^2, (ab)^2 \rangle$ is abelian and has $4$ elements.
 >>[!demostracion]- Solution
 >> Since $a^2=b^2=e$, we have $a^{-1}=a$ and $b^{-1}=b$. From $(ab)^2=e$ we get $ab=(ab)^{-1}=b^{-1}a^{-1}=ba$, so the generators commute and the group is abelian. This is the presentation from the first exercise in [[Generators and Relations]], so it is $\mathbb{Z}_2 \times \mathbb{Z}_2$, with $4$ elements.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that in $\langle x,y \mid x^2=y^3 \rangle$ the element $x^2$ commutes with $x$ and with $y$.
 >>[!demostracion]- Solution
 >> Clearly $x^2$ commutes with $x$, because $x^2·x=x^3=x·x^2$. For $y$, we use that $x^2=y^3$: $x^2·y=y^3·y=y^4=y·y^3=y·x^2$. Since $x^2$ commutes with both generators, it commutes with the whole group.

@@ -62,17 +62,17 @@ For example, the ideal $\langle 6,10 \rangle$ of $\mathbb{Z}_{(2)}$, viewed as a
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that a field is a local ring, and that $\mathbb{Z}$ is not.
 >>[!demostracion]- Solution
 >> In a field, the only maximal ideal is $\{0\}$, because the only ideals are $\{0\}$ and the field itself. In $\mathbb{Z}$, the ideals $\langle 2 \rangle$ and $\langle 3 \rangle$ are maximal and distinct.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $\mathbb{Z}_{p^k}$, the integers modulo $p^k$, is a local ring.
 >>[!demostracion]- Solution
 >> An element $a$ of $\mathbb{Z}_{p^k}$ is a unit if and only if $\gcd(a,p^k)=1$, that is, if $p \nmid a$. Hence the non-units are the multiples of $p$, which form the ideal $\langle p \rangle$. By the characterization, the ring is local with maximal ideal $\langle p \rangle$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Let $R$ be local and $M$ finitely generated. Prove that if $x \in M$ and $x \notin \mathfrak{m}M$, then $x$ is part of a minimal generating set of $M$.
 >>[!demostracion]- Solution
 >> The class of $x$ in $M/\mathfrak{m}M$ is not $0$, so it can be extended to a basis $\bar{x},\bar{x}_2,\dots,\bar{x}_d$ of the vector space $M/\mathfrak{m}M$. Lifting, by the theorem on minimal generators, $x,x_2,\dots,x_d$ generate $M$, and there are $d$ of them, which is the minimal number.

@@ -47,17 +47,17 @@ En particular, como todo espacio vectorial tiene una base, **toda sucesión exac
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Sea $g: \mathbb{Z}^2 \to \mathbb{Z}$, $g(x,y)=x+y$. Encuentra una sección de la sucesión $0 \to \ker g \to \mathbb{Z}^2 \xrightarrow{g} \mathbb{Z} \to 0$, y escribe $\mathbb{Z}^2$ como suma directa de $\ker g$ y una copia de $\mathbb{Z}$.
 >>[!demostracion]- Solución
 >> $g$ es sobreyectivo, porque $g(n,0)=n$. Como $\mathbb{Z}$ es libre con base $\{1\}$, basta elegir un elemento con $g=1$, como $(1,0)$, y $s(n)=(n,0)$ es una sección. El núcleo es $\ker g=\{(x,-x)\}$, generado por $(1,-1)$, y todo $(x,y)$ se escribe como $(x+y,0)+(-y,y)$, con el primer sumando en la imagen de $s$ y el segundo en $\ker g$. Luego $\mathbb{Z}^2=\langle(1,0)\rangle \oplus \langle(1,-1)\rangle$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que la sucesión $0 \to \mathbb{Z}_3 \xrightarrow{1 \mapsto 2} \mathbb{Z}_6 \xrightarrow{\text{mód } 2} \mathbb{Z}_2 \to 0$ es exacta y se parte. ¿Por qué esto no contradice lo que pasa con $\mathbb{Z}_4$?
 >>[!demostracion]- Solución
 >> La función $1 \mapsto 2$ es inyectiva, porque $2,4,0$ son distintos, y su imagen $\{0,2,4\}$ son los pares, que es el núcleo de reducir módulo $2$. La función $s: \mathbb{Z}_2 \to \mathbb{Z}_6$ con $s(1)=3$ es un homomorfismo, porque $2·3=6=0$, y $3$ es impar, así que es una sección. Luego $\mathbb{Z}_6 \cong \mathbb{Z}_3 \oplus \mathbb{Z}_2$, como dice el [[Teorema chino del resto]]. Con $\mathbb{Z}_4$ falla porque no hay un elemento impar de orden $2$; en $\mathbb{Z}_6$ sí lo hay, el $3$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si una sucesión exacta corta $0 \to A \to B \to C \to 0$ de grupos abelianos se parte y $A$ y $C$ no tienen torsión, entonces $B$ tampoco.
 >>[!demostracion]- Solución
 >> Si se parte, $B \cong A \oplus C$. Si $n(a,c)=0$ con $n \geq 1$, entonces $na=0$ y $nc=0$, y como $A$ y $C$ no tienen torsión, $a=0$ y $c=0$. Luego $A \oplus C$ no tiene torsión, y $B$ tampoco.

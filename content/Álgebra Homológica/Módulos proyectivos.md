@@ -50,17 +50,17 @@ Pero $P$ **no es libre**: un $\mathbb{Z}_6$-módulo libre con una base de $n$ el
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si $P_1$ y $P_2$ son proyectivos, entonces $P_1 \oplus P_2$ es proyectivo.
 >>[!demostracion]- Solución
 >> Por la caracterización, existen $Q_1$ y $Q_2$ con $P_1 \oplus Q_1$ y $P_2 \oplus Q_2$ libres. Entonces $(P_1 \oplus P_2) \oplus (Q_1 \oplus Q_2) \cong (P_1 \oplus Q_1) \oplus (P_2 \oplus Q_2)$, que es libre: la unión de las dos bases es una base. Luego $P_1 \oplus P_2$ es proyectivo.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si $P$ es proyectivo, toda sucesión exacta corta $0 \to A \to B \to P \to 0$ se parte.
 >>[!demostracion]- Solución
 >> Sea $g: B \to P$ la segunda flecha, que es sobreyectiva. Como $P$ es proyectivo, la identidad de $P$ se levanta: existe $s: P \to B$ con $g \circ s=\mathrm{id}_P$. Esa $s$ es una sección, así que la sucesión se parte por el **lema de partición**.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $Q=\{0,2,4\}$ también es un $\mathbb{Z}_6$-módulo proyectivo que no es libre, y que $P \oplus P$ no es libre.
 >>[!demostracion]- Solución
 >> $Q$ es proyectivo por la misma descomposición $\mathbb{Z}_6=P \oplus Q$, y no es libre porque tiene $3$ elementos, que no es una potencia de $6$. $P \oplus P$ tiene $4$ elementos, que tampoco es una potencia de $6$, así que no es libre, aunque es proyectivo por el primer ejercicio.

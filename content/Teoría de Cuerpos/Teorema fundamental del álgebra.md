@@ -1,7 +1,7 @@
 ---
 description: "La demostración de que todo polinomio complejo no constante tiene una raíz compleja, con el argumento de d'Alembert y Argand: el módulo de un polinomio alcanza un mínimo, y si ese mínimo no fuera cero, se podría bajar un poco más."
 ---
-En [[Polinomios sobre un cuerpo]] vimos que un polinomio de grado $n$ tiene a lo más $n$ raíces en un cuerpo, y en [[Extensiones y grado]], que $x^2+1$ no tiene raíces en $\mathbb{R}$ y para eso hubo que agrandar el cuerpo a $\mathbb{C}$. Uno podría temer que para $x^5+x+1$, o para un polinomio con coeficientes complejos, haya que agrandar $\mathbb{C}$ otra vez. El teorema fundamental del álgebra dice que no: en $\mathbb{C}$ ya están todas las raíces. En este artículo vemos una demostración, que es la que usan la [[Teoría de Galois/index|Teoría de Galois]] y muchas otras secciones de la guía.
+En [[Polinomios sobre un cuerpo]] vimos que un polinomio de grado $n$ tiene a lo más $n$ raíces en un cuerpo, y en [[Extensiones y grado]], que $x^2+1$ no tiene raíces en $\mathbb{R}$ y para eso hubo que agrandar el cuerpo a $\mathbb{C}$. Uno podría temer que para $x^5-x-1$, o para un polinomio con coeficientes complejos, haya que agrandar $\mathbb{C}$ otra vez. El teorema fundamental del álgebra dice que no: en $\mathbb{C}$ ya están todas las raíces. En este artículo vemos una demostración, que es la que usan la [[Teoría de Galois/index|Teoría de Galois]] y muchas otras secciones de la guía.
 
 A diferencia del resto de la sección, la demostración no es solo algebraica: usa dos hechos del cálculo sobre los números complejos, que repasamos primero.
 

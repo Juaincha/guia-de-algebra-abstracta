@@ -45,17 +45,17 @@ The five groups are not isomorphic to each other:
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $A_4$ has no subgroup of order $6$, even though $6$ divides $12$.
 >>[!demostracion]- Solution
 >> A subgroup $H$ of order $6$ would have index $2$, so, as in the proof of the case $n_3=4$, it would contain the square of every element of $A_4$, and in particular the eight $3$-cycles. But $8>6$. This is the classic example showing that the converse of Lagrange's theorem is false.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > In $\mathbb{Z}_3 \rtimes \mathbb{Z}_4$, let $a=(1,0)$ and $b=(0,1)$. Compute the order of $b^2$ and prove that $b^2$ commutes with $a$.
 >>[!demostracion]- Solution
 >> $b$ has order $4$, so $b^2$ has order $2$. The action of $b^2$ is that of $b$ applied twice, $k \mapsto -(-k)=k$, which is the identity. Hence $b^2ab^{-2}=a$, that is, $b^2$ commutes with $a$. In fact $b^2$ is in the center of the group.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Which of the five groups of order $12$ is the rotation group of the regular tetrahedron?
 >>[!demostracion]- Solution
 >> The rotations of the tetrahedron include eight rotations of order $3$, about the axes passing through a vertex, as in the figure in [[Group Theory/index|Group Theory]]. Each axis gives a subgroup of order $3$, and there are four axes, so there are four Sylow $3$-subgroups. By the case $n_3=4$, it is $A_4$.

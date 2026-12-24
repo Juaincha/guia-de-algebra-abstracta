@@ -56,17 +56,17 @@ El recíproco es falso: $S_3$ es resoluble, con la cadena $\{e\} \trianglelefteq
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula la serie central ascendente de $Q_8$, el grupo de los cuaterniones de [[Grupos de orden pequeño]].
 >>[!demostracion]- Solución
 >> El centro de $Q_8$ es $\{\pm\mathbf{1}\}$. El cociente tiene orden $4$, así que es abeliano, y $Z_2=Q_8$. Como en $D_4$, la serie es $\{\mathbf{1}\} \subseteq \{\pm\mathbf{1}\} \subseteq Q_8$. También es consecuencia de que $Q_8$ es un $2$-grupo.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que todo grupo nilpotente $G \neq \{e\}$ tiene centro no trivial.
 >>[!demostracion]- Solución
 >> Si $Z(G)=\{e\}$, entonces $Z_1=Z_0$, y por definición $Z_2$ depende solo de $Z_1$, así que $Z_2=Z_1=\{e\}$, y así para siempre. Nunca se llega a $G \neq \{e\}$, así que $G$ no sería nilpotente.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $D_6$, de orden $12$, no es nilpotente.
 >>[!demostracion]- Solución
 >> El centro de $D_6$ es $\{e,r^3\}$, porque $r^3$ es la única rotación no trivial que conmuta con las reflexiones, $sr^3s^{-1}=r^{-3}=r^3$, y ninguna reflexión conmuta con $r$. El cociente $D_6/\{e,r^3\}$ tiene orden $6$ y está generado por las clases de $r$, de orden $3$, y de $s$, que no conmutan, así que es isomorfo a $S_3$, cuyo centro es trivial. Luego $Z_2=Z_1 \neq D_6$, y la serie se detiene.

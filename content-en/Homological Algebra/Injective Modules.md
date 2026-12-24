@@ -42,17 +42,17 @@ The examples in [[Divisible Groups]], such as $\mathbb{Q}$ and $\mathbb{Q}/\math
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that if $I_1$ and $I_2$ are injective, then $I_1 \oplus I_2$ is injective.
 >>[!demostracion]- Solution
 >> Let $f: A \to B$ be injective and $\varphi: A \to I_1 \oplus I_2$, with coordinates $\varphi_1$ and $\varphi_2$. Each $\varphi_k$ extends to $\psi_k: B \to I_k$ with $\psi_k \circ f=\varphi_k$. Then $\psi(b)=(\psi_1(b),\psi_2(b))$ satisfies $\psi \circ f=\varphi$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that if $I$ is injective and $I \subseteq B$, then $B \cong I \oplus B/I$.
 >>[!demostracion]- Solution
 >> The sequence $0 \to I \to B \to B/I \to 0$, with the inclusion and the projection, is short exact and starts with an injective, so it splits by the previous theorem, and the splitting lemma gives $B \cong I \oplus B/I$. Put another way: an injective module is always a direct summand of any module that contains it.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $\mathrm{Ext}^1(C,I)=0$ for every $C$ if $I$ is injective.
 >>[!demostracion]- Solution
 >> Let $\cdots \to P_2 \xrightarrow{d_2} P_1 \xrightarrow{d_1} P_0 \to C \to 0$ be a projective resolution, and let $\beta: P_1 \to I$ with $\beta \circ d_2=0$. Then $\beta$ vanishes on $\mathrm{Im}\,d_2=\ker d_1$, so it defines $\bar{\beta}: P_1/\ker d_1 \to I$. By the first isomorphism theorem, $P_1/\ker d_1 \cong \mathrm{Im}\,d_1 \subseteq P_0$, so $\bar{\beta}$ is a homomorphism defined on a submodule of $P_0$. Since $I$ is injective, it extends to $h: P_0 \to I$, and then $h \circ d_1=\beta$. So $\beta \in \mathrm{Im}\,d_1^*$, and the homology at that place, $\mathrm{Ext}^1(C,I)$, is $0$.

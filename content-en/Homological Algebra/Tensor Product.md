@@ -86,17 +86,17 @@ It is not left exact. Applying $\mathbb{Z}_2 \otimes -$ to the exact sequence $0
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute $\mathbb{Z}_{12} \otimes \mathbb{Z}_{18}$ and $\mathbb{Z}_4 \otimes \mathbb{Z}_9$.
 >>[!demostracion]- Solution
 >> $\gcd(12,18)=6$, so $\mathbb{Z}_{12} \otimes \mathbb{Z}_{18} \cong \mathbb{Z}_6$. $\gcd(4,9)=1$, so $\mathbb{Z}_4 \otimes \mathbb{Z}_9=0$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that in $\mathbb{Z}^2 \otimes \mathbb{Z}^2$ the element $e_1 \otimes e_1+e_2 \otimes e_2$ is not a pure tensor, where $e_1=(1,0)$ and $e_2=(0,1)$.
 >>[!demostracion]- Solution
 >> The map $\mathbb{Z}^2 \times \mathbb{Z}^2 \to M_2(\mathbb{Z})$, $(u,v) \mapsto uv^{T}$, the matrix with entries $u_iv_j$, is bilinear, so it gives a homomorphism $\mathbb{Z}^2 \otimes \mathbb{Z}^2 \to M_2(\mathbb{Z})$. A pure tensor $u \otimes v$ goes to $uv^T$, whose determinant is $u_1v_1u_2v_2-u_1v_2u_2v_1=0$. But $e_1 \otimes e_1+e_2 \otimes e_2$ goes to the identity, which has determinant $1$. So it is not a pure tensor.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $\mathbb{Q} \otimes \mathbb{Q}/\mathbb{Z}=0$, as abelian groups.
 >>[!demostracion]- Solution
 >> Let $q \otimes x$ be a pure tensor, with $x=\frac{a}{n}+\mathbb{Z}$. Then $nx=0$ in $\mathbb{Q}/\mathbb{Z}$, and as in the example of $\mathbb{Z}_n \otimes \mathbb{Q}$, $q \otimes x=n\frac{q}{n} \otimes x=\frac{q}{n} \otimes nx=0$. Since pure tensors generate, the product is $0$.

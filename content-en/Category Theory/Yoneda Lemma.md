@@ -53,17 +53,17 @@ So, in particular, the object that represents a functor is unique up to isomorph
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Which object of $\mathbf{Grp}$ represents the functor that sends each group $G$ to the set of pairs $(g,h) \in G \times G$?
 >>[!demostracion]- Solution
 >> The free group $F_2$ on two letters $a$ and $b$: by its universal property, from [[Free Groups]], a homomorphism $F_2 \to G$ is the same as choosing the images of $a$ and $b$, that is, a pair $(g,h)$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Use the Yoneda lemma to count the natural transformations from the forgetful functor $U: \mathbf{Grp} \to \mathbf{Set}$ to itself.
 >>[!demostracion]- Solution
 >> Since $U \cong \mathrm{Hom}(\mathbb{Z},-)$, the natural transformations $U \Rightarrow U$ correspond to the elements of $U(\mathbb{Z})=\mathbb{Z}$. The one corresponding to $n$ sends each $g \in G$ to $g^n$. There are infinitely many, one for each integer.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that the functor that sends each ring $R$ to the set of its elements with $a^2=a$ is represented by $\mathbb{Z}[x]/\langle x^2-x \rangle$.
 >>[!demostracion]- Solution
 >> A homomorphism $\mathbb{Z}[x] \to R$ is evaluation at some $a \in R$, and it descends to the quotient by $\langle x^2-x \rangle$ if and only if $x^2-x$ goes to $0$, that is, if $a^2=a$. So the homomorphisms $\mathbb{Z}[x]/\langle x^2-x \rangle \to R$ correspond to the $a$ with $a^2=a$, naturally in $R$.

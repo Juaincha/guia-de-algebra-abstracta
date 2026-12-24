@@ -68,7 +68,7 @@ The ends are the same, and the middle modules are not isomorphic. In other words
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Let $\varphi: M \to N$ be a homomorphism, and let $\mathrm{coker}\,\varphi=N/\mathrm{Im}\,\varphi$, the **cokernel** of $\varphi$. Prove that the sequence
 > $$
 > 0 \to \ker \varphi \xrightarrow{\ \iota\ } M \xrightarrow{\ \varphi\ } N \xrightarrow{\ \pi\ } \mathrm{coker}\,\varphi \to 0
@@ -77,12 +77,12 @@ The ends are the same, and the middle modules are not isomorphic. In other words
 >>[!demostracion]- Solution
 >> At $\ker \varphi$: $\iota$ is injective. At $M$: $\mathrm{Im}\,\iota=\ker \varphi$. At $N$: $\ker \pi=\mathrm{Im}\,\varphi$, by the definition of the quotient. At $\mathrm{coker}\,\varphi$: $\pi$ is surjective.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Let $0 \to A \to B \to C \to 0$ be a short exact sequence of finite abelian groups. Prove that $|B|=|A|·|C|$.
 >>[!demostracion]- Solution
 >> By the theorem on the pieces, $B$ has a subgroup $f(A)$ with $|A|$ elements and $B/f(A) \cong C$. By [[Cosets and Lagrange's Theorem|Lagrange's theorem]], $|B|=|f(A)|·|B/f(A)|=|A|·|C|$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > If $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ is a short exact sequence of finite-dimensional vector spaces, prove that $\dim B=\dim A+\dim C$.
 >>[!demostracion]- Solution
 >> This is the rank–nullity theorem of linear algebra applied to $g$: $\dim B=\dim \ker g+\dim \mathrm{Im}\,g$. By exactness, $\ker g=f(A)$, which has the same dimension as $A$ because $f$ is injective, and $\mathrm{Im}\,g=C$ because $g$ is surjective.

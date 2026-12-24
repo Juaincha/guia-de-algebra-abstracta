@@ -72,17 +72,17 @@ The sizes add up to $1+6+3+8+6=24$, as they should.
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute $\sigma(1\,2\,3\,4)\sigma^{-1}$ with $\sigma=(1\,3)(2\,5)$, in $S_5$.
 >>[!demostracion]- Solution
 >> Replace each number by its image: $1 \mapsto 3$, $2 \mapsto 5$, $3 \mapsto 1$ and $4 \mapsto 4$. This gives $(3\,5\,1\,4)$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute the sizes of the seven classes of $S_5$ and check that they add up to $120$.
 >>[!demostracion]- Solution
 >> With the formula: $5$ gives $\frac{120}{5}=24$; $4+1$ gives $\frac{120}{4}=30$; $3+2$ gives $\frac{120}{3·2}=20$; $3+1+1$ gives $\frac{120}{3·2!}=20$; $2+2+1$ gives $\frac{120}{2^2·2!}=15$; $2+1+1+1$ gives $\frac{120}{2·3!}=10$; and $1+1+1+1+1$ gives $1$. The sum is $24+30+20+20+15+10+1=120$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that in $S_n$ every element is conjugate to its inverse.
 >>[!demostracion]- Solution
 >> The inverse of a cycle $(a_1\,\dots\,a_k)$ is $(a_k\,\dots\,a_1)$, which has the same length. Hence $\alpha$ and $\alpha^{-1}$ have the same cycle type, and by the theorem they are conjugate. One consequence is that all the characters of $S_n$ are real numbers, because $\chi(g^{-1})=\overline{\chi(g)}$.

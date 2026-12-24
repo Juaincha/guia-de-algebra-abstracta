@@ -74,7 +74,7 @@ So for each prime $p$ there is a field with $p$ elements, usually written $\math
 ## Exercises
 
 >[!ejercicio] Exercise
-> Prove that $[a]$ is a unit of $\mathbb{Z}_n$ if and only if $\gcd(a,n)=1$. Use the fact that $\gcd(a,n)=1$ if and only if there exist integers $x,y$ with $ax+ny=1$. This is Bézout's identity, which is proved in [[Principal Ideal Domains]]; for example, $\gcd(5,7)=1$ and $3·5-2·7=1$.
+> Prove that $[a]$ is a unit of $\mathbb{Z}_n$ if and only if $\gcd(a,n)=1$. Use the fact that $\gcd(a,n)=1$ if and only if there exist integers $x,y$ with $ax+ny=1$. This is Bézout's identity, which is proved in [[Greatest Common Divisor]]; for example, $\gcd(5,7)=1$ and $3·5-2·7=1$.
 >>[!demostracion]- Solution
 >> If $\gcd(a,n)=1$, there exist $x,y$ with $ax+ny=1$. Then $[a]·[x]=[ax]=[1-ny]=[1]$, so $[a]$ is a unit with inverse $[x]$. Conversely, if $[a]·[x]=[1]$, then $n$ divides $ax-1$, that is, $ax-1=ny$ for some $y$, and $ax-ny=1$. So $\gcd(a,n)=1$. For example, the units of $\mathbb{Z}_6$ are $[1]$ and $[5]$, as the figure shows.
 

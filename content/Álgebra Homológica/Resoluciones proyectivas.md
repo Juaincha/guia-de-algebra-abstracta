@@ -68,17 +68,17 @@ Un módulo tiene muchas resoluciones distintas. Lo notable, que usamos en [[Los 
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula la homología del complejo $0 \to \mathbb{Z} \xrightarrow{\cdot 6} \mathbb{Z} \xrightarrow{\cdot 0} \mathbb{Z} \xrightarrow{\cdot 3} \mathbb{Z} \to 0$ en cada uno de los cuatro lugares.
 >>[!demostracion]- Solución
 >> Numerando de izquierda a derecha. En el primero, $\ker(\cdot 6)=0$, así que $H=0$. En el segundo, el núcleo de multiplicar por $0$ es todo $\mathbb{Z}$ y la imagen de multiplicar por $6$ es $6\mathbb{Z}$, así que $H \cong \mathbb{Z}_6$. En el tercero, $\ker(\cdot 3)=0$, así que $H=0$. En el cuarto, el núcleo de la flecha a $0$ es todo $\mathbb{Z}$ y la imagen de multiplicar por $3$ es $3\mathbb{Z}$, así que $H \cong \mathbb{Z}_3$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Encuentra una resolución libre de $\mathbb{Z}_2 \oplus \mathbb{Z}_3$ sobre $\mathbb{Z}$ con $P_0=\mathbb{Z}^2$.
 >>[!demostracion]- Solución
 >> Sea $\varepsilon: \mathbb{Z}^2 \to \mathbb{Z}_2 \oplus \mathbb{Z}_3$ la reducción en cada coordenada. Su núcleo es $2\mathbb{Z} \oplus 3\mathbb{Z}$, que es la imagen de $d_1: \mathbb{Z}^2 \to \mathbb{Z}^2$, $d_1(x,y)=(2x,3y)$, y $d_1$ es inyectiva. Luego $0 \to \mathbb{Z}^2 \xrightarrow{d_1} \mathbb{Z}^2 \xrightarrow{\varepsilon} \mathbb{Z}_2 \oplus \mathbb{Z}_3 \to 0$ es una resolución libre.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si $P$ es proyectivo, entonces $0 \to P \xrightarrow{\mathrm{id}} P \to 0$ es una resolución proyectiva de $P$, y que si una resolución proyectiva de $M$ es $0 \to P_0 \to M \to 0$, entonces $M$ es proyectivo.
 >>[!demostracion]- Solución
 >> La identidad es inyectiva y sobreyectiva, así que la sucesión es exacta, con $P_0=P$ y $P_k=0$ para $k \geq 1$. Al revés, si $0 \to P_0 \xrightarrow{\varepsilon} M \to 0$ es exacta, entonces $\varepsilon$ es inyectiva y sobreyectiva, es decir, un isomorfismo, y un módulo isomorfo a uno proyectivo es proyectivo.

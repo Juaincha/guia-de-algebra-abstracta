@@ -50,17 +50,17 @@ In words: the field of fractions is the smallest field that contains $D$. Every 
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that the field of fractions of $\mathbb{Z}[\sqrt{2}]$ is $\mathbb{Q}(\sqrt{2})$.
 >>[!demostracion]- Solution
 >> As in the example of $\mathbb{Z}[i]$, the inclusion into $\mathbb{R}$ identifies $\mathrm{Frac}(\mathbb{Z}[\sqrt{2}])$ with the quotients $\frac{a+b\sqrt{2}}{c+d\sqrt{2}}$. Multiplying top and bottom by $c-d\sqrt{2}$, which is not $0$ because $\sqrt{2}$ is irrational, the denominator becomes $c^2-2d^2 \in \mathbb{Z}$, which is not $0$. So each quotient is $r+s\sqrt{2}$ with $r,s \in \mathbb{Q}$. Conversely, $r+s\sqrt{2}$ with $r=\frac{m}{k}$ and $s=\frac{n}{k}$ is $\frac{m+n\sqrt{2}}{k}$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Why does the construction not work for $\mathbb{Z}_6$?
 >>[!demostracion]- Solution
 >> Transitivity fails. With $a=2$, $b=1$, $c=0$, $d=3$, $e=0$, $f=1$: $(2,1) \sim (0,3)$ because $2·3=0=1·0$, and $(0,3) \sim (0,1)$ because $0·1=3·0$, but $(2,1) \not\sim (0,1)$, because $2·1 \neq 1·0$. That is, $2$ "would be equal to $0$" by passing through $\frac{0}{3}$. The problem is the zero divisor: $2·3=0$. In fact, no ring with zero divisors lies inside a field.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that every field $K$ of characteristic $0$ contains a copy of $\mathbb{Q}$.
 >>[!demostracion]- Solution
 >> By [[Characteristic and Prime Field]], the homomorphism $\mathbb{Z} \to K$, $n \mapsto n·1$, is injective if the characteristic is $0$. By the universal property, it extends to an injective homomorphism $\mathbb{Q}=\mathrm{Frac}(\mathbb{Z}) \to K$, because every field homomorphism is injective.

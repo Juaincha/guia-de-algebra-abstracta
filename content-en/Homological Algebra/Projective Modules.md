@@ -50,17 +50,17 @@ But $P$ **is not free**: a free $\mathbb{Z}_6$-module with a basis of $n$ elemen
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that if $P_1$ and $P_2$ are projective, then $P_1 \oplus P_2$ is projective.
 >>[!demostracion]- Solution
 >> By the characterization, there are $Q_1$ and $Q_2$ with $P_1 \oplus Q_1$ and $P_2 \oplus Q_2$ free. Then $(P_1 \oplus P_2) \oplus (Q_1 \oplus Q_2) \cong (P_1 \oplus Q_1) \oplus (P_2 \oplus Q_2)$, which is free: the union of the two bases is a basis. So $P_1 \oplus P_2$ is projective.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that if $P$ is projective, every short exact sequence $0 \to A \to B \to P \to 0$ splits.
 >>[!demostracion]- Solution
 >> Let $g: B \to P$ be the second arrow, which is surjective. Since $P$ is projective, the identity of $P$ lifts: there is $s: P \to B$ with $g \circ s=\mathrm{id}_P$. That $s$ is a section, so the sequence splits by the **splitting lemma**.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $Q=\{0,2,4\}$ is also a projective $\mathbb{Z}_6$-module that is not free, and that $P \oplus P$ is not free.
 >>[!demostracion]- Solution
 >> $Q$ is projective by the same decomposition $\mathbb{Z}_6=P \oplus Q$, and it is not free because it has $3$ elements, which is not a power of $6$. $P \oplus P$ has $4$ elements, which is not a power of $6$ either, so it is not free, even though it is projective by the first exercise.

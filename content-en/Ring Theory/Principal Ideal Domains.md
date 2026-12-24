@@ -41,7 +41,7 @@ Suppose that $\langle 2,x \rangle=\langle f \rangle$. Since $2 \in \langle f \ra
 >>[!demostracion] Proof
 >> The ideal $\langle a,b \rangle$ is principal, so there exists $d$ with $\langle a,b \rangle=\langle d \rangle$. Since $d \in \langle a,b \rangle$, there exist $r,s$ with $d=r·a+s·b$. Since $a,b \in \langle d \rangle$, $d \mid a$ and $d \mid b$. If $c \mid a$ and $c \mid b$, then $c$ divides $r·a+s·b=d$. Therefore $d$ is a greatest common divisor.
 
-In $\mathbb{Z}$, this is **Bézout's identity**, which we accepted without proof in [[Cyclic Groups]]: now it is proved. In a Euclidean domain, the Euclidean algorithm from [[Euclidean Domains]] computes $d$ and the combination $r·a+s·b$.
+In $\mathbb{Z}$, this is **Bézout's identity** from [[Greatest Common Divisor]], and now it holds in every principal ideal domain. In a Euclidean domain, the Euclidean algorithm from [[Euclidean Domains]] computes $d$ and the combination $r·a+s·b$.
 
 ## Irreducibles and Primes in a PID
 

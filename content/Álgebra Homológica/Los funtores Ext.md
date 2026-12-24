@@ -76,17 +76,17 @@ La demostración muestra algo más: a cada sucesión exacta corta le corresponde
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula $\mathrm{Ext}^1(\mathbb{Z}_4,\mathbb{Z}_6)$.
 >>[!demostracion]- Solución
 >> Por el teorema, es $\mathbb{Z}_6/4\mathbb{Z}_6$. Los múltiplos de $4$ en $\mathbb{Z}_6$ son $0,4,8=2,12=0,\dots$, es decir, $\{0,2,4\}$. Luego $\mathrm{Ext}^1(\mathbb{Z}_4,\mathbb{Z}_6) \cong \mathbb{Z}_6/\{0,2,4\} \cong \mathbb{Z}_2$. En general, $\mathrm{Ext}^1(\mathbb{Z}_m,\mathbb{Z}_n) \cong \mathbb{Z}_{\mathrm{mcd}(m,n)}$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Usa el teorema **si Ext¹ es cero, todo se parte** para demostrar que toda sucesión exacta corta $0 \to \mathbb{Z}_3 \to B \to \mathbb{Z}_2 \to 0$ se parte.
 >>[!demostracion]- Solución
 >> $\mathrm{Ext}^1(\mathbb{Z}_2,\mathbb{Z}_3) \cong \mathbb{Z}_3/2\mathbb{Z}_3$. Como $2$ es invertible módulo $3$, $2\mathbb{Z}_3=\mathbb{Z}_3$, y el cociente es $0$. Luego toda sucesión de esa forma se parte, y $B \cong \mathbb{Z}_3 \oplus \mathbb{Z}_2 \cong \mathbb{Z}_6$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\mathrm{Ext}^1(\mathbb{Z}_n,B)=0$ para todo $n \geq 1$ si y solo si $B$ es **divisible**, es decir, si para todo $b \in B$ y todo $n \geq 1$ existe $c \in B$ con $nc=b$.
 >>[!demostracion]- Solución
 >> Por el teorema, $\mathrm{Ext}^1(\mathbb{Z}_n,B) \cong B/nB$, que es $0$ si y solo si $nB=B$, es decir, si todo $b$ es $nc$ para algún $c$. Pedirlo para todo $n$ es la definición de divisible. Por ejemplo, $\mathbb{Q}$ es divisible y $\mathbb{Z}$ no.

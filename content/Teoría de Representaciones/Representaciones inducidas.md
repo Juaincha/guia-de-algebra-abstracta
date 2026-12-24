@@ -67,17 +67,17 @@ Es el carácter $(2,0,-1)$ del triángulo, de la tabla de $S_3$ en [[Tablas de c
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula el carácter inducido de la trivial de $A_3$ a $S_3$ y descompónlo.
 >>[!demostracion]- Solución
 >> Con la primera fórmula: en $e$ vale $2$, en las transposiciones $0$, y en los $3$-ciclos $1+1=2$. El carácter $(2,0,2)$ es la suma de la trivial $(1,1,1)$ y del signo $(1,-1,1)$. Es la representación de $S_3$ que permuta las dos clases laterales de $A_3$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Usa la reciprocidad de Frobenius para demostrar que toda representación irreducible de $G$ aparece en la inducida de alguna irreducible de $H$.
 >>[!demostracion]- Solución
 >> Sea $\chi$ irreducible de $G$. Su restricción a $H$ es una representación de $H$ distinta de $0$, así que por Maschke contiene alguna irreducible $\psi$ de $H$, con $\langle \psi,\chi|_H \rangle_H \geq 1$. Por la reciprocidad, $\langle \mathrm{Ind}\,\psi,\chi \rangle_G \geq 1$, así que $\chi$ aparece en $\mathrm{Ind}\,\psi$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que el grado de una representación irreducible de $G$ es a lo más $[G:H]$ si $H$ es abeliano.
 >>[!demostracion]- Solución
 >> Las irreducibles de un grupo abeliano tienen grado $1$, por el [[Lema de Schur]]. Por el ejercicio anterior, toda irreducible $\chi$ de $G$ aparece en $\mathrm{Ind}\,\psi$ para un $\psi$ de grado $1$, cuyo grado es $[G:H]·1$. Luego $\chi(e) \leq [G:H]$.

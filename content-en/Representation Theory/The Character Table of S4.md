@@ -58,17 +58,17 @@ The five rows are distinct and irreducible, and there are as many of them as the
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Check that the triangle row is orthogonal to the sign row, and that it has norm $1$.
 >>[!demostracion]- Solution
 >> With the sign: $\frac{1}{24}(1·2·1+6·0·(-1)+3·2·1+8·(-1)·1+6·0·(-1))=\frac{1}{24}(2+6-8)=0$. Its norm: $\frac{1}{24}(4+0+3·4+8·1+0)=\frac{24}{24}=1$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Decompose the permutation representation of $S_4$ on $\mathbb{C}^4$, and the representation of $S_4$ that permutes the three partitions into pairs.
 >>[!demostracion]- Solution
 >> The first is trivial plus standard, by construction. The second has character equal to the number of fixed partitions: $3,1,3,0,1$. Its product with the trivial character is $\frac{1}{24}(3+6+9+0+6)=1$ and with the triangle one it is $\frac{1}{24}(6+0+18+0+0)=1$, and $1+2=3$ is the degree. Hence it is trivial plus triangle, just like the permutation representation of $S_3$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > The rotation group of the cube is isomorphic to $S_4$. Using the table, which representation of degree $3$ of $S_4$ is the one given by the rotations of the cube, knowing that a rotation by $180°$ about an axis through the centers of two opposite faces has trace $-1$ and corresponds to a pair of transpositions, and a rotation by $90°$ has trace $1$ and corresponds to a $4$-cycle?
 >>[!demostracion]- Solution
 >> The two of degree $3$ are $-1$ on the pairs of transpositions, but on the $4$-cycles the standard one is $-1$ and the standard one times the sign is $1$. Since the rotation by $90°$ has trace $1$, the representation of the cube is the standard one times the sign.

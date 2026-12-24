@@ -72,17 +72,17 @@ Así, en $M_n(K)$ hay muchos ideales por la izquierda, como $L$, pero ningún id
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Sea $L_1 \subseteq M_2(K)$ el conjunto de las matrices cuya primera columna es $0$. Demuestra que es un ideal por la izquierda y que $L \cap L_1=\{0\}$ y $L+L_1=M_2(K)$, con $L$ el ideal de las matrices con segunda columna $0$.
 >>[!demostracion]- Solución
 >> Es un ideal por la izquierda por el mismo argumento que $L$: la primera columna de $AX$ es $A$ por la primera columna de $X$. Una matriz en $L \cap L_1$ tiene sus dos columnas iguales a $0$. Y toda matriz es la suma de su primera columna, con la segunda en $0$, que está en $L$, y de su segunda columna, con la primera en $0$, que está en $L_1$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $Z(R)$ es un subanillo de $R$, y que si $R$ es un anillo con división, $Z(R)$ es un cuerpo.
 >>[!demostracion]- Solución
 >> $0$ y $1$ conmutan con todo. Si $z,w \in Z(R)$, entonces $(z-w)r=zr-wr=rz-rw=r(z-w)$ y $(zw)r=z(rw)=r(zw)$, así que $Z(R)$ es un subanillo, y es conmutativo por definición. Si $R$ es un anillo con división y $z \in Z(R)$ con $z \neq 0$, de $zr=rz$ sale, multiplicando por $z^{-1}$ a ambos lados, $rz^{-1}=z^{-1}r$. Luego $z^{-1} \in Z(R)$, y $Z(R)$ es un cuerpo.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que el conjunto de las matrices triangulares superiores estrictas $\begin{pmatrix} 0 & b \\ 0 & 0 \end{pmatrix}$ es un ideal bilateral del anillo de las matrices triangulares superiores $\begin{pmatrix} a & b \\ 0 & c \end{pmatrix}$. ¿Por qué esto no contradice que $M_2(K)$ sea simple?
 >>[!demostracion]- Solución
 >> Es un subgrupo, y multiplicando,

@@ -57,17 +57,17 @@ donde el último sale de $\zeta+\zeta^3=i\sqrt{2}$. Así, $\mathbb{Q}(\zeta_8)=\
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula $[\mathbb{Q}(\zeta_{12}):\mathbb{Q}]$ y la estructura de su grupo de Galois.
 >>[!demostracion]- Solución
 >> $\mathbb{Z}_{12}^\times=\{1,5,7,11\}$, con $\varphi(12)=4$. Como $5^2=25$, $7^2=49$ y $11^2=121$ son todos $\equiv 1 \pmod{12}$, no hay elementos de orden $4$, y el grupo es $\mathbb{Z}_2 \times \mathbb{Z}_2$. El grado es $4$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\mathbb{Q}(\zeta_7)$ contiene un único cuerpo de grado $3$ sobre $\mathbb{Q}$, y da un elemento que lo genere.
 >>[!demostracion]- Solución
 >> $\mathbb{Z}_7^\times$ es cíclico de orden $6$, generado por $3$, porque $3^1=3$, $3^2=2$, $3^3=6$, $3^4=4$, $3^5=5$, $3^6=1$. Un cíclico de orden $6$ tiene un único subgrupo de orden $2$, $\{1,6\}$, y por el teorema fundamental un único cuerpo fijo, de grado $6/2=3$. El automorfismo $\sigma_6$ manda $\zeta_7 \mapsto \zeta_7^{-1}$, así que $\zeta_7+\zeta_7^{-1}=2\cos\frac{2\pi}{7}$ queda fijo, y genera ese cuerpo porque no es racional.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que la conjugación compleja restringida a $\mathbb{Q}(\zeta_n)$ corresponde a $-1 \in \mathbb{Z}_n^\times$.
 >>[!demostracion]- Solución
 >> Como $|\zeta_n|=1$, su conjugado es $\overline{\zeta_n}=\zeta_n^{-1}=\zeta_n^{n-1}$. La conjugación compleja es un automorfismo de $\mathbb{C}$ que manda $\mathbb{Q}(\zeta_n)$ en sí mismo, y como manda $\zeta_n$ en $\zeta_n^{-1}$, corresponde a la clase de $-1$.

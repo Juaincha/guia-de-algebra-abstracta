@@ -41,7 +41,7 @@ The surjectivity of $\varphi$ says that, given $b$ and $c$, there exists an $x$ 
 >> Let $m,n$ with $\gcd(m,n)=1$, and let $u,v \in \mathbb{Z}$ with $u·m+v·n=1$. Then, for all $b,c \in \mathbb{Z}$, the integer $x=c·u·m+b·v·n$ satisfies $x \equiv b \pmod m$ and $x \equiv c \pmod n$, and every other solution is congruent to $x$ modulo $mn$.
 >
 >>[!demostracion] Proof
->> The integers $u$ and $v$ exist by **Bézout's identity** from [[Cyclic Groups]]. Modulo $m$, the term $c·u·m$ is $0$ and $v·n=1-u·m \equiv 1$, so $x \equiv b$. Modulo $n$, the term $b·v·n$ is $0$ and $u·m=1-v·n \equiv 1$, so $x \equiv c$. If $y$ is another solution, then $\varphi([x]_{mn})=\varphi([y]_{mn})$, and since $\varphi$ is injective, $[x]_{mn}=[y]_{mn}$.
+>> The integers $u$ and $v$ exist by **Bézout's identity** from [[Greatest Common Divisor]]. Modulo $m$, the term $c·u·m$ is $0$ and $v·n=1-u·m \equiv 1$, so $x \equiv b$. Modulo $n$, the term $b·v·n$ is $0$ and $u·m=1-v·n \equiv 1$, so $x \equiv c$. If $y$ is another solution, then $\varphi([x]_{mn})=\varphi([y]_{mn})$, and since $\varphi$ is injective, $[x]_{mn}=[y]_{mn}$.
 
 In the language of rings, $e_1=[v·n]_{mn}$ and $e_2=[u·m]_{mn}$ are the elements of $\mathbb{Z}_{mn}$ that correspond to $(1,0)$ and $(0,1)$, and the solution is $x=b·e_1+c·e_2$.
 
@@ -63,7 +63,7 @@ For example, $\mathbb{Z}_3$ has $2$ units and $\mathbb{Z}_5$ has $4$, so $\mathb
 ## Exercises
 
 >[!ejercicio] Exercise
-> In [[Cyclic Groups]] we accepted Bézout's identity without proof. Prove it for $\gcd(m,n)=1$ using ideals: show that $m\mathbb{Z}+n\mathbb{Z}=\mathbb{Z}$.
+> In [[Greatest Common Divisor]] we proved Bézout's identity with the Euclidean algorithm. Prove it another way for $\gcd(m,n)=1$ using ideals: show that $m\mathbb{Z}+n\mathbb{Z}=\mathbb{Z}$.
 >>[!demostracion]- Solution
 >> By the exercise in [[Subrings and Ideals]], $m\mathbb{Z}+n\mathbb{Z}$ is an ideal of $\mathbb{Z}$, and by **the ideals of Z**, it is $k\mathbb{Z}$ for some $k \in \mathbb{N}_0$. Since $m=m·1+n·0$ and $n=m·0+n·1$ are in $k\mathbb{Z}$, $k$ divides $m$ and $n$, so it divides $\gcd(m,n)=1$, and $k=1$. So $1 \in m\mathbb{Z}+n\mathbb{Z}$, that is, $1=u·m+v·n$ for some $u,v \in \mathbb{Z}$. In general, the same argument shows that $k$ divides $\gcd(m,n)$, and since $\gcd(m,n)$ divides every element of $m\mathbb{Z}+n\mathbb{Z}$, in particular $k$, we get $k=\gcd(m,n)$, which is Bézout's identity.
 

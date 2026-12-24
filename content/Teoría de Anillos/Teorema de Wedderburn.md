@@ -86,17 +86,17 @@ Combinado con [[Cuerpos finitos]], el teorema dice que los anillos con división
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula $\Phi_6(x)$ usando que $x^6-1=\Phi_1\Phi_2\Phi_3\Phi_6$, y comprueba que $\Phi_6(2)$ divide a $\dfrac{2^6-1}{2^2-1}$ y a $\dfrac{2^6-1}{2^3-1}$.
 >>[!demostracion]- Solución
 >> $\Phi_1\Phi_2\Phi_3=(x-1)(x+1)(x^2+x+1)=(x^2-1)(x^2+x+1)=x^4+x^3-x-1$. Dividiendo, $x^6-1=(x^4+x^3-x-1)(x^2-x+1)$, así que $\Phi_6(x)=x^2-x+1$. Luego $\Phi_6(2)=3$, que divide a $63/3=21$ y a $63/7=9$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que todo anillo finito sin divisores de cero, con $1 \neq 0$, es un cuerpo.
 >>[!demostracion]- Solución
 >> Sea $a \neq 0$. La función $r \mapsto ra$ es inyectiva, porque si $ra=sa$ entonces $(r-s)a=0$ y, como no hay divisores de cero, $r=s$. Como el anillo es finito, es biyectiva, así que existe $b$ con $ba=1$. Luego todo elemento distinto de $0$ tiene inverso por la izquierda, y el argumento del teorema **anillos con división e ideales por la izquierda**, de [[Ideales por un lado]], muestra que es también inverso por la derecha. Así el anillo es un anillo con división finito, y por el teorema de Wedderburn es un cuerpo.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Los cuaterniones $\mathbb{H}$ forman un anillo con división que no es conmutativo, y su centro es $\mathbb{R}$. ¿En qué paso falla la demostración del teorema de Wedderburn para $\mathbb{H}$?
 >>[!demostracion]- Solución
 >> Falla desde el comienzo: la ecuación de clases cuenta los elementos de un grupo finito, y $\mathbb{H}^\times$ es infinito. Tampoco tiene sentido $|D|=q^n$, porque $\mathbb{H}$ es un espacio vectorial de dimensión $4$ sobre su centro $\mathbb{R}$, que es infinito. Toda la demostración es una cuenta de elementos, y por eso necesita la finitud.

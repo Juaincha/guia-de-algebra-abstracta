@@ -77,17 +77,17 @@ The solutions form a sphere of radius $1$ in the space with coordinates $(b,c,d)
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute the inverse of $q=1+i+j+k$ and check the result.
 >>[!demostracion]- Solution
 >> $N(q)=1+1+1+1=4$ and $\overline{q}=1-i-j-k$, so $q^{-1}=\frac{1}{4}(1-i-j-k)$. Checking, $q\overline{q}=N(q)=4$, because the terms with $i$, $j$, $k$ cancel as in the proof.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that the center of $\mathbb{H}$ consists of the real quaternions $a+0i+0j+0k$.
 >>[!demostracion]- Solution
 >> The reals commute with everything. Let $q=a+bi+cj+dk$ be in the center. Then $qi=iq$. Since $a$ and $i$ commute with $i$, this says that $(cj+dk)i=i(cj+dk)$, that is, $-ck+dj=ck-dj$, so $c=d=0$. In the same way, $qj=jq$ gives $b=0$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that the group $Q_8$ is contained in the group $\mathbb{H}^\times$ and that the elements of norm $1$ form a subgroup of $\mathbb{H}^\times$.
 >>[!demostracion]- Solution
 >> The eight elements $\pm1,\pm i,\pm j,\pm k$ have norm $1$, so they are different from $0$ and lie in $\mathbb{H}^\times$, and the product is the same. If $N(p)=N(q)=1$, then $N(pq)=N(p)N(q)=1$, and $N(q^{-1})=1$ because $N(q)N(q^{-1})=N(1)=1$. Moreover $N(1)=1$, so it is a subgroup.

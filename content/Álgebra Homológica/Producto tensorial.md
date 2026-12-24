@@ -86,17 +86,17 @@ No es exacto a la izquierda. Aplicando $\mathbb{Z}_2 \otimes -$ a la sucesión e
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula $\mathbb{Z}_{12} \otimes \mathbb{Z}_{18}$ y $\mathbb{Z}_4 \otimes \mathbb{Z}_9$.
 >>[!demostracion]- Solución
 >> $\mathrm{mcd}(12,18)=6$, así que $\mathbb{Z}_{12} \otimes \mathbb{Z}_{18} \cong \mathbb{Z}_6$. $\mathrm{mcd}(4,9)=1$, así que $\mathbb{Z}_4 \otimes \mathbb{Z}_9=0$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que en $\mathbb{Z}^2 \otimes \mathbb{Z}^2$ el elemento $e_1 \otimes e_1+e_2 \otimes e_2$ no es un tensor puro, donde $e_1=(1,0)$ y $e_2=(0,1)$.
 >>[!demostracion]- Solución
 >> La función $\mathbb{Z}^2 \times \mathbb{Z}^2 \to M_2(\mathbb{Z})$, $(u,v) \mapsto uv^{T}$, la matriz con entradas $u_iv_j$, es bilineal, así que da un homomorfismo $\mathbb{Z}^2 \otimes \mathbb{Z}^2 \to M_2(\mathbb{Z})$. Un tensor puro $u \otimes v$ va a $uv^T$, cuyo determinante es $u_1v_1u_2v_2-u_1v_2u_2v_1=0$. Pero $e_1 \otimes e_1+e_2 \otimes e_2$ va a la identidad, que tiene determinante $1$. Luego no es un tensor puro.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\mathbb{Q} \otimes \mathbb{Q}/\mathbb{Z}=0$, como grupos abelianos.
 >>[!demostracion]- Solución
 >> Sea $q \otimes x$ un tensor puro, con $x=\frac{a}{n}+\mathbb{Z}$. Entonces $nx=0$ en $\mathbb{Q}/\mathbb{Z}$, y como en el ejemplo de $\mathbb{Z}_n \otimes \mathbb{Q}$, $q \otimes x=n\frac{q}{n} \otimes x=\frac{q}{n} \otimes nx=0$. Como los tensores puros generan, el producto es $0$.

@@ -44,17 +44,17 @@ Para $\mathbb{Z}^2$, el grafo es una cuadrícula infinita, y la única relación
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Describe el grafo de Cayley de $\mathbb{Z}_6$ con $S=\{1\}$ y con $S=\{2,3\}$.
 >>[!demostracion]- Solución
 >> Con $S=\{1\}$ es un hexágono de flechas $0 \to 1 \to 2 \to 3 \to 4 \to 5 \to 0$. Con $S=\{2,3\}$, las flechas de $2$ forman dos triángulos, $0 \to 2 \to 4 \to 0$ y $1 \to 3 \to 5 \to 1$, y como $3$ tiene orden $2$, sus trazos unen $0$ con $3$, $2$ con $5$ y $4$ con $1$. Se puede dibujar como un prisma: dos triángulos unidos por tres trazos. Es el mismo grupo con otro conjunto de generadores, y el dibujo cambia.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > En el grafo de Cayley de $D_4$, sigue desde $e$ la palabra $srs$ y comprueba que llegas a $r^3=r^{-1}$.
 >>[!demostracion]- Solución
 >> Desde $e$, el trazo naranjo lleva a $s$. De ahí la flecha azul lleva a $sr$. Por último, el trazo naranjo une $sr$ con $sr·s=s(rs)=s(sr^{-1})=r^{-1}=r^3$. En el dibujo, $sr$ es el círculo interior junto a $r^3$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Sea $G$ un grupo finito generado por $S$. Demuestra que el grafo de Cayley tiene exactamente $|G|·|S|$ flechas.
 >>[!demostracion]- Solución
 >> Por definición hay una flecha $g \to gx$ por cada par $(g,x)$ con $g \in G$ y $x \in S$, y pares distintos dan flechas distintas, porque la flecha recuerda su punto de partida $g$ y su color $x$. Luego hay $|G|·|S|$ flechas.

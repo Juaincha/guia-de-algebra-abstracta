@@ -67,12 +67,12 @@ El **centro** de un anillo $R$ es $Z(R)=\{z \in R \mid zr=rz \text{ para todo } 
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula $E_{23}E_{31}E_{12}$ y $E_{12}E_{31}E_{23}$ en $M_3(\mathbb{R})$.
 >>[!demostracion]- Solución
 >> Encadenando índices, $E_{23}E_{31}=E_{21}$ y $E_{21}E_{12}=E_{22}$. En cambio, $E_{12}E_{31}=0$, porque $2 \neq 3$, así que el segundo producto es $0$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que las matrices triangulares superiores $\begin{pmatrix} a & b \\ 0 & c \end{pmatrix}$, con $a,b,c \in \mathbb{R}$, forman un subanillo de $M_2(\mathbb{R})$ que no es conmutativo.
 >>[!demostracion]- Solución
 >> Contienen a $I$, y la diferencia de dos de ellas es triangular superior. El producto también:
@@ -81,7 +81,7 @@ El **centro** de un anillo $R$ es $Z(R)=\{z \in R \mid zr=rz \text{ para todo } 
 >> $$
 >> No es conmutativo porque $E_{11}$ y $E_{12}$ son triangulares superiores, y $E_{11}E_{12}=E_{12}$ mientras que $E_{12}E_{11}=0$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Sea $N$ un elemento nilpotente de un anillo, con $N^m=0$. Demuestra que $1-N$ es una unidad.
 >>[!demostracion]- Solución
 >> Como en la suma geométrica, $(1-N)(1+N+N^2+\cdots+N^{m-1})=1-N^m=1$, porque los términos intermedios se cancelan de a pares. Lo mismo pasa multiplicando en el otro orden, así que $1+N+\cdots+N^{m-1}$ es el inverso de $1-N$. Por ejemplo, $I-E_{12}$ tiene inverso $I+E_{12}$.

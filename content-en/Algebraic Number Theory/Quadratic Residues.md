@@ -51,17 +51,17 @@ For example, modulo $13$, $5^2=25 \equiv -1$, and modulo $11$, $-1 \equiv 10$ is
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Use Euler's criterion to decide whether $3$ is a quadratic residue modulo $13$.
 >>[!demostracion]- Solution
 >> We need to compute $3^6 \bmod 13$. $3^3=27 \equiv 1$, so $3^6 \equiv 1$, and $3$ is a residue. Indeed, $4^2=16 \equiv 3$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that the product of all the quadratic residues modulo $p$ is $\equiv (-1)^{(p+1)/2} \pmod p$.
 >>[!demostracion]- Solution
 >> With a generator $g$, the residues are $g^0,g^2,\dots,g^{p-3}$, and their product is $g^{2(0+1+\cdots+\frac{p-3}{2})}=g^{\frac{p-1}{2}·\frac{p-3}{2}}$. Since $g^{(p-1)/2}=-1$, this is $(-1)^{(p-3)/2}=(-1)^{(p+1)/2}$, because $\frac{p-3}{2}$ and $\frac{p+1}{2}$ differ by $2$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that if $p \equiv 3 \pmod 4$ and $a$ is a residue, then $x=a^{(p+1)/4}$ satisfies $x^2 \equiv a$.
 >>[!demostracion]- Solution
 >> $x^2=a^{(p+1)/2}=a·a^{(p-1)/2} \equiv a·1=a$, by Euler's criterion. The exponent $\frac{p+1}{4}$ is an integer because $p \equiv 3 \pmod 4$. It is an explicit formula for the square root modulo $p$ in that case.

@@ -48,17 +48,17 @@ With $p=2$, always $2 \mid q-1$, and the nonabelian group is $D_q$: the nontrivi
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that every group of order $15$ is cyclic, and give another order of the form $pq$ with the same property.
 >>[!demostracion]- Solution
 >> $15=3·5$ and $3 \nmid 4$, so by the theorem the group is $\mathbb{Z}_{15}$. Another example is $35=5·7$, because $5 \nmid 6$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > How many groups of order $39$ are there, up to isomorphism?
 >>[!demostracion]- Solution
 >> $39=3·13$ and $3 \mid 12$, so there are two: $\mathbb{Z}_{39}$ and a nonabelian semidirect product $\mathbb{Z}_{13} \rtimes \mathbb{Z}_3$. To build it we need an element of order $3$ in $\mathbb{Z}_{13}^\times$, such as $3$, because $3^3=27 \equiv 1 \pmod{13}$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > In the nonabelian group of order $21$, with $a$ of order $7$, $b$ of order $3$ and $bab^{-1}=a^2$, compute $b^2ab^{-2}$ and check that $b^3ab^{-3}=a$.
 >>[!demostracion]- Solution
 >> Conjugating by $b$ squares $a$, so conjugating twice raises it to the fourth power: $b^2ab^{-2}=b(a^2)b^{-1}=(bab^{-1})^2=a^4$. Three times gives $a^8=a$, because $a^7=e$. This is consistent with $b^3=e$.

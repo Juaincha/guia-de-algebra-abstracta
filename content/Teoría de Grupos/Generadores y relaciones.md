@@ -88,19 +88,19 @@ Un mismo grupo puede tener muchas presentaciones. Por ejemplo, $D_n$ también es
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\langle a,b \mid a^2, b^2, ab=ba \rangle \cong \mathbb{Z}_2 \times \mathbb{Z}_2$.
 >>[!demostracion]- Solución
 >> Los elementos $(1,0)$ y $(0,1)$ de $\mathbb{Z}_2 \times \mathbb{Z}_2$ tienen orden $2$, conmutan y generan el grupo, así que por el teorema de von Dyck hay un homomorfismo sobreyectivo desde el grupo presentado. En el grupo presentado, como $a$ y $b$ conmutan y $a^{-1}=a$, $b^{-1}=b$, toda palabra es igual a $a^ib^j$ con $i,j \in \{0,1\}$, así que tiene a lo más $4$ elementos. Luego el homomorfismo es biyectivo.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\langle s,t \mid s^2, t^2, (st)^n \rangle \cong D_n$, con $n \geq 3$.
 >>[!demostracion]- Solución
 >> Sea $P$ el grupo presentado. En $D_n$, las reflexiones $s$ y $t=sr$ tienen orden $2$, y $st=s^2r=r$ tiene orden $n$. Además generan $D_n$, porque $r=st$, así que el teorema de von Dyck da un homomorfismo sobreyectivo $P \to D_n$.
 >>
 >> Para la cota, sea $u=st$ en $P$. Entonces $u^n=e$, y $sus=s(st)s=ts=t^{-1}s^{-1}=(st)^{-1}=u^{-1}$, porque $s$ y $t$ son sus propios inversos. Como $t=s^{-1}u=su$, el grupo $P$ está generado por $u$ y $s$, que cumplen las tres relaciones de la presentación anterior de $D_n$. Por el mismo argumento de la forma normal, todo elemento de $P$ es $u^is^j$ con $0 \leq i<n$ y $j \in \{0,1\}$, así que $|P| \leq 2n$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > ¿Cuántos elementos tiene $\langle a,b \mid a^3, b^2, ab=ba \rangle$? ¿A qué grupo conocido es isomorfo?
 >>[!demostracion]- Solución
 >> Como en el primer ejercicio, toda palabra es igual a $a^ib^j$ con $0 \leq i<3$ y $j \in \{0,1\}$, así que hay a lo más $6$ elementos. En $\mathbb{Z}_6$, los elementos $2$ y $3$ cumplen $3·2=0$, $2·3=0$ y conmutan, y generan $\mathbb{Z}_6$ porque $3-2=1$. Luego hay un homomorfismo sobreyectivo hacia $\mathbb{Z}_6$, y el grupo tiene exactamente $6$ elementos y es isomorfo a $\mathbb{Z}_6$.

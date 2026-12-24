@@ -44,17 +44,17 @@ y en particular hay un único ideal maximal, $\langle p \rangle$. Todos los dem�
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > ¿Es $\frac{5}{12}$ un elemento de $\mathbb{Z}_{(3)}$, de $\mathbb{Z}_{(5)}$ o de $\mathbb{Z}\left[\frac{1}{6}\right]$?
 >>[!demostracion]- Solución
 >> El denominador $12=2^2·3$ es múltiplo de $3$ y no de $5$. No está en $\mathbb{Z}_{(3)}$, porque la fracción ya está reducida y su denominador es múltiplo de $3$. Sí está en $\mathbb{Z}_{(5)}$. Y está en $\mathbb{Z}\left[\frac{1}{6}\right]$, porque $\frac{5}{12}=\frac{5·18}{216}=\frac{90}{6^3}$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que las unidades de $\mathbb{Z}_{(p)}$ son exactamente las fracciones $\frac{a}{s}$ con $p \nmid a$ y $p \nmid s$.
 >>[!demostracion]- Solución
 >> Si $p \nmid a$, el inverso $\frac{s}{a}$ también tiene denominador no múltiplo de $p$, así que está en $\mathbb{Z}_{(p)}$. Si $p \mid a$, con la fracción reducida, un inverso tendría que ser $\frac{s}{a}$, cuyo denominador reducido es múltiplo de $p$, así que no está en $\mathbb{Z}_{(p)}$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\mathbb{Z}\left[\frac{1}{2}\right]$ no es un cuerpo, encontrando un ideal propio distinto de $\{0\}$.
 >>[!demostracion]- Solución
 >> El ideal generado por $3$ es propio: si $1=3·\frac{a}{2^k}$, entonces $2^k=3a$, lo que es imposible porque $3 \nmid 2^k$. Y no es $\{0\}$. Por el teorema **los ideales de un cuerpo**, de [[Subanillos e ideales]], el anillo no es un cuerpo.

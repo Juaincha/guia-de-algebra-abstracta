@@ -62,17 +62,17 @@ Por ejemplo, el ideal $\langle 6,10 \rangle$ de $\mathbb{Z}_{(2)}$, visto como m
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que un cuerpo es un anillo local, y que $\mathbb{Z}$ no lo es.
 >>[!demostracion]- Solución
 >> En un cuerpo, el único ideal maximal es $\{0\}$, porque los únicos ideales son $\{0\}$ y el cuerpo. En $\mathbb{Z}$, los ideales $\langle 2 \rangle$ y $\langle 3 \rangle$ son maximales y distintos.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\mathbb{Z}_{p^k}$, los enteros módulo $p^k$, es un anillo local.
 >>[!demostracion]- Solución
 >> Un elemento $a$ de $\mathbb{Z}_{p^k}$ es unidad si y solo si $\mathrm{mcd}(a,p^k)=1$, es decir, si $p \nmid a$. Luego los no unidades son los múltiplos de $p$, que forman el ideal $\langle p \rangle$. Por la caracterización, el anillo es local con ideal maximal $\langle p \rangle$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Sea $R$ local y $M$ finitamente generado. Demuestra que si $x \in M$ y $x \notin \mathfrak{m}M$, entonces $x$ forma parte de un conjunto mínimo de generadores de $M$.
 >>[!demostracion]- Solución
 >> La clase de $x$ en $M/\mathfrak{m}M$ no es $0$, así que se puede completar a una base $\bar{x},\bar{x}_2,\dots,\bar{x}_d$ del espacio vectorial $M/\mathfrak{m}M$. Levantando, por el teorema de los generadores mínimos, $x,x_2,\dots,x_d$ generan $M$, y son $d$, que es la cantidad mínima.

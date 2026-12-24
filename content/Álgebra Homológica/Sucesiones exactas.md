@@ -68,7 +68,7 @@ Los extremos son iguales, y los módulos del medio no son isomorfos. Es decir, *
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Sea $\varphi: M \to N$ un homomorfismo, y sea $\mathrm{coker}\,\varphi=N/\mathrm{Im}\,\varphi$, el **conúcleo** de $\varphi$. Demuestra que la sucesión
 > $$
 > 0 \to \ker \varphi \xrightarrow{\ \iota\ } M \xrightarrow{\ \varphi\ } N \xrightarrow{\ \pi\ } \mathrm{coker}\,\varphi \to 0
@@ -77,12 +77,12 @@ Los extremos son iguales, y los módulos del medio no son isomorfos. Es decir, *
 >>[!demostracion]- Solución
 >> En $\ker \varphi$: $\iota$ es inyectiva. En $M$: $\mathrm{Im}\,\iota=\ker \varphi$. En $N$: $\ker \pi=\mathrm{Im}\,\varphi$, por la definición del cociente. En $\mathrm{coker}\,\varphi$: $\pi$ es sobreyectiva.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Sea $0 \to A \to B \to C \to 0$ una sucesión exacta corta de grupos abelianos finitos. Demuestra que $|B|=|A|·|C|$.
 >>[!demostracion]- Solución
 >> Por el teorema de las piezas, $B$ tiene un subgrupo $f(A)$ con $|A|$ elementos y $B/f(A) \cong C$. Por el [[Clases laterales y teorema de Lagrange|teorema de Lagrange]], $|B|=|f(A)|·|B/f(A)|=|A|·|C|$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Si $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ es exacta corta de espacios vectoriales de dimensión finita, demuestra que $\dim B=\dim A+\dim C$.
 >>[!demostracion]- Solución
 >> Es el teorema de la dimensión del álgebra lineal aplicado a $g$: $\dim B=\dim \ker g+\dim \mathrm{Im}\,g$. Por la exactitud, $\ker g=f(A)$, que tiene la misma dimensión que $A$ porque $f$ es inyectiva, y $\mathrm{Im}\,g=C$ porque $g$ es sobreyectiva.

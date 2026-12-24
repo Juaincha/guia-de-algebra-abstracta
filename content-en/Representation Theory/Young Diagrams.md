@@ -45,17 +45,17 @@ For example, the hook lengths of $(3,1,1)$ are $5,2,1$ in the first row and $2$ 
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute the degree of $V_{(2,2,1)}$ and of $V_{(3,2)}$ with the hook length formula, and explain why they agree.
 >>[!demostracion]- Solution
 >> For $(3,2)$, the hook lengths are $4,3,1$ in the first row and $2,1$ in the second: product $24$, degree $\frac{120}{24}=5$. For $(2,2,1)$, they are $4,2$, then $3,1$, then $1$: product $24$, degree $5$. They agree because $(2,2,1)$ is the transpose of $(3,2)$, so their representations differ by the product with the sign, which does not change the degree.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove with the hook length formula that $V_{(n-1,1)}$ has degree $n-1$.
 >>[!demostracion]- Solution
 >> In the first row, the corner box has hook length $n$: the $n-2$ boxes to its right, the one below, and itself. The other boxes of the first row have hook lengths $n-2,n-3,\dots,1$, and the box in the second row has hook length $1$. The product is $n·(n-2)!$, and $\frac{n!}{n·(n-2)!}=n-1$, which is the degree of the standard representation.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Use the hook length formula to compute the degrees of the irreducibles of $S_3$, and compare them with the character table of $S_3$ from [[Character Tables]].
 >>[!demostracion]- Solution
 >> The partitions of $3$ are $(3)$, $(2,1)$ and $(1,1,1)$. For $(3)$ and $(1,1,1)$ the hook lengths are $3,2,1$, with product $6$, and the degree is $1$. For $(2,1)$ they are $3,1$ in the first row and $1$ in the second, with product $3$, and the degree is $\frac{6}{3}=2$. They are the trivial representation, the sign, and the triangle, which is the standard representation $V_{(2,1)}$ of $S_3$.

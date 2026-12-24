@@ -65,17 +65,17 @@ Every projective module is flat, but not the other way around: $\mathbb{Q}$ is f
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute $\mathrm{Tor}_1(\mathbb{Z}_6,\mathbb{Z}_4)$ and $\mathrm{Tor}_1(\mathbb{Z}_6,\mathbb{Z}_2 \oplus \mathbb{Z}_3 \oplus \mathbb{Z})$.
 >>[!demostracion]- Solution
 >> The $b \in \mathbb{Z}_4$ with $6b=0$ are those with $2b=0$, that is, $\{0,2\}$, so the first one is $\mathbb{Z}_2$. In the second, $6b=0$ in each coordinate: in $\mathbb{Z}_2$ and in $\mathbb{Z}_3$ it always holds, and in $\mathbb{Z}$ only for $0$. So it is $\mathbb{Z}_2 \oplus \mathbb{Z}_3 \cong \mathbb{Z}_6$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $\mathrm{Tor}_1(\mathbb{Z}_m,\mathbb{Z}_n)$ and $\mathbb{Z}_m \otimes \mathbb{Z}_n$ are isomorphic.
 >>[!demostracion]- Solution
 >> By the theorem **product of cyclic groups**, $\mathbb{Z}_m \otimes \mathbb{Z}_n \cong \mathbb{Z}_d$ with $d=\gcd(m,n)$. By the computation in this article, $\mathrm{Tor}_1(\mathbb{Z}_m,\mathbb{Z}_n)$ consists of the $b \in \mathbb{Z}_n$ with $mb \equiv 0 \pmod n$, that is, the multiples of $n/d$, which form a cyclic group of order $d$. Both are $\mathbb{Z}_d$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that if $M$ is flat and $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ is short exact, then $0 \to M \otimes A \to M \otimes B \to M \otimes C \to 0$ is too.
 >>[!demostracion]- Solution
 >> By the theorem **the tensor product is right exact**, the sequence is exact at $M \otimes B$ and at $M \otimes C$. It remains for $\mathrm{id} \otimes f$ to be injective, and that is exactly what $M$ being flat says, because $f$ is injective.
