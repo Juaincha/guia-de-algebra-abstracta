@@ -3,7 +3,7 @@ import math
 
 from matplotlib.patches import Circle, Rectangle
 
-from estilo import AZUL, LINEA, NARANJA, TINTA, TURQUESA, VERDE, guardar, lienzo
+from estilo import AZUL, GRIS, LINEA, NARANJA, TINTA, TURQUESA, VERDE, guardar, lienzo
 
 
 def redes_cuadraticas():
@@ -53,5 +53,55 @@ def redes_cuadraticas():
     guardar(fig, "numeros-redes-cuadraticas.svg")
 
 
+def residuos_mod_11():
+    fig, ax = lienzo(4.4, 4.4)
+    c = (2.2, 2.2)
+    R = 1.5
+    residuos = {(k * k) % 11 for k in range(1, 11)}
+    ax.add_patch(Circle(c, R, fc="none", ec=GRIS, lw=1.0, zorder=1))
+    for k in range(11):
+        t = math.pi / 2 - 2 * math.pi * k / 11
+        p = (c[0] + R * math.cos(t), c[1] + R * math.sin(t))
+        if k == 0:
+            color = "white"
+        elif k in residuos:
+            color = TURQUESA
+        else:
+            color = NARANJA
+        ax.add_patch(Circle(p, 0.25, fc=color, ec=LINEA, lw=1.1, zorder=3, alpha=0.9))
+        ax.text(p[0], p[1], rf"${k}$", fontsize=13, color=TINTA, ha="center", va="center", zorder=4)
+    ax.text(c[0], c[1], r"$\mathbb{Z}_{11}$", fontsize=16, color=TINTA, ha="center", va="center")
+    guardar(fig, "numeros-residuos-mod-11.svg")
+
+
+def red_eisenstein():
+    p, q = 11, 7
+    a, b = (p - 1) // 2, (q - 1) // 2
+    u = 0.7
+    fig, ax = lienzo(5.6, 3.9)
+    o = (0.75, 0.6)
+
+    def pt(x, y):
+        return (o[0] + u * x, o[1] + u * y)
+
+    ax.plot([pt(0, 0)[0], pt(a + 0.6, 0)[0]], [pt(0, 0)[1]] * 2, color=LINEA, lw=1.1)
+    ax.plot([pt(0, 0)[0]] * 2, [pt(0, 0)[1], pt(0, b + 0.6)[1]], color=LINEA, lw=1.1)
+    ax.add_patch(Rectangle(pt(0, 0), u * p / 2, u * q / 2, fc="none", ec=GRIS, lw=1.0, ls="--"))
+    ax.plot([pt(0, 0)[0], pt(p / 2, q / 2)[0]], [pt(0, 0)[1], pt(p / 2, q / 2)[1]], color=TINTA, lw=1.4)
+    for x in range(1, a + 1):
+        for y in range(1, b + 1):
+            abajo = y < x * q / p
+            ax.add_patch(Circle(pt(x, y), 0.11, fc=AZUL if abajo else NARANJA, ec="none", zorder=3))
+    for x in range(1, a + 1):
+        ax.text(pt(x, 0)[0], pt(x, 0)[1] - 0.22, rf"${x}$", fontsize=12, color=TINTA, ha="center", va="top")
+    for y in range(1, b + 1):
+        ax.text(pt(0, y)[0] - 0.18, pt(0, y)[1], rf"${y}$", fontsize=12, color=TINTA, ha="right", va="center")
+    ax.text(pt(p / 2, q / 2)[0] + 0.1, pt(p / 2, q / 2)[1] + 0.05, r"$y=\frac{7}{11}x$", fontsize=13,
+            color=TINTA, ha="left", va="bottom")
+    guardar(fig, "numeros-red-eisenstein.svg")
+
+
 if __name__ == "__main__":
+    residuos_mod_11()
+    red_eisenstein()
     redes_cuadraticas()
