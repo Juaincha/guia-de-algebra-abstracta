@@ -124,12 +124,17 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Transformaciones naturales | ☑ | ☑ | Determinante, abelianizado y doble dual. |
 | Productos y coproductos | ☑ | ☑ | Propiedad universal y unicidad; mcd y mcm; suma directa; producto libre. |
 | Objetos libres y adjunciones | ☑ | — | Módulos libres, polinomios, grupos libres; lo libre es adjunto del olvido. |
-| Teoría Algebraica de Números (índice) | ⧗ | ⧗ | Sección nueva, en el nivel avanzado. |
-| Enteros algebraicos | ⧗ | — | Criterio del módulo; forman un anillo. |
-| Cuerpos cuadráticos | ⧗ | ⧗ | Norma, traza y anillo de enteros según $d$ módulo $4$. |
-| Unidades y factorización | ⧗ | — | Unidades imaginarias, Pell y $6$ en $\mathbb{Z}[\sqrt{-5}]$. |
-| Ideales y norma | ⧗ | — | Índice finito, norma de un principal con la forma de Smith, primos maximales. |
-| Factorización de ideales | ⧗ | — | $\langle 6 \rangle=P^2QQ'$, Dedekind y grupo de clases (enunciados). |
+| Teoría Algebraica de Números (índice) | ☑ | ☑ | Sección nueva, en el nivel avanzado. |
+| Enteros algebraicos | ☑ | — | Criterio del módulo; forman un anillo. |
+| Cuerpos cuadráticos | ☑ | ☑ | Norma, traza y anillo de enteros según $d$ módulo $4$. |
+| Unidades y factorización | ☑ | — | Unidades imaginarias, Pell y $6$ en $\mathbb{Z}[\sqrt{-5}]$. |
+| Ideales y norma | ☑ | — | Índice finito, norma de un principal con la forma de Smith, primos maximales. |
+| Factorización de ideales | ☑ | — | $\langle 6 \rangle=P^2QQ'$, Dedekind y grupo de clases (enunciados). |
+| Presentaciones de Grupos (índice) | ⧗ | ⧗ | Sección nueva, en el nivel avanzado. Grafo de Cayley de $D_4$ (figuras/presentaciones.py). |
+| Grupos libres | ⧗ | ⧗ | Palabras reducidas, asociatividad con la acción sobre las palabras, propiedad universal; figura del árbol de $F_2$. |
+| Generadores y relaciones | ⧗ | — | Subgrupo normal generado, teorema de von Dyck, presentaciones de $\mathbb{Z}_n$, $\mathbb{Z}^2$ y $D_n$. |
+| Grafos de Cayley | ⧗ | ⧗ | Relaciones como caminos cerrados; figuras de $D_4$ y $\mathbb{Z}^2$. |
+| Trabajar con presentaciones | ⧗ | — | Presentación de $Q_8$, un grupo trivial disfrazado, contar homomorfismos y el problema de la palabra. |
 
 ## Próximos pasos
 
