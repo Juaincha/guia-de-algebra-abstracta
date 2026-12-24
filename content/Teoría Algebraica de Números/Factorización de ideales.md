@@ -39,7 +39,7 @@ $$
 \langle 6 \rangle=\langle 2 \rangle\langle 3 \rangle=P^2·QQ', \qquad \langle 6 \rangle=\langle 1+\sqrt{-5} \rangle\langle 1-\sqrt{-5} \rangle=PQ·PQ'.
 $$
 
-Las dos factorizaciones de $6$ en irreducibles son dos maneras de agrupar la misma factorización en ideales primos, $\langle 6 \rangle=P^2QQ'$. Los irreducibles $2$, $3$ y $1 \pm \sqrt{-5}$ no son primos porque sus ideales no son primos: cada uno es un producto de dos ideales primos que no son principales.
+Las dos factorizaciones de $6$ en irreducibles son dos maneras de agrupar la misma factorización en ideales primos, $\langle 6 \rangle=P^2QQ'$. Es como en los enteros, donde $60=6·10=4·15$ parecen dos factorizaciones distintas, pero ambas agrupan los mismos primos $2·2·3·5$. La diferencia es que en $\mathbb{Z}[\sqrt{-5}]$ las piezas de abajo, $P$, $Q$ y $Q'$, no son elementos del anillo sino ideales, así que no se ven si uno mira solo los elementos. Los irreducibles $2$, $3$ y $1 \pm \sqrt{-5}$ no son primos porque sus ideales no son primos: cada uno es un producto de dos ideales primos que no son principales.
 
 ## El teorema de Dedekind
 

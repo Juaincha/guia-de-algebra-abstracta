@@ -37,7 +37,7 @@ Para recuperar la factorización única, Dedekind propuso factorizar ideales en 
 >> \det A=\det\begin{pmatrix} a & db \\ b & a \end{pmatrix}=a^2-db^2=N(\alpha).
 >> $$
 
-Por ejemplo, en $\mathbb{Z}[i]$, el cociente por $\langle 1+i \rangle$ tiene $N(1+i)=2$ elementos, y en $\mathbb{Z}[\sqrt{-5}]$, el cociente por $\langle 2 \rangle$ tiene $N(2)=4$.
+Por ejemplo, en $\mathbb{Z}[i]$, el cociente por $\langle 1+i \rangle$ tiene $N(1+i)=2$ elementos, y en $\mathbb{Z}[\sqrt{-5}]$, el cociente por $\langle 2 \rangle$ tiene $N(2)=4$. La figura de [[Teorema de estructura de módulos]] muestra un caso más: identificando $a+bi$ con el punto $(a,b)$, los múltiplos de $2-i$ en $\mathbb{Z}[i]$ son las combinaciones enteras de $2-i$ y $i(2-i)=1+2i$, es decir, de $(2,-1)$ y $(1,2)$. Esos son los puntos naranjos de la figura, y el cociente tiene $5=N(2-i)$ clases, una por color.
 
 ## Ideales primos
 

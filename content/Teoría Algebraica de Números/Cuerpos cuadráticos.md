@@ -33,6 +33,8 @@ Ambas son racionales, y como $\sigma$ es un automorfismo, la norma es **multipli
 >>[!demostracion] Demostración
 >> Si la traza y la norma son enteras, $\alpha$ es raíz del polinomio mónico $x^2-T(\alpha)x+N(\alpha)$ de coeficientes enteros. Al revés, si $\alpha$ es raíz de un polinomio mónico $f \in \mathbb{Z}[x]$, entonces $\bar{\alpha}$ también lo es, porque $f(\bar{\alpha})=\sigma(f(\alpha))=0$. Luego $\bar{\alpha}$ es entero algebraico, y como **los enteros algebraicos forman un anillo**, $T(\alpha)=\alpha+\bar{\alpha}$ y $N(\alpha)=\alpha\bar{\alpha}$ son enteros algebraicos racionales. Por **los enteros algebraicos racionales son enteros**, están en $\mathbb{Z}$.
 
+Uno esperaría que los enteros de $\mathbb{Q}(\sqrt{d})$ fueran los $a+b\sqrt{d}$ con $a,b$ enteros, pero a veces hay más. La razón áurea $\varphi=\frac{1+\sqrt{5}}{2}$ tiene traza $1$ y norma $\frac{1-5}{4}=-1$, ambas enteras, así que es un entero algebraico aunque tenga un $2$ en el denominador. En cambio, $\frac{1+\sqrt{3}}{2}$ tiene norma $\frac{1-3}{4}=-\frac{1}{2}$, y no lo es. La diferencia está en el resto de $d$ al dividir por $4$: $5 \equiv 1$ y $3 \equiv 3 \pmod 4$. El teorema que sigue muestra que eso es lo único que importa.
+
 >[!general] Anillo de enteros de un cuerpo cuadrático
 >>[!teorema] Teorema
 >> Sea $\mathcal{O}$ el anillo de enteros de $\mathbb{Q}(\sqrt{d})$.

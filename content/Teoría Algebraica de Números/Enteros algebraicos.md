@@ -31,6 +31,8 @@ Así, $\frac{1}{2}$ no es un entero algebraico, y la palabra "entero" es justa: 
 
 Para ver que la suma y el producto de enteros algebraicos son enteros algebraicos, conviene un criterio que no pida encontrar el polinomio. Un **$\mathbb{Z}$-submódulo** de $\mathbb{C}$ es un subgrupo de $(\mathbb{C},+)$, como en [[Definición de módulo]]; es **finitamente generado** si es de la forma $\mathbb{Z}m_1+\cdots+\mathbb{Z}m_k$.
 
+La idea se ve con la razón áurea $\varphi$, que cumple $\varphi^2=\varphi+1$. Sea $M=\mathbb{Z}+\mathbb{Z}\varphi$, las combinaciones enteras de $1$ y $\varphi$. Multiplicar por $\varphi$ no se sale de $M$: $\varphi·1=\varphi$ y $\varphi·\varphi=1+\varphi$. Al revés, si uno sabe solo eso, puede recuperar el polinomio: escribiendo $\varphi·(1,\varphi)=(\varphi,1+\varphi)$ con la matriz $A=\begin{pmatrix} 0 & 1 \\ 1 & 1 \end{pmatrix}$, el número $\varphi$ es un valor propio de $A$, y $\det(xI-A)=x^2-x-1$. El criterio dice que esto funciona siempre.
+
 >[!general] Criterio del módulo
 >>[!teorema] Teorema
 >> Un número $\alpha$ es un entero algebraico si y solo si existe un $\mathbb{Z}$-submódulo finitamente generado $M \neq \{0\}$ de $\mathbb{C}$ con $\alpha M \subseteq M$.
