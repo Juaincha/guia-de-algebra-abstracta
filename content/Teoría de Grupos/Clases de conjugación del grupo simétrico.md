@@ -1,7 +1,7 @@
 ---
 description: "Las clases de conjugación de S_n: conjugar una permutación renombra los números de sus ciclos, así que dos permutaciones son conjugadas si y solo si tienen el mismo tipo de ciclos, que corresponde a una partición de n, con una fórmula para el tamaño de cada clase."
 ---
-En [[Tablas de caracteres]] vimos que un grupo finito tiene tantas representaciones irreducibles como clases de conjugación. Para estudiar las representaciones del grupo simétrico $S_n$, de [[Grupo simétrico]], el primer paso es entonces contar sus clases. La respuesta es muy limpia: las clases de $S_n$ corresponden a las maneras de escribir $n$ como suma de enteros positivos.
+En [[Ecuación de clases y centro de un grupo]] vimos que todo grupo se parte en clases de conjugación. Para el grupo simétrico $S_n$, de [[Grupo simétrico]], esas clases tienen una descripción muy limpia: corresponden a las maneras de escribir $n$ como suma de enteros positivos. Este conteo es también el primer paso para estudiar las representaciones de $S_n$, en [[La tabla de caracteres de S4]].
 
 ## Conjugar es renombrar
 

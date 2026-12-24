@@ -22,7 +22,6 @@ Todos los grupos son finitos y todos los espacios vectoriales son de dimensión 
 - [[Tablas de caracteres]]
 
 ### Parte 3: El grupo simétrico
-- [[Clases de conjugación del grupo simétrico]]
 - [[La tabla de caracteres de S4]]
 - [[Diagramas de Young]]
 

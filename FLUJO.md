@@ -18,6 +18,8 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 
 ☑ revisado y aprobado, ⧗ en un pull request abierto, ☐ pendiente.
 
+Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructura de Grupos, Grupos resolubles y Clases de conjugación del grupo simétrico están en Teoría de Grupos; los de Anillos no Conmutativos y Cuerpo de fracciones, en Teoría de Anillos. Sus filas siguen abajo con el mismo nombre.
+
 | Artículo | Texto | Figuras | Notas |
 | --- | :---: | :---: | --- |
 | Portada | ☑ | ☑ | Revisión de texto (#15, 2026-12-23). |
@@ -74,7 +76,6 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Factorización única | ☑ | — | Todo DIP es DFU; teorema fundamental de la aritmética. |
 | Enteros de Gauss | ☑ | ☑ | Teorema de Fermat de las sumas de dos cuadrados y clasificación de los primos de Gauss. |
 | Polinomios irreducibles | ☑ | ☑ | Lema de Gauss, criterio de Eisenstein y el cuerpo de cuatro elementos. |
-| Anillos no Conmutativos (índice) | ⧗ | ⧗ | Sección nueva, en el nivel avanzado. Figura del ciclo $i \to j \to k$ (figuras/no_conmutativos.py). |
 | Anillos de matrices | ⧗ | ⧗ | Unidades matriciales, nilpotentes, inverso por un solo lado con sucesiones, centro de $M_n(K)$. |
 | Anillos con división y cuaterniones | ⧗ | ⧗ | $\mathbb{H}$ como matrices complejas, norma, $q^2=-1$ con infinitas soluciones. |
 | Ideales por un lado | ⧗ | — | Ideales por la izquierda, derecha y bilaterales; cociente; $M_n(K)$ simple. |
@@ -160,12 +161,10 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Residuos cuadráticos | ⧗ | ⧗ | Mitad son residuos, Legendre, criterio de Euler, $(-1/p)$; figura módulo 11. |
 | Reciprocidad cuadrática | ⧗ | ⧗ | Lema de Gauss, regla del 2, demostración de Eisenstein con figura de la red. |
 | Primos en anillos cuadráticos | ⧗ | — | Inerte, se parte, se ramifica en $\mathbb{Z}[\sqrt d]$; $\mathbb{Z}[i]$ y $\mathbb{Z}[\sqrt{-5}]$. |
-| Presentaciones de Grupos (índice) | ⧗ | ⧗ | Sección nueva, en el nivel avanzado. Grafo de Cayley de $D_4$ (figuras/presentaciones.py). |
 | Grupos libres | ⧗ | ⧗ | Palabras reducidas, asociatividad con la acción sobre las palabras, propiedad universal; figura del árbol de $F_2$. |
 | Generadores y relaciones | ⧗ | — | Subgrupo normal generado, teorema de von Dyck, presentaciones de $\mathbb{Z}_n$, $\mathbb{Z}^2$ y $D_n$. |
 | Grafos de Cayley | ⧗ | ⧗ | Relaciones como caminos cerrados; figuras de $D_4$ y $\mathbb{Z}^2$. |
 | Trabajar con presentaciones | ⧗ | — | Presentación de $Q_8$, un grupo trivial disfrazado, contar homomorfismos y el problema de la palabra. |
-| Estructura de Grupos (índice) | ⧗ | ⧗ | Sección nueva, en el nivel avanzado. Figuras en figuras/estructura.py. |
 | Productos semidirectos | ⧗ | — | Interno y externo, $\mathrm{Aut}(\mathbb{Z}_n)$, $D_n$ y orden $21$. |
 | Grupos de orden pq | ⧗ | — | Clasificación completa; criterio de cambiar la acción por un automorfismo. |
 | Grupos de orden 12 | ⧗ | — | Los cinco grupos, con $n_3=4 \Rightarrow A_4$. |
