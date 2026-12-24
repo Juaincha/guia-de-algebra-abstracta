@@ -21,9 +21,9 @@ En particular, $Z_1=Z(G)$. Cada $Z_i$ es normal en $G$, por inducción: $Z_{i+1}
 - En $D_4$, el centro es $\{e,r^2\}$, y el cociente $D_4/\{e,r^2\}$ tiene orden $4$, así que es abeliano y su centro es todo. Luego $Z_2=D_4$, y $D_4$ es nilpotente.
 - En $S_3$, el centro es $\{e\}$, así que $Z_1=Z_0$, y la serie se queda en $\{e\}$ para siempre. Luego $S_3$ no es nilpotente.
 
-![[estructura-serie-central-d4.svg|Una columna con D4 arriba, el centro de D4 formado por e y r cuadrado al medio, y la identidad abajo; entre D4 y el centro, el cociente Z2 por Z2, abeliano, y entre el centro y la identidad, el cociente Z2|380]]
+![[estructura-serie-central-d4.svg|Una columna con D4 arriba, el centro de D4 formado por e y r cuadrado al medio, y la identidad abajo; junto al primer tramo, D4 sobre su centro isomorfo a Z2 por Z2, y junto al segundo, el centro isomorfo a Z2|380]]
 
-*La serie central ascendente de $D_4$ llega a todo el grupo en dos pasos.*
+*La serie central ascendente de $D_4$ llega a todo el grupo en dos pasos. Junto a cada tramo está el cociente, y los dos son abelianos.*
 
 ## Los p-grupos
 

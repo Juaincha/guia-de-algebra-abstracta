@@ -63,8 +63,6 @@ def correspondencia_klein():
     }
     diagrama(ax, grupos, [("G", "t"), ("G", "st"), ("G", "s"), ("t", "e"), ("st", "e"),
                           ("s", "e")], 1.2)
-    titulo(ax, cx1, 4.2, "cuerpos")
-    titulo(ax, cx2, 4.2, "subgrupos")
     guardar(fig, "galois-correspondencia-klein.svg")
 
 
@@ -94,8 +92,6 @@ def correspondencia_s3():
     c2 = lado(7.45, [r"$S_3$", r"$\langle\sigma\rangle$", r"$\langle\tau\rangle$",
                     r"$\langle\sigma^2\tau\rangle$", r"$\langle\sigma\tau\rangle$",
                     r"$\{\mathrm{id}\}$"], 1.35)
-    titulo(ax, c1, 4.95, "cuerpos")
-    titulo(ax, c2, 4.95, "subgrupos")
     guardar(fig, "galois-correspondencia-s3.svg")
 
 
@@ -144,8 +140,8 @@ def arbol_homomorfismos():
             ax.text(x2, y2, r"$\omega\mapsto$" + w, ha="center", va="center",
                     fontsize=12, color=NARANJA)
             hojas += 1
-    ax.text(x1, 4.6, "3 opciones", ha="center", va="center", fontsize=11, color=GRIS)
-    ax.text(x2, 4.6, "2 opciones para cada una", ha="center", va="center", fontsize=11,
+    ax.text(x1, 4.6, r"$\times 3$", ha="center", va="center", fontsize=11, color=GRIS)
+    ax.text(x2, 4.6, r"$\times 2$", ha="center", va="center", fontsize=11,
             color=GRIS)
     guardar(fig, "galois-arbol-homomorfismos.svg")
 
@@ -201,8 +197,6 @@ def frobenius_12():
         12: (cx2, y[3], r"$\{\mathrm{id}\}$", 3),
     }
     diagrama(ax, grupos, aristas, 1.05)
-    titulo(ax, cx1, 5.1, "cuerpos")
-    titulo(ax, cx2, 5.1, "subgrupos")
     guardar(fig, "galois-frobenius-12.svg")
 
 

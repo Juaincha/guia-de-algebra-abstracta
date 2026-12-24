@@ -273,8 +273,8 @@ z
     </g>
    </g>
    <g id="text_2">
-    <!-- $\mathbb{Z}_9^\times$: cíclico -->
-    <g style="fill: #222222" transform="translate(143.015 316.32) scale(0.13 -0.13)">
+    <!-- $\mathbb{Z}_9^\times$ -->
+    <g style="fill: #222222" transform="translate(168.3 316.06) scale(0.13 -0.13)">
      <defs>
       <path id="STIXGeneral-Italic-2df" d="M 4800 3942 
 L 1382 256 
@@ -372,139 +372,10 @@ Q 941 1947 1094 1751
 Q 1247 1556 1563 1556 
 z
 " transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-1d" d="M 666 325 
-Q 666 500 786 622 
-Q 906 744 1081 744 
-Q 1256 744 1376 622 
-Q 1497 500 1497 325 
-Q 1497 150 1378 29 
-Q 1259 -91 1081 -91 
-Q 903 -91 784 29 
-Q 666 150 666 325 
-z
-M 666 2363 
-Q 666 2538 786 2658 
-Q 906 2778 1081 2778 
-Q 1259 2778 1378 2659 
-Q 1497 2541 1497 2363 
-Q 1497 2184 1378 2065 
-Q 1259 1947 1081 1947 
-Q 906 1947 786 2067 
-Q 666 2188 666 2363 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-3" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-46" d="M 3291 997 
-Q 3169 466 2822 187 
-Q 2475 -91 1925 -91 
-Q 1200 -91 759 389 
-Q 319 869 319 1663 
-Q 319 2459 759 2936 
-Q 1200 3413 1925 3413 
-Q 2241 3413 2553 3339 
-Q 2866 3266 3181 3116 
-L 3181 2266 
-L 2847 2266 
-Q 2781 2703 2561 2903 
-Q 2341 3103 1931 3103 
-Q 1466 3103 1228 2742 
-Q 991 2381 991 1663 
-Q 991 944 1227 581 
-Q 1463 219 1931 219 
-Q 2303 219 2525 412 
-Q 2747 606 2828 997 
-L 3291 997 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-af" d="M 1356 331 
-L 1900 331 
-L 1900 0 
-L 231 0 
-L 231 331 
-L 781 331 
-L 781 2988 
-L 231 2988 
-L 231 3322 
-L 1356 3322 
-L 1356 331 
-z
-M 1459 5119 
-L 2081 5119 
-L 1019 3944 
-L 653 3944 
-L 1459 5119 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-4f" d="M 1313 331 
-L 1856 331 
-L 1856 0 
-L 184 0 
-L 184 331 
-L 738 331 
-L 738 4531 
-L 184 4531 
-L 184 4863 
-L 1313 4863 
-L 1313 331 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-4c" d="M 622 4353 
-Q 622 4497 726 4603 
-Q 831 4709 978 4709 
-Q 1122 4709 1226 4603 
-Q 1331 4497 1331 4353 
-Q 1331 4206 1228 4103 
-Q 1125 4000 978 4000 
-Q 831 4000 726 4103 
-Q 622 4206 622 4353 
-z
-M 1356 331 
-L 1900 331 
-L 1900 0 
-L 231 0 
-L 231 331 
-L 781 331 
-L 781 2988 
-L 231 2988 
-L 231 3322 
-L 1356 3322 
-L 1356 331 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-52" d="M 1925 219 
-Q 2388 219 2623 584 
-Q 2859 950 2859 1663 
-Q 2859 2375 2623 2739 
-Q 2388 3103 1925 3103 
-Q 1463 3103 1227 2739 
-Q 991 2375 991 1663 
-Q 991 950 1228 584 
-Q 1466 219 1925 219 
-z
-M 1925 -91 
-Q 1200 -91 759 389 
-Q 319 869 319 1663 
-Q 319 2456 758 2934 
-Q 1197 3413 1925 3413 
-Q 2653 3413 3092 2934 
-Q 3531 2456 3531 1663 
-Q 3531 869 3092 389 
-Q 2653 -91 1925 -91 
-z
-" transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#STIXGeneral-Italic-2df" transform="translate(0 0.015625)"/>
-     <use xlink:href="#Cmsy10-d" transform="translate(105.093124 41.304859) scale(0.7)"/>
-     <use xlink:href="#Cmr10-16" transform="translate(75.399933 -30.321703) scale(0.7)"/>
-     <use xlink:href="#DejaVuSerif-1d" transform="translate(179.193462 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-3" transform="translate(212.884868 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(244.671977 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-af" transform="translate(300.677837 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(332.660259 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-4f" transform="translate(388.666118 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-4c" transform="translate(420.64854 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(452.630962 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-52" transform="translate(508.636821 0.015625)"/>
+     <use xlink:href="#STIXGeneral-Italic-2df" transform="translate(0 0.323266)"/>
+     <use xlink:href="#Cmsy10-d" transform="translate(105.093124 41.6125) scale(0.7)"/>
+     <use xlink:href="#Cmr10-16" transform="translate(75.399933 -30.014062) scale(0.7)"/>
     </g>
    </g>
    <g id="patch_18">
@@ -631,8 +502,8 @@ z
     </g>
    </g>
    <g id="text_4">
-    <!-- $\mathbb{Z}_8^\times$: no es cíclico -->
-    <g style="fill: #222222" transform="translate(418.78 316.32) scale(0.13 -0.13)">
+    <!-- $\mathbb{Z}_8^\times$ -->
+    <g style="fill: #222222" transform="translate(463.5 316.06) scale(0.13 -0.13)">
      <defs>
       <path id="Cmr10-4d" d="M 269 972 
 Q 269 1356 522 1651 
@@ -686,112 +557,10 @@ Q 750 3631 750 3431
 Q 750 3131 1056 2925 
 z
 " transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-51" d="M 263 0 
-L 263 331 
-L 781 331 
-L 781 2988 
-L 231 2988 
-L 231 3322 
-L 1356 3322 
-L 1356 2731 
-Q 1516 3069 1770 3241 
-Q 2025 3413 2363 3413 
-Q 2913 3413 3172 3097 
-Q 3431 2781 3431 2113 
-L 3431 331 
-L 3944 331 
-L 3944 0 
-L 2356 0 
-L 2356 331 
-L 2853 331 
-L 2853 1931 
-Q 2853 2541 2703 2767 
-Q 2553 2994 2175 2994 
-Q 1775 2994 1565 2701 
-Q 1356 2409 1356 1850 
-L 1356 331 
-L 1856 331 
-L 1856 0 
-L 263 0 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-48" d="M 3469 1600 
-L 991 1600 
-L 991 1575 
-Q 991 903 1244 561 
-Q 1497 219 1991 219 
-Q 2369 219 2611 417 
-Q 2853 616 2950 1006 
-L 3413 1006 
-Q 3275 459 2904 184 
-Q 2534 -91 1931 -91 
-Q 1203 -91 761 389 
-Q 319 869 319 1663 
-Q 319 2450 753 2931 
-Q 1188 3413 1894 3413 
-Q 2647 3413 3050 2948 
-Q 3453 2484 3469 1600 
-z
-M 2791 1931 
-Q 2772 2513 2545 2808 
-Q 2319 3103 1894 3103 
-Q 1497 3103 1269 2806 
-Q 1041 2509 991 1931 
-L 2791 1931 
-z
-" transform="scale(0.015625)"/>
-      <path id="DejaVuSerif-56" d="M 359 184 
-L 359 959 
-L 691 959 
-Q 703 588 923 403 
-Q 1144 219 1575 219 
-Q 1963 219 2166 364 
-Q 2369 509 2369 788 
-Q 2369 1006 2220 1140 
-Q 2072 1275 1594 1428 
-L 1178 1569 
-Q 750 1706 558 1912 
-Q 366 2119 366 2438 
-Q 366 2894 700 3153 
-Q 1034 3413 1625 3413 
-Q 1888 3413 2178 3344 
-Q 2469 3275 2778 3144 
-L 2778 2419 
-L 2447 2419 
-Q 2434 2741 2221 2922 
-Q 2009 3103 1644 3103 
-Q 1281 3103 1095 2975 
-Q 909 2847 909 2591 
-Q 909 2381 1050 2254 
-Q 1191 2128 1613 1997 
-L 2069 1856 
-Q 2541 1709 2748 1489 
-Q 2956 1269 2956 922 
-Q 2956 450 2595 179 
-Q 2234 -91 1600 -91 
-Q 1278 -91 972 -22 
-Q 666 47 359 184 
-z
-" transform="scale(0.015625)"/>
      </defs>
-     <use xlink:href="#STIXGeneral-Italic-2df" transform="translate(0 0.015625)"/>
-     <use xlink:href="#Cmsy10-d" transform="translate(105.093124 41.304859) scale(0.7)"/>
-     <use xlink:href="#Cmr10-4d" transform="translate(75.399933 -30.321703) scale(0.7)"/>
-     <use xlink:href="#DejaVuSerif-1d" transform="translate(179.193462 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-3" transform="translate(212.884868 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-51" transform="translate(244.671977 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-52" transform="translate(309.076274 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-3" transform="translate(369.281352 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-48" transform="translate(401.068462 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-56" transform="translate(460.248149 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-3" transform="translate(511.566509 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(543.353618 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-af" transform="translate(599.359477 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(631.341899 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-4f" transform="translate(687.347759 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-4c" transform="translate(719.330181 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-46" transform="translate(751.312602 0.015625)"/>
-     <use xlink:href="#DejaVuSerif-52" transform="translate(807.318462 0.015625)"/>
+     <use xlink:href="#STIXGeneral-Italic-2df" transform="translate(0 0.323266)"/>
+     <use xlink:href="#Cmsy10-d" transform="translate(105.093124 41.6125) scale(0.7)"/>
+     <use xlink:href="#Cmr10-4d" transform="translate(75.399933 -30.014062) scale(0.7)"/>
     </g>
    </g>
    <g id="text_5">

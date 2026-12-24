@@ -49,7 +49,7 @@ La demostración cuenta como un árbol: primero se elige dónde va $\alpha$, y p
 
 ![[galois-arbol-homomorfismos.svg|Un árbol que parte de Q, se divide en tres ramas según la imagen de la raíz cúbica de 2, y cada rama se divide en dos según la imagen de omega, dando seis hojas|560]]
 
-*Los $3·2=6$ homomorfismos de $\mathbb{Q}(\sqrt[3]{2},\omega)$ en $\mathbb{C}$. Cada camino desde la raíz es uno de ellos, y la cuenta es la **ley de la torre**: $[L:\mathbb{Q}]=[L:\mathbb{Q}(\sqrt[3]{2})]·[\mathbb{Q}(\sqrt[3]{2}):\mathbb{Q}]$.*
+*Los $3·2=6$ homomorfismos de $\mathbb{Q}(\sqrt[3]{2},\omega)$ en $\mathbb{C}$. Cada camino desde la raíz es uno de ellos, y arriba, $\times 3$ y $\times 2$ indican cuántas opciones hay en cada paso, y la cuenta es la **ley de la torre**: $[L:\mathbb{Q}]=[L:\mathbb{Q}(\sqrt[3]{2})]·[\mathbb{Q}(\sqrt[3]{2}):\mathbb{Q}]$.*
 
 ## El ejemplo de Q(∛2)
 

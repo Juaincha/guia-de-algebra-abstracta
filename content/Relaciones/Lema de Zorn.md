@@ -36,7 +36,7 @@ Recordemos de [[Ideales primos y maximales]] que un ideal $M$ de un anillo $R$ e
 
 ![[relaciones-zorn-ideales.svg|Diagrama de Hasse de los ideales propios de Z que contienen a 12Z: abajo 12Z, encima 4Z y 6Z, y arriba 2Z y 3Z, resaltados como maximales; 4Z se une con 2Z, y 6Z se une con 2Z y con 3Z|420]]
 
-*Los ideales propios de $\mathbb{Z}$ que contienen a $12\mathbb{Z}$, ordenados por $\subseteq$. Los maximales del dibujo, $2\mathbb{Z}$ y $3\mathbb{Z}$, son ideales maximales de $\mathbb{Z}$.*
+*Los ideales propios de $\mathbb{Z}$ que contienen a $12\mathbb{Z}$, ordenados por $\subseteq$. Los maximales del dibujo, en naranjo, $2\mathbb{Z}$ y $3\mathbb{Z}$, son ideales maximales de $\mathbb{Z}$.*
 
 >[!general] Existencia de ideales maximales
 >>[!teorema] Teorema

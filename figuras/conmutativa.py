@@ -50,7 +50,7 @@ def cuspide():
         ax.add_patch(Circle((2.2 + 1.2 * t, y0), 0.08, fc=c, ec="none", zorder=3))
         ax.text(2.2 + 1.2 * t, y0 - 0.32, rf"${t:g}$".replace("-", "-"), ha="center", va="center",
                 fontsize=11, color=TINTA)
-    ax.text(2.2, 0.32, r"la recta, $t$", ha="center", va="center", fontsize=13, color=GRIS)
+    ax.text(2.2, 0.32, r"$t$", ha="center", va="center", fontsize=13, color=GRIS)
     # curva y^2 = x^3
     o = (6.6, 2.5)
     u = 1.0
@@ -63,7 +63,7 @@ def cuspide():
     for t, c in zip(ts, cols):
         ax.add_patch(Circle((o[0] + u * t ** 2, o[1] + u * t ** 3), 0.08, fc=c, ec="none",
                             zorder=3))
-    ax.text(o[0] + 1.0, 0.32, r"la curva $y^2=x^3$", ha="center", va="center", fontsize=13,
+    ax.text(o[0] + 1.0, 0.32, r"$y^2=x^3$", ha="center", va="center", fontsize=13,
             color=GRIS)
     ax.add_patch(FancyArrowPatch((4.15, 3.2), (5.9, 3.2), arrowstyle="-|>", mutation_scale=16,
                                  color=LINEA, lw=1.6, connectionstyle="arc3,rad=-0.25"))

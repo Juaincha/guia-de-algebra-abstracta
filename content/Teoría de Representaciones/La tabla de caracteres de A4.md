@@ -48,7 +48,7 @@ y $\langle \chi_4,\chi_4 \rangle=\frac{1}{12}\big(9+3·1+4·0+4·0\big)=1$, así
 
 Geométricamente, $\chi_4$ es el carácter de $A_4$ actuando como rotaciones del espacio: una rotación de media vuelta tiene traza $1+2\cos\pi=-1$, y una de un tercio de vuelta, $1+2\cos\frac{2\pi}{3}=0$.
 
-![[representaciones-tetraedro.svg|Dos tetraedros con sus vértices numerados de 1 a 4. En el de la izquierda, un eje naranja pasa por el vértice 4 y el centro de la cara opuesta, rotulado tercio de vuelta, 1 2 3. En el de la derecha, un eje azul une los puntos medios de las aristas 1 2 y 3 4, rotulado media vuelta, 1 2 por 3 4|560]]
+![[representaciones-tetraedro.svg|Dos tetraedros con sus vértices numerados de 1 a 4. En el de la izquierda, un eje naranja pasa por el vértice 4 y el centro de la cara opuesta, rotulado 120 grados, 1 2 3. En el de la derecha, un eje azul une los puntos medios de las aristas 1 2 y 3 4, rotulado 180 grados, 1 2 por 3 4|560]]
 
 *Los ciclos de largo $3$ son giros de un tercio de vuelta en torno a un eje que pasa por un vértice, y los elementos de $V$ son medias vueltas en torno a un eje que une los puntos medios de dos aristas opuestas.*
 

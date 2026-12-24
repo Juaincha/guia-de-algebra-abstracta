@@ -126,7 +126,6 @@ def cadenas_z_prufer():
             _arista(ax, (x, y), (x, ys[k - 1]))
     ax.plot([x, x], [ys[-1] - 0.2, 1.45], color=LINEA, lw=1.1, ls=(0, (2, 3)), zorder=2)
     ax.text(x, 1.15, r"$\vdots$", ha="center", va="center", fontsize=15, color=GRIS)
-    ax.text(x, 0.45, "baja sin fin", ha="center", va="center", fontsize=12, color=GRIS)
 
     x = 5.8
     der = [r"$0$", r"$C_1$", r"$C_2$", r"$C_3$"]
@@ -137,7 +136,6 @@ def cadenas_z_prufer():
             _arista(ax, (x, ys[k - 1]), (x, y))
     ax.plot([x, x], [ys[-1] + 0.2, 4.25], color=LINEA, lw=1.1, ls=(0, (2, 3)), zorder=2)
     _nodo(ax, (x, 4.85), r"$\mathbb{Z}(2^\infty)$", NARANJA)
-    ax.text(x, 0.45, "sube sin fin", ha="center", va="center", fontsize=12, color=GRIS)
     guardar(fig, "modulos-cadenas-z-prufer.svg")
 
 

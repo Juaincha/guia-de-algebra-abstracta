@@ -82,8 +82,8 @@ def primos_gauss():
     R = 9
     c = 0.33
     lado = c * (2 * R + 1)
-    fig, ax = lienzo(lado + 1.0, lado + 1.55)
-    ox, oy = 0.5 + c * (R + 0.5), 1.15 + c * (R + 0.5)
+    fig, ax = lienzo(lado + 1.0, lado + 1.0)
+    ox, oy = 0.5 + c * (R + 0.5), 0.5 + c * (R + 0.5)
     ax.plot([ox - c * (R + 0.5), ox + c * (R + 0.5)], [oy, oy], color="#d6d6d6", lw=1)
     ax.plot([ox, ox], [oy - c * (R + 0.5), oy + c * (R + 0.5)], color="#d6d6d6", lw=1)
     colores = {1: MORADO, 2: AZUL, 3: NARANJA}
@@ -97,13 +97,6 @@ def primos_gauss():
             else:
                 ax.add_patch(Circle((x, y), 0.025, fc=GRIS, ec="none", zorder=2))
     ax.add_patch(Circle((ox, oy), 0.05, fc=TINTA, ec="none", zorder=4))
-    leyenda = [(MORADO, r"asociados de $1+i$"),
-               (AZUL, r"$a+bi$ con $a^2+b^2=p\equiv 1\ (4)$"),
-               (NARANJA, r"$p\equiv 3\ (4)$ y sus asociados")]
-    xs = [0.55, 2.35, 5.0]
-    for (col, txt), x in zip(leyenda, xs):
-        ax.add_patch(Rectangle((x, 0.42), 0.2, 0.2, fc=col, alpha=0.75, ec="none"))
-        ax.text(x + 0.3, 0.52, txt, ha="left", va="center", fontsize=10.5, color=TINTA)
     guardar(fig, "anillos-primos-de-gauss.svg")
 
 

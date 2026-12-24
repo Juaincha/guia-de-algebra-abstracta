@@ -65,7 +65,7 @@ def tabla_operacion(ax, x0, y0, n, celda, titulo, simbolo, op, color_de):
 def suma_y_producto_z4():
     fig, ax = lienzo(8.4, 4.2)
     colores = [TURQUESA, AZUL, VERDE, NARANJA]
-    tabla_operacion(ax, 0.5, 3.4, 4, 0.6, r"suma en $\mathbb{Z}_4$", r"$+$",
+    tabla_operacion(ax, 0.5, 3.4, 4, 0.6, r"$(\mathbb{Z}_4,+)$", r"$+$",
                     lambda i, j: i + j, lambda i, j, r: (colores[r], 0.3))
 
     def color_producto(i, j, r):
@@ -75,7 +75,7 @@ def suma_y_producto_z4():
             return ROJO, 0.4
         return GRIS, 0.15
 
-    tabla_operacion(ax, 4.9, 3.4, 4, 0.6, r"producto en $\mathbb{Z}_4$", r"$\cdot$",
+    tabla_operacion(ax, 4.9, 3.4, 4, 0.6, r"$(\mathbb{Z}_4,\cdot)$", r"$\cdot$",
                     lambda i, j: i * j, color_producto)
     guardar(fig, "anillos-suma-y-producto-z4.svg")
 
@@ -116,9 +116,9 @@ def chino():
     for a in range(3):
         ax.text(x0 - 0.35, y0 - c * (a + 0.5) * 0.85, f"${a}$", ha="center",
                 va="center", fontsize=14, color=TINTA)
-    ax.text(x0 + c * 2.5, y0 + 0.62, r"$k$ módulo $5$", ha="center", va="center",
+    ax.text(x0 + c * 2.5, y0 + 0.62, r"$k \ \mathrm{mod}\ 5$", ha="center", va="center",
             fontsize=12, color=GRIS)
-    ax.text(x0 - 0.75, y0 - c * 1.5 * 0.85, r"$k$ módulo $3$", ha="center", va="center",
+    ax.text(x0 - 0.75, y0 - c * 1.5 * 0.85, r"$k \ \mathrm{mod}\ 3$", ha="center", va="center",
             rotation=90, fontsize=12, color=GRIS)
     for k in range(15):
         a, b = k % 3, k % 5
@@ -163,7 +163,7 @@ def series_formales():
     fig, ax = lienzo(9.4, 3.8)
     x0, y0, h = 0.5, 2.3, 0.9
     anchos = [2.6, 1.8, 1.5, 1.3, 1.2]
-    textos = ["orden 0\n(unidades)", "orden 1", "orden 2", "orden 3", r"$\cdots$"]
+    textos = [r"$\mathrm{ord}=0$", r"$\mathrm{ord}=1$", r"$\mathrm{ord}=2$", r"$\mathrm{ord}=3$", r"$\cdots$"]
     cols = [_TU, _AZ, _AZ, _AZ, _AZ]
     xs = [x0]
     for w in anchos:

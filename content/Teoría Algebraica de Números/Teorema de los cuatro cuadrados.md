@@ -5,7 +5,7 @@ No todo número es suma de dos cuadrados, como vimos en [[Sumas de dos cuadrados
 
 ![[numeros-cuatro-cuadrados.svg|Una tabla con los números del 1 al 48 en seis filas de ocho, coloreados según la menor cantidad de cuadrados que suman el número: turquesa para uno, azul para dos, verde para tres y naranjo para cuatro; los naranjos son 7, 15, 23, 28, 31, 39 y 47|560]]
 
-*Los números del $1$ al $48$, según la menor cantidad de cuadrados distintos de cero que suman el número. Los que necesitan cuatro, en naranjo, son de la forma $4^a(8b+7)$.*
+*Los números del $1$ al $48$, según la menor cantidad de cuadrados distintos de cero que suman el número, que es la que indica la leyenda. Los que necesitan cuatro, en naranjo, son de la forma $4^a(8b+7)$.*
 
 La demostración tiene dos partes, como la de dos cuadrados: el producto de dos sumas de cuatro cuadrados es otra suma de cuatro cuadrados, y cada primo es suma de cuatro cuadrados. Para la primera, el papel de los enteros de Gauss lo hacen los cuaterniones.
 

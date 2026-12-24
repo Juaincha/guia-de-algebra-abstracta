@@ -45,7 +45,7 @@ def cruces_s3():
             ax.text(xs[i], yb - 0.25, f"${i + 1}$", ha="center", va="center", fontsize=14, color=TINTA)
         cx = xs[1]
         ax.text(cx, 0.95, f"${ciclos(p)}$", ha="center", va="center", fontsize=15, color=TINTA)
-        ax.text(cx, 0.5, f"${inv}$ cruce" + ("s" if inv != 1 else ""), ha="center",
+        ax.text(cx, 0.5, f"${inv}$", ha="center",
                 va="center", fontsize=12, color=color)
     guardar(fig, "signo-cruces-s3.svg")
 
@@ -131,9 +131,9 @@ def ejes_cubo():
     ejes = [((0.5, 0.5, -0.35), (0.5, 0.5, 1.35), AZUL),
             ((-0.15, -0.15, -0.15), (1.15, 1.15, 1.15), NARANJA),
             ((0.5, -0.3, -0.3), (0.5, 1.3, 1.3), VERDE)]
-    textos = ["giros de $90^\\circ$, $180^\\circ$, $270^\\circ$\n$3$ ejes, $9$ rotaciones",
-              "giros de $120^\\circ$, $240^\\circ$\n$4$ ejes, $8$ rotaciones",
-              "giro de $180^\\circ$\n$6$ ejes, $6$ rotaciones"]
+    textos = ["$90^\\circ$, $180^\\circ$, $270^\\circ$\n$3 \\times 3=9$",
+              "$120^\\circ$, $240^\\circ$\n$4 \\times 2=8$",
+              "$180^\\circ$\n$6 \\times 1=6$"]
     for j, ((a, b, col), t) in enumerate(zip(ejes, textos)):
         c = (0.75 + j * 3.45, 1.35)
         for u, v in aristas:

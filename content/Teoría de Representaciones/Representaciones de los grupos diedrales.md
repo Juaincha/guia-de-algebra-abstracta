@@ -56,7 +56,7 @@ La simetría del polígono ya es una representación de grado $2$: $r$ gira en $
 
 ![[representaciones-diedral-pentagono.svg|Dos pentágonos regulares con sus vértices numerados de 0 a 4. En el de la izquierda, una flecha naranja une cada vértice con el siguiente, girando un quinto de vuelta, y forma el contorno del pentágono. En el de la derecha, la flecha une cada vértice con el que está dos lugares más allá, girando dos quintos de vuelta, y forma una estrella de cinco puntas|560]]
 
-*En $D_5$, la representación $\rho_1$ gira el pentágono un quinto de vuelta, y $\rho_2$ lo gira dos quintos. Siguiendo dónde va el vértice $0$, la primera recorre el contorno y la segunda dibuja la estrella.*
+*En $D_5$, la representación $\rho_1$ gira el pentágono un quinto de vuelta, $72^\circ$, y $\rho_2$ lo gira dos quintos, $144^\circ$. Siguiendo dónde va el vértice $0$, la primera recorre el contorno y la segunda dibuja la estrella.*
 
 ## Todas las irreducibles
 

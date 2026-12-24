@@ -80,14 +80,10 @@ def maximales():
             _lineas(ax, nod, [(1, 2), (2, 4)], color=NARANJA, lw=3.2)
             for k, (x, y) in nod.items():
                 nodo(ax, x, y, f"${k}$", NARANJA if k in resaltar else GRIS, 0.62)
-            ax.text(cx, 0.4, "una cadena", ha="center", va="center", fontsize=15,
-                    color=TINTA)
         else:
             _lineas(ax, nod, aristas)
             for k, (x, y) in nod.items():
                 nodo(ax, x, y, f"${k}$", NARANJA if k in (4, 6) else AZUL, 0.62)
-            ax.text(cx, 0.4, "dos maximales, sin máximo", ha="center", va="center",
-                    fontsize=15, color=TINTA)
     guardar(fig, "relaciones-maximales.svg")
 
 
@@ -100,7 +96,6 @@ def zorn_ideales():
     _lineas(ax, nod, [(12, 4), (12, 6), (4, 2), (6, 2), (6, 3)])
     for k, (x, y) in nod.items():
         nodo(ax, x, y, rf"${k}\mathbb{{Z}}$", NARANJA if k in (2, 3) else AZUL, 0.95)
-    ax.text(cx, 4.25, "maximales", ha="center", va="center", fontsize=14, color=NARANJA)
     guardar(fig, "relaciones-zorn-ideales.svg")
 
 

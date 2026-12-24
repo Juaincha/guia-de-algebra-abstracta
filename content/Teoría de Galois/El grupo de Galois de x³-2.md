@@ -29,7 +29,7 @@ Por ejemplo, $\sigma\tau$ manda $r_0 \mapsto \sigma(r_0)=r_1$, $r_1 \mapsto \sig
 
 ![[galois-correspondencia-s3.svg|Dos diagramas lado a lado: a la izquierda los seis cuerpos entre Q y Q de raíz cúbica de 2 y omega, y a la derecha los seis subgrupos de S3 dibujados al revés, de modo que cada cuerpo queda en la misma posición que su subgrupo|760]]
 
-*La correspondencia de Galois para $x^3-2$. Los tres cuerpos de grado $3$ corresponden a los tres subgrupos de orden $2$, y $\mathbb{Q}(\omega)$, de grado $2$, al subgrupo de orden $3$.*
+*La correspondencia de Galois para $x^3-2$, con los cuerpos a la izquierda y los subgrupos a la derecha. Los tres cuerpos de grado $3$ corresponden a los tres subgrupos de orden $2$, y $\mathbb{Q}(\omega)$, de grado $2$, al subgrupo de orden $3$.*
 
 ## Normalidad
 

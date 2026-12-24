@@ -89,7 +89,7 @@ Luego las clases de conjugación de $A_5$ tienen $1$, $15$, $20$, $12$ y $12$ el
 
 ![[simples-clases-a5.svg|Una grilla de sesenta casillas pintadas en cinco colores según las clases de conjugación de A5, con una leyenda que da un representante de cada clase, su tamaño y el giro del icosaedro que le corresponde|660]]
 
-*Las $60$ permutaciones de $A_5$ separadas en sus clases de conjugación. Si se ve $A_5$ como el grupo de rotaciones del icosaedro, cada clase es un tipo de giro: en torno a los ejes que unen aristas opuestas, caras opuestas o vértices opuestos.*
+*Las $60$ permutaciones de $A_5$ separadas en sus clases de conjugación. Si se ve $A_5$ como el grupo de rotaciones del icosaedro, cada clase es un tipo de giro: en torno a los ejes que unen aristas opuestas, caras opuestas o vértices opuestos. La leyenda da un representante de cada clase, su tamaño y sus ángulos de giro, con $0^\circ$ para la identidad.*
 
 >[!general] A₅ es simple
 >>[!teorema] Teorema

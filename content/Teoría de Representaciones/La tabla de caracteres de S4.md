@@ -50,9 +50,9 @@ Ahora sea $\rho$ la representación del triángulo de $S_3$, de grado $2$, de [[
 
 ## La tabla
 
-![[representaciones-tabla-s4.svg|La tabla de caracteres de S_4 con colores: cinco filas, trivial, signo, triángulo, estándar y estándar por signo, y cinco columnas, la identidad, las transposiciones, los pares de transposiciones, los 3-ciclos y los 4-ciclos, con los tamaños de las clases debajo|600]]
+![[representaciones-tabla-s4.svg|La tabla de caracteres de S_4 con colores: cinco filas, de chi 1 a chi 5, y cinco columnas, la identidad, las transposiciones, los pares de transposiciones, los 3-ciclos y los 4-ciclos, con los tamaños de las clases debajo|600]]
 
-*La tabla de caracteres de $S_4$. Debajo de cada columna, el tamaño de su clase.*
+*La tabla de caracteres de $S_4$. Las filas son los caracteres de la trivial ($\chi_1$), del signo ($\chi_2$), del triángulo ($\chi_3$), de la estándar ($\chi_4$) y de la estándar por el signo ($\chi_5$). Debajo de cada columna, en la fila $|C|$, el tamaño de su clase.*
 
 Las cinco filas son distintas e irreducibles, y son tantas como las clases, así que son todas. Se puede comprobar la ortogonalidad: por ejemplo, la fila del triángulo con la estándar da $\frac{1}{24}(2·3+0+3·2·(-1)+8·(-1)·0+0)=\frac{1}{24}(6-6)=0$.
 

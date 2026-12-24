@@ -56,9 +56,9 @@ Por costumbre, la primera fila es el carácter trivial y la primera columna es l
 | signo | $1$ | $-1$ | $1$ |
 | triángulo | $2$ | $0$ | $-1$ |
 
-![[representaciones-tabla-s3.svg|La tabla de caracteres de S_3 dibujada con colores: tres filas, trivial, signo y triángulo, y tres columnas, la identidad, las transposiciones y los 3-ciclos; las casillas positivas en tonos verdes, las negativas en tonos rojos y los ceros en gris|420]]
+![[representaciones-tabla-s3.svg|La tabla de caracteres de S_3 dibujada con colores: tres filas, chi 1, chi 2 y chi 3, y tres columnas, la identidad, las transposiciones y los 3-ciclos; las casillas positivas en tonos verdes, las negativas en tonos rojos y los ceros en gris|420]]
 
-*La tabla de caracteres de $S_3$. Dos filas distintas son ortogonales al ponderar cada columna por el tamaño de su clase.*
+*La tabla de caracteres de $S_3$. Las filas $\chi_1$, $\chi_2$ y $\chi_3$ son los caracteres de la representación trivial, del signo y del triángulo. Dos filas distintas son ortogonales al ponderar cada columna por el tamaño de su clase.*
 
 ## D_4 y Q_8
 

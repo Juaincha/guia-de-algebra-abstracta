@@ -17,17 +17,17 @@ def _diagrama(ax, cx, flechas, n_izq, n_der, titulo, color_titulo):
         ax.add_patch(FancyArrowPatch((xl, ys_l[i]), (xr, ys_r[j]), arrowstyle="-|>",
                                      mutation_scale=11, color=col, lw=1.4, shrinkA=6,
                                      shrinkB=6, zorder=3))
-    ax.text(cx, 0.35, titulo, ha="center", va="center", fontsize=13, color=color_titulo)
+    ax.text(cx, 0.35, titulo, ha="center", va="center", fontsize=18, color=color_titulo)
 
 
 def funciones():
     fig, ax = lienzo(11.0, 3.8)
-    _diagrama(ax, 1.4, [(0, 1, AZUL), (1, 0, AZUL), (2, 2, AZUL)], 3, 3, "función", VERDE)
+    _diagrama(ax, 1.4, [(0, 1, AZUL), (1, 0, AZUL), (2, 2, AZUL)], 3, 3, r"$\checkmark$", VERDE)
     _diagrama(ax, 4.1, [(0, 0, AZUL), (1, 1, ROJO), (1, 2, ROJO), (2, 2, AZUL)], 3, 3,
-              "no: dos flechas", ROJO)
-    _diagrama(ax, 6.8, [(0, 0, AZUL), (2, 1, AZUL)], 3, 3, "no: ninguna flecha", ROJO)
+              r"$\times$", ROJO)
+    _diagrama(ax, 6.8, [(0, 0, AZUL), (2, 1, AZUL)], 3, 3, r"$\times$", ROJO)
     ax.add_patch(Circle((6.05, 2.15), 0.2, fc="none", ec=ROJO, lw=1.4, zorder=5))
-    _diagrama(ax, 9.5, [(0, 0, AZUL), (1, 0, AZUL), (2, 2, AZUL)], 3, 3, "función", VERDE)
+    _diagrama(ax, 9.5, [(0, 0, AZUL), (1, 0, AZUL), (2, 2, AZUL)], 3, 3, r"$\checkmark$", VERDE)
     guardar(fig, "relaciones-funciones.svg")
 
 

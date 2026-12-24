@@ -50,7 +50,7 @@ Cada elemento distinto de la identidad tiene orden $2$, así que $G$ es el grupo
 
 ![[galois-correspondencia-klein.svg|Dos diagramas lado a lado: a la izquierda los cinco cuerpos entre Q y Q de raíz de 2 y raíz de 3, y a la derecha los cinco subgrupos del grupo de Klein, dibujados al revés, de modo que cada cuerpo queda en la misma posición que su subgrupo|660]]
 
-*La correspondencia de Galois para $\mathbb{Q}(\sqrt{2},\sqrt{3})$: cada cuerpo está en la misma posición que su subgrupo. El diagrama de subgrupos está dado vuelta, con $\{\mathrm{id}\}$ arriba, porque la correspondencia invierte las inclusiones: el cuerpo más grande corresponde al subgrupo más pequeño.*
+*La correspondencia de Galois para $\mathbb{Q}(\sqrt{2},\sqrt{3})$, con los cuerpos a la izquierda y los subgrupos a la derecha: cada cuerpo está en la misma posición que su subgrupo. El diagrama de subgrupos está dado vuelta, con $\{\mathrm{id}\}$ arriba, porque la correspondencia invierte las inclusiones: el cuerpo más grande corresponde al subgrupo más pequeño.*
 
 Como $G$ es abeliano, todos sus subgrupos son normales, y por el teorema, los tres cuerpos intermedios de grado $2$ son de Galois sobre $\mathbb{Q}$, cosa que también sale de que toda extensión de grado $2$ lo es.
 

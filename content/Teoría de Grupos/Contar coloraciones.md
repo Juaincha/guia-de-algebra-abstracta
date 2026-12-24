@@ -44,7 +44,7 @@ Pintemos las $6$ caras de un cubo, considerando iguales dos cubos que se obtiene
 
 ![[grupos-ejes-cubo.svg|Tres cubos dibujados en perspectiva. En el primero, un eje vertical atraviesa los centros de dos caras opuestas; en el segundo, un eje une dos vértices opuestos; en el tercero, un eje une los puntos medios de dos aristas opuestas. Debajo de cada uno, los ángulos de giro y la cantidad de rotaciones de ese tipo|560]]
 
-*Los tres tipos de ejes de rotación del cubo: por los centros de dos caras, por dos vértices opuestos y por los puntos medios de dos aristas opuestas.*
+*Los tres tipos de ejes de rotación del cubo: por los centros de dos caras, por dos vértices opuestos y por los puntos medios de dos aristas opuestas. Debajo de cada cubo, los ángulos de giro y la cuenta de rotaciones, ejes por giros en cada eje: $3 \times 3=9$, $4 \times 2=8$ y $6 \times 1=6$.*
 
 | Rotación | Cantidad | Ciclos en las caras | $\mathrm{cic}(g)$ |
 | --- | --- | --- | --- |

@@ -38,9 +38,9 @@ $$
 \chi_3=(3,\,-1,\,0,\,\varphi,\,1-\varphi).
 $$
 
-![[representaciones-icosaedro.svg|Tres icosaedros, cada uno con un eje de rotación en color: en el primero, un eje naranja por dos vértices opuestos, rotulado quinto de vuelta; en el segundo, un eje verde por los centros de dos caras opuestas, rotulado tercio de vuelta; en el tercero, un eje azul por los puntos medios de dos aristas opuestas, rotulado media vuelta|620]]
+![[representaciones-icosaedro.svg|Tres icosaedros, cada uno con un eje de rotación en color: en el primero, un eje naranja por dos vértices opuestos, rotulado 72 grados; en el segundo, un eje verde por los centros de dos caras opuestas, rotulado 120 grados; en el tercero, un eje azul por los puntos medios de dos aristas opuestas, rotulado 180 grados|620]]
 
-*Los tres tipos de ejes del icosaedro. Las rotaciones en torno a ellos son los elementos de orden $5$, $3$ y $2$ de $A_5$.*
+*Los tres tipos de ejes del icosaedro, con el menor ángulo de giro en torno a cada uno. Las rotaciones en torno a ellos son los elementos de orden $5$, $3$ y $2$ de $A_5$.*
 
 La segunda de grado $3$ sale de un automorfismo. Conjugar por la transposición $(12)$, que no está en $A_5$, es un automorfismo $c$ de $A_5$, porque $A_5$ es normal en $S_5$. No es interno, como en [[Automorfismos internos]], porque lleva la clase de $(12345)$ a la otra clase de orden $5$, la de $(13524)$. En efecto, si $c(\sigma)=(12)\sigma(12)$ fuera $\alpha\sigma\alpha^{-1}$ con $\alpha \in A_5$, para $\sigma=(12345)$, la permutación $\alpha^{-1}(12)$ conmutaría con $\sigma$, y en [[Grupos simples]] vimos que todo lo que conmuta con $\sigma$ en $S_5$ es par, mientras que $\alpha^{-1}(12)$ es impar. Componer una representación con un automorfismo da otra representación, del mismo grado y también irreducible, y su carácter es $\chi_3 \circ c$, que intercambia los valores en las dos clases de orden $5$:
 $$
