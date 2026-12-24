@@ -1,0 +1,66 @@
+---
+description: "Los homomorfismos de un cuerpo en C que dejan fijo a un subcuerpo, y el teorema de que hay exactamente [L:K] de ellos, con la consecuencia de que el grupo de automorfismos tiene a lo más [L:K] elementos."
+---
+En [[Automorfismos de cuerpos]] vimos que un automorfismo de $K(\alpha)$ manda $\alpha$ en otra raíz de su polinomio mínimo, pero que esa raíz puede no estar en $K(\alpha)$, como pasa con $\mathbb{Q}(\sqrt[3]{2})$. Si dejamos que el automorfismo "salga" del cuerpo y caiga en $\mathbb{C}$, la cuenta queda exacta: hay tantas formas de hacerlo como el grado. Este es el resultado técnico central de la sección. Como siempre, los cuerpos son subcuerpos de $\mathbb{C}$.
+
+## Definición
+
+>[!definicion] Definición
+> Sea $L/K$ una extensión. Un **$K$-homomorfismo** de $L$ en $\mathbb{C}$ es un homomorfismo de cuerpos $\varphi: L \to \mathbb{C}$ que deja fijo a cada elemento de $K$. Más en general, si $\tau: K \to \mathbb{C}$ es un homomorfismo, una **extensión** de $\tau$ a $L$ es un homomorfismo $\varphi: L \to \mathbb{C}$ con $\varphi(a)=\tau(a)$ para todo $a \in K$.
+
+Un homomorfismo de cuerpos respeta sumas, productos y el $1$, y por **los homomorfismos de cuerpos son inyectivos**, de [[Subcuerpos y homomorfismos de cuerpos]], siempre es inyectivo. Todo elemento de $\mathrm{Aut}(L/K)$ es un $K$-homomorfismo de $L$ en $\mathbb{C}$ cuya imagen es $L$.
+
+Si $\tau: K \to \mathbb{C}$ es un homomorfismo y $f=\sum c_ix^i \in K[x]$, escribimos $f^\tau=\sum \tau(c_i)x^i$, el polinomio con los coeficientes transformados. Como $\tau$ respeta sumas y productos, $(fg)^\tau=f^\tau g^\tau$, y si $\varphi$ extiende a $\tau$, entonces $\varphi(f(\alpha))=f^\tau(\varphi(\alpha))$, con la misma cuenta de **un automorfismo manda raíces en raíces**.
+
+## El caso de un solo elemento
+
+>[!general] Extensiones a K(α)
+>>[!teorema] Teorema
+>> Sea $\alpha$ algebraico sobre $K$ con polinomio mínimo $m$ de grado $n$, y sea $\tau: K \to \mathbb{C}$ un homomorfismo. Luego $\tau$ tiene exactamente $n$ extensiones a $K(\alpha)$, una por cada raíz $\beta$ de $m^\tau$, y la correspondiente manda $\alpha$ en $\beta$.
+>
+>>[!demostracion] Demostración
+>> Si $\varphi$ extiende a $\tau$, entonces $m^\tau(\varphi(\alpha))=\varphi(m(\alpha))=0$, así que $\varphi(\alpha)$ es raíz de $m^\tau$, y $\varphi$ queda determinado por $\varphi(\alpha)$, porque todo elemento de $K(\alpha)$ es $\sum_{i<n} c_i\alpha^i$ y $\varphi$ lo manda en $\sum \tau(c_i)\varphi(\alpha)^i$.
+>>
+>> Recíprocamente, sea $\beta$ una raíz de $m^\tau$, y definamos $\varphi\left(\sum_{i<n} c_i\alpha^i\right)=\sum_{i<n} \tau(c_i)\beta^i$. Está bien definida porque $1,\alpha,\dots,\alpha^{n-1}$ es una base, y respeta sumas y el $1$. Para los productos, si $f,g \in K[x]$ tienen grado menor que $n$, por la **división con resto**, $fg=qm+r$ con $\deg r<n$, así que $f(\alpha)g(\alpha)=r(\alpha)$. Aplicando $\tau$ a los coeficientes, $f^\tau g^\tau=q^\tau m^\tau+r^\tau$, y evaluando en $\beta$, $f^\tau(\beta)g^\tau(\beta)=r^\tau(\beta)$, porque $m^\tau(\beta)=0$. Es decir, $\varphi(f(\alpha))\varphi(g(\alpha))=\varphi(r(\alpha))=\varphi(f(\alpha)g(\alpha))$.
+>>
+>> Falta contar las raíces de $m^\tau$. Como $\tau: K \to \tau(K)$ es un isomorfismo que respeta productos de polinomios, $m^\tau$ es irreducible en $\tau(K)[x]$, porque una factorización de $m^\tau$ daría, aplicando $\tau^{-1}$, una de $m$. Por **los irreducibles no tienen raíces repetidas**, de [[Cuerpo de descomposición]], $m^\tau$ tiene $n$ raíces distintas. Por lo tanto hay exactamente $n$ extensiones.
+
+## El caso general
+
+>[!general] Cantidad de homomorfismos
+>>[!teorema] Teorema
+>> Sea $L/K$ una extensión finita y sea $\tau: K \to \mathbb{C}$ un homomorfismo. Luego $\tau$ tiene exactamente $[L:K]$ extensiones a $L$. En particular, hay exactamente $[L:K]$ homomorfismos de $L$ en $\mathbb{C}$ que dejan fijo a $K$.
+>
+>>[!demostracion] Demostración
+>> Por inducción fuerte sobre $[L:K]$. Si $[L:K]=1$, entonces $L=K$, por **grado uno** de [[Extensiones y grado]], y la única extensión es $\tau$. Si $[L:K]>1$, sea $\alpha \in L \setminus K$, de grado $n>1$ sobre $K$. Por el teorema anterior, $\tau$ tiene $n$ extensiones $\tau_1,\dots,\tau_n$ a $K(\alpha)$. Como $[L:K(\alpha)]=\frac{[L:K]}{n}<[L:K]$, por la [[Ley de la torre]], cada $\tau_j$ tiene, por la hipótesis de inducción, exactamente $[L:K(\alpha)]$ extensiones a $L$. Toda extensión de $\tau$ a $L$, restringida a $K(\alpha)$, es uno de los $\tau_j$, y extensiones de $\tau_j$ distintos son distintas. Luego $\tau$ tiene $n·[L:K(\alpha)]=[L:K]$ extensiones a $L$.
+
+>[!general] El grupo de automorfismos está acotado por el grado
+>>[!teorema] Teorema
+>> Si $L/K$ es finita, entonces $|\mathrm{Aut}(L/K)| \leq [L:K]$.
+>
+>>[!demostracion] Demostración
+>> Cada elemento de $\mathrm{Aut}(L/K)$ es un $K$-homomorfismo de $L$ en $\mathbb{C}$, y hay exactamente $[L:K]$ de ellos.
+
+La igualdad se da justo cuando todos los $K$-homomorfismos caen dentro de $L$. Esas son las extensiones de Galois, el tema de [[Extensiones de Galois]].
+
+## El ejemplo de Q(∛2)
+
+Hay $[\mathbb{Q}(\sqrt[3]{2}):\mathbb{Q}]=3$ homomorfismos de $\mathbb{Q}(\sqrt[3]{2})$ en $\mathbb{C}$, uno por cada raíz de $x^3-2$:
+
+$$
+\sqrt[3]{2} \mapsto \sqrt[3]{2}, \qquad \sqrt[3]{2} \mapsto \sqrt[3]{2}\,\omega, \qquad \sqrt[3]{2} \mapsto \sqrt[3]{2}\,\omega^2.
+$$
+
+Solo el primero tiene imagen $\mathbb{Q}(\sqrt[3]{2})$. Los otros dos mandan el cuerpo real $\mathbb{Q}(\sqrt[3]{2})$ en los cuerpos no reales $\mathbb{Q}(\sqrt[3]{2}\,\omega)$ y $\mathbb{Q}(\sqrt[3]{2}\,\omega^2)$. Por eso hay un solo automorfismo.
+
+## Ejercicios
+
+>[!ejercicio] Ejercicio
+> ¿Cuántos homomorfismos hay de $\mathbb{Q}(\sqrt{2},\sqrt{3})$ en $\mathbb{C}$? Descríbelos.
+>>[!demostracion]- Solución
+>> Por la **cantidad de homomorfismos**, hay $[\mathbb{Q}(\sqrt{2},\sqrt{3}):\mathbb{Q}]=4$. Cada uno manda $\sqrt{2}$ en $\pm\sqrt{2}$ y $\sqrt{3}$ en $\pm\sqrt{3}$, y queda determinado por esas imágenes, así que son las cuatro combinaciones de signos. Todos tienen imagen $\mathbb{Q}(\sqrt{2},\sqrt{3})$.
+
+>[!ejercicio] Ejercicio
+> Sea $\alpha$ algebraico sobre $K$ con polinomio mínimo $m$. Demuestra que $|\mathrm{Aut}(K(\alpha)/K)|$ es la cantidad de raíces de $m$ que están en $K(\alpha)$.
+>>[!demostracion]- Solución
+>> Por **extensiones a $K(\alpha)$** con $\tau$ la identidad, los $K$-homomorfismos de $K(\alpha)$ en $\mathbb{C}$ son los $\varphi_\beta$, con $\varphi_\beta(\alpha)=\beta$ para cada raíz $\beta$ de $m$. La imagen de $\varphi_\beta$ es $K(\beta)$. Si $\beta \in K(\alpha)$, entonces $K(\beta) \subseteq K(\alpha)$, y como ambos tienen grado $\deg m$ sobre $K$, son iguales, así que $\varphi_\beta$ es un automorfismo. Si $\beta \notin K(\alpha)$, la imagen no es $K(\alpha)$. Luego los automorfismos son los $\varphi_\beta$ con $\beta \in K(\alpha)$.

@@ -1,0 +1,48 @@
+---
+description: "El teorema del elemento primitivo, que dice que toda extensión finita de subcuerpos de C se genera con un solo elemento, con su demostración y los ejemplos Q(√2, √3) = Q(√2 + √3) y Q(∛2, ω)."
+---
+Los cuerpos que aparecen en la teoría de Galois se suelen generar con varios elementos, como $\mathbb{Q}(\sqrt{2},\sqrt{3})$ o $\mathbb{Q}(\sqrt[3]{2},\omega)$. El teorema del elemento primitivo dice que siempre basta con uno solo, bien elegido. Es una herramienta que simplifica varias demostraciones de [[Extensiones de Galois]]. Como siempre, los cuerpos son subcuerpos de $\mathbb{C}$.
+
+>[!definicion] Definición
+> Si $L=K(\gamma)$, decimos que $\gamma$ es un **elemento primitivo** de la extensión $L/K$.
+
+## El teorema
+
+>[!general] Teorema del elemento primitivo
+>>[!teorema] Teorema
+>> Toda extensión finita $L/K$ tiene un elemento primitivo. Más precisamente, si $L=K(\alpha,\beta)$, entonces $L=K(\alpha+c\beta)$ para todos los $c \in K$ salvo una cantidad finita.
+>
+>>[!demostracion] Demostración
+>> Primero el caso $L=K(\alpha,\beta)$. Sea $n=[L:K]$, y sean $\varphi_1,\dots,\varphi_n$ los $n$ homomorfismos de $L$ en $\mathbb{C}$ que dejan fijo a $K$, por la **cantidad de homomorfismos** de [[Homomorfismos hacia los complejos]]. Como cada $\varphi_i$ queda determinado por $\varphi_i(\alpha)$ y $\varphi_i(\beta)$, para $i \neq j$ se tiene $\varphi_i(\alpha) \neq \varphi_j(\alpha)$ o $\varphi_i(\beta) \neq \varphi_j(\beta)$.
+>>
+>> Para $c \in K$, sea $\gamma=\alpha+c\beta$, de modo que $\varphi_i(\gamma)=\varphi_i(\alpha)+c\,\varphi_i(\beta)$. Si $\varphi_i(\gamma)=\varphi_j(\gamma)$ con $i \neq j$, entonces $\varphi_i(\alpha)-\varphi_j(\alpha)=-c\big(\varphi_i(\beta)-\varphi_j(\beta)\big)$. Si $\varphi_i(\beta)=\varphi_j(\beta)$, esto daría $\varphi_i(\alpha)=\varphi_j(\alpha)$, que no puede ser. Luego $\varphi_i(\beta) \neq \varphi_j(\beta)$ y
+>>
+>> $$
+>> c=-\frac{\varphi_i(\alpha)-\varphi_j(\alpha)}{\varphi_i(\beta)-\varphi_j(\beta)}.
+>> $$
+>>
+>> Hay a lo más un valor malo de $c$ por cada par $i,j$, así que una cantidad finita. Como $K$ contiene a $\mathbb{Q}$, es infinito, y podemos elegir $c \in K$ que no sea ninguno de ellos. Para ese $c$, los $n$ valores $\varphi_i(\gamma)$ son distintos.
+>>
+>> Ahora, $K(\gamma) \subseteq L$, y las restricciones de los $\varphi_i$ a $K(\gamma)$ son $n$ homomorfismos distintos de $K(\gamma)$ en $\mathbb{C}$, porque difieren en $\gamma$. Por la **cantidad de homomorfismos**, $[K(\gamma):K] \geq n=[L:K]$. Por la [[Ley de la torre]], $[L:K(\gamma)]=1$, y por **grado uno**, $L=K(\gamma)$.
+>>
+>> En general, $L=K(\alpha_1,\dots,\alpha_r)$ para algunos $\alpha_i$, por ejemplo una base. Aplicando el caso anterior a $K(\alpha_1,\alpha_2)=K(\gamma_2)$, luego a $K(\gamma_2,\alpha_3)=K(\gamma_3)$, y así sucesivamente, se obtiene $L=K(\gamma_r)$.
+
+La hipótesis que se usó es que hay $n$ homomorfismos distintos, que viene de que los polinomios irreducibles no tienen raíces repetidas, y que $K$ es infinito. En característica $p$, con cuerpos infinitos, el teorema puede fallar.
+
+## Ejemplos
+
+**$\mathbb{Q}(\sqrt{2},\sqrt{3})$.** Con $c=1$, $\gamma=\sqrt{2}+\sqrt{3}$. Los cuatro homomorfismos mandan $\gamma$ en $\pm\sqrt{2}\pm\sqrt{3}$, que son cuatro números distintos, así que $\mathbb{Q}(\sqrt{2},\sqrt{3})=\mathbb{Q}(\sqrt{2}+\sqrt{3})$. Esto mismo se verificó a mano en un ejercicio de [[Ley de la torre]].
+
+**$\mathbb{Q}(\sqrt[3]{2},\omega)$.** Los seis homomorfismos mandan $\sqrt[3]{2}$ en una de las tres raíces $\sqrt[3]{2}\,\omega^k$ de $x^3-2$, y $\omega$ en una de las dos raíces $\omega,\omega^2$ de $x^2+x+1$. Con $c=1$, las imágenes de $\gamma=\sqrt[3]{2}+\omega$ son los seis números $\sqrt[3]{2}\,\omega^k+\omega^l$, con $k \in \{0,1,2\}$ y $l \in \{1,2\}$. Son distintos. Si $\sqrt[3]{2}\,\omega^k+\omega^l=\sqrt[3]{2}\,\omega^{k'}+\omega^{l'}$ con $l=l'$, entonces $\omega^k=\omega^{k'}$ y $k=k'$. Si $l \neq l'$, entonces $\omega^{l'}-\omega^l=\pm(\omega-\omega^2)=\pm i\sqrt{3}$, que tiene módulo $\sqrt{3}$, y debe ser igual a $\sqrt[3]{2}\,(\omega^k-\omega^{k'})$. Si $k=k'$ esto es $0$, y si no, $|\omega^k-\omega^{k'}|=\sqrt{3}$, porque es la distancia entre dos vértices del triángulo equilátero de la figura de [[Cuerpo de descomposición]] con radio $1$, así que el módulo es $\sqrt[3]{2}\,\sqrt{3} \neq \sqrt{3}$. En ambos casos hay una contradicción. Luego $\mathbb{Q}(\sqrt[3]{2},\omega)=\mathbb{Q}(\sqrt[3]{2}+\omega)$.
+
+## Ejercicios
+
+>[!ejercicio] Ejercicio
+> Demuestra que $\mathbb{Q}(\sqrt{2},i)=\mathbb{Q}(\sqrt{2}+i)$.
+>>[!demostracion]- Solución
+>> Los cuatro homomorfismos de $\mathbb{Q}(\sqrt{2},i)$ en $\mathbb{C}$ mandan $\sqrt{2}$ en $\pm\sqrt{2}$ e $i$ en $\pm i$, así que mandan $\sqrt{2}+i$ en $\pm\sqrt{2} \pm i$, que son cuatro números distintos, porque tienen distinta parte real o distinta parte imaginaria. Por el argumento de la demostración, $[\mathbb{Q}(\sqrt{2}+i):\mathbb{Q}] \geq 4=[\mathbb{Q}(\sqrt{2},i):\mathbb{Q}]$, así que los cuerpos son iguales.
+
+>[!ejercicio] Ejercicio
+> ¿Por qué no sirve $c=0$ en el teorema para $\mathbb{Q}(\sqrt{2},\sqrt{3})$? ¿Y $c=-1$?
+>>[!demostracion]- Solución
+>> Con $c=0$, $\gamma=\sqrt{2}$, y $\mathbb{Q}(\sqrt{2}) \neq \mathbb{Q}(\sqrt{2},\sqrt{3})$: los homomorfismos que solo cambian el signo de $\sqrt{3}$ coinciden en $\gamma$. Con $c=-1$, $\gamma=\sqrt{2}-\sqrt{3}$, y sus cuatro imágenes $\pm\sqrt{2}\mp\sqrt{3}$ son distintas, así que $c=-1$ sí sirve.
