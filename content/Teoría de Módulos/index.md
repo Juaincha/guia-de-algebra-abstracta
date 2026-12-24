@@ -22,4 +22,8 @@ Todos los anillos son conmutativos.
 
 ### Parte 3: Aplicaciones
 - [[Grupos abelianos finitamente generados]]
+
+### Parte 4: Formas canónicas
 - [[Matrices y formas canónicas]]
+- [[Factores invariantes de una matriz]]
+- [[Cálculo de la forma de Jordan]]
