@@ -45,6 +45,8 @@ Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: la
 - [[Clases de conjugación del grupo simétrico]]
 - [[Teorema de Cauchy]]
 - [[Teoremas de Sylow]]
+- [[Automorfismos internos]]
+- [[Subgrupos característicos]]
 
 ### Parte 8: Clasificación
 - [[Grupos simples]]

@@ -34,8 +34,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Relaciones de equivalencia | ☑ | ☑ | |
 | Particiones | ☑ | ☑ | El texto de sus figuras es algo más chico que el de las demás. |
 | Relaciones de orden | ☑ | ☑ | Completado (#16, 2026-12-23), con diagramas de Hasse. |
-| Elementos maximales y cadenas | ⧗ | ⧗ | Maximal y máximo, cotas superiores, cadenas, todo orden finito tiene maximales (figura). |
-| Lema de Zorn | ⧗ | ⧗ | Enunciado como axioma, receta de uso, existencia de ideales maximales (figura) y de bases. |
+| Elementos maximales y cadenas | ☑ | ☑ | Maximal y máximo, cotas superiores, cadenas, todo orden finito tiene maximales (figura). |
+| Lema de Zorn | ☑ | ☑ | Enunciado como axioma, receta de uso, existencia de ideales maximales (figura) y de bases. |
 | Relaciones de tolerancia | ☑ | ☑ | Escrito (#25): bloques, cuándo una tolerancia es equivalencia y clausura transitiva. |
 | Teoría de Grupos (índice) | ☑ | ☑ | Revisión de texto (#15). |
 | Introducción | ☑ | ☑ | |
@@ -62,6 +62,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Ecuación de clases y centro de un grupo | ☑ | ☑ | Escrito (#21). Incluye los puntos fijos de un $p$-grupo y los grupos de orden $p^2$. |
 | Teorema de Cauchy | ☑ | ☑ | Escrito (#21), con la demostración de los collares. |
 | Teoremas de Sylow | ☑ | ☑ | Escrito (#21), con $A_4$ y los grupos de orden $15$. |
+| Automorfismos internos | ⧗ | ⧗ | Conjugación, Inn(G) ≅ G/Z(G), Inn normal en Aut, Aut del grupo de Klein (figura), S_3 y D_4. |
+| Subgrupos característicos | ⧗ | ⧗ | Característico ⇒ normal, ejemplos, normal de normal no es normal en D_4 (figura), característico de normal. |
 | Grupos simples | ☑ | ☑ | Escrito (#23). Demuestra que $A_5$ es simple. |
 | Grupos abelianos finitos | ☑ | ☑ | Escrito (#23), con el teorema fundamental demostrado. |
 | Grupos de orden pequeño | ☑ | ☑ | Escrito (#23): lista hasta orden $10$, con $Q_8$. |
@@ -100,8 +102,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Polinomios irreducibles sobre cuerpos finitos | ☑ | ☑ | Factorización de $x^{p^n}-x$, conteo $\sum d N_d=p^n$, hay irreducibles de todo grado; figura de $\mathbb{F}_{16}$. |
 | Los números algebraicos | ☑ | ☑ | Sumas y productos con la ley de la torre, $\overline{\mathbb{Q}}$ cuerpo de grado infinito (figura), algebraico sobre algebraicos, algebraicamente cerrado. |
 | Números trascendentes | ☑ | ☑ | $\overline{\mathbb{Q}}$ numerable, diagonal de Cantor, teorema de Liouville, $L=\sum 10^{-k!}$ (figura). |
-| Teorema fundamental del álgebra | ⧗ | ⧗ | Demostración de d'Alembert y Argand: crecimiento, mínimo, lema de d'Alembert (figura). |
-| Polinomios con coeficientes reales | ⧗ | ⧗ | Raíces conjugadas (figura), irreducibles reales, factorización real, grado impar. |
+| Teorema fundamental del álgebra | ☑ | ☑ | Demostración de d'Alembert y Argand: crecimiento, mínimo, lema de d'Alembert (figura). |
+| Polinomios con coeficientes reales | ☑ | ☑ | Raíces conjugadas (figura), irreducibles reales, factorización real, grado impar. |
 | Teoría de Galois (índice) | ☑ | ☑ | Sección nueva (#30). Todos los cuerpos son subcuerpos de $\mathbb{C}$. |
 | Automorfismos de cuerpos | ☑ | — | |
 | Cuerpo de descomposición | ☑ | ☑ | Incluye que los irreducibles no tienen raíces repetidas. |
@@ -138,8 +140,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Los funtores Tor | ☑ | — | $\mathrm{Tor}_1(\mathbb{Z}_n,B)$ es la $n$-torsión; módulos planos; $\mathbb{Q}$ plano (sin demostrar) y no proyectivo. |
 | Módulos inyectivos | ☑ | — | Extensión, sucesiones que empiezan en un inyectivo se parten, inyectivo ⇒ divisible; criterio de Baer sin demostrar. |
 | Grupos divisibles | ☑ | ☑ | $\mathbb{Q}$, $\mathbb{Q}/\mathbb{Z}$ y Prüfer (con figura), inmersión en un divisible. |
-| El lema de la serpiente | ⧗ | ⧗ | Conúcleos, conexión, demostración, lema de los cinco corto, multiplicación por n (figura). |
-| La sucesión exacta larga de homología | ⧗ | ⧗ | Homomorfismos de complejos, demostración con dos serpientes, ejemplo, Ext y Tor (figura). |
+| El lema de la serpiente | ☑ | ☑ | Conúcleos, conexión, demostración, lema de los cinco corto, multiplicación por n (figura). |
+| La sucesión exacta larga de homología | ☑ | ☑ | Homomorfismos de complejos, demostración con dos serpientes, ejemplo, Ext y Tor (figura). |
 | Teoría de Representaciones (índice) | ☑ | ☑ | Sección nueva (#32). Grupos finitos y espacios de dimensión finita sobre $\mathbb{C}$. |
 | Definición de representación | ☑ | ☑ | Trivial, signo, permutación, regular y triángulo; equivalencia y $\mathbb{C}[G]$-módulos. |
 | Subrepresentaciones y teorema de Maschke | ☑ | — | Complemento invariante por promedio. |
@@ -154,6 +156,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Representaciones inducidas | ☑ | — | Construcción, fórmula del carácter, reciprocidad de Frobenius, $S_3$ desde $\mathbb{Z}_3$. |
 | El grupo dual | ☑ | ☑ | Tablas de $\mathbb{Z}_4$ (figura de flechas) y $\mathbb{Z}_2^2$, $\widehat G$ grupo, $\widehat G\cong G$, ortogonalidad de filas y columnas, caracteres módulo 5 y Dirichlet. |
 | La transformada de Fourier finita | ☑ | ☑ | Definición, inversión, convolución, polinomios mod $x^n-1$, circulantes, ciclo $C_6$ (figura), Parseval. |
+| Representaciones de los grupos diedrales | ⧗ | ⧗ | Grado 1 según la paridad, ρ_k de grado 2 (figura del pentágono), todas las irreducibles, tabla de D_5 con φ. |
+| Producto tensorial de representaciones | ⧗ | ⧗ | Producto de Kronecker (figura), carácter producto, tensorizar por grado 1, S_3 y D_4. |
 | Álgebra Conmutativa (índice) | ☑ | ☑ | Sección nueva (#33). Anillos conmutativos con uno; puntos en $\mathbb{C}^n$. |
 | Anillos noetherianos | ☑ | — | Cadena ascendente, elementos maximales y existencia de ideales maximales sin Zorn. |
 | Teorema de la base de Hilbert | ☑ | — | $R$ noetheriano implica $R[x]$ noetheriano. |

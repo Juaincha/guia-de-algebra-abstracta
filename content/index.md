@@ -25,7 +25,7 @@ Lo que se necesita antes de empezar con el álgebra abstracta: el lenguaje de la
 
 El núcleo de un primer curso: las tres estructuras básicas y la teoría que las une.
 
-- **[[Teoría de Grupos/index|Teoría de Grupos]]:** de las simetrías del triángulo y del cubo de Rubik a los subgrupos, el teorema de Lagrange, los grupos cociente, las acciones de grupo, los teoremas de Sylow, los productos semidirectos, el teorema de Jordan-Hölder y las presentaciones con generadores y relaciones.
+- **[[Teoría de Grupos/index|Teoría de Grupos]]:** de las simetrías del triángulo y del cubo de Rubik a los subgrupos, el teorema de Lagrange, los grupos cociente, las acciones de grupo, los teoremas de Sylow, los automorfismos, los productos semidirectos, el teorema de Jordan-Hölder y las presentaciones con generadores y relaciones.
 - **[[Teoría de Anillos/index|Teoría de Anillos]]:** los ideales, los anillos cociente, los ideales primos y maximales, los polinomios, los polinomios simétricos, la factorización única y los anillos no conmutativos, como las matrices y los cuaterniones.
 - **[[Teoría de Cuerpos/index|Teoría de Cuerpos]]:** las extensiones y su grado, la ley de la torre, las construcciones con regla y compás, los cuerpos finitos, cuántos hay, cómo se construyen y sus polinomios irreducibles, los números algebraicos y trascendentes, y la demostración del teorema fundamental del álgebra.
 - **[[Teoría de Galois/index|Teoría de Galois]]:** el teorema fundamental, que une grupos y cuerpos, la demostración de que no hay una fórmula con raíces para las ecuaciones de grado $5$, qué polígonos regulares se pueden construir con regla y compás, el discriminante y el grupo de Galois de un cuerpo finito.
@@ -35,7 +35,7 @@ El núcleo de un primer curso: las tres estructuras básicas y la teoría que la
 Temas que usan el nivel anterior como base y llevan a la matemática de investigación.
 
 - **[[Teoría de Módulos/index|Teoría de Módulos]]:** la forma normal de Smith y el teorema de estructura, con los grupos abelianos finitamente generados, la forma de Jordan, cómo calcularla y el teorema de Cayley-Hamilton.
-- **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres, sus tablas de caracteres, las representaciones del grupo simétrico, las representaciones inducidas, y los caracteres de los grupos abelianos con la transformada de Fourier finita.
+- **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres, sus tablas de caracteres, las representaciones del grupo simétrico, las representaciones inducidas, los caracteres de los grupos abelianos con la transformada de Fourier finita, las representaciones de los grupos diedrales y el producto tensorial.
 - **[[Álgebra Conmutativa/index|Álgebra Conmutativa]]:** los anillos noetherianos, los dos teoremas de Hilbert, que unen los ideales de polinomios con la geometría, la localización y las extensiones enteras.
 - **[[Teoría de Categorías/index|Teoría de Categorías]]:** el lenguaje común de toda la guía, con funtores, propiedades universales, adjunciones, el lema de Yoneda, los límites y las equivalencias de categorías.
 - **[[Álgebra Homológica/index|Álgebra Homológica]]:** las sucesiones exactas, cuándo se parten, los funtores Hom, los módulos proyectivos, el producto tensorial, los funtores Ext y Tor, los módulos inyectivos y la sucesión exacta larga de homología.
