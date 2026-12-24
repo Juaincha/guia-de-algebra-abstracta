@@ -1,6 +1,6 @@
 ---
 title: Guía de Álgebra Abstracta
-description: Una guía de álgebra abstracta en español para matemáticos autodidactas, desde lógica y relaciones hasta teoría de grupos, de anillos, de cuerpos, de Galois y de módulos.
+description: Una guía de álgebra abstracta en español para matemáticos autodidactas, desde lógica y relaciones hasta teoría de grupos, de anillos, de cuerpos, de Galois, de módulos y de representaciones.
 aliases:
   - Guía de Álgebra Abstracta
 ---
@@ -41,3 +41,7 @@ Las simetrías de las raíces de un polinomio. Asocia a cada polinomio un grupo,
 ### 7. [[Teoría de Módulos/index|Teoría de Módulos]]
 
 Los espacios vectoriales con escalares en un anillo. Define los módulos, sus cocientes y homomorfismos, calcula con la forma normal de Smith y demuestra el teorema de estructura sobre un dominio euclidiano, que clasifica a la vez los grupos abelianos finitamente generados y las formas canónicas de las matrices, hasta la forma de Jordan.
+
+### 8. [[Teoría de Representaciones/index|Teoría de Representaciones]]
+
+Los grupos finitos escritos como grupos de matrices. Demuestra que toda representación se parte en piezas irreducibles, estudia sus caracteres con el lema de Schur y las relaciones de ortogonalidad, y arma las tablas de caracteres de $S_3$, $D_4$ y $Q_8$, que muestran que dos grupos distintos pueden tener la misma tabla.

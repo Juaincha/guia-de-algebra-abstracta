@@ -104,10 +104,18 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Teorema de estructura de módulos | ⧗ | ⧗ | $R^r \oplus R/\langle d_1 \rangle \oplus \cdots$, con la red de $\mathbb{Z}^2/N \cong \mathbb{Z}_5$. |
 | Grupos abelianos finitamente generados | ⧗ | — | Factores invariantes, divisores elementales y un cálculo con Smith. |
 | Matrices y formas canónicas | ⧗ | — | Forma canónica racional y forma de Jordan. |
+| Teoría de Representaciones (índice) | ⧗ | ⧗ | Sección nueva. Grupos finitos y espacios de dimensión finita sobre $\mathbb{C}$. |
+| Definición de representación | ⧗ | ⧗ | Trivial, signo, permutación, regular y triángulo; equivalencia y $\mathbb{C}[G]$-módulos. |
+| Subrepresentaciones y teorema de Maschke | ⧗ | — | Complemento invariante por promedio. |
+| Lema de Schur | ⧗ | — | Irreducibles de grupos abelianos y de $\mathbb{Z}_n$. |
+| Caracteres | ⧗ | — | Diagonalización con interpolación de Lagrange y los caracteres de $S_3$. |
+| Relaciones de ortogonalidad | ⧗ | — | Multiplicidades y criterio de irreducibilidad. |
+| La representación regular | ⧗ | — | $\sum d_i^2=\lvert G \rvert$. |
+| Tablas de caracteres | ⧗ | ⧗ | Irreducibles = clases; tablas de $\mathbb{Z}_3$, $S_3$, $D_4$ y $Q_8$. |
 
 ## Próximos pasos
 
-La sección Teoría de Galois está publicada (#30) y la de Teoría de Módulos está en un pull request abierto. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
+La sección Teoría de Galois está publicada (#30) y las de Teoría de Módulos y Teoría de Representaciones están en pull requests abiertos (la segunda sobre la primera). Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
