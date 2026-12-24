@@ -63,6 +63,27 @@ a \otimes q=a \otimes n\frac{q}{n}=(na) \otimes \frac{q}{n}=0 \otimes \frac{q}{n
 $$
 So the tensor product can destroy a lot of information: the $n$ that kills $\mathbb{Z}_n$ can be "divided" in $\mathbb{Q}$.
 
+## Direct sums
+
+The tensor product distributes over direct sums, like multiplication of numbers over addition.
+
+>[!general] Product of a direct sum
+>>[!teorema] Theorem
+>> $(M \oplus M') \otimes N \cong (M \otimes N) \oplus (M' \otimes N)$, with $(m,m') \otimes n \mapsto (m \otimes n,\,m' \otimes n)$.
+>
+>>[!demostracion] Proof
+>> The map $((m,m'),n) \mapsto (m \otimes n,\,m' \otimes n)$ is bilinear, because each coordinate is, so it gives a homomorphism $\Phi$. In the other direction, $(m,n) \mapsto (m,0) \otimes n$ is bilinear and gives a homomorphism $\iota: M \otimes N \to (M \oplus M') \otimes N$, and in the same way $(m',n) \mapsto (0,m') \otimes n$ gives $\iota'$. Let $\Psi(x,y)=\iota(x)+\iota'(y)$. On pure tensors,
+>> $$
+>> \Psi(\Phi((m,m') \otimes n))=(m,0) \otimes n+(0,m') \otimes n=(m,m') \otimes n,
+>> $$
+>> and $\Phi(\Psi(m \otimes n,0))=\Phi((m,0) \otimes n)=(m \otimes n,\,0 \otimes n)=(m \otimes n,0)$, because $0 \otimes n=(0·0) \otimes n=0(0 \otimes n)=0$; the same goes for $(0,m' \otimes n)$. Since those elements generate, $\Psi \circ \Phi$ and $\Phi \circ \Psi$ are the identity.
+
+The same proof works with any number of summands, even infinitely many. Together with **product with the ring**, it gives $R^m \otimes N \cong N^m$, and in particular
+$$
+R^m \otimes R^n \cong R^{mn}.
+$$
+If $e_1,\dots,e_m$ and $e_1',\dots,e_n'$ are the usual bases, the $mn$ tensors $e_i \otimes e_j'$ form a basis of $R^m \otimes R^n$. For vector spaces, this says that **dimensions multiply**: $\dim(V \otimes W)=\dim V·\dim W$, whereas in the direct sum they add. For example, $\mathbb{R}^2 \otimes \mathbb{R}^3$ has dimension $6$, and an arbitrary element is a sum $\sum a_{ij}\,e_i \otimes e_j'$, which can be thought of as a $2 \times 3$ matrix with entries $a_{ij}$. The pure tensors $u \otimes v$ correspond to the matrices of the form $uv^T$, which are few: the second exercise shows that $e_1 \otimes e_1+e_2 \otimes e_2$ is not one of them.
+
 ## Right exactness
 
 With $M$ fixed, a homomorphism $h: N \to N'$ produces $\mathrm{id} \otimes h: M \otimes N \to M \otimes N'$, with $m \otimes n \mapsto m \otimes h(n)$, which is well defined because $(m,n) \mapsto m \otimes h(n)$ is bilinear.
@@ -82,7 +103,7 @@ With $M$ fixed, a homomorphism $h: N \to N'$ produces $\mathrm{id} \otimes h: M 
 >>
 >> **$\ker \subseteq \mathrm{Im}$.** Let $I$ be the image of $\mathrm{id} \otimes f$. Since $\mathrm{id} \otimes g$ vanishes on $I$, it induces $\gamma: (M \otimes B)/I \to M \otimes C$, and it is enough to see that $\gamma$ is injective. We build an inverse. For $(m,c)$, we choose $b$ with $g(b)=c$ and let $\delta(m,c)=m \otimes b+I$. It does not depend on the choice: if $g(b)=g(b')$, then $b-b' \in \ker g=\mathrm{Im}\,f$, say $b-b'=f(a)$, and $m \otimes b-m \otimes b'=m \otimes f(a) \in I$. It is bilinear, so it gives a homomorphism $\bar{\delta}: M \otimes C \to (M \otimes B)/I$ with $\bar{\delta}(\gamma(m \otimes b+I))=\bar{\delta}(m \otimes g(b))=m \otimes b+I$. So $\bar{\delta} \circ \gamma$ is the identity, and $\gamma$ is injective.
 
-It is not left exact. Applying $\mathbb{Z}_2 \otimes -$ to the exact sequence $0 \to \mathbb{Z} \xrightarrow{\cdot 2} \mathbb{Z}$ and using $\mathbb{Z}_2 \otimes \mathbb{Z} \cong \mathbb{Z}_2$, we get $\mathbb{Z}_2 \xrightarrow{\cdot 2} \mathbb{Z}_2$, which is the map $0$ and is not injective, even though multiplication by $2$ on $\mathbb{Z}$ was. In [[The Tor Functors]] we measure this failure.
+It is not left exact. Applying $\mathbb{Z}_2 \otimes -$ to the exact sequence $0 \to \mathbb{Z} \xrightarrow{\cdot 2} \mathbb{Z}$ and using $\mathbb{Z}_2 \otimes \mathbb{Z} \cong \mathbb{Z}_2$, with $a \otimes k \mapsto ka$, the arrow $\mathrm{id} \otimes (\cdot 2)$ sends $a \otimes 1$ to $a \otimes 2=2a \otimes 1$. That is, we get $\mathbb{Z}_2 \xrightarrow{\cdot 2} \mathbb{Z}_2$, which is the map $0$ and is not injective, even though multiplication by $2$ on $\mathbb{Z}$ was. In [[The Tor Functors]] we measure this failure.
 
 ## Exercises
 

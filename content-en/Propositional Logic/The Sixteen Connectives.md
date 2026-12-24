@@ -43,6 +43,33 @@ This procedure works for any table, with any number of propositions.
 
 The proposition that the proof builds is called the **disjunctive normal form** of the table. This theorem justifies the choice made in the [[Introduction to Propositional Logic|introduction]]: any connective can be written with $\neg$, $\land$ and $\lor$, so nothing is lost by taking them as basic.
 
+**Example with three letters.** Three judges vote, and $A$, $B$ and $C$ say whether each one votes in favor. The proposal passes if at least two vote in favor. The table of "it passes" has $8$ rows, and it is T in four of them:
+
+| $A$ | $B$ | $C$ | It passes | $P_f$ |
+| :---: | :---: | :---: | :---: | :---: |
+| T | T | T | T | $A \land B \land C$ |
+| T | T | F | T | $A \land B \land \neg C$ |
+| T | F | T | T | $A \land \neg B \land C$ |
+| T | F | F | F | |
+| F | T | T | T | $\neg A \land B \land C$ |
+| F | T | F | F | |
+| F | F | T | F | |
+| F | F | F | F | |
+
+The disjunctive normal form is the disjunction of the four $P_f$:
+
+$$
+(A \land B \land C) \lor (A \land B \land \neg C) \lor (A \land \neg B \land C) \lor (\neg A \land B \land C).
+$$
+
+It is long, but we got it without thinking, just by reading the table. With the basic theorems it can be simplified. By **idempotence**, we can write the first term, $A \land B \land C$, three times, and group one copy with each of the other three. By distributivity, the complement and the identity element:
+
+- $(A \land B \land C) \lor (A \land B \land \neg C) \equiv (A \land B) \land (C \lor \neg C) \equiv A \land B$.
+- $(A \land B \land C) \lor (A \land \neg B \land C) \equiv (A \land C) \land (B \lor \neg B) \equiv A \land C$.
+- $(A \land B \land C) \lor (\neg A \land B \land C) \equiv (B \land C) \land (A \lor \neg A) \equiv B \land C$.
+
+So the whole proposition is equivalent to $(A \land B) \lor (A \land C) \lor (B \land C)$, which says precisely "some pair of judges votes in favor".
+
 ## Complete sets of connectives
 
 >[!definicion] Definition

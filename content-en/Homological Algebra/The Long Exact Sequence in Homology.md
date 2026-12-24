@@ -112,6 +112,12 @@ $$
 $$
 We use that intermediate step, building the short exact sequence of complexes, here without proof. The sequence says how far the tensor product is from being exact: the kernel of $M' \otimes N \to M \otimes N$ is the image of $\mathrm{Tor}_1(M'',N)$.
 
+**An example.** With $0 \to \mathbb{Z} \xrightarrow{\cdot n} \mathbb{Z} \to \mathbb{Z}_n \to 0$ and an abelian group $N$, the term $\mathrm{Tor}_1(\mathbb{Z},N)$ is $0$, because $\mathbb{Z}$ is free and we can use the resolution $0 \to \mathbb{Z} \xrightarrow{\mathrm{id}} \mathbb{Z} \to 0$, which has $P_1=0$. Using $\mathbb{Z} \otimes N \cong N$, the arrow $\mathbb{Z} \otimes N \to \mathbb{Z} \otimes N$ is multiplication by $n$ on $N$, and the long sequence becomes
+$$
+0 \to \mathrm{Tor}_1(\mathbb{Z}_n,N) \to N \xrightarrow{\ \cdot n\ } N \to \mathbb{Z}_n \otimes N \to 0.
+$$
+Reading the exactness place by place, $\mathrm{Tor}_1(\mathbb{Z}_n,N)$ is the kernel of multiplication by $n$, that is, $\{x \in N \mid nx=0\}$, and $\mathbb{Z}_n \otimes N$ is its cokernel, $N/nN$. It is the same result as the direct computation in [[The Tor Functors]], now read off the long sequence.
+
 ## Exercises
 
 >[!ejercicio] Exercise

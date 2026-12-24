@@ -21,7 +21,7 @@ A **homomorphism of representations** from $\rho: G \to GL(V)$ to $\sigma: G \to
 
 Part 2 says something concrete about matrices. In the representation of the triangle, a matrix that commutes with $\rho(s)=\mathrm{diag}(1,-1)$ has to be diagonal, $\mathrm{diag}(a,b)$, and if it also commutes with $\rho(r)$, comparing the off-diagonal entries of $\mathrm{diag}(a,b)\rho(r)$ and $\rho(r)\mathrm{diag}(a,b)$ gives $a=b$. The lemma predicts this without doing the computation: an irreducible is so "rigid" that the only things that commute with all its matrices are the multiples of the identity.
 
-Part 2 is the one that uses that the field is $\mathbb{C}$: over $\mathbb{R}$, the rotation by $90^\circ$ commutes with the representation of $\mathbb{Z}_4$ by rotations of the plane, which is irreducible over $\mathbb{R}$, and it is not a multiple of the identity.
+Part 2 is the one that uses that the field is $\mathbb{C}$: over $\mathbb{R}$, the rotation by $90^\circ$ commutes with the representation of $\mathbb{Z}_4$ by rotations of the plane, which is irreducible over $\mathbb{R}$, and it is not a multiple of the identity. In detail, let $R=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ and $\rho(k)=R^k$ on $\mathbb{R}^2$. An invariant line would be spanned by a real eigenvector of $R$, but $R$ turns every vector by $90^\circ$, so it has none: the representation is irreducible over $\mathbb{R}$. The matrix $T=R$ commutes with all the $R^k$ and is not $\lambda I$. The proof fails right at its first step, because the characteristic polynomial of $R$ is $x^2+1$, which has no real roots. Over $\mathbb{C}$, $R$ has the eigenvectors $(1,-i)$ and $(1,i)$, which span two invariant lines, and the representation splits into two of degree $1$.
 
 ## Abelian Groups
 

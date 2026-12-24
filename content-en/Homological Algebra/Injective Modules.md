@@ -32,11 +32,45 @@ For projectives, the section came from lifting the identity of the module at the
 >>[!demostracion] Proof
 >> Let $I$ be injective, $x \in I$ and $n \geq 1$. Let $f: \mathbb{Z} \to \mathbb{Z}$ be multiplication by $n$, which is injective, and let $\varphi: \mathbb{Z} \to I$ be the homomorphism with $\varphi(1)=x$. By injectivity, there is $\psi: \mathbb{Z} \to I$ with $\psi(n)=\psi(f(1))=\varphi(1)=x$. With $y=\psi(1)$ we have $ny=\psi(n)=x$.
 
-The converse is also true: every divisible abelian group is injective. It is proved with **Baer's criterion**, which says that, for a module $I$ to be injective, it is enough to be able to extend homomorphisms defined on the ideals of $R$ to all of $R$. Over $\mathbb{Z}$, the ideals are the $n\mathbb{Z}$, and extending a homomorphism $n\mathbb{Z} \to I$ is exactly dividing by $n$ in $I$. The proof of Baer's criterion uses [[Zorn's Lemma]] in a more delicate way, so we do not include it. With it:
+The converse is also true: every divisible abelian group is injective. The problem is that the definition asks to extend homomorphisms from **any** submodule of **any** module, and that is a lot to check. **Baer's criterion** says that a very particular case is enough: the submodules of $R$, that is, its ideals.
+
+## Baer's criterion
+
+>[!general] Baer's criterion
+>>[!teorema] Theorem
+>> A module $I$ is injective if and only if, for every ideal $J$ of $R$, every homomorphism $J \to I$ extends to a homomorphism $R \to I$.
+>
+>>[!demostracion] Proof
+>> **$\Rightarrow$.** It is the definition applied to the inclusion $J \to R$, which is injective.
+>>
+>> **$\Leftarrow$.** Let $f: A \to B$ be injective and let $\varphi: A \to I$. Identifying $A$ with its image $f(A)$, we may assume that $A$ is a submodule of $B$ and that $f$ is the inclusion. The idea is to extend $\varphi$ one element at a time, and to use [[Zorn's Lemma]] to reach all of $B$.
+>>
+>> Let $\mathcal{E}$ be the set of pairs $(A',\varphi')$, with $A'$ a submodule of $B$ that contains $A$ and $\varphi': A' \to I$ a homomorphism that extends $\varphi$. We order it by saying that $(A',\varphi') \preceq (A'',\varphi'')$ if $A' \subseteq A''$ and $\varphi''$ extends $\varphi'$. It is nonempty, because it contains $(A,\varphi)$. If $\mathcal{C}$ is a nonempty chain, the union $U$ of its submodules is a submodule, because any two elements of $U$ lie in the same $A'$ of the chain, and on $U$ we define $\varphi_U(x)=\varphi'(x)$ for any $(A',\varphi')$ in the chain with $x \in A'$. It does not depend on which one, because of any two pairs in the chain one extends the other. So $(U,\varphi_U)$ is an upper bound. By Zorn's lemma, there is a maximal pair $(A_0,\varphi_0)$.
+>>
+>> It remains to see that $A_0=B$. Suppose not, and let $b \in B$ with $b \notin A_0$. Let
+>> $$
+>> J=\{r \in R \mid rb \in A_0\},
+>> $$
+>> which is an ideal of $R$, and let $h: J \to I$, $h(r)=\varphi_0(rb)$, which is a homomorphism. By the hypothesis, $h$ extends to $H: R \to I$. Let $x=H(1)$, so that $h(r)=H(r·1)=rx$ for every $r \in J$. On the submodule $A_0+Rb$ we define
+>> $$
+>> \varphi_1(a+rb)=\varphi_0(a)+rx.
+>> $$
+>> It is well defined: if $a+rb=a'+r'b$, then $(r-r')b=a'-a \in A_0$, so $r-r' \in J$, and
+>> $$
+>> \varphi_0(a')-\varphi_0(a)=\varphi_0((r-r')b)=h(r-r')=(r-r')x,
+>> $$
+>> that is, $\varphi_0(a)+rx=\varphi_0(a')+r'x$. It is a homomorphism and it extends $\varphi_0$, but $A_0+Rb$ is bigger than $A_0$, which contradicts the maximality of $(A_0,\varphi_0)$. So $A_0=B$, and $\psi=\varphi_0$ is the extension we were looking for.
+
+The key step is the last one: to extend $\varphi_0$ to a new element $b$, we have to decide where $b$ goes, and the only constraint is that the multiples $rb$ that were already in $A_0$ go where they already went. That constraint is a homomorphism defined on the ideal $J$, and Baer's hypothesis is exactly what lets us meet it.
+
+Over $\mathbb{Z}$, the ideals are the $n\mathbb{Z}$, and extending a homomorphism $n\mathbb{Z} \to I$ is exactly dividing by $n$ in $I$. That gives the complete characterization.
 
 >[!general] Injectives over the integers
 >>[!teorema] Theorem
 >> An abelian group is injective if and only if it is divisible.
+>
+>>[!demostracion] Proof
+>> That injectives are divisible is the theorem **injectives over Z are divisible**. Conversely, let $I$ be divisible. By Baer's criterion, it is enough to extend each homomorphism $h: n\mathbb{Z} \to I$ to $\mathbb{Z}$. If $n=0$, the homomorphism $0$ works. If $n \geq 1$, let $x=h(n)$ and, since $I$ is divisible, let $y$ be such that $ny=x$. Then $H(k)=ky$ is a homomorphism $\mathbb{Z} \to I$, and $H(nk)=nky=kx=k\,h(n)=h(nk)$, so $H$ extends $h$.
 
 The examples in [[Divisible Groups]], such as $\mathbb{Q}$ and $\mathbb{Q}/\mathbb{Z}$, are then injective groups. Finite groups other than $0$ never are: in $\mathbb{Z}_n$, $1$ is not $n$ times anything, because $n·y=0$ for every $y$.
 

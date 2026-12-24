@@ -5,7 +5,7 @@ In [[Hom Functors]] we saw that $\mathrm{Hom}(-,B)$ is left exact but not right 
 
 ## Definition
 
-Let $\cdots \to P_2 \xrightarrow{d_2} P_1 \xrightarrow{d_1} P_0 \xrightarrow{\varepsilon} A \to 0$ be a projective resolution, as in [[Projective Resolutions]]. We delete $A$ and apply $\mathrm{Hom}(-,B)$, which reverses the arrows:
+Let $\cdots \to P_2 \xrightarrow{d_2} P_1 \xrightarrow{d_1} P_0 \xrightarrow{\varepsilon} A \to 0$ be a projective resolution, as in [[Projective Resolutions]]. We delete $A$, as in [[Projective Resolutions#Why we delete the module]], and apply $\mathrm{Hom}(-,B)$, which reverses the arrows:
 $$
 0 \to \mathrm{Hom}(P_0,B) \xrightarrow{\ d_1^*\ } \mathrm{Hom}(P_1,B) \xrightarrow{\ d_2^*\ } \mathrm{Hom}(P_2,B) \to \cdots
 $$
@@ -72,7 +72,17 @@ The name $\mathrm{Ext}$ comes from **extension**. The next theorem is the most d
 >> $$
 >> so $g \circ s=\mathrm{id}_C$, and $s$ is a section.
 
-The proof shows something more: each short exact sequence corresponds to an element of $\mathrm{Ext}^1(C,A)$, the class of $\beta$, which is $0$ when the sequence splits. With more work one proves that this correspondence is a bijection between $\mathrm{Ext}^1(C,A)$ and the ways of building a module with $A$ inside and $C$ as the quotient, counted in a suitable way. For example, $\mathrm{Ext}^1(\mathbb{Z}_2,\mathbb{Z}_2)$ has two elements, which correspond to the two extensions from [[Exact Sequences]]: $\mathbb{Z}_2 \times \mathbb{Z}_2$, which is the $0$, and $\mathbb{Z}_4$.
+The proof shows something more: each short exact sequence corresponds to an element of $\mathrm{Ext}^1(C,A)$, the class of $\beta$, and the sequence splits if and only if that class is $0$. If it is $0$, the argument above builds a section. Conversely, if there is a section $s$, we can choose $\alpha=s \circ \varepsilon$, and then $\alpha \circ d_1=s \circ \varepsilon \circ d_1=0$, so $\beta=0$.
+
+The class of $\beta$ does not depend on the chosen lift $\alpha$. If $\alpha'$ is another one, $g \circ (\alpha-\alpha')=\varepsilon-\varepsilon=0$, so $\alpha-\alpha'$ lands in $\ker g=\mathrm{Im}\,f$, and since $f$ is injective, $\alpha-\alpha'=f \circ h$ for a homomorphism $h: P_0 \to A$. Then $f \circ (\beta-\beta')=(\alpha-\alpha') \circ d_1=f \circ h \circ d_1$, and since $f$ is injective, $\beta-\beta'=h \circ d_1=d_1^*(h)$, which is in the image of $d_1^*$. That is, $\beta$ and $\beta'$ give the same class in $\mathrm{Ext}^1(C,A)$.
+
+**The two extensions of $\mathbb{Z}_2$ by $\mathbb{Z}_2$.** Let us do the computation with $C=A=\mathbb{Z}_2$ and the resolution $0 \to \mathbb{Z} \xrightarrow{\cdot 2} \mathbb{Z} \xrightarrow{\varepsilon} \mathbb{Z}_2 \to 0$, with $\varepsilon$ the reduction modulo $2$. As in the computation of the previous section, $\mathrm{Hom}(P_1,\mathbb{Z}_2)=\mathrm{Hom}(\mathbb{Z},\mathbb{Z}_2) \cong \mathbb{Z}_2$, identifying each $\beta$ with $\beta(1)$, and $\mathrm{Ext}^1(\mathbb{Z}_2,\mathbb{Z}_2) \cong \mathbb{Z}_2/2\mathbb{Z}_2=\mathbb{Z}_2$, so the class of $\beta$ is simply $\beta(1)$.
+- For $0 \to \mathbb{Z}_2 \xrightarrow{1 \mapsto 2} \mathbb{Z}_4 \xrightarrow{g} \mathbb{Z}_2 \to 0$, with $g$ the reduction modulo $2$: the lift $\alpha: \mathbb{Z} \to \mathbb{Z}_4$ must satisfy $g(\alpha(1))=1$, and $\alpha(1)=1$ works. Then $\alpha(d_1(1))=\alpha(2)=2$, which is $f(1)$. So $\beta(1)=1$, and the class is $1 \neq 0$.
+- For $0 \to \mathbb{Z}_2 \xrightarrow{1 \mapsto (1,0)} \mathbb{Z}_2 \times \mathbb{Z}_2 \xrightarrow{(a,b) \mapsto b} \mathbb{Z}_2 \to 0$: $\alpha(1)=(0,1)$ works, and $\alpha(2)=(0,0)=f(0)$. So $\beta(1)=0$, and the class is $0$.
+
+With $\alpha(1)=3$ in the first case, or $\alpha(1)=(1,1)$ in the second, we get the same thing, as we should. The number $\beta(1)$ answers the question "does twice an element that projects to $1$ land in the copy of $A$ as $0$ or as $1$?": in $\mathbb{Z}_4$, twice $1$ is $2$, which is the nonzero element of the copy of $\mathbb{Z}_2$, and that is why the pieces stay glued together.
+
+With more work one proves that this correspondence is a bijection between $\mathrm{Ext}^1(C,A)$ and the ways of building a module with $A$ inside and $C$ as the quotient, counted in a suitable way. So the two elements of $\mathrm{Ext}^1(\mathbb{Z}_2,\mathbb{Z}_2)$ correspond to the two extensions from [[Exact Sequences]], as we have just computed: $\mathbb{Z}_2 \times \mathbb{Z}_2$, which is the $0$, and $\mathbb{Z}_4$.
 
 ## Exercises
 

@@ -32,6 +32,16 @@ A permutation of the roots changes each factor of $\delta$ into another one, wit
 >>[!demostracion] Proof
 >> $\sigma(\delta)=\prod_{i<j}(\alpha_{\pi(j)}-\alpha_{\pi(i)})$. Since $\pi$ is bijective, as $\{i,j\}$ runs through all pairs, so does $\{\pi(i),\pi(j)\}$, so each factor is $\pm(\alpha_l-\alpha_k)$ with $k<l$, and each pair appears once. The sign is $-$ exactly when $\pi(i)>\pi(j)$, that is, at each inversion of $\pi$. Hence $\sigma(\delta)=(-1)^{N(\pi)}\delta=\mathrm{sgn}(\pi)\,\delta$.
 
+With three roots, $\delta=(\alpha_2-\alpha_1)(\alpha_3-\alpha_1)(\alpha_3-\alpha_2)$. If $\sigma$ swaps $\alpha_1$ and $\alpha_2$ and fixes $\alpha_3$,
+$$
+\sigma(\delta)=(\alpha_1-\alpha_2)(\alpha_3-\alpha_2)(\alpha_3-\alpha_1)=-\delta,
+$$
+because the first factor changed sign and the other two only changed places. If instead $\sigma$ rotates the roots, $\alpha_1 \mapsto \alpha_2 \mapsto \alpha_3 \mapsto \alpha_1$,
+$$
+\sigma(\delta)=(\alpha_3-\alpha_2)(\alpha_1-\alpha_2)(\alpha_1-\alpha_3)=\delta,
+$$
+because two factors changed sign. So $\delta$ works as an "orientation" of the roots: even permutations preserve it and odd ones reverse it.
+
 >[!general] The discriminant and the alternating group
 >>[!teorema] Theorem
 >> The Galois group $G$, seen as a subgroup of $S_n$, is contained in $A_n$ if and only if $\delta \in K$, that is, if and only if $\Delta$ is the square of an element of $K$.
@@ -41,7 +51,7 @@ A permutation of the roots changes each factor of $\delta$ into another one, wit
 
 ## The cubic
 
-For a cubic with no $x^2$ term, which is the general case after replacing $x$ by $x-\frac{a}{3}$, there is a formula.
+First, a simplification. If $f=x^3+ax^2+bx+c$, the polynomial $g(x)=f\left(x-\frac{a}{3}\right)$ has no $x^2$ term: when we expand, the $x^2$ term of $\left(x-\frac{a}{3}\right)^3$ is $-ax^2$, and it cancels with the $ax^2$ of $a\left(x-\frac{a}{3}\right)^2$. The roots of $g$ are the $\alpha_i+\frac{a}{3}$, so none of the differences $\alpha_j-\alpha_i$ change, and $g$ has the same discriminant as $f$. Neither the splitting field changes, because $\frac{a}{3} \in K$, nor the Galois group. That is why it is enough to study cubics with no $x^2$ term, and for them there is a formula.
 
 >[!general] Discriminant of the cubic
 >>[!teorema] Theorem

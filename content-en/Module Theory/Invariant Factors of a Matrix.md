@@ -5,7 +5,7 @@ In [[Matrices and Canonical Forms]] we saw that an operator $T$ on a space $V$ o
 
 ## The module of an operator as a quotient
 
-In the [[Structure Theorem for Modules]], every finitely generated module is written as $R^n/N$, and the invariant factors come from the Smith form of a matrix whose columns generate $N$. For $V_T$ there is a natural choice.
+In the [[Structure Theorem for Modules]], every finitely generated module is written as $R^n/N$, and the invariant factors come from the Smith form of a matrix whose columns generate $N$. For $V_T$ there is a natural choice. Since $x·v_j=T(v_j)=\sum_i a_{ij}v_i$, the elements $x\,e_j-\sum_i a_{ij}e_i$ of $K[x]^n$, which are the columns of $xI-A$, describe exactly how $x$ acts on the basis: they are the "multiplication table for $x$". The next theorem says that these relations are enough.
 
 >[!general] Presentation of the module of an operator
 >>[!teorema] Theorem
@@ -28,6 +28,8 @@ So the recipe is:
 >
 >>[!demostracion] Proof
 >> By the previous theorem and the proof of the **structure theorem**, $V_T$ is the sum of the $K[x]/\langle e_i \rangle$, where $e_i$ runs over the diagonal of the Smith form. No $e_i$ is $0$: if one were, $V_T$ would have a summand $K[x]$, which has infinite dimension over $K$. Multiplying rows by constants, each $e_i$ can be taken monic. Those that are constants are $1$ and give summands $\{0\}$, and the others are the invariant factors.
+
+In the simplest case, $n=1$ and $A=(a)$, the matrix $xI-A$ is $(x-a)$, and the theorem says that $V_T \cong K[x]/\langle x-a \rangle$. This is right: $T$ is multiplication by $a$, and in $K[x]/\langle x-a \rangle$ the class of $x$ is that of $a$, so multiplying by $x$ is multiplying by $a$.
 
 ## The characteristic polynomial and Cayley-Hamilton
 

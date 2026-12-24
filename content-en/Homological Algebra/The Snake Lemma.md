@@ -112,7 +112,9 @@ The first consequence says that if the ends of two short exact sequences corresp
 >>[!demostracion] Proof
 >> By the snake lemma, $\ker \alpha \to \ker \beta \to \ker \gamma$ is exact. Since the ends are $0$, so is the middle: every element of $\ker \beta$ goes to $0$ in $\ker \gamma=0$, so it comes from $\ker \alpha=0$, and it is $0$. So $\beta$ is injective. In the same way, $\mathrm{coker}\,\alpha \to \mathrm{coker}\,\beta \to \mathrm{coker}\,\gamma$ is exact with ends $0$, so $\mathrm{coker}\,\beta=0$ and $\beta$ is surjective.
 
-Careful: the lemma requires a $\beta$ that makes the diagram commute. In [[Exact Sequences]] we saw that $\mathbb{Z}_4$ and $\mathbb{Z}_2 \times \mathbb{Z}_2$ are built from the same pieces, $\mathbb{Z}_2$ and $\mathbb{Z}_2$, and are not isomorphic. That does not contradict the lemma: what happens is that there is no homomorphism $\beta$ between them that makes the diagram commute with the identities at the ends.
+Careful: the lemma requires a $\beta$ that makes the diagram commute. In [[Exact Sequences]] we saw that $\mathbb{Z}_4$ and $\mathbb{Z}_2 \times \mathbb{Z}_2$ are built from the same pieces, $\mathbb{Z}_2$ and $\mathbb{Z}_2$, and are not isomorphic. That does not contradict the lemma: what happens is that there is no homomorphism $\beta$ between them that makes the diagram commute with the identities at the ends. In fact, the lemma itself proves it: if one existed, it would be an isomorphism, and there is none.
+
+We can also see it by hand. Put $\mathbb{Z}_4$ on top, with $f(1)=2$ and $g$ the reduction modulo $2$, and $\mathbb{Z}_2 \times \mathbb{Z}_2$ on the bottom, with $f'(1)=(1,0)$ and $g'(a,b)=b$. A $\beta: \mathbb{Z}_4 \to \mathbb{Z}_2 \times \mathbb{Z}_2$ that makes the left square commute satisfies $\beta(2)=\beta(f(1))=f'(1)=(1,0)$. But $\beta(2)=2\beta(1)$, and in $\mathbb{Z}_2 \times \mathbb{Z}_2$ twice any element is $(0,0)$. With the rows swapped something similar happens: a $\beta': \mathbb{Z}_2 \times \mathbb{Z}_2 \to \mathbb{Z}_4$ would have to send $(0,1)$ to an odd element, by the right square, and $2·(0,1)=(0,0)$ forces it to go to $0$ or to $2$.
 
 ## Multiplication by n
 

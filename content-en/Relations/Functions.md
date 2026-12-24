@@ -43,6 +43,8 @@ In arrow diagrams: $f$ is injective if **at most** one arrow arrives at each poi
 
 With this theorem, in a finite group it is enough to see that a function from the group to itself is injective to know that it is bijective. For example, multiplication by a fixed element, which we saw is bijective in [[Bijectivity of the Product and Order]], is injective by the cancellation laws, and that alone would be enough. For infinite sets this is false: $n \mapsto 2n$ from $\mathbb{Z}$ to $\mathbb{Z}$ is injective and not surjective.
 
+**A practical way to decide.** To see whether $f$ is injective or surjective, it helps to set up the equation $f(a)=b$ with $b$ fixed and ask how many solutions $a$ it has. The function is injective if for each $b$ there is **at most** one solution, surjective if there is **at least** one, and bijective if there is **exactly** one. For example, for $f:\mathbb{R} \to \mathbb{R}$, $f(x)=3x-2$, the equation $3x-2=b$ has the unique solution $x=\frac{b+2}{3}$ for each $b$, so $f$ is bijective. With $f:\mathbb{Z} \to \mathbb{Z}$ and the same formula, the solution $\frac{b+2}{3}$ is an integer only when $3 \mid b+2$, so $f$ is still injective but no longer surjective: $b=0$ has no solution.
+
 ## Composition
 
 >[!definicion] Definition
@@ -83,7 +85,7 @@ In particular, the bijections from a set $A$ to itself, with composition, form a
 >[!ejercicio] Exercise
 > Decide whether $f:\mathbb{Z} \to \mathbb{Z}$, $f(n)=n+5$, and $g:\mathbb{N} \to \mathbb{N}$, $g(n)=n+5$, are injective, surjective or bijective.
 >>[!demostracion]- Solution
->> Both are injective, because $n_1+5=n_2+5$ implies $n_1=n_2$. $f$ is surjective, because $m=f(m-5)$, so it is bijective. $g$ is not surjective, because $0,1,2,3,4$ are not of the form $n+5$ with $n \in \mathbb{N}$.
+>> Both are injective, because $n_1+5=n_2+5$ implies $n_1=n_2$. $f$ is surjective, because $m=f(m-5)$, so it is bijective. $g$ is not surjective, because the natural numbers less than $6$ are not of the form $n+5$ with $n \in \mathbb{N}=\{1,2,3,\dots\}$. If $0$ is counted as a natural number, the smallest value of $g$ is $5$, and the missing ones are $0,1,2,3,4$. In both cases $g$ is not bijective.
 
 >[!ejercicio] Exercise
 > Prove that if $g \circ f$ is injective, then $f$ is injective, and that if $g \circ f$ is surjective, then $g$ is surjective.

@@ -39,6 +39,8 @@ Relations can have consequences that are not visible at first sight. A surprisin
 
 The lesson is that a presentation guarantees nothing about the size of the group: the relations can force almost everything to equal $e$. That is why, to prove that a presented group is not trivial, or that two elements are different, we need to find a concrete group where the relations hold and those elements are different, and use von Dyck's theorem.
 
+For example, if we remove the second rule, the group $\langle x,y \mid xyx^{-1}=y^2 \rangle$ is no longer trivial. In $\mathbb{Z}$, written additively, the elements $1$ and $0$ satisfy the relation, because $1+0-1=0=2·0$, and they generate $\mathbb{Z}$. By von Dyck's theorem there is a surjective homomorphism onto $\mathbb{Z}$ with $x \mapsto 1$ and $y \mapsto 0$, so the group is infinite and $x$ has infinite order, because its image does. That choice sends $y$ to the identity, so it says nothing about $y$. To see that $y \neq e$ we use another group: in $S_3$, $x=(1\,2)$ and $y=(1\,2\,3)$ satisfy $xyx^{-1}=(2\,1\,3)=(1\,3\,2)=y^2$, so there is a homomorphism with $y \mapsto (1\,2\,3) \neq \mathrm{id}$, and then $y \neq e$ in the presented group.
+
 ## Telling groups apart by counting homomorphisms
 
 How do we prove that two presented groups are **not** isomorphic? A general method is to count the homomorphisms into a small group. If $G \cong G'$, composing with the isomorphism gives a bijection between the homomorphisms $G \to H$ and the homomorphisms $G' \to H$, so there are the same number of them. And, by von Dyck's theorem, counting the homomorphisms out of $\langle S \mid R \rangle$ means counting the ways of assigning elements of $H$ to the letters so that the relations hold.

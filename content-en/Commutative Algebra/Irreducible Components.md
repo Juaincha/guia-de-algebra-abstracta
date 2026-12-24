@@ -40,9 +40,19 @@ A proper ideal $P$ is **prime** if $fg \in P$ implies $f \in P$ or $g \in P$, as
 >>[!demostracion] Proof
 >> _Existence._ Let $\mathcal{F}$ be the set of nonempty algebraic sets that are not finite unions of irreducibles, and suppose it is not empty. The ideals $I(Y)$ with $Y \in \mathcal{F}$ form a nonempty set of ideals of $A$, which is Noetherian, so by **maximal elements**, from [[Noetherian Rings]], there is a $Y \in \mathcal{F}$ with $I(Y)$ maximal among them, that is, $Y$ minimal in $\mathcal{F}$, because inclusions are reversed. $Y$ is not irreducible, so $Y=Y_1 \cup Y_2$ with $Y_i$ algebraic and different from $Y$, and therefore $Y_i \subsetneq Y$. By minimality, the $Y_i$ are not in $\mathcal{F}$: they are empty or finite unions of irreducibles, and they cannot both be empty. Hence $Y$ is also a finite union of irreducibles, a contradiction.
 >>
->> _Uniqueness._ Let $X=X_1 \cup \cdots \cup X_r=X'_1 \cup \cdots \cup X'_s$ be two decompositions with no inclusions among their pieces. For each $i$, $X_i=\bigcup_j(X_i \cap X'_j)$, and since $X_i$ is irreducible, applying the definition several times, $X_i=X_i \cap X'_j$ for some $j$, that is, $X_i \subseteq X'_j$. Likewise, $X'_j \subseteq X_k$ for some $k$, and since $X_i \subseteq X_k$, we have $i=k$ and $X_i=X'_j$. Thus each piece of one decomposition is in the other, and vice versa.
+>> _Uniqueness._ Let $X=X_1 \cup \cdots \cup X_r=X'_1 \cup \cdots \cup X'_s$ be two decompositions with no inclusions among their pieces. For each $i$, $X_i=\bigcup_j(X_i \cap X'_j)$, and each $X_i \cap X'_j$ is algebraic, by part 4 of the **properties of V and I**, from [[Algebraic Sets]]. Writing
+>> $$
+>> X_i=(X_i \cap X'_1) \cup \big((X_i \cap X'_2) \cup \cdots \cup (X_i \cap X'_s)\big),
+>> $$
+>> with both pieces algebraic, irreducibility says that one of the two is $X_i$. If it is the first, $X_i=X_i \cap X'_1$; if it is the second, we repeat the argument with one piece fewer. Thus $X_i=X_i \cap X'_j$ for some $j$, that is, $X_i \subseteq X'_j$. Likewise, $X'_j \subseteq X_k$ for some $k$, and since $X_i \subseteq X_k$, we have $i=k$ and $X_i=X'_j$. Thus each piece of one decomposition is in the other, and vice versa.
 
 On the algebraic side, this says that every radical ideal of $A$ is the intersection of finitely many prime ideals: $I(X)=I(X_1) \cap \cdots \cap I(X_r)$. The analogy with the integers can be seen in an example. The polynomial $x^2y$ factors as $x·x·y$, just as $12=2·2·3$. Its zero set is $V(x^2y)=V(x) \cup V(y)$, the cross, with two components, one for each distinct irreducible factor. The repetition of $x$ is lost, because $V$ does not see powers: $I(V(x^2y))=\sqrt{\langle x^2y \rangle}=\langle xy \rangle=\langle x \rangle \cap \langle y \rangle$.
+
+The components of a set need not be of the same size. In $\mathbb{C}^3$, the set $V(xy,\ xz)$ is the union of the plane $V(x)$ and the axis $V(y,z)$, which passes through it, as shown in the second exercise. Neither of the two pieces contains the other, so both are components, even though one is a surface and the other a curve.
+
+![[conmutativa-plano-y-recta.svg|A blue plane, labeled V of x, containing the y and z axes, crossed at the origin by an orange line, the x axis, labeled V of y z; the part of the line behind the plane is dotted|440]]
+
+*The real part of $V(xy,\ xz)$: the plane $V(x)$, in blue, and the line $V(y,z)$, in orange, which meets it at the origin. They are its two irreducible components.*
 
 ## Exercises
 

@@ -29,7 +29,17 @@ $$
 \mathbf{1}=\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix},\quad I=\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix},\quad J=\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix},\quad K=\begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix}.
 $$
 
-Multiplying matrices we get $I^2=J^2=K^2=-\mathbf{1}$, and also $IJ=K$, $JK=I$, $KI=J$, while $JI=-K$, $KJ=-I$ and $IK=-J$.
+Multiplying matrices we get $I^2=J^2=K^2=-\mathbf{1}$, and also $IJ=K$, $JK=I$, $KI=J$, while $JI=-K$, $KJ=-I$ and $IK=-J$. For example,
+
+$$
+IJ=\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}=\begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix}=K, \qquad JI=\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}=\begin{pmatrix} 0 & -i \\ -i & 0 \end{pmatrix}=-K.
+$$
+
+The six products are easy to remember with a picture.
+
+![[grupos-cuaterniones-ciclo.svg|The letters I, J and K at the vertices of a triangle, joined by curved orange arrows going from I to J, from J to K and from K to I|300]]
+
+*Multiplying two of $I$, $J$ and $K$ in the direction of the orange arrows gives the third, and against them gives the third with a minus sign: $IJ=K$ and $JI=-K$, $JK=I$ and $KJ=-I$, $KI=J$ and $IK=-J$.*
 
 >[!definicion] Definition
 > The **quaternion group** is $Q_8=\{\pm\mathbf{1},\pm I,\pm J,\pm K\}$ with matrix multiplication.
@@ -45,7 +55,7 @@ In $Q_8$, the only element of order $2$ is $-\mathbf{1}$, because the six elemen
 >> Let $p$ be an odd prime and let $|G|=2p$. Then $G \cong \mathbb{Z}_{2p}$ or $G \cong D_p$.
 >
 >>[!demostracion] Proof
->> By the theorem on **groups of order 2p** from [[Cauchy's Theorem]], there exist $a \in G$ of order $p$ and $b \in G$ of order $2$, with $N=\langle a \rangle \trianglelefteq G$ and $b \notin N$. Since $N$ is normal, $b·a·b^{-1} \in N$, and since it has the same order as $a$, it is $a^u$ with $1 \leq u \leq p-1$. Since $b^2=e$, $a=b^2·a·b^{-2}=b·a^u·b^{-1}=(b·a·b^{-1})^u=a^{u^2}$. Hence $a^{u^2-1}=e$, and $p$ divides $u^2-1=(u-1)(u+1)$. Since $p$ is prime, it divides $u-1$ or $u+1$, and since $1 \leq u \leq p-1$, $u=1$ or $u=p-1$.
+>> By the theorem on **groups of order 2p** from [[Cauchy's Theorem]], there exist $a \in G$ of order $p$ and $b \in G$ of order $2$, with $N=\langle a \rangle \trianglelefteq G$ and $b \notin N$. Since $N$ is normal, $b·a·b^{-1} \in N$. Moreover, it has the same order as $a$, because conjugating by $b$ is an isomorphism, so it is not $e$ and it is $a^u$ with $1 \leq u \leq p-1$. Since $b^2=e$, $a=b^2·a·b^{-2}=b·a^u·b^{-1}=(b·a·b^{-1})^u=a^{u^2}$. Hence $a^{u^2-1}=e$, and $p$ divides $u^2-1=(u-1)(u+1)$. Since $p$ is prime, it divides $u-1$ or $u+1$, and since $1 \leq u \leq p-1$, $u=1$ or $u=p-1$.
 >>
 >> If $u=1$, $a$ and $b$ commute. Since every element of $G$ is of the form $a^i·b^j$, $G$ is abelian, and since $2p$ has no repeated factors, by what we saw in [[Finite Abelian Groups]], $G \cong \mathbb{Z}_{2p}$.
 >>

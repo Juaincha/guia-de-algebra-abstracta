@@ -19,7 +19,13 @@ They form a division ring $\mathbb{H}$ that is not commutative. The **conjugate*
 $$
 N(q)=q\overline{q}=a^2+b^2+c^2+d^2.
 $$
-The norm is multiplicative: $N(pq)=N(p)N(q)$. Conjugation also respects products, but reversing the order: $\overline{pq}=\overline{q}\,\overline{p}$. So $N(\overline{q})=N(q)$.
+Conjugation respects products, but reversing the order: $\overline{pq}=\overline{q}\,\overline{p}$. With that, the norm is multiplicative even though $\mathbb{H}$ is not commutative:
+
+$$
+N(pq)=pq\,\overline{pq}=p\,(q\overline{q})\,\overline{p}=p\,N(q)\,\overline{p}=N(q)\,p\overline{p}=N(p)N(q),
+$$
+
+where we used that $N(q)$ is a real number, and real numbers commute with all quaternions. Moreover, $N(\overline{q})=N(q)$, because changing the signs of $b,c,d$ does not change $a^2+b^2+c^2+d^2$.
 
 What matters to us is that an integer $n$ is a sum of four squares exactly when it is the norm of a quaternion with integer coordinates, just as, for two squares, $n$ is a sum of two squares when it is the norm of a Gaussian integer. And if $p$ and $q$ have integer coordinates, so does $pq$, because the multiplication rules only add and subtract products of coordinates.
 
@@ -94,7 +100,11 @@ For example, with $p=7$, $2^2+3^2+1=14=2·7$, and with $p=17$, $5^2+5^2+1=51=3·
 >> $$
 >> N(\alpha\overline{\beta})=N(\alpha)N(\beta)=mp·mr=m^2pr.
 >> $$
->> The coordinates of $\alpha\overline{\beta}$ are multiples of $m$: since $y_i \equiv x_i$, each coordinate of $\alpha\overline{\beta}$ is congruent modulo $m$ to the corresponding one of $\alpha\overline{\alpha}=N(\alpha)=mp$, which has coordinates $mp,0,0,0$. Hence $\alpha\overline{\beta}=m\gamma$ with $\gamma$ having integer coordinates, and
+>> The coordinates of $\alpha\overline{\beta}$ are multiples of $m$. Indeed, they are the $z_i$ of **Euler's identity**, which are sums and differences of products $x_iy_j$, and if in them we replace each $y_j$ by $x_j$, which has the same remainder modulo $m$, we get
+>> $$
+>> z_1 \equiv x_1^2+x_2^2+x_3^2+x_4^2=mp \equiv 0, \qquad z_2 \equiv x_2x_1-x_1x_2+x_4x_3-x_3x_4=0,
+>> $$
+>> and in the same way $z_3 \equiv 0$ and $z_4 \equiv 0 \pmod m$. That is, the coordinates of $\alpha\overline{\beta}$ are congruent to those of $\alpha\overline{\alpha}=N(\alpha)=mp$, which are $mp,0,0,0$. Hence $\alpha\overline{\beta}=m\gamma$ with $\gamma$ having integer coordinates, and
 >> $$
 >> m^2pr=N(m\gamma)=m^2N(\gamma),
 >> $$

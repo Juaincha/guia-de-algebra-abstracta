@@ -24,6 +24,8 @@ For example, $\mathbb{Z}$ is a subring of $\mathbb{Q}$, which is a subring of $\
 
 The even integers are not a subring, but they have a stronger property: any integer times an even number is even. This is the property that lets us form a quotient.
 
+To see why, let us think about what forming a quotient $R/I$ means: it is building a new ring in which the elements of $I$ become $0$, just as in $\mathbb{Z}_n$ the multiples of $n$ become $[0]$. If $a \in I$ becomes $0$, then, for any $r \in R$, the product $r·a$ has to become $r·0$, which is $0$ by **multiplying by zero** from [[Definition of a Ring]]. That is, $r·a$ also has to be in $I$. Similarly, if $a$ and $b$ become $0$, so does $a-b$. These two requirements are exactly the definition that follows, and in [[Quotient Rings]] we will see that they are enough.
+
 >[!definicion] Definition
 > Let $R$ be a commutative ring. An **ideal** of $R$ is a subset $I \subseteq R$ such that:
 > 1. $(I,+)$ is a subgroup of $(R,+)$.
@@ -34,6 +36,8 @@ The even integers are not a subring, but they have a stronger property: any inte
 The second condition is called **absorption**: when we multiply an element of the ideal by any element of the ring, the result stays in the ideal. It is more demanding than being closed under multiplication: $\mathbb{Z}$ is closed under multiplication inside $\mathbb{Q}$, but it is not an ideal of $\mathbb{Q}$, because $\frac{1}{2}·1=\frac{1}{2} \notin \mathbb{Z}$. On the other hand, $2\mathbb{Z}$ is an ideal of $\mathbb{Z}$: any integer times an even number is even. In a noncommutative ring we distinguish left ideals, right ideals and two-sided ideals, but in this section we work with commutative rings.
 
 Every commutative ring has at least two ideals: $\{0\}$, by **multiplying by zero**, and $R$ itself. An ideal $I$ is **proper** if $I \neq R$.
+
+An example that does not come from the integers: let $c \in \mathbb{R}$ and let $I_c$ be the set of polynomials $p \in \mathbb{R}[x]$ with $p(c)=0$. It is an additive subgroup, because $0$ vanishes at $c$ and if $p(c)=q(c)=0$, then $(p-q)(c)=0$. And it absorbs, because if $p(c)=0$ and $r$ is any polynomial, $(r·p)(c)=r(c)·p(c)=r(c)·0=0$. So $I_c$ is an ideal of $\mathbb{R}[x]$. The same holds for the functions $\mathbb{R} \to \mathbb{R}$ that vanish at a point. On the other hand, the polynomials with $p(c)=1$ do not form an ideal: they do not even contain $0$.
 
 >[!general] An ideal that contains a unit is the whole ring
 >>[!teorema] Theorem

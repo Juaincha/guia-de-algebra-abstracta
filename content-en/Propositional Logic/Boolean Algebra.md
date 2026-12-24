@@ -139,3 +139,8 @@ So set theory and propositional logic are, deep down, the same algebra: $\cup$ i
 > Using De Morgan's laws and double negation in $\mathcal{P}(X)$, prove that $(A^c \cup B)^c=A \cap B^c$, and interpret the result in terms of inclusion.
 >>[!demostracion]- Solution
 >> By **De Morgan** and **double negation**, $(A^c \cup B)^c=(A^c)^c \cap B^c=A \cap B^c$. By **forms of inclusion**, $A \subseteq B$ if and only if $A^c \cup B=X$, and, taking complements, if and only if $A \cap B^c=\emptyset$. That is, $A \subseteq B$ if and only if there is no element of $A$ outside $B$, which is the translation of $\neg(A \Rightarrow B) \equiv A \land \neg B$.
+
+>[!ejercicio] Exercise
+> Let $D_{12}=\{1,2,3,4,6,12\}$, with $a \lor b=\operatorname{lcm}(a,b)$ and $a \land b=\gcd(a,b)$, and with $0=1$ and $1=12$ as in the previous exercise. Prove that there is no operation $\neg$ that makes $D_{12}$ a Boolean algebra. What does $30$ have that $12$ doesn't?
+>>[!demostracion]- Solution
+>> A complement of $2$ would have to be some $b \in D_{12}$ with $\gcd(2,b)=1$ and $\operatorname{lcm}(2,b)=12$. The first condition forces $b$ to be odd, so $b=1$ or $b=3$. But $\operatorname{lcm}(2,1)=2$ and $\operatorname{lcm}(2,3)=6$, and neither is $12$. Hence $2$ has no complement, and the complement axiom fails, whatever $\neg$ is. The problem is the repeated factor: $12=2^2·3$, and to reach $12$ with the least common multiple we need $4$, which shares the factor $2$ with $2$. In $30=2·3·5$ no prime is repeated, and that is why every divisor has a complement.

@@ -47,7 +47,7 @@ An epimorphism says that $f$ "covers" enough of $B$ that two arrows out of $B$ a
 >>
 >> The converse implications are as in sets.
 
-In $\mathbf{Grp}$ it is also true that the monos are the injective homomorphisms, with the same argument as in $\mathbf{Set}$ using homomorphisms out of $\mathbb{Z}$, and that the epis are the surjective ones, although the latter is harder, because the image of $f$ may not be normal and we cannot take the quotient. We do not include that proof.
+In $\mathbf{Grp}$ it is also true that the monos are the injective homomorphisms, with the same argument as in $\mathbf{Set}$, replacing the set $\{\ast\}$ with $\mathbb{Z}$: if $f(a_1)=f(a_2)$, the homomorphisms $g_1,g_2: \mathbb{Z} \to A$ with $g_i(n)=a_i^n$ satisfy $f \circ g_1=f \circ g_2$, because $f(a_1^n)=f(a_1)^n=f(a_2)^n=f(a_2^n)$, so $g_1=g_2$, and evaluating at $1$, $a_1=a_2$. It is also true that the epis are the surjective ones, although the latter is harder, because the image of $f$ may not be normal and we cannot take the quotient. We do not include that proof.
 
 ## In rings, an epi that is not surjective
 
@@ -69,7 +69,7 @@ There are stronger versions, which in every category imply the previous ones.
 >[!definicion] Definition
 > An arrow $f:A \to B$ is a **split monomorphism** if it has a left inverse, $r:B \to A$ with $r \circ f=\mathrm{id}_A$, and a **split epimorphism** if it has a right inverse, $s:B \to A$ with $f \circ s=\mathrm{id}_B$.
 
-If $r \circ f=\mathrm{id}_A$ and $f \circ g_1=f \circ g_2$, applying $r$ gives $g_1=g_2$, so a split mono is mono, and the same goes for epis. These are the names for the retraction and the section of [[Split Exact Sequences]]: in a short exact sequence $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ that splits, $f$ is a split mono and $g$ a split epi. In $\mathbf{Ab}$, multiplication by $2$ from $\mathbb{Z}$ to $\mathbb{Z}$ is mono but does not split, because the sequence $0 \to \mathbb{Z} \xrightarrow{\cdot 2} \mathbb{Z} \to \mathbb{Z}_2 \to 0$ does not split.
+If $r \circ f=\mathrm{id}_A$ and $f \circ g_1=f \circ g_2$, applying $r$ gives $g_1=g_2$, so a split mono is mono, and the same goes for epis. These are the names for the retraction and the section of [[Split Exact Sequences]]: in a short exact sequence $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ that splits, $f$ is a split mono and $g$ a split epi. In $\mathbf{Ab}$, multiplication by $2$ from $\mathbb{Z}$ to $\mathbb{Z}$ is mono, because it is injective, but it does not split: a left inverse $r: \mathbb{Z} \to \mathbb{Z}$ would satisfy $r(2)=1$, but $r(2)=r(1)+r(1)=2r(1)$ is even. It is the same reason why the sequence $0 \to \mathbb{Z} \xrightarrow{\cdot 2} \mathbb{Z} \to \mathbb{Z}_2 \to 0$ does not split.
 
 >[!general] A split epi that is mono is an isomorphism
 >>[!teorema] Theorem

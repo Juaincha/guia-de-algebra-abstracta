@@ -72,6 +72,14 @@ For example, with $p=13$, $n=6!=720=55·13+5$, and $5^2=25=2·13-1 \equiv -1 \pm
 
 Fermat stated this theorem in 1640, and the first published proof is due to Euler, more than a hundred years later. With the Gaussian integers it fits in a few lines. For example, $13=9+4=(3+2i)(3-2i)$ and $29=25+4=(5+2i)(5-2i)$. In [[Sums of Two Squares]] we use the same idea to see which arbitrary integers are sums of two squares, and in how many ways.
 
+## How to Find the Two Squares
+
+The proof of Fermat's theorem says that $a+bi$ exists, but not how to find it. The Euclidean algorithm from [[Euclidean Domains]] computes it: $a+bi$ is a greatest common divisor of $p$ and $n+i$, where $n$ is the number from **a square root of minus one**.
+
+Let us see why. Let $d$ be a greatest common divisor of $p$ and $n+i$, which exists and is a combination of both by **Bézout's identity in a PID** from [[Principal Ideal Domains]]. Since $d \mid p$, $N(d)$ divides $N(p)=p^2$, so $N(d)$ is $1$, $p$ or $p^2$. If it were $p^2$, $d$ would be an associate of $p$, and $p$ would divide $n+i$, which we saw is false. If it were $1$, $d$ would be a unit, and there would exist $r,s$ with $1=r·p+s·(n+i)$. Multiplying by $n-i$, $n-i=r·p·(n-i)+s·(n^2+1)$, and since $p$ divides $n^2+1$, $p$ would divide $n-i$, which is also false. Hence $N(d)=p$, and if $d=a+bi$, then $p=a^2+b^2$.
+
+**Example.** With $p=13$ we saw that $n=5$ satisfies $5^2 \equiv -1 \pmod{13}$. We divide $13$ by $5+i$: $\frac{13}{5+i}=\frac{13(5-i)}{26}=2.5-0.5i$, and rounding, $q=2$, with remainder $13-2(5+i)=3-2i$. Then $\frac{5+i}{3-2i}=\frac{(5+i)(3+2i)}{13}=\frac{13+13i}{13}=1+i$, exactly. The last remainder other than $0$ is $3-2i$, and indeed $13=3^2+2^2$.
+
 ## All the Gaussian Primes
 
 >[!general] Classification of the Gaussian primes

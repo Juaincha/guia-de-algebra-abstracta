@@ -35,6 +35,10 @@ We say "collection" and not "set" because, for example, there is no set of all s
 
 The last two examples show that arrows need not be functions.
 
+For something to be a category, all four pieces have to be checked, and it is easy for one of them to fail. Two non-examples:
+- **The integers with the strict order.** If we put an arrow $a \to b$ when $a<b$, composition exists, because $a<b$ and $b<c$ give $a<c$. But there are no identities: we would need an arrow $a \to a$, that is, $a<a$, which is false. That is why the example of ordered sets uses $\leq$ and not $<$.
+- **Groups with the homomorphisms that are not isomorphisms.** There are no identities here either, because $\mathrm{id}_G$ is an isomorphism. Moreover, composition can leave the collection: the inclusion $i: \mathbb{Z} \to \mathbb{Z} \times \mathbb{Z}$, $i(n)=(n,0)$, and the projection $p: \mathbb{Z} \times \mathbb{Z} \to \mathbb{Z}$, $p(m,n)=m$, are not isomorphisms, but $p \circ i=\mathrm{id}_{\mathbb{Z}}$ is.
+
 ## Isomorphisms
 
 >[!definicion] Definition

@@ -40,6 +40,12 @@ The first piece satisfies $A\frac{v+Av}{2}=\frac{Av+v}{2}$, so it is $0$ or an e
 
 If $\rho$ is a representation and $g$ has order $m$, then $\rho(g)^m=\rho(g^m)=I$, and the theorem applies to $\rho(g)$.
 
+**Example.** In the triangle representation from [[Definition of a Representation]], the rotation $\rho(r)$ satisfies $\rho(r)^3=I$, so its eigenvalues are cube roots of unity. Over $\mathbb{R}$ it has no eigenvectors, because it turns every vector in the plane by $120^\circ$, but over $\mathbb{C}$ it does. With $\omega=e^{2\pi i/3}=-\frac{1}{2}+\frac{\sqrt{3}}{2}i$,
+$$
+\rho(r)\begin{pmatrix} 1 \\ -i \end{pmatrix}=\begin{pmatrix} -\tfrac{1}{2}+\tfrac{\sqrt{3}}{2}i \\ \tfrac{\sqrt{3}}{2}+\tfrac{1}{2}i \end{pmatrix}=\omega\begin{pmatrix} 1 \\ -i \end{pmatrix}, \qquad \rho(r)\begin{pmatrix} 1 \\ i \end{pmatrix}=\omega^2\begin{pmatrix} 1 \\ i \end{pmatrix},
+$$
+where the second computation is the first with everything conjugated, because $\rho(r)$ has real entries. In the basis $(1,-i)$, $(1,i)$, the rotation is the diagonal matrix with $\omega$ and $\omega^2$, and its trace is $\omega+\omega^2=-1$, the same as that of $\rho(r)$ in the original basis. That is why it pays to work over $\mathbb{C}$: there every matrix $\rho(g)$ can be diagonalized.
+
 ## The Character
 
 >[!definicion] Definition

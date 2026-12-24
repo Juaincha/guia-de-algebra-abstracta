@@ -47,6 +47,19 @@ In the language of rings, $e_1=[v·n]_{mn}$ and $e_2=[u·m]_{mn}$ are the elemen
 
 **Example.** Let us look for $x$ with $x \equiv 2 \pmod 3$ and $x \equiv 3 \pmod 5$. First we need to find $u$ and $v$ with $3u+5v=1$. With small numbers, trial is enough: the multiples of $3$ are $3,6,9,\dots$, and $6$ is one more than $5$, so $2·3+(-1)·5=1$, with $u=2$ and $v=-1$. With large numbers we use the Euclidean algorithm, which is explained in [[Euclidean Domains]]. Then $x=3·2·3+2·(-1)·5=18-10=8$. Indeed, $8=2·3+2$ and $8=1·5+3$, and in the figure, $8$ is in row $2$ and column $3$. The other solutions are $8+15k$.
 
+## More Than Two Congruences
+
+The original problem in the *Sunzi Suanjing* asks for a number that leaves remainder $2$ when divided by $3$, remainder $3$ when divided by $5$ and remainder $2$ when divided by $7$. These are three congruences, and they are solved two at a time. By the previous example, the first two are equivalent to $x \equiv 8 \pmod{15}$, that is, $x=8+15k$. Since $\gcd(15,7)=1$, we can apply the theorem again, now with $15$ and $7$: we look for $k$ with $8+15k \equiv 2 \pmod 7$. Since $15=2·7+1 \equiv 1$ and $8 \equiv 1$, this is $1+k \equiv 2$, so $k \equiv 1 \pmod 7$. Hence $x=8+15=23$, and the solutions are $23+105k$. Indeed, $23=7·3+2=4·5+3=3·7+2$.
+
+In general, the same argument gives the theorem for several moduli.
+
+>[!general] Chinese Remainder Theorem for several moduli
+>>[!teorema] Theorem
+>> Let $n_1,\dots,n_r \in \mathbb{N}$ with $\gcd(n_i,n_j)=1$ for all $i \neq j$, and let $n=n_1 \cdots n_r$. Then $\mathbb{Z}_n \cong \mathbb{Z}_{n_1} \times \cdots \times \mathbb{Z}_{n_r}$ as rings, via $[a]_n \mapsto ([a]_{n_1},\dots,[a]_{n_r})$.
+>
+>>[!demostracion] Proof
+>> By induction on $r$. For $r=1$ there is nothing to prove. Let $r \geq 2$ and let $m=n_1 \cdots n_{r-1}$. First, $\gcd(m,n_r)=1$: if a prime $p$ divided $m$ and $n_r$, by **Euclid's lemma** from [[Cyclic Groups]] it would divide some $n_i$ with $i<r$, and then $p$ would divide $n_i$ and $n_r$, which are coprime. By the **Chinese remainder theorem**, $\mathbb{Z}_n \cong \mathbb{Z}_m \times \mathbb{Z}_{n_r}$, via $[a]_n \mapsto ([a]_m,[a]_{n_r})$. By the induction hypothesis, $\mathbb{Z}_m \cong \mathbb{Z}_{n_1} \times \cdots \times \mathbb{Z}_{n_{r-1}}$, via $[a]_m \mapsto ([a]_{n_1},\dots,[a]_{n_{r-1}})$. Combining the two isomorphisms, which act componentwise, we get the isomorphism in the statement.
+
 ## The Units
 
 A ring isomorphism sends units to units, and in a product, $(a,b)$ is a unit if and only if $a$ and $b$ are, because $(a,b)·(c,d)=(1,1)$ means $a·c=1$ and $b·d=1$. Therefore:
@@ -58,7 +71,7 @@ A ring isomorphism sends units to units, and in a product, $(a,b)$ is a unit if 
 >>[!demostracion] Proof
 >> Let $\varphi$ be the isomorphism of the **Chinese remainder theorem**. If $u$ is a unit with inverse $v$, then $\varphi(u)·\varphi(v)=\varphi(1)=(1,1)$, so $\varphi(u)$ is a unit, and the same holds for $\varphi^{-1}$. So $\varphi$ restricts to a bijection between $\mathbb{Z}_{mn}^\times$ and the units of $\mathbb{Z}_m \times \mathbb{Z}_n$, which respects multiplication. By the above, the units of the product are $\mathbb{Z}_m^\times \times \mathbb{Z}_n^\times$.
 
-For example, $\mathbb{Z}_3$ has $2$ units and $\mathbb{Z}_5$ has $4$, so $\mathbb{Z}_{15}$ has $8$: they are $1,2,4,7,8,11,13,14$, the numbers between $1$ and $14$ that are coprime to $15$.
+For example, $\mathbb{Z}_3$ has $2$ units and $\mathbb{Z}_5$ has $4$, so $\mathbb{Z}_{15}$ has $8$: they are $1,2,4,7,8,11,13,14$, the numbers between $1$ and $14$ that are coprime to $15$. With **Euler's $\varphi$ function** from [[Fermat's and Euler's Theorems]], which counts the units of $\mathbb{Z}_n$, the theorem says that $\varphi(mn)=\varphi(m)\varphi(n)$ when $\gcd(m,n)=1$. For example, $\varphi(15)=\varphi(3)\varphi(5)=2·4=8$.
 
 ## Exercises
 

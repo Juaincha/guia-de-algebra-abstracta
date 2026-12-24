@@ -15,12 +15,35 @@ In [[Homomorphisms and Isomorphisms]] we saw that a group homomorphism is a func
 
 By the first condition, $\varphi$ is a homomorphism from $(R,+)$ to $(S,+)$, so, by the **properties of homomorphisms**, $\varphi(0)=0$ and $\varphi(-a)=-\varphi(a)$. The third condition does not follow from the other two: the function $\varphi: \mathbb{Z} \to \mathbb{Z} \times \mathbb{Z}$ with $\varphi(n)=(n,0)$ respects addition and multiplication, but $\varphi(1)=(1,0)$ is not the identity $(1,1)$.
 
+Respecting addition is not enough either. The function $f: \mathbb{Z} \to \mathbb{Z}$, $f(a)=2a$, is a homomorphism of additive groups, but not of rings: $f(2·3)=12$, while $f(2)·f(3)=4·6=24$, and moreover $f(1)=2 \neq 1$. Multiplication is a strong restriction, and that is why there are far fewer ring homomorphisms than group homomorphisms, as the theorem in the next section shows.
+
+A ring isomorphism is a renaming: if $\varphi: R \to S$ is an isomorphism, the addition and multiplication tables of $S$ are those of $R$ with each $a$ replaced by $\varphi(a)$. That is why two isomorphic rings have the same algebraic properties: if one is a domain or a field, so is the other, and $\varphi$ sends units to units, because $a·b=1$ implies $\varphi(a)·\varphi(b)=\varphi(1)=1$.
+
 ## Examples
 
 - **Reduction modulo $n$.** The function $\pi: \mathbb{Z} \to \mathbb{Z}_n$, $\pi(a)=[a]$, is a ring homomorphism, because $[a+b]=[a]+[b]$, $[a·b]=[a]·[b]$ and $\pi(1)=[1]$.
 - **The projection onto the quotient.** More generally, if $I \trianglelefteq R$, the function $\pi: R \to R/I$, $\pi(a)=a+I$, is a ring homomorphism, by the definition of the operations in [[Quotient Rings]].
 - **Evaluating a polynomial.** Let $c \in \mathbb{R}$. The function $\mathrm{ev}_c: \mathbb{R}[x] \to \mathbb{R}$ that sends each polynomial $p$ to its value $p(c)$ is a ring homomorphism, because the value at $c$ of a sum or a product of polynomials is the sum or the product of the values, and the constant polynomial $1$ has value $1$. For example, with $p=x+1$, $q=x-1$ and $c=2$: $pq=x^2-1$ has value $3$ at $2$, which is $p(2)·q(2)=3·1$.
 - **Complex conjugation.** The function $\mathbb{C} \to \mathbb{C}$, $z \mapsto \overline{z}$, is a ring isomorphism, because $\overline{z+w}=\overline{z}+\overline{w}$, $\overline{zw}=\overline{z}·\overline{w}$ and $\overline{1}=1$.
+
+## The Homomorphism Out of Z
+
+For $n \in \mathbb{N}$ and $a$ in a ring $S$, we write $n·a=a+\cdots+a$, with $n$ terms, $0·a=0$ and $(-n)·a=-(n·a)$, as in the additive notation of [[Additive Group of Integers mod n]]. For example, in $\mathbb{Z}_6$, $4·[1]=[4]$, and in $M_2(\mathbb{R})$, $3·I=\begin{pmatrix} 3 & 0 \\ 0 & 3 \end{pmatrix}$.
+
+>[!general] The unique homomorphism out of Z
+>>[!teorema] Theorem
+>> Let $S$ be a ring. There exists a unique ring homomorphism $\mathbb{Z} \to S$, which is $n \mapsto n·1$.
+>
+>>[!demostracion] Proof
+>> _Uniqueness._ Let $\varphi: \mathbb{Z} \to S$ be a homomorphism. Since $\varphi(1)=1$ and $\varphi$ respects addition, for $n \in \mathbb{N}$, $\varphi(n)=\varphi(1+\cdots+1)=\varphi(1)+\cdots+\varphi(1)=n·1$. Also, $\varphi(0)=0$ and $\varphi(-n)=-\varphi(n)=(-n)·1$. So $\varphi$ is forced to be $n \mapsto n·1$.
+>>
+>> _Existence._ The function $n \mapsto n·1$ respects addition, because $(m+n)·1=m·1+n·1$, which is the **sum of integer exponents** from [[Basic Properties]] written in additive notation. It sends $1$ to $1$. For the product, if $m,n \geq 0$, by distributivity,
+>> $$
+>> (m·1)·(n·1)=(1+\cdots+1)·(1+\cdots+1)=\underbrace{1·1+\cdots+1·1}_{mn \text{ terms}}=(mn)·1,
+>> $$
+>> and if one of them is negative, we use the **rules of signs** from [[Definition of a Ring]]: for example, $((-m)·1)·(n·1)=-((m·1)·(n·1))=-((mn)·1)=(-mn)·1$.
+
+For example, the only homomorphism $\mathbb{Z} \to \mathbb{Z}_n$ is reduction modulo $n$, because $a·[1]=[a]$. This homomorphism is the one that defines the characteristic of a field, in [[Characteristic and Prime Field]].
 
 ## The Kernel Is an Ideal
 

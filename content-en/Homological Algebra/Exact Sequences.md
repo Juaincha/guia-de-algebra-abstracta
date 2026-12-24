@@ -22,6 +22,14 @@ The module $0$, with a single element, shows up a lot at the ends. There is a un
 - $0 \to A \xrightarrow{f} B$ is exact if and only if $\ker f=\{0\}$, that is, if $f$ is **injective**.
 - $B \xrightarrow{g} C \to 0$ is exact if and only if $\mathrm{Im}\,g=C$, that is, if $g$ is **surjective**.
 
+Putting the two together, $0 \to A \xrightarrow{f} B \to 0$ is exact if and only if $f$ is an **isomorphism**, and $0 \to A \to 0$ is exact if and only if $A=0$. So a statement like "$f$ is injective and $g$ is surjective" can be written as a single exact sequence, and that is why this language is used so much: many different conditions become a single kind of statement.
+
+**A non-example.** The sequence
+$$
+\mathbb{Z} \xrightarrow{\ \cdot 2\ } \mathbb{Z} \xrightarrow{\ \pi\ } \mathbb{Z}_4,
+$$
+with $\pi$ the reduction modulo $4$, is **not** exact at the middle $\mathbb{Z}$. The image of the first arrow is $2\mathbb{Z}$ and the kernel of the second is $4\mathbb{Z}$. One of the two inclusions holds, $4\mathbb{Z} \subseteq 2\mathbb{Z}$: everything that vanishes in $\mathbb{Z}_4$ comes from the first arrow. The other fails: $2$ is in the image of multiplication by $2$, and $\pi(2)=2 \neq 0$, so not even $\pi \circ (\cdot 2)=0$ holds. To fix it we have to change one of the two arrows: with the reduction modulo $2$ instead of modulo $4$, or with multiplication by $4$ instead of by $2$, the sequence is exact.
+
 ## Short exact sequences
 
 >[!definicion] Definition

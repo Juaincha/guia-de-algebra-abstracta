@@ -17,6 +17,8 @@ Several familiar functors are representable:
 
 ## The Yoneda lemma
 
+Given two functors $F,G: \mathcal{C} \to \mathcal{D}$, we write $\mathrm{Nat}(F,G)$ for the set of [[Natural Transformations|natural transformations]] $F \Rightarrow G$. The lemma answers a concrete question: how many natural transformations are there from $\mathrm{Hom}(A,-)$ to another functor $F$, and how can they be described?
+
 >[!general] Yoneda Lemma
 >>[!teorema] Theorem
 >> Let $F: \mathcal{C} \to \mathbf{Set}$ be a functor and $A$ an object of $\mathcal{C}$. The function
@@ -39,6 +41,12 @@ Several familiar functors are representable:
 >> which is the naturality condition. And $\eta_A(\mathrm{id}_A)=F(\mathrm{id}_A)(u)=u$. Hence $\Phi$ is surjective.
 
 The idea is that the identity $\mathrm{id}_A$ is a "universal" element of $\mathrm{Hom}(A,A)$: every arrow $\varphi: A \to X$ is obtained from it by applying $\varphi_*$, so it is enough to know where it goes.
+
+**An example: natural operations on rings.** Let $U: \mathbf{Ring} \to \mathbf{Set}$ be the forgetful functor, which is represented by $\mathbb{Z}[x]$. A natural transformation $\eta: U \Rightarrow U$ is an "operation" that gives, in each ring $R$, a function $\eta_R: R \to R$, compatible with all homomorphisms: $\eta_S(\varphi(a))=\varphi(\eta_R(a))$ for every $\varphi: R \to S$. For example, $a \mapsto a^2+3a$ is one, because homomorphisms respect sums and products. The lemma says there are no others: all of them have the form $a \mapsto p(a)$ with $p \in \mathbb{Z}[x]$. The proof, in this case, is the proof of the lemma. Let $p=\eta_{\mathbb{Z}[x]}(x)$, the image of the variable in the polynomial ring. Given $a \in R$, let $\varphi_a: \mathbb{Z}[x] \to R$ be the evaluation homomorphism, with $\varphi_a(x)=a$. Naturality for $\varphi_a$ gives
+$$
+\eta_R(a)=\eta_R(\varphi_a(x))=\varphi_a\big(\eta_{\mathbb{Z}[x]}(x)\big)=\varphi_a(p)=p(a).
+$$
+So an operation that works the same way in every ring is determined by what it does to the variable $x$ in the "most general" ring $\mathbb{Z}[x]$, which plays the role of $\mathrm{id}_A$. That is why, for example, there is no natural operation that is $a \mapsto |a|$ on $\mathbb{R}$: it would have to be $a \mapsto p(a)$ for some polynomial $p$, and then $p(a)=a$ for infinitely many $a>0$ and $p(a)=-a$ for infinitely many $a<0$, which forces $p=x$ and $p=-x$ at the same time.
 
 ## Consequence: an object is its arrows
 

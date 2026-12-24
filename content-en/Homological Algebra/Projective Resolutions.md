@@ -64,6 +64,22 @@ $$
 $$
 It is exact at every place, because the kernel and the image of multiplication by $2$ are both $\{0,2\}$. This resolution never ends: over $\mathbb{Z}_4$, the relations among relations never run out.
 
+![[homologica-resolucion-z4.svg|Four columns of dots: three copies of Z4 with the elements 0, 1, 2 and 3, and one copy of Z2 with 0 and 1. Blue arrows take each element of a Z4 to its double in the next one, and orange arrows take each element of the last Z4 to its remainder modulo 2. In each Z4, 0 and 2 are in turquoise|640]]
+
+*The blue arrows multiply by $2$ and the orange ones reduce modulo $2$. In each $\mathbb{Z}_4$, the turquoise elements, $0$ and $2$, are both the ones that arrive from the left and the ones that the next arrow sends to $0$: that is why the sequence is exact everywhere.*
+
+The difference with $\mathbb{Z}_n$ over $\mathbb{Z}$ lies in the first kernel. Over $\mathbb{Z}$, the kernel of the reduction, $n\mathbb{Z}$, is free, and the resolution stops. Over $\mathbb{Z}_4$, the kernel $\{0,2\}$ is a copy of $\mathbb{Z}_2$, the same module we started with, and that is why the process repeats in the same way at every step.
+
+## Why we delete the module
+
+A resolution is exact, so its homology is $0$ everywhere and tells us nothing. What we use is the complex left over when we **delete** $M$:
+$$
+\cdots \to P_2 \xrightarrow{\ d_2\ } P_1 \xrightarrow{\ d_1\ } P_0 \to 0.
+$$
+This complex is no longer exact at $P_0$, and its homology there is $P_0/\mathrm{Im}\,d_1=P_0/\ker \varepsilon \cong M$, by the first isomorphism theorem applied to $\varepsilon$, which is surjective. At the other places it is still $0$. So the deleted complex is made only of projectives and still "remembers" $M$: all the information about $M$ is in its homology at $P_0$. The strategy of [[The Ext Functors]] and [[The Tor Functors]] is to apply $\mathrm{Hom}$ or the tensor product to this complex, which has the advantage of being made of well-behaved modules, and to look at the homology that appears.
+
+For example, with the resolution of $\mathbb{Z}_n$ over $\mathbb{Z}$, the deleted complex is $0 \to \mathbb{Z} \xrightarrow{\cdot n} \mathbb{Z} \to 0$, whose homology is $0$ at the first place and $\mathbb{Z}/n\mathbb{Z}=\mathbb{Z}_n$ at the second.
+
 A module has many different resolutions. The remarkable fact, which we use in [[The Ext Functors]] and in [[The Tor Functors]] without proving it, is that the homology obtained by applying $\mathrm{Hom}$ or the tensor product to them does not depend on the chosen resolution.
 
 ## Exercises

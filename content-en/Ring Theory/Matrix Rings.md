@@ -44,6 +44,12 @@ With this rule, the differences from commutative rings are immediately visible:
 
 The units of $M_n(K)$, with $K$ a field, are the invertible matrices, and they form a group under multiplication, the **general linear group** $GL_n(K)$. From linear algebra we know that a matrix is invertible if and only if its determinant is not $0$, and that if $AB=I$ then also $BA=I$. This last property seems obvious, but it depends on the matrices being finite: in more general noncommutative rings an element can have an inverse on one side and not on the other.
 
+The matrices that are not invertible, on the other hand, are zero divisors. If $A \neq 0$ has determinant $0$, from linear algebra we know that there is a column vector $v \neq 0$ with $Av=0$. Let $B$ be the matrix whose $n$ columns are all equal to $v$. Then $B \neq 0$, and each column of $AB$ is $Av=0$, so $AB=0$. For example,
+$$
+\begin{pmatrix} 1 & 2 \\ 2 & 4 \end{pmatrix}\begin{pmatrix} 2 & 2 \\ -1 & -1 \end{pmatrix}=\begin{pmatrix} 0 & 0 \\ 0 & 0 \end{pmatrix}.
+$$
+So in $M_n(K)$ every matrix other than $0$ is either a unit or a zero divisor, just as in the finite commutative rings of [[Integral Domains and Fields]]. The difference is that in $M_n(K)$ the element $B$ that annihilates $A$ may have to go on a specific side: $E_{12}E_{11}=0$, but $E_{11}E_{12}=E_{12} \neq 0$.
+
 **An inverse on only one side.** Let $V$ be the vector space of real sequences $(x_1,x_2,x_3,\dots)$, and let $\mathrm{End}(V)$ be the set of linear maps $V \to V$, with the sum of functions and composition as the product. It is a ring, by the same computation as for matrices. Let
 $$
 D(x_1,x_2,x_3,\dots)=(0,x_1,x_2,\dots), \qquad T(x_1,x_2,x_3,\dots)=(x_2,x_3,x_4,\dots),

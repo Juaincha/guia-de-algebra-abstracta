@@ -16,9 +16,11 @@ In other words: any assignment of the elements of $S$ to elements of $X$ extends
 
 **Polynomial rings.** In $\mathbf{Ring}$, the ring $\mathbb{Z}[x_1,\dots,x_n]$ is the free ring on $\{x_1,\dots,x_n\}$: given elements $a_1,\dots,a_n$ of a ring $R$, the only homomorphism $\mathbb{Z}[x_1,\dots,x_n] \to R$ that sends each $x_i$ to $a_i$ is **evaluating** at $(a_1,\dots,a_n)$, as in [[Hilbert's Basis Theorem]]. It is unique because a ring homomorphism sends $1$ to $1$, and therefore it is determined on the integers, on the variables, and on their sums and products.
 
-**Free groups.** In $\mathbf{Grp}$ there are free objects too. The free group on $S$ consists of the **reduced words** in the letters $s$ and $s^{-1}$, with $s \in S$: finite sequences in which $s$ never appears next to $s^{-1}$. They are multiplied by putting them together and canceling the pairs $ss^{-1}$ and $s^{-1}s$ that end up adjacent. For example, with $S=\{a,b\}$, $(ab^{-1})·(ba)=ab^{-1}ba=aa$, and $(ab)·(b^{-1}a^{-1})$ is the empty word, the identity. Its universal property says that, choosing any pair of elements $x,y$ of a group $X$, there is a unique homomorphism that sends $a \mapsto x$ and $b \mapsto y$: the one that replaces each letter by its image, like $ab^{-1} \mapsto xy^{-1}$. The free group on one element is isomorphic to $\mathbb{Z}$, and on two elements it is no longer abelian.
+**Free groups.** In $\mathbf{Grp}$ there are free objects too. The free group on $S$ consists of the **reduced words** in the letters $s$ and $s^{-1}$, with $s \in S$: finite sequences in which $s$ never appears next to $s^{-1}$. They are multiplied by putting them together and canceling the pairs $ss^{-1}$ and $s^{-1}s$ that end up adjacent. For example, with $S=\{a,b\}$, $(ab^{-1})·(ba)=ab^{-1}ba=aa$, and $(ab)·(b^{-1}a^{-1})$ is the empty word, the identity. Its universal property says that, choosing any pair of elements $x,y$ of a group $X$, there is a unique homomorphism that sends $a \mapsto x$ and $b \mapsto y$: the one that replaces each letter by its image, like $ab^{-1} \mapsto xy^{-1}$. The free group on one element is isomorphic to $\mathbb{Z}$, and on two elements it is no longer abelian. That this multiplication is well defined and associative is not obvious, because cancellations can be done in different orders; it is proved carefully in [[Free Groups]].
 
 **Abelian groups.** In $\mathbf{Ab}$, the free group on $S$ is the free $\mathbb{Z}$-module $\mathbb{Z}^S$. For example, the free abelian group on two elements is $\mathbb{Z}^2$.
+
+**A non-example: fields.** In the category of fields, with field homomorphisms, there is no free field on one element $s$. If there were one, the function $s \mapsto 0$ would extend to field homomorphisms $F(\{s\}) \to \mathbb{Q}$ and $F(\{s\}) \to \mathbb{Z}_2$. But a field homomorphism respects the characteristic, by [[Characteristic and Prime Field]], so $F(\{s\})$ would have characteristic $0$ and $2$ at the same time. One way to think about it: groups, rings and modules are defined by equations that hold for all elements, and that is what allows their free objects to be built from words or polynomials; fields ask for inverses only of the nonzero elements, and that construction no longer works.
 
 ## Adjunctions
 
@@ -32,6 +34,8 @@ The arrows **out of** the free object correspond to the functions **out of** the
 
 >[!definicion] Definition
 > Two functors $F: \mathcal{D} \to \mathcal{C}$ and $U: \mathcal{C} \to \mathcal{D}$ are **adjoint**, with $F$ left adjoint to $U$, if for every $S$ in $\mathcal{D}$ and $X$ in $\mathcal{C}$ there is a bijection $\mathrm{Hom}_{\mathcal{C}}(F(S),X) \cong \mathrm{Hom}_{\mathcal{D}}(S,U(X))$ that is natural in $S$ and in $X$.
+
+Being **natural in $X$** means that, for an arrow $k: X \to Y$, composing with $k$ on the left-hand side corresponds to composing with $U(k)$ on the right-hand side; and **natural in $S$**, that for $u: S' \to S$, composing with $F(u)$ on the left corresponds to composing with $u$ on the right. In words: the bijection does not depend on what things are called, and it can be carried along any arrow.
 
 >[!general] Free is left adjoint to forgetful
 >>[!teorema] Theorem

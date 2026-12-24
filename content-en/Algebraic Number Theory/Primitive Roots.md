@@ -47,7 +47,13 @@ To see whether $g$ is a primitive root, we do not need to compute all $p-1$ powe
 >>[!demostracion] Proof
 >> Let $m$ be the order of $g$, which divides $p-1$. If $m=p-1$, no exponent smaller than $p-1$ gives $1$, in particular none of the $\frac{p-1}{q}$. If $m<p-1$, the quotient $\frac{p-1}{m}>1$ has some prime factor $q$, and then $m$ divides $\frac{p-1}{q}$, so $g^{(p-1)/q} \equiv 1$.
 
-**Example.** For $p=23$, $p-1=22=2·11$. It is enough to check $g^{11}$ and $g^2$. With $g=5$: $5^2=25 \equiv 2$, and $5^{11} \equiv -1$, which is computed by repeated squaring. Neither is $1$, so $5$ is a primitive root modulo $23$. With $g=2$, on the other hand, $2^{11}=2048=89·23+1 \equiv 1$, so $2$ is not one.
+**Example.** For $p=23$, $p-1=22=2·11$. It is enough to check $g^{11}$ and $g^2$. With $g=5$: $5^2=25 \equiv 2$, and for $5^{11}$ there is no need to compute eleven products. Squaring over and over, $5^2 \equiv 2$, $5^4 \equiv 4$ and $5^8 \equiv 16$, and since $11=8+2+1$,
+
+$$
+5^{11}=5^8·5^2·5 \equiv 16·2·5=160=6·23+22 \equiv -1 \pmod{23}.
+$$
+
+This method of **repeated squaring** computes $g^k$ with about $2\log_2 k$ multiplications, instead of $k$. Neither is $1$, so $5$ is a primitive root modulo $23$. With $g=2$, on the other hand, $2^{11}=2048=89·23+1 \equiv 1$, so $2$ is not one.
 
 ## Indices
 
@@ -62,7 +68,15 @@ $$
 $$
 In other words, $a \mapsto \mathrm{ind}_g(a)$ is an isomorphism from $\mathbb{Z}_p^\times$ to $\mathbb{Z}_{p-1}$, the one that exists by the **classification of cyclic groups**.
 
-With indices, a power equation becomes linear.
+**Example.** Modulo $7$, with $g=3$, the powers $3^0,3^1,\dots,3^5$ are $1,3,2,6,4,5$, and that gives the table of indices:
+
+| $a$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+| --- | --- | --- | --- | --- | --- | --- |
+| $\mathrm{ind}_3(a)$ | $0$ | $2$ | $1$ | $4$ | $5$ | $3$ |
+
+For example, $\mathrm{ind}_3(2·5)=\mathrm{ind}_3(3)=1$, and $\mathrm{ind}_3(2)+\mathrm{ind}_3(5)=2+5=7 \equiv 1 \pmod 6$. It is like multiplying with a table of logarithms: we add the indices and read the result in the table.
+
+With indices, a power equation becomes linear. For example, to solve $x^3 \equiv 6 \pmod 7$, we write $x \equiv 3^y$. Since $\mathrm{ind}_3(6)=3$, the equation is $3y \equiv 3 \pmod 6$, that is, $y$ odd: $y=1,3,5$, which give $x=3$, $x=6$ and $x=5$. Check: $3^3=27 \equiv 6$, $6^3=216 \equiv 6$ and $5^3=125 \equiv 6 \pmod 7$. The next theorem does this in general.
 
 >[!general] Power equations modulo p
 >>[!teorema] Theorem
@@ -83,6 +97,8 @@ With $k=2$, $d=2$ and the theorem says that $a$ is a square if and only if $a^{(
 ## Cryptography
 
 Computing $g^k$ modulo $p$ is fast, by repeated squaring. The inverse problem, finding $k$ from $g^k$, is the discrete logarithm, and for primes with hundreds of digits no fast method is known. That difference is the basis of the Diffie–Hellman key exchange: two people secretly choose exponents $x$ and $y$, send each other $g^x$ and $g^y$ over a public channel, and each computes $g^{xy}$ with their own exponent, while someone listening cannot do so.
+
+With small numbers, to see the mechanism: let $p=23$ and $g=5$, the primitive root from before. One person chooses $x=6$ and sends $5^6 \equiv 8$; the other chooses $y=15$ and sends $5^{15} \equiv 19$. The first computes $19^6 \equiv 2$ and the second $8^{15} \equiv 2$: both obtain $g^{xy}=5^{90} \equiv 2 \pmod{23}$, because $(g^y)^x=(g^x)^y$. Someone listening knows $8$ and $19$, but to get the $2$ they need $x$ or $y$, that is, a discrete logarithm. With $p=23$ this can be done by trial; with a prime of hundreds of digits, it cannot.
 
 ## Exercises
 

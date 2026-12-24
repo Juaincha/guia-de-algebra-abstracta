@@ -26,7 +26,7 @@ That is, each coordinate is operated on with the operation of its own group, wit
 
 ## The order of a pair
 
-To compute the order of a pair, we will use the **least common multiple**: $\operatorname{lcm}(m,n)$ is the smallest natural number that is a multiple of both $m$ and $n$, and an integer is a multiple of both $m$ and $n$ if and only if it is a multiple of $\operatorname{lcm}(m,n)$. We will also accept the arithmetic fact $\operatorname{lcm}(m,n)·\gcd(m,n)=mn$.
+To compute the order of a pair, we will use the **least common multiple** from [[Greatest Common Divisor]]: $\operatorname{lcm}(m,n)$ is the smallest natural number that is a multiple of both $m$ and $n$. We need two facts about it. The first is that an integer $k$ is a multiple of both $m$ and $n$ if and only if it is a multiple of $L=\operatorname{lcm}(m,n)$. If $k$ is a multiple of $L$, it is a multiple of $m$ and $n$, because $L$ is. Conversely, if $k$ is a multiple of $m$ and $n$, by the division algorithm, $k=qL+r$ with $0 \leq r<L$. Since $k$ and $qL$ are multiples of $m$ and $n$, so is their difference $r$, and since $L$ is the smallest natural number with that property, $r$ cannot be a natural number, so $r=0$. The second fact is that $\operatorname{lcm}(m,n)·\gcd(m,n)=mn$, which is proved in an exercise in [[Greatest Common Divisor]].
 
 >[!general] Order of a pair
 >>[!teorema] Theorem
@@ -57,7 +57,7 @@ For example, $\mathbb{Z}_2 \times \mathbb{Z}_3 \cong \mathbb{Z}_6$, because $\gc
 
 *In $\mathbb{Z}_2 \times \mathbb{Z}_3$, adding $([1],[1])$ over and over passes through all six elements before returning to $([0],[0])$. Since $([1],[1])$ has order $6$, the group is cyclic and isomorphic to $\mathbb{Z}_6$.*
 
-In [[Finite Abelian Groups]] we will see that every finite abelian group is a product of cyclic groups like these. And in [[Chinese Remainder Theorem]] we will see that, when $\gcd(m,n)=1$, the isomorphism $\mathbb{Z}_{mn} \cong \mathbb{Z}_m \times \mathbb{Z}_n$ also respects multiplication.
+Inside $G \times H$ there are copies of the two factors: $\{(g,e_H) \mid g \in G\}$, which behaves like $G$, and $\{(e_G,h) \mid h \in H\}$, which behaves like $H$. An element of one copy commutes with one of the other, and every pair can be written in a unique way as a product of one element from each: $(g,h)=(g,e_H)(e_G,h)$. In $\mathbb{Z}_6 \cong \mathbb{Z}_2 \times \mathbb{Z}_3$, those copies correspond to the subgroups $\langle [3] \rangle=\{[0],[3]\}$ and $\langle [2] \rangle=\{[0],[2],[4]\}$, and indeed every element of $\mathbb{Z}_6$ is, in a unique way, the sum of one from each. For example, $[1]=[3]+[4]$ and $[5]=[3]+[2]$. In [[Finite Abelian Groups]] we use this idea to recognize direct products inside an abelian group, and we prove that every finite abelian group is a product of cyclic groups like these. And in [[Chinese Remainder Theorem]] we will see that, when $\gcd(m,n)=1$, the isomorphism $\mathbb{Z}_{mn} \cong \mathbb{Z}_m \times \mathbb{Z}_n$ also respects multiplication.
 
 ## Exercises
 

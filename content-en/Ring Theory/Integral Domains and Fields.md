@@ -8,7 +8,11 @@ In $\mathbb{Z}$, if $a·b=0$ then $a=0$ or $b=0$. This property is so familiar t
 >[!definicion] Definition
 > An element $a \in R$ with $a \neq 0$ is a **zero divisor** if there exists $b \in R$ with $b \neq 0$ and $a·b=0$. An **integral domain** is a commutative ring with $1 \neq 0$ that has no zero divisors. That is, for all $a,b \in R$, $a·b=0$ implies $a=0$ or $b=0$.
 
-For example, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ and $\mathbb{C}$ are integral domains, and $\mathbb{Z}_6$ is not, because $[2]$ and $[3]$ are zero divisors. The name comes from the fact that domains resemble the integers, in Latin _integer_: they are the rings where arithmetic works as in $\mathbb{Z}$, even though we cannot divide.
+For example, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ and $\mathbb{C}$ are integral domains, and $\mathbb{Z}_6$ is not, because $[2]$ and $[3]$ are zero divisors. Other examples and non-examples:
+
+- **Products.** If $R$ and $S$ are nonzero rings, $R \times S$ is never a domain, because $(1,0)·(0,1)=(0,0)$ with both factors other than $(0,0)$. So $\mathbb{Z} \times \mathbb{Z}$ is not a domain even though $\mathbb{Z}$ is.
+- **Functions.** The ring of functions $\mathbb{R} \to \mathbb{R}$ from [[Definition of a Ring]] is not a domain: two functions that vanish on complementary parts of the line have product $0$.
+- **Polynomials.** $\mathbb{Z}[x]$ and $\mathbb{R}[x]$ are domains, because the leading coefficient of a product is the product of the leading coefficients, as shown in [[Polynomial Rings]]. The name comes from the fact that domains resemble the integers, in Latin _integer_: they are the rings where arithmetic works as in $\mathbb{Z}$, even though we cannot divide.
 
 The property that makes domains useful is that in them we can cancel, even though we cannot divide.
 
@@ -70,6 +74,17 @@ The figure shows the multiplication tables of $\mathbb{Z}_5$ and $\mathbb{Z}_6$,
 >> - $3 \Rightarrow 1$: Suppose that $n$ is not prime. Since $n \geq 2$, $n=a·b$ with $1<a,b<n$. Then $[a] \neq [0]$, $[b] \neq [0]$ and $[a]·[b]=[n]=[0]$, so $[a]$ is a zero divisor. Since **every field is a domain**, $\mathbb{Z}_n$ is not a field. By contrapositive, if $\mathbb{Z}_n$ is a field, $n$ is prime.
 
 So for each prime $p$ there is a field with $p$ elements, usually written $\mathbb{F}_p$.
+
+The table of $\mathbb{Z}_6$ shows something more: each element other than $0$ is a unit, like $1$ and $5$, or a zero divisor, like $2$, $3$ and $4$, and none is left outside these two categories. This happens in every finite ring, with the same argument as **every finite domain is a field**.
+
+>[!general] Units and zero divisors in a finite ring
+>>[!teorema] Theorem
+>> Let $R$ be a finite commutative ring. Every $a \in R$ other than $0$ is a unit or a zero divisor, and not both.
+>
+>>[!demostracion] Proof
+>> Let $a \neq 0$ be an element that is not a zero divisor, and let $f(x)=a·x$. If $a·x=a·y$, then $a·(x-y)=0$, and since $a$ is not a zero divisor, $x-y=0$. So $f$ is injective, and since $R$ is finite, it is surjective, so $a·b=1$ for some $b$. Therefore $a$ is a unit. Finally, a unit $u$ is not a zero divisor: if $u·b=0$, then $b=u^{-1}·u·b=u^{-1}·0=0$.
+
+In an infinite ring this fails: in $\mathbb{Z}$, $2$ is neither a unit nor a zero divisor. For example, in $\mathbb{Z}_{12}$, by the first exercise of this article, the units are $1,5,7,11$, and each of the other elements other than $0$ is a zero divisor, with a partner that annihilates it: in $\mathbb{Z}_{12}$, the products $2·6$, $3·4$, $4·3$, $6·2$, $8·3$, $9·4$ and $10·6$ are all $0$.
 
 ## Exercises
 

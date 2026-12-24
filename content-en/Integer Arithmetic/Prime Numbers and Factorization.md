@@ -56,7 +56,21 @@ Careful: the number $N$ need not be prime. With the primes $2,3,5,7,11,13$, $N=3
 >>[!demostracion] Proof
 >> _Existence._ By strong induction on $n$. If $n$ is prime, it is already written, with a single factor. If not, $n=ab$ with $1<a,b<n$, and by the induction hypothesis $a$ and $b$ are products of primes, so $n$ is too.
 >>
->> _Uniqueness._ Suppose that $n=p_1\cdots p_k=q_1\cdots q_l$ with all the $p_i$ and $q_j$ prime, and let's do induction on $k$. Since $p_1$ divides $q_1\cdots q_l$, by **Euclid's lemma for primes** it divides some $q_j$, and since $q_j$ is prime and $p_1>1$, $p_1=q_j$. Canceling that factor on both sides, we are left with $p_2\cdots p_k=q_1\cdots q_{j-1}q_{j+1}\cdots q_l$, with one factor fewer. By the induction hypothesis, the factors on both sides are the same, up to order. In the base case $k=1$, $n=p_1$ is prime, and a product of primes equal to a prime has a single factor.
+>> _Uniqueness._ Suppose that $n=p_1\cdots p_k=q_1\cdots q_l$ with all the $p_i$ and $q_j$ prime, and let's do induction on $k$, the number of factors on the left-hand side.
+>>
+>> In the base case $k=1$, $n=p_1$ is prime. If we had $l \geq 2$, then $q_1$ would be a divisor of $p_1$ with $1<q_1<p_1$, because $p_1=q_1·(q_2\cdots q_l)$ and the second factor is greater than $1$. That can't be, because $p_1$ is prime. Hence $l=1$ and $q_1=p_1$.
+>>
+>> For the inductive step, let $k \geq 2$. Since $p_1$ divides $q_1\cdots q_l$, by **Euclid's lemma for primes** it divides some $q_j$. Since $q_j$ is prime, its only positive divisors are $1$ and $q_j$, and since $p_1>1$, $p_1=q_j$. Canceling that factor on both sides, which we can do because $p_1 \neq 0$, we are left with
+>> $$
+>> p_2\cdots p_k=q_1\cdots q_{j-1}q_{j+1}\cdots q_l.
+>> $$
+>> The left-hand side is a product of $k-1 \geq 1$ primes, so it is greater than $1$, and then the right-hand side can't be an empty product either: $l \geq 2$. By the induction hypothesis, applied to this product of $k-1$ primes, the factors on both sides are the same up to order. Adding $p_1=q_j$ to each side, the same holds for the two factorizations of $n$.
+
+Uniqueness is not an obvious fact, even though we are used to it. To see that it depends on **Euclid's lemma**, let's imagine a world where only the even numbers $2,4,6,8,\dots$ exist. In that world, let's call an "even prime" an even number that is not a product of two even numbers: $2$, $6$, $10$, $14$, $18$, $30$ are even primes, because when we write them as a product of two numbers, one of the factors is odd, whereas $4=2·2$ and $12=2·6$ are not. In this world every number also factors into even primes, but not in just one way:
+$$
+60=6·10=2·30,
+$$
+and $2$, $6$, $10$ and $30$ are all distinct even primes. What fails is Euclid's lemma: the even prime $6$ divides $2·30$ within that world, because $60=6·10$, but it divides neither $2$ nor $30$, because $2/6$ is not an integer and $30/6=5$ is not even. In the integers, Euclid's lemma was proved with Bézout's identity, and it is what prevents something like this from happening.
 
 Grouping equal primes, every $n>1$ can be written in a unique way as
 $$
@@ -90,4 +104,4 @@ In [[Unique Factorization]] we see which rings have a factorization like this, a
 >[!ejercicio] Exercise
 > Prove that there are infinitely many primes of the form $4k+3$. _Hint: imitate Euclid's proof with $N=4p_1\cdots p_k-1$._
 >>[!demostracion]- Solution
->> Suppose that $p_1,\dots,p_k$ are all the primes of the form $4k+3$, and let $N=4p_1\cdots p_k-1$, which is odd and of the form $4k+3$. A product of numbers of the form $4k+1$ is of the form $4k+1$, because $(4a+1)(4b+1)=4(4ab+a+b)+1$. So some prime factor $p$ of $N$ is of the form $4k+3$, and it is one of the $p_i$. But then $p$ divides $4p_1\cdots p_k-N=1$, a contradiction.
+>> Suppose that $p_1,\dots,p_k$ are all the primes of the form $4m+3$, and let $N=4p_1\cdots p_k-1=4(p_1\cdots p_k-1)+3$, which is of the form $4m+3$ and in particular is odd. Its prime factors are odd, so each one is of the form $4m+1$ or $4m+3$. If all of them were of the form $4m+1$, $N$ would be too, because a product of numbers of the form $4m+1$ is of that form: $(4a+1)(4b+1)=4(4ab+a+b)+1$. But $N$ leaves remainder $3$ on division by $4$, not $1$. So some prime factor $p$ of $N$ is of the form $4m+3$, and it is one of the $p_i$. But then $p$ divides $4p_1\cdots p_k-N=1$, a contradiction.

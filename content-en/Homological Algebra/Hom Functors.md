@@ -21,11 +21,13 @@ Fix a module $M$. A homomorphism $h: N \to N'$ produces a map
 $$
 h_*: \mathrm{Hom}(M,N) \to \mathrm{Hom}(M,N'), \qquad h_*(\varphi)=h \circ \varphi,
 $$
-which composes with $h$ on the left. It is a module homomorphism, and it satisfies $(h \circ k)_*=h_* \circ k_*$ and $(\mathrm{id})_*=\mathrm{id}$. In the language of [[Functors]], $\mathrm{Hom}(M,-)$ is a functor from $R$-modules to $R$-modules.
+which composes with $h$ on the left. It is a module homomorphism, because $h \circ (\varphi+\psi)=h \circ \varphi+h \circ \psi$, since $h$ respects addition, and the same goes for scalars. It also satisfies $(h \circ k)_*=h_* \circ k_*$, because both send $\varphi$ to $h \circ k \circ \varphi$, and $(\mathrm{id})_*=\mathrm{id}$. In the language of [[Functors]], $\mathrm{Hom}(M,-)$ is a functor from $R$-modules to $R$-modules.
 
 In the same way, fixing the second module $N$, a homomorphism $h: M' \to M$ produces $h^*: \mathrm{Hom}(M,N) \to \mathrm{Hom}(M',N)$, $h^*(\varphi)=\varphi \circ h$, which composes on the right. Now the arrow is reversed: $h$ goes from $M'$ to $M$, and $h^*$ goes from the Hom of $M$ to the Hom of $M'$. We say that $\mathrm{Hom}(-,N)$ is a **contravariant** functor.
 
 ## Left exactness
+
+Ideally, $\mathrm{Hom}(M,-)$ would take exact sequences to exact sequences. A functor that takes every short exact sequence $0 \to A \to B \to C \to 0$ to a short exact sequence is called **exact**. We will see that $\mathrm{Hom}(M,-)$ does only part of this: the sequence it produces is exact at the first three places, but the last arrow may fail to be surjective. Such a functor is called **left exact**, because the left side of the sequence, the $0 \to$, is preserved. When the right side, the $\to 0$, is preserved, we say **right exact**.
 
 >[!general] Hom(M,-) is left exact
 >>[!teorema] Theorem
@@ -80,7 +82,9 @@ because composing with multiplication by $2$ multiplies $\varphi(1)$ by $2$. The
 >[!ejercicio] Exercise
 > Compute $\mathrm{Hom}(\mathbb{Z}_4,\mathbb{Z}_6)$.
 >>[!demostracion]- Solution
->> It corresponds to the $x \in \mathbb{Z}_6$ with $4x=0$. Trying them, $4·0=0$, $4·3=12=0$, and for the others $4x \in \{4,2,4,2\}$, which is not $0$. So $\mathrm{Hom}(\mathbb{Z}_4,\mathbb{Z}_6) \cong \{0,3\} \cong \mathbb{Z}_2$. In general, $\mathrm{Hom}(\mathbb{Z}_m,\mathbb{Z}_n) \cong \mathbb{Z}_{\gcd(m,n)}$.
+>> It corresponds to the $x \in \mathbb{Z}_6$ with $4x=0$. Trying them, $4·0=0$, $4·3=12=0$, and for the others $4x \in \{4,2,4,2\}$, which is not $0$. So $\mathrm{Hom}(\mathbb{Z}_4,\mathbb{Z}_6) \cong \{0,3\} \cong \mathbb{Z}_2$.
+>>
+>> In general, $\mathrm{Hom}(\mathbb{Z}_m,\mathbb{Z}_n) \cong \mathbb{Z}_{d}$ with $d=\gcd(m,n)$. Indeed, $mx \equiv 0 \pmod n$ means that $n$ divides $mx$, and dividing by $d$, that $\frac{n}{d}$ divides $\frac{m}{d}x$. Since $\frac{n}{d}$ and $\frac{m}{d}$ are coprime, this happens if and only if $\frac{n}{d}$ divides $x$. The multiples of $\frac{n}{d}$ in $\mathbb{Z}_n$ are $0,\frac{n}{d},2\frac{n}{d},\dots,(d-1)\frac{n}{d}$, which form a cyclic group of order $d$. With $m=4$ and $n=6$ we get $d=2$ and the multiples of $3$, as above.
 
 >[!ejercicio] Exercise
 > Prove that if $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ splits, then $0 \to \mathrm{Hom}(M,A) \to \mathrm{Hom}(M,B) \to \mathrm{Hom}(M,C) \to 0$ is short exact.

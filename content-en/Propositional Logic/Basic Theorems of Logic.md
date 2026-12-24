@@ -7,6 +7,18 @@ In [[Introduction to Propositional Logic]] we chose ten axioms and defined $\Rig
 
 Before we start, let's notice a symmetry of the axioms: if in any of them we swap $\land$ with $\lor$ and $\mathrm{T}$ with $\mathrm{F}$, we get the other axiom of the same pair. For example, $A \lor \mathrm{F} \equiv A$ becomes $A \land \mathrm{T} \equiv A$. Hence, if a theorem is proved with a chain of axioms, making the same swap in each step gives a proof of its **dual**. That is why theorems come in pairs, and often it is enough to prove one of them.
 
+## Parentheses in long chains
+
+By associativity, $(A \lor B) \lor C$ and $A \lor (B \lor C)$ are equivalent, so it doesn't matter where the parentheses go and we simply write $A \lor B \lor C$. The same holds with more terms: by applying associativity several times, any way of placing parentheses in $A \lor B \lor C \lor D$ leads to any other. For example,
+
+$$
+((A \lor B) \lor C) \lor D \equiv (A \lor B) \lor (C \lor D) \equiv A \lor (B \lor (C \lor D)),
+$$
+
+using associativity at each step, with $A \lor B$ as a single block in the first and with $C \lor D$ as a single block in the second. Moreover, by commutativity, two neighboring terms can be swapped, and by making several swaps we can reorder the terms however we like, just as the summands of $a+b+c+d$ are reordered. The same holds for $\land$.
+
+From now on, in a long disjunction or conjunction we omit the parentheses and reorder the terms without mentioning associativity and commutativity each time. For example, $\neg A \lor \neg B \lor A \equiv (A \lor \neg A) \lor \neg B$ is just a reordering.
+
 ## First properties
 
 >[!general] Idempotence
@@ -172,6 +184,8 @@ By this theorem, in a proof we can prove $A \Leftrightarrow B$ by proving $A \Ri
 >>
 >> Since $\neg A \lor B$ is by definition $A \Rightarrow B$, by the transitivity of $\equiv$ we get both equivalences.
 
+In words: $A$ implies $B$ exactly when adding $B$ to $A$ changes nothing, because whenever $A$ is true, $B$ already is. For example, with $A$: "$n$ is a multiple of $4$" and $B$: "$n$ is even", saying "$n$ is a multiple of $4$ and is even" is the same as saying "$n$ is a multiple of $4$". The version with sets is easier to picture: $X \subseteq Y$ exactly when $X \cap Y=X$, as we see in [[Boolean Algebra]].
+
 >[!general] Simplification and addition
 >>[!teorema] Theorem
 >> $(A \land B) \Rightarrow A$ and $A \Rightarrow (A \lor B)$ are tautologies.
@@ -192,10 +206,16 @@ By this theorem, in a proof we can prove $A \Leftrightarrow B$ by proving $A \Ri
 >> $((A \Rightarrow B) \land (B \Rightarrow C)) \Rightarrow (A \Rightarrow C)$ is a tautology.
 >
 >>[!demostracion] Proof
->> By the definition of $\Rightarrow$, **De Morgan** and **double negation**:
+>> By the definition of $\Rightarrow$, the proposition is
 >>
 >> $$
->> ((\neg A \lor B) \land (\neg B \lor C)) \Rightarrow (\neg A \lor C) \equiv (A \land \neg B) \lor (B \land \neg C) \lor \neg A \lor C.
+>> \neg\big((\neg A \lor B) \land (\neg B \lor C)\big) \lor (\neg A \lor C).
+>> $$
+>>
+>> By **De Morgan**, the negation of the conjunction is $\neg(\neg A \lor B) \lor \neg(\neg B \lor C)$, and again by **De Morgan** and **double negation**, $\neg(\neg A \lor B) \equiv A \land \neg B$ and $\neg(\neg B \lor C) \equiv B \land \neg C$. Hence the proposition is equivalent to
+>>
+>> $$
+>> (A \land \neg B) \lor (B \land \neg C) \lor \neg A \lor C.
 >> $$
 >>
 >> By distributivity, the complement and the identity element, $(A \land \neg B) \lor \neg A \equiv (A \lor \neg A) \land (\neg B \lor \neg A) \equiv \neg A \lor \neg B$, and in the same way $(B \land \neg C) \lor C \equiv B \lor C$. Hence the proposition is equivalent to $\neg A \lor \neg B \lor B \lor C$, which by the complement and **domination** is $\mathrm{T}$.

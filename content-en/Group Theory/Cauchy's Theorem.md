@@ -44,6 +44,8 @@ Let $\gamma$ be the function that rotates a necklace by one position, $\gamma(a_
 
 ## The theorem
 
+The idea of the proof is the following. We are looking for an $a \neq e$ with $a^p=e$, and by the **fixed necklaces**, that is the same as finding a fixed necklace other than $(e,\dots,e)$. The necklaces that are not fixed come grouped in orbits of exactly $p$ necklaces, like the two groups of three in the figure, so when counting modulo $p$ they contribute nothing. Since $|X|$ is a multiple of $p$, so is the number of fixed necklaces, and then it can't be just one.
+
 >[!general] Cauchy's Theorem
 >>[!teorema] Theorem
 >> If $p$ divides $|G|$, then $G$ has an element of order $p$.
@@ -54,6 +56,8 @@ Let $\gamma$ be the function that rotates a necklace by one position, $\gamma(a_
 >> By the **fixed necklaces**, $(e,\dots,e) \in X^{\mathbb{Z}_p}$, so $|X^{\mathbb{Z}_p}| \geq 1$, and since it is a multiple of $p$, $|X^{\mathbb{Z}_p}| \geq p \geq 2$. Hence there is another fixed point, which by the **fixed necklaces** is of the form $(a,\dots,a)$ with $a \neq e$ and $a^p=e$. The order of $a$ divides $p$ and is not $1$, so it is $p$. Therefore $G$ has an element of order $p$.
 
 In the example in the figure, there are $3$ fixed points, which is a multiple of $3$, and the two that are not the identity give the elements $[1]$ and $[2]$, which are exactly the elements of order $3$ in $\mathbb{Z}_3$. In general, the proof gives more than existence: the number of elements $a$ with $a^p=e$ is a multiple of $p$.
+
+That $p$ is prime is essential. The group $\mathbb{Z}_2 \times \mathbb{Z}_2$ has order $4$, but all its elements other than the identity have order $2$, so there are no elements of order $4$. In the proof, primality is used in the **fixed points of a p-group**: if we rotated necklaces of $4$ beads, an orbit could have $2$ necklaces, like that of $(a,b,a,b)$, which is unchanged after rotating twice, and $2$ is not a multiple of $4$.
 
 ## Consequences
 

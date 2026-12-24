@@ -69,6 +69,13 @@ In an ordered pair the order does matter: $(1,2) \neq (2,1)$. If $A$ has $m$ ele
 
 For example, $\mathcal{P}(\{a,b\})=\{\emptyset,\{a\},\{b\},\{a,b\}\}$.
 
+Here it is important not to confuse $\in$ with $\subseteq$. The symbol $\in$ relates an element to a set, and $\subseteq$ relates two sets. With $X=\{a,b\}$:
+
+- $a \in X$, but $a \not\subseteq X$, because $a$ is not a set of elements of $X$.
+- $\{a\} \subseteq X$, but $\{a\} \notin X$, because the elements of $X$ are $a$ and $b$, not $\{a\}$.
+- $\{a\} \in \mathcal{P}(X)$, because the elements of $\mathcal{P}(X)$ are precisely the subsets of $X$. In general, $A \in \mathcal{P}(X)$ is another way of writing $A \subseteq X$.
+- $\emptyset \subseteq X$, as we saw, but $\emptyset \notin X$. And $\emptyset$ is not the same as $\{\emptyset\}$: the first has no elements, and the second has one, which is the empty set. An empty box is not the same as a box that contains an empty box.
+
 >[!general] Number of subsets
 >>[!teorema] Theorem
 >> If $X$ has $n$ elements, $\mathcal{P}(X)$ has $2^n$ elements.

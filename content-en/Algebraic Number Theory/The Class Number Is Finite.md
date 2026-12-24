@@ -47,6 +47,8 @@ The second fact does have a two-line proof.
 
 ## Each class has a small ideal
 
+The idea is as follows. Within a class we can replace an ideal $I$ by $\frac{\alpha}{\beta}I$, as long as the result stays inside $\mathcal{O}$, and by the previous theorem the norm gets multiplied by $\frac{|N(\alpha)|}{|N(\beta)|}$. To make it smaller we want $\alpha$ to have small norm and $\beta$ large norm. We will take $\beta=N(I)$, an integer whose norm as an element is $N(I)^2$, and $\alpha$ in $\bar{I}$: by $\bar{I}I=\langle N(I) \rangle$, this guarantees that dividing $\alpha I$ by $N(I)$ does not leave $\mathcal{O}$. If moreover $|N(\alpha)| \leq M·N(I)$, which is what the pigeonhole principle gives, the new norm is $N(I)·\frac{|N(\alpha)|}{N(I)^2} \leq M$, no matter how large $I$ was.
+
 >[!general] Bound for the classes
 >>[!teorema] Theorem
 >> Every ideal class contains an ideal $J$ with $N(J) \leq M$.

@@ -33,6 +33,12 @@ Thus $\mathbb{Q}(\sqrt{2},\sqrt{3})$, $\mathbb{Q}(\sqrt[3]{2},\omega)$ and $\mat
 >>[!demostracion] Proof
 >> If $L$ is the splitting field of $f \in K[x]$ over $K$, it is also its splitting field over $F$: $f \in F[x]$, and $F(\alpha_1,\dots,\alpha_n)=L$ because $K \subseteq F \subseteq L$. By the characterization, $L/F$ is Galois.
 
+We have to be careful with what the theorem does **not** say. First, the bottom part, $F/K$, need not be Galois: in $\mathbb{Q} \subseteq \mathbb{Q}(\sqrt[3]{2}) \subseteq \mathbb{Q}(\sqrt[3]{2},\omega)$, the top extension is Galois and the bottom one is not. Second, being Galois does not carry over from one floor to the next. In the tower
+$$
+\mathbb{Q} \subseteq \mathbb{Q}(\sqrt{2}) \subseteq \mathbb{Q}(\sqrt[4]{2}),
+$$
+each step has degree $2$, and by the first exercise of this article, each one is Galois. But $\mathbb{Q}(\sqrt[4]{2})/\mathbb{Q}$ is not: the $\mathbb{Q}$-homomorphism that sends $\sqrt[4]{2}$ to $i\sqrt[4]{2}$, which exists by **extensions to $K(\alpha)$** because $i\sqrt[4]{2}$ is a root of the minimal polynomial $x^4-2$, has an image that contains a non-real number, so it is not $\mathbb{Q}(\sqrt[4]{2}) \subseteq \mathbb{R}$, and condition 2 of the characterization fails.
+
 ## Fixed fields
 
 >[!definicion] Definition

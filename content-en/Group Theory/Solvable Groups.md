@@ -23,6 +23,12 @@ We don't require $G_{i-1}$ to be normal in all of $G$, only in the next one in t
 - $S_3$ is solvable, with $\{e\} \trianglelefteq A_3 \trianglelefteq S_3$: $A_3$ is normal because it has index $2$, $A_3 \cong \mathbb{Z}_3$ is abelian and $S_3/A_3 \cong \mathbb{Z}_2$ is abelian.
 - $S_4$ is solvable, with $\{e\} \trianglelefteq V \trianglelefteq A_4 \trianglelefteq S_4$, where $V=\{e,(1\,2)(3\,4),(1\,3)(2\,4),(1\,4)(2\,3)\}$ is the Klein group. $V$ is abelian and normal in $A_4$, because conjugating a product of two disjoint transpositions gives another such product, by the theorem **conjugating a cycle renames its elements** from [[Simple Groups]]. The quotient $A_4/V$ has order $3$, so it is cyclic, and $S_4/A_4$ has order $2$.
 
+![[grupos-resoluble-s4.svg|A column with S4 at the top, then A4, V and the identity at the bottom, with their orders 24, 12, 4 and 1 on the left; next to each segment, in a colored box, the quotient: S4 over A4 isomorphic to Z2, A4 over V isomorphic to Z3, and V isomorphic to Z2 times Z2|440]]
+
+*The chain of $S_4$. Each segment is an abelian step: the quotient of each group by the next one, in the turquoise, orange and green boxes, is $\mathbb{Z}_2$, $\mathbb{Z}_3$ or $\mathbb{Z}_2 \times \mathbb{Z}_2$. The orders, on the left, are divided at each step by the order of the quotient.*
+
+The chain can be lengthened: $\{e\} \trianglelefteq \langle(1\,2)(3\,4)\rangle \trianglelefteq V \trianglelefteq A_4 \trianglelefteq S_4$ also satisfies the definition, because $V$ is abelian and all its subgroups are normal in it. But $\langle(1\,2)(3\,4)\rangle$ is not normal in $S_4$: conjugating $(1\,2)(3\,4)$ by $(1\,3)$ gives $(3\,2)(1\,4)$, which is not in that subgroup. That is why the definition only asks for normality in the next step.
+
 ## Subgroups and quotients
 
 >[!general] Subgroups of a solvable group are solvable
@@ -37,7 +43,7 @@ We don't require $G_{i-1}$ to be normal in all of $G$, only in the next one in t
 >> If $G$ is solvable and $N \trianglelefteq G$, then $G/N$ is solvable. More generally, the image of a solvable group under a homomorphism is solvable.
 >
 >>[!demostracion] Proof
->> Let $\varphi: G \to Q$ be a surjective homomorphism, and let $Q_i=\varphi(G_i)$. If $\varphi(g) \in Q_i$ and $\varphi(x) \in Q_{i-1}$ with $g \in G_i$ and $x \in G_{i-1}$, then $\varphi(g)\varphi(x)\varphi(g)^{-1}=\varphi(gxg^{-1}) \in Q_{i-1}$, so $Q_{i-1} \trianglelefteq Q_i$. The function $G_i/G_{i-1} \to Q_i/Q_{i-1}$, $gG_{i-1} \mapsto \varphi(g)Q_{i-1}$, is well defined, is a homomorphism and is surjective, so $Q_i/Q_{i-1}$ is an image of an abelian group, and it is abelian. Taking $\varphi$ to be the projection $G \to G/N$ gives the case of the quotient.
+>> Let $\varphi: G \to Q$ be a surjective homomorphism, and let $Q_i=\varphi(G_i)$. If $\varphi(g) \in Q_i$ and $\varphi(x) \in Q_{i-1}$ with $g \in G_i$ and $x \in G_{i-1}$, then $\varphi(g)\varphi(x)\varphi(g)^{-1}=\varphi(gxg^{-1}) \in Q_{i-1}$, so $Q_{i-1} \trianglelefteq Q_i$. The function $G_i/G_{i-1} \to Q_i/Q_{i-1}$, $gG_{i-1} \mapsto \varphi(g)Q_{i-1}$, is well defined, because if $gG_{i-1}=g'G_{i-1}$, then $g^{-1}g' \in G_{i-1}$ and $\varphi(g)^{-1}\varphi(g')=\varphi(g^{-1}g') \in Q_{i-1}$. It is a homomorphism because $\varphi$ is one, and it is surjective because $Q_i=\varphi(G_i)$, so $Q_i/Q_{i-1}$ is an image of an abelian group, and it is abelian. Taking $\varphi$ to be the projection $G \to G/N$ gives the case of the quotient.
 
 >[!general] Solvable in parts
 >>[!teorema] Theorem

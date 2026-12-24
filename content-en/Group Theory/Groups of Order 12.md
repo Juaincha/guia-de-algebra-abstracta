@@ -22,7 +22,7 @@ The proof splits into two cases according to how many Sylow $3$-subgroups $G$ ha
 >> If $|G|=12$ and $n_3=4$, then $G \cong A_4$.
 >
 >>[!demostracion] Proof
->> $G$ acts by conjugation on the set of its four Sylow $3$-subgroups $P_1,\dots,P_4$, which gives a homomorphism $\psi: G \to S_4$, as in [[Group Actions and the Orbit-Stabilizer Theorem]]. An element is in the kernel if it fixes each $P_i$ under conjugation, that is, if it is in each normalizer $N_G(P_i)=\{g \mid gP_ig^{-1}=P_i\}$. By the orbit-stabilizer theorem, $|N_G(P_i)|=12/4=3$, and since $P_i \subseteq N_G(P_i)$, $N_G(P_i)=P_i$. Hence the kernel is in $P_1 \cap P_2=\{e\}$, and $\psi$ is injective: $G$ is isomorphic to a subgroup $H$ of $S_4$ of order $12$.
+>> $G$ acts by conjugation on the set of its four Sylow $3$-subgroups $P_1,\dots,P_4$, because conjugating a Sylow $3$-subgroup gives another one. So each $g \in G$ permutes the four subgroups, and $\psi(g)$ is the permutation of $\{1,2,3,4\}$ that sends $i$ to $j$ when $gP_ig^{-1}=P_j$. Since conjugating by $gh$ is conjugating by $h$ and then by $g$, $\psi$ is a homomorphism $G \to S_4$, as in [[Group Actions and the Orbit-Stabilizer Theorem]]. An element is in the kernel if it fixes each $P_i$ under conjugation, that is, if it is in each normalizer $N_G(P_i)=\{g \mid gP_ig^{-1}=P_i\}$. By the orbit-stabilizer theorem, $|N_G(P_i)|=12/4=3$, and since $P_i \subseteq N_G(P_i)$, $N_G(P_i)=P_i$. Hence the kernel is in $P_1 \cap P_2=\{e\}$, and $\psi$ is injective: $G$ is isomorphic to a subgroup $H$ of $S_4$ of order $12$.
 >>
 >> It remains to see that $H=A_4$. Since $H$ has index $2$ in $S_4$, the quotient $S_4/H$ has order $2$, so $g^2 \in H$ for all $g$. Every $3$-cycle $c$ satisfies $c=c^4=(c^2)^2$, so it is in $H$. Then $H \cap A_4$ contains the eight $3$-cycles and the identity, so it has at least $9$ elements. Since it is a subgroup of $H$, its order divides $12$, and it must be $12$: $H=A_4$.
 
@@ -42,6 +42,18 @@ The five groups are not isomorphic to each other:
 - $\mathbb{Z}_{12}$ and $\mathbb{Z}_6 \times \mathbb{Z}_2$ are abelian, and only the first has an element of order $12$.
 - $A_4$ has four Sylow $3$-subgroups, and the other two nonabelian groups have one.
 - $\mathbb{Z}_3 \rtimes \mathbb{Z}_4$ has elements of order $4$, the generator of $\mathbb{Z}_4$, and $D_6$ doesn't, because its rotations have order $1$, $2$, $3$ or $6$ and its reflections have order $2$.
+
+One way to have the five groups in view is to count how many elements of each order each one has. Since an isomorphism preserves the order of elements, two groups with different rows are not isomorphic.
+
+| Group | order $1$ | order $2$ | order $3$ | order $4$ | order $6$ | order $12$ |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| $\mathbb{Z}_{12}$ | $1$ | $1$ | $2$ | $2$ | $2$ | $4$ |
+| $\mathbb{Z}_6 \times \mathbb{Z}_2$ | $1$ | $3$ | $2$ | $0$ | $6$ | $0$ |
+| $A_4$ | $1$ | $3$ | $8$ | $0$ | $0$ | $0$ |
+| $D_6$ | $1$ | $7$ | $2$ | $0$ | $2$ | $0$ |
+| $\mathbb{Z}_3 \rtimes \mathbb{Z}_4$ | $1$ | $1$ | $2$ | $6$ | $2$ | $0$ |
+
+In $\mathbb{Z}_3 \rtimes \mathbb{Z}_4$, with $a=(1,0)$ and $b=(0,1)$, the elements are the $a^ib^j$ with $0 \leq i<3$ and $0 \leq j<4$, and $bab^{-1}=a^{-1}$. The six with $j$ odd have order $4$: their square is $a^ib^j·a^ib^j=a^i·a^{-i}·b^{2j}=b^2$, which has order $2$. The only element of order $2$ is $b^2$, and those of order $6$ are $ab^2$ and $a^2b^2$.
 
 ## Exercises
 

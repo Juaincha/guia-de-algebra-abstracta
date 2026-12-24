@@ -40,6 +40,14 @@ Two representations can be the same one written in different bases.
 >[!definicion] Definition
 > Two representations $\rho: G \to GL(V)$ and $\sigma: G \to GL(W)$ are **equivalent** if there is a bijective linear map $T: V \to W$ with $T\rho(g)=\sigma(g)T$ for all $g \in G$. In terms of matrices, $\sigma(g)=P\rho(g)P^{-1}$ with the same invertible $P$ for all $g$.
 
+The condition $T\rho(g)=\sigma(g)T$ says that it makes no difference whether we act with $g$ and then translate with $T$, or translate first and act afterwards. If $T$ is bijective, $T$ is a "dictionary" between $V$ and $W$ that respects the action, and the two representations are the same up to the names of the vectors.
+
+**Example.** Let $\mathbb{Z}_2=\{0,1\}$. The representation $\rho$ on $\mathbb{C}^2$ that swaps the coordinates, $\rho(1)(x,y)=(y,x)$, and the representation $\sigma$ with $\sigma(1)(x,y)=(x,-y)$ look different, but they are equivalent. Let $T(x,y)=(x+y,\,x-y)$, which is bijective. Then
+$$
+T\rho(1)(x,y)=T(y,x)=(x+y,\,y-x), \qquad \sigma(1)T(x,y)=\sigma(1)(x+y,\,x-y)=(x+y,\,y-x),
+$$
+and for $0$ both maps are the identity. What $T$ does is write vectors in the basis $(1,1)$, $(1,-1)$, in which the swap fixes the first and changes the sign of the second. On the other hand, the trivial representation and the one with $\rho(1)=-1$, both of degree $1$, are not equivalent: in degree $1$, $T$ is a number other than $0$ and $T\rho(g)T^{-1}=\rho(g)$, so two representations of degree $1$ are equivalent only if they are equal.
+
 A linear map $T$ with $T\rho(g)=\sigma(g)T$ for all $g$, bijective or not, is called a **homomorphism of representations**: it commutes with the action of the group.
 
 **Representations and modules.** A representation is the same thing as a module over the group ring. The **group algebra** $\mathbb{C}[G]$ is the space with basis $\{g \mid g \in G\}$, with the product that extends the one of $G$ using distributivity. For example, in $\mathbb{C}[\mathbb{Z}_2]$, with $\mathbb{Z}_2=\{e,g\}$ and $g^2=e$, we have $(e+g)(e-g)=e-g+g-g^2=0$: this ring has zero divisors, even though $\mathbb{C}$ has none. If $V$ is a representation, $V$ is a $\mathbb{C}[G]$-module with $\left(\sum a_gg\right)·v=\sum a_g\,\rho(g)(v)$, and conversely. Thus representations are a special case of [[Definition of a Module]], although $\mathbb{C}[G]$ is not commutative if $G$ is not abelian.

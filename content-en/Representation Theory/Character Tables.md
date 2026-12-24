@@ -9,6 +9,8 @@ A **class function** is a function $G \to \mathbb{C}$ that is constant on each c
 
 ## How Many Irreducibles There Are
 
+Since the irreducible characters are orthonormal, they are linearly independent, and there cannot be more of them than the dimension $k$. The hard part is to see that none are missing: that a class function perpendicular to all of them must be $0$. For that, we use its values as weights to add up the matrices $\rho(g)$. By Schur's lemma, this sum is $0$ on each irreducible, and therefore on every representation. In the regular representation, the matrices $\rho(g)$ are linearly independent, because they send $e_e$ to the vectors $e_g$, which are distinct basis elements, and this forces all the weights to be $0$.
+
 >[!general] Irreducibles and conjugacy classes
 >>[!teorema] Theorem
 >> The number of irreducible representations of $G$, up to equivalence, is equal to the number $k$ of conjugacy classes of $G$, and their characters form a basis of the space of class functions.
@@ -77,6 +79,33 @@ $D_4$, the symmetry group of the square from [[Dihedral Group]], has five classe
 | $\chi_5$ | $2$ | $-2$ | $0$ | $0$ | $0$ |
 
 The quaternion group $Q_8$ from [[Groups of Small Order]] has the five classes $\{1\}$, $\{-1\}$, $\{\pm I\}$, $\{\pm J\}$ and $\{\pm K\}$, and a similar argument gives **exactly the same table**, with $-1$ in place of $r^2$ and $I,J,K$ in place of $r,s,sr$. For a homomorphism $\lambda: Q_8 \to \mathbb{C}^{\times}$, from $JI=-IJ$ we get $\lambda(-1)=1$, and from $I^2=J^2=-1$, $\lambda(I)=\pm 1$ and $\lambda(J)=\pm 1$, which gives four characters of degree $1$; the one of degree $2$ comes from the regular representation as before. But $D_4$ and $Q_8$ are not isomorphic: $D_4$ has five elements of order $2$ and $Q_8$ has only one. The character table says a lot about a group, but not everything.
+
+## How to Fill In a Table
+
+Character tables are almost always put together with the same tools:
+1. Count the conjugacy classes and their sizes. That is the number of rows.
+2. Look for the representations of degree $1$, which are the homomorphisms $G \to \mathbb{C}^{\times}$. They are found with generators and relations, as in $D_4$: each generator goes to a number, and those numbers have to satisfy the relations.
+3. Add known representations, such as permutation representations or those coming from geometry, subtract what is already known, and check irreducibility with $\langle \chi,\chi \rangle=1$.
+4. Multiply the rows you already have by those of degree $1$, which gives irreducibles by the last exercise in [[Orthogonality Relations]].
+5. Complete what is missing with $\sum d_i^2=|G|$ and with the column relations: the one in the second exercise below, and the following one.
+
+>[!general] Norm of a column
+>>[!teorema] Theorem
+>> Let $\chi_1,\dots,\chi_k$ be the irreducible characters of $G$, and let $g \in G$ have conjugacy class $C$. Then
+>> $$
+>> \sum_{i=1}^k|\chi_i(g)|^2=\frac{|G|}{|C|}.
+>> $$
+>
+>>[!demostracion] Proof
+>> Let $f$ be the class function that is $1$ on $C$ and $0$ outside it. By the theorem **irreducibles and conjugacy classes**, $f=\sum_i\langle f,\chi_i \rangle\chi_i$, and in the sum that defines $\langle f,\chi_i \rangle$ only the $|C|$ elements of $C$ contribute, so $\langle f,\chi_i \rangle=\frac{|C|}{|G|}\overline{\chi_i(g)}$. Evaluating at $g$, $1=f(g)=\frac{|C|}{|G|}\sum_i\overline{\chi_i(g)}\chi_i(g)$, which is the formula.
+
+In the table of $D_4$, the column of $r$ gives $1+1+1+1+0=4=\frac{8}{2}$, and that of $r^2$ gives $1+1+1+1+4=8=\frac{8}{1}$.
+
+**Example: the table of $S_3$ without the triangle.** Suppose we only know the trivial representation and the sign. Since there are three classes, one row is missing, with values $d$, $x$ and $y$. The norm of each column gives
+$$
+1+1+d^2=\frac{6}{1}, \qquad 1+1+|x|^2=\frac{6}{3}, \qquad 1+1+|y|^2=\frac{6}{2},
+$$
+so $d=2$, $x=0$ and $|y|=1$. To know which number of absolute value $1$ is $y$, we use that the column of $e$ is orthogonal to that of the $3$-cycles, by the second exercise below: $1·1+1·1+2·\bar{y}=0$, so $y=-1$. We get the row $(2,0,-1)$ of the triangle, without having built the representation.
 
 ## Exercises
 

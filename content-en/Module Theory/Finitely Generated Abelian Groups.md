@@ -20,6 +20,14 @@ Since $\mathbb{Z}$-modules are the same thing as abelian groups, by [[Definition
 
 For example, the abelian groups of order $12$ correspond to the lists $d_1 \mid d_2 \mid \cdots$ with product $12$ and $d_i \geq 2$: these are $(12)$ and $(2,6)$, so there are exactly two, $\mathbb{Z}_{12}$ and $\mathbb{Z}_2 \oplus \mathbb{Z}_6$.
 
+That distinct lists give groups that are not isomorphic can be checked by counting. In $\mathbb{Z}_d$, the number of $x$ with $px=0$, for a prime $p$, is $\gcd(p,d)$: just one if $p \nmid d$, and $p$ if $p \mid d$, namely the multiples of $\frac{d}{p}$. In a direct sum, $p(x_1,\dots,x_k)=0$ asks for $px_i=0$ in each coordinate, so the counts multiply. For the three abelian groups of order $8$:
+
+| group | $\mathbb{Z}_8$ | $\mathbb{Z}_2 \oplus \mathbb{Z}_4$ | $\mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}_2$ |
+| --- | --- | --- | --- |
+| elements with $2x=0$ | $2$ | $2·2=4$ | $2·2·2=8$ |
+
+An isomorphism respects the condition $2x=0$, so the three are distinct. By counting, for each prime $p$ and each $j \geq 1$, the $x$ with $p^jx=0$, any pair of distinct lists can be told apart, and that is the idea of the proof that the invariant factors are unique.
+
 ## Invariant factors and elementary divisors
 
 In [[Finite Abelian Groups]] the groups appear written with cyclic groups of prime power order, such as $\mathbb{Z}_4 \times \mathbb{Z}_3$. That is the **elementary divisor** form. To go from one form to the other we use the Chinese remainder theorem: if $\gcd(m,n)=1$, then $\mathbb{Z}_{mn} \cong \mathbb{Z}_m \oplus \mathbb{Z}_n$, by the **product of cyclic groups** from [[Direct Product of Groups]].

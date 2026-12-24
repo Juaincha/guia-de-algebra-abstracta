@@ -27,7 +27,7 @@ The idea can be understood through a question: how many symmetries of $L$ fix an
 >>
 >> _Degrees._ Since $L/F$ is Galois, $[L:F]=|\mathrm{Gal}(L/F)|$. By the **tower law** and **Lagrange's theorem**, $[F:K]=\frac{[L:K]}{[L:F]}=\frac{|G|}{|\mathrm{Gal}(L/F)|}=[G:\mathrm{Gal}(L/F)]$.
 >>
->> _Normality._ Let $H=\mathrm{Gal}(L/F)$. For $\sigma \in G$, the field $\sigma(F)$ is intermediate and $\mathrm{Gal}(L/\sigma(F))=\sigma H\sigma^{-1}$: if $\tau \in H$ and $a \in F$, then $\sigma\tau\sigma^{-1}(\sigma(a))=\sigma(\tau(a))=\sigma(a)$, so $\sigma H\sigma^{-1} \subseteq \mathrm{Gal}(L/\sigma(F))$, and both have $[L:F]=[L:\sigma(F)]$ elements. By the bijection, $\sigma(F)=F$ if and only if $\sigma H\sigma^{-1}=H$.
+>> _Normality._ Let $H=\mathrm{Gal}(L/F)$. For $\sigma \in G$, the field $\sigma(F)$ is intermediate and $\mathrm{Gal}(L/\sigma(F))=\sigma H\sigma^{-1}$: if $\tau \in H$ and $a \in F$, then $\sigma\tau\sigma^{-1}(\sigma(a))=\sigma(\tau(a))=\sigma(a)$, so $\sigma H\sigma^{-1} \subseteq \mathrm{Gal}(L/\sigma(F))$. The two have the same number of elements. On one hand, $|\sigma H\sigma^{-1}|=|H|=[L:F]$. On the other, $|\mathrm{Gal}(L/\sigma(F))|=[L:\sigma(F)]$, because $L/\sigma(F)$ is Galois, and $[L:\sigma(F)]=[L:F]$: if $v_1,\dots,v_r$ is a basis of $L$ over $F$, then $\sigma(v_1),\dots,\sigma(v_r)$ is a basis of $\sigma(L)=L$ over $\sigma(F)$, because $\sigma$ is bijective and $\sigma\left(\sum a_iv_i\right)=\sum \sigma(a_i)\sigma(v_i)$. Hence $\sigma H\sigma^{-1}=\mathrm{Gal}(L/\sigma(F))$. By the bijection, $\sigma(F)=F$ if and only if $\sigma H\sigma^{-1}=H$.
 >>
 >> Now, every $K$-homomorphism $\varphi: F \to \mathbb{C}$ is the restriction of some $\sigma \in G$: by the **number of homomorphisms**, $\varphi$ extends to $L$, and that extension is a $K$-homomorphism of $L$, which has image $L$ because $L/K$ is Galois, so it lies in $G$. By the **characterization of Galois extensions**, $F/K$ is Galois if and only if every $\varphi$ has image $F$, if and only if $\sigma(F)=F$ for all $\sigma \in G$, if and only if $\sigma H\sigma^{-1}=H$ for all $\sigma$, that is, if and only if $H$ is normal, by the **normality criterion** of [[Normal Subgroups and Quotient Groups]].
 >>
@@ -53,6 +53,19 @@ Every element other than the identity has order $2$, so $G$ is the Klein group $
 *The Galois correspondence for $\mathbb{Q}(\sqrt{2},\sqrt{3})$, with the fields on the left and the subgroups on the right: each field is in the same position as its subgroup. The subgroup diagram is upside down, with $\{\mathrm{id}\}$ at the top, because the correspondence reverses inclusions: the largest field corresponds to the smallest subgroup.*
 
 Since $G$ is abelian, all its subgroups are normal, and by the theorem, the three intermediate fields of degree $2$ are Galois over $\mathbb{Q}$, which also follows from the fact that every extension of degree $2$ is.
+
+## How to compute a fixed field
+
+In the example, the fixed fields were read off the table, and in general it is done the same way. To find $L^H$ it is enough to find an element $a \in L$ that all the elements of $H$ fix and that has the right degree:
+
+>[!general] Recognizing a fixed field
+>>[!teorema] Theorem
+>> Let $L/K$ be Galois with group $G$, $H \leq G$, and $a \in L$ fixed by every element of $H$. If $[K(a):K]=[G:H]$, then $L^H=K(a)$.
+>
+>>[!demostracion] Proof
+>> Since $a \in L^H$ and $L^H$ is a field that contains $K$, we have $K(a) \subseteq L^H$. By the degree part of the theorem, with $F=L^H$ and $\mathrm{Gal}(L/L^H)=H$, we have $[L^H:K]=[G:H]=[K(a):K]$. By the **tower law**, $[L^H:K(a)]=1$, and by **degree one**, from [[Extensions and Degree]], $L^H=K(a)$.
+
+For example, $\sqrt{6}$ is fixed by $\sigma\tau$, because $\sigma\tau(\sqrt{6})=\sigma\tau(\sqrt{2})\,\sigma\tau(\sqrt{3})=(-\sqrt{2})(-\sqrt{3})=\sqrt{6}$, and $[\mathbb{Q}(\sqrt{6}):\mathbb{Q}]=2=[G:\langle\sigma\tau\rangle]$, so $L^{\langle\sigma\tau\rangle}=\mathbb{Q}(\sqrt{6})$. The only difficulty is guessing a good $a$. A recipe that usually works is to add up the images of an element under the elements of $H$: if $b \in L$, then $a=\sum_{\rho \in H}\rho(b)$ is fixed by $H$, because applying some $\rho' \in H$ only changes the order of the summands. With $H=\langle\sigma\tau\rangle$ and $b=\sqrt{2}+\sqrt{6}$, for example, we get $a=(\sqrt{2}+\sqrt{6})+(-\sqrt{2}+\sqrt{6})=2\sqrt{6}$.
 
 ## Exercises
 

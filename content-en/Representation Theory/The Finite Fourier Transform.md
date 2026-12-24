@@ -65,6 +65,18 @@ Convolution appears when multiplying polynomials "with wraparound". If $p(x)=\su
 >> \widehat{f*g}(j)=\sum_m f(m)\,\omega^{-jm}\sum_l g(l)\,\omega^{-jl}=\hat{f}(j)\,\hat{g}(j).
 >> $$
 
+**Example.** In $\mathbb{Z}_4$, the function $f=(1,1,0,0)$ from the previous example corresponds to the polynomial $1+x$. Its square is $(1+x)^2=1+2x+x^2$, so $f*f=(1,2,1,0)$. By the theorem, $\widehat{f*f}=\hat{f}^2$, whose values are
+$$
+2^2=4, \qquad (1-i)^2=-2i, \qquad 0^2=0, \qquad (1+i)^2=2i,
+$$
+and the inversion formula, with $\omega=i$, gives back the coefficients:
+$$
+\tfrac{1}{4}\big(4-2i+0+2i\big)=1, \qquad \tfrac{1}{4}\big(4+(-2i)i+0+(2i)(-i)\big)=\tfrac{1}{4}(4+2+2)=2,
+$$
+and in the same way we get $1$ and $0$ for $x^2$ and $x^3$.
+
+Since $1+2x+x^2$ has degree $2<4$, reducing with $x^4=1$ left nothing to "wrap around", and the convolution gave the true product. If the degree reaches $n$ or more, the coefficients get mixed: in $\mathbb{Z}_4$, $(1+x)^4=1+4x+6x^2+4x^3+x^4$ reduces to $2+4x+6x^2+4x^3$. That is why, to truly multiply two polynomials of degrees $a$ and $b$, we choose $n>a+b$ and pad their coefficients with zeros.
+
 Thus, to multiply two polynomials we can transform their coefficients, multiply pointwise, and come back with the inversion formula. Computed directly, a transform costs about $n^2$ multiplications, like the convolution. But there is an algorithm, the **fast Fourier transform**, that computes it with about $n\log n$, by splitting $\mathbb{Z}_n$ into halves when $n$ is a power of $2$. That is why computers multiply huge numbers with this method.
 
 ## Circulant Matrices

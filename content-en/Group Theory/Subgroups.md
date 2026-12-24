@@ -56,6 +56,8 @@ When $H$ is finite, closure is enough:
 >>[!demostracion] Proof
 >> Let $a \in H$. By closure, all the powers $a,a^2,a^3,\dots$ are in $H$. Since $H$ is finite, the same argument as in **finite order in finite groups** from [[Bijectivity of the Product and Order]] shows that there exists an $n \in \mathbb{N}$ such that $a^n=e$. So $e=a^n \in H$. Moreover, if $n=1$, $a=e$ and $a^{-1}=e \in H$. If $n \geq 2$, $a^{n-1} \in H$ and $a^{n-1}·a=a^n=e$, so $a^{-1}=a^{n-1} \in H$. The three points of the **subgroup test** hold, so $H \leq G$.
 
+The hypothesis that $H$ is finite is necessary. In $(\mathbb{Z},+)$, the set $\mathbb{N}_0=\{0,1,2,\dots\}$ is nonempty and closed under addition, but it is not a subgroup, because $1$ has no inverse inside $\mathbb{N}_0$. What fails in the proof is that the powers of $1$, which in additive notation are $1,2,3,\dots$, never repeat, so we never get back to the identity.
+
 ## Examples
 
 >[!ejercicio] Exercise

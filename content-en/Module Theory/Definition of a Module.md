@@ -38,6 +38,8 @@ $$
 
 It is strange at first sight for a polynomial to multiply a vector, but it is nothing more than a compact way of writing combinations of $v$, $T(v)$, $T^2(v)$, etc. This example is the one that connects modules with matrices, in [[Matrices and Canonical Forms]].
 
+This example also shows that a module is not just a group: it is a group **together with** a way of multiplying by scalars, and the same group can be a module in several ways. The space $\mathbb{R}^2$ with $T=\mathrm{id}$ and with $T(a,b)=(2a,3b)$ gives two different $\mathbb{R}[x]$-modules on the same group. In the first, $x·v=v$ for every $v$, and the polynomial $x-1$ kills the whole module. In the second, $(x-1)·(1,1)=(2,3)-(1,1)=(1,2) \neq 0$, and what kills the whole module is $(x-2)(x-3)$: $(x-2)(x-3)·(a,b)=(T-2)(T-3)(a,b)=(T-2)(-a,0)=(0,0)$. So all the information about $T$ is stored in how $x$ acts, and studying the operator is the same as studying its $K[x]$-module.
+
 ## What changes compared to vector spaces
 
 In a vector space, if $\lambda v=0$ with $\lambda \neq 0$, then $v=0$, because we can multiply by $\lambda^{-1}$. In a module this fails: in the $\mathbb{Z}$-module $\mathbb{Z}_6$, we have $3·[2]=[6]=[0]$, with $3 \neq 0$ and $[2] \neq [0]$.

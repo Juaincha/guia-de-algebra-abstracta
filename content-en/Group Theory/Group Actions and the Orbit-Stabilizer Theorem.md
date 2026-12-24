@@ -20,6 +20,8 @@ The first condition says that the identity moves nothing, and the second that mo
 - Every group acts on itself **by left multiplication**, with $X=G$ and $a \star x=a·x$. The two conditions are $e·x=x$ and associativity.
 - Every group acts on itself **by conjugation**, with $X=G$ and $a \star x=a·x·a^{-1}$. We have $e·x·e^{-1}=x$ and $(a·b)·x·(a·b)^{-1}=a·(b·x·b^{-1})·a^{-1}$, because $(a·b)^{-1}=b^{-1}·a^{-1}$.
 
+Not every reasonable formula is an action. If we define $a \star x=x·a$, multiplying on the right, the first condition holds, but the second asks that $(a·b) \star x=x·a·b$ be equal to $a \star (b \star x)=a \star (x·b)=x·b·a$, and in a group that is not abelian this can fail. For example, in $D_3$, with $a=r$, $b=s$ and $x=e$, the first side is $rs$ and the second is $sr=r^2s$. The problem is that, when multiplying on the right, the last element to act ends up on the right, the opposite of what the second condition asks. It is fixed with $a \star x=x·a^{-1}$, which is an action, because $(a·b) \star x=x·(a·b)^{-1}=x·b^{-1}·a^{-1}=a \star (x·b^{-1})=a \star (b \star x)$.
+
 An action is the same thing as a homomorphism from $G$ to the permutation group of $X$ that we saw in [[Cayley's Theorem]].
 
 >[!general] An action is a homomorphism to $S_X$

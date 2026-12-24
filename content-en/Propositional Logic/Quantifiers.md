@@ -27,6 +27,11 @@ $$
 
 In infinite sets we can't write it like this, but the idea is the same: $\forall$ is an "and" over all the elements, and $\exists$ is an "or".
 
+Two notational details are used throughout the guide without being said:
+
+- **The letter doesn't matter.** In $\forall x \in X,\ P(x)$, the letter $x$ is just a name for "any element", and it can be replaced by another one that is not in use: $\forall x \in \mathbb{Z},\ x^2 \geq 0$ and $\forall t \in \mathbb{Z},\ t^2 \geq 0$ say exactly the same thing. That is why $x$ is called a **dummy variable**, like the index of a sum, $\sum_{i=1}^n i=\sum_{j=1}^n j$. By contrast, in "$x^2 \geq 4$" with no quantifier, the letter $x$ does matter: it is an unknown, and the statement depends on what it is.
+- **The domain is part of the quantifier.** $\forall x \in X,\ P(x)$ is shorthand for $\forall x,\ (x \in X \Rightarrow P(x))$, and $\exists x \in X,\ P(x)$ is shorthand for $\exists x,\ (x \in X \land P(x))$. The domain matters: $\exists x \in \mathbb{Z},\ 2x=1$ is false, but $\exists x \in \mathbb{Q},\ 2x=1$ is true, with $x=\frac{1}{2}$.
+
 Uniqueness can be written with the other two quantifiers. "There exists a unique $x$ with $P(x)$" says that one exists, and that any two that satisfy $P$ are equal:
 
 $$
@@ -52,6 +57,18 @@ $$
 
 That is why, to prove that a "for all" statement is false, a **counterexample** is enough: a single element for which it fails. This is how we proved in [[Definitions of a Group]] that the Rubik's cube is not abelian, by showing two moves that don't commute.
 
+When there are several quantifiers, we negate them one at a time, from the outside in. For example, the identity axiom says that $\exists e \in G\ \forall a \in G,\ (a·e=a \land e·a=a)$. Its negation is computed like this:
+
+$$
+\begin{aligned}
+\neg\big(\exists e \in G\ \forall a \in G,\ (a·e=a \land e·a=a)\big) &\equiv \forall e \in G\ \neg\big(\forall a \in G,\ (a·e=a \land e·a=a)\big) \\
+&\equiv \forall e \in G\ \exists a \in G,\ \neg(a·e=a \land e·a=a) \\
+&\equiv \forall e \in G\ \exists a \in G,\ (a·e \neq a \lor e·a \neq a).
+\end{aligned}
+$$
+
+In the first step we negate the outer $\exists$, in the second the remaining $\forall$, and in the third we use **De Morgan's laws**. In words: $G$ has no identity if, for each candidate $e$, there is some $a$ that gives it away, because $a·e \neq a$ or $e·a \neq a$. The $a$ that gives away each candidate can be different.
+
 To negate an implication inside a quantifier we use that $\neg(A \Rightarrow B) \equiv A \land \neg B$, which is an exercise in [[Basic Theorems of Logic]]. For example, $A \subseteq B$ means $\forall x,\ (x \in A \Rightarrow x \in B)$, so $A \not\subseteq B$ means $\exists x,\ (x \in A \land x \notin B)$: there is an element of $A$ that is not in $B$.
 
 ## Order matters
@@ -61,7 +78,13 @@ Two quantifiers of the same kind can be swapped: $\forall x\, \forall y$ is the 
 - $\forall x\ \exists y,\ x<y$: "for each integer there is a larger one". It is true, because given $x$ we can just take $y=x+1$.
 - $\exists y\ \forall x,\ x<y$: "there is an integer larger than all of them". It is false, because no $y$ is larger than $y+1$.
 
-In the first one, $y$ can depend on $x$. In the second one, the same $y$ has to work for all of them. This difference shows up in the group axioms of [[Definitions of a Group]]:
+In the first one, $y$ can depend on $x$. In the second one, the same $y$ has to work for all of them.
+
+When $X$ and $Y$ are finite, the difference can be seen in a table with one row for each $x$ and one column for each $y$, where the cell $(x,y)$ is colored if $P(x,y)$ is true. Reading $\forall x\ \exists y$ as "for every $x$, one of the $y$'s", it says that **each row** has at least one colored cell. By contrast, $\exists y\ \forall x$ says that **some column** is colored all the way.
+
+![[logica-orden-de-cuantificadores.svg|Two five-by-five tables with rows x1 to x5 and columns y1 to y5. In the left one each row has exactly one green cell, each in a different column. In the right one the column y3 is entirely green and marked with an orange border. Below each table it says which of the two quantified statements is true|640]]
+
+*The green cells are the pairs with $P(x,y)$ true. On the left, each row has a green cell, so $\forall x\ \exists y,\ P(x,y)$ is true, but no column is complete, so $\exists y\ \forall x,\ P(x,y)$ is false. On the right, the column of $y_3$, with an orange border, is complete, and both statements are true. A complete column always gives a cell in each row, which is why $\exists y\ \forall x$ implies $\forall x\ \exists y$, but not the other way around.* This difference shows up in the group axioms of [[Definitions of a Group]]:
 
 - **Identity:** $\exists e \in G\ \forall a \in G,\ a·e=e·a=a$. There is one and the same $e$ that works for all elements.
 - **Inverse:** $\forall a \in G\ \exists b \in G,\ a·b=b·a=e$. Each element has its own inverse, which depends on $a$.

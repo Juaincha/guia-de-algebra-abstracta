@@ -65,6 +65,13 @@ $$
 \begin{pmatrix} 1 & 1 & 0 & 0 \\ 0 & 1 & 1 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix}=J_3(1) \oplus J_1(1).
 $$
 
+In general, the basis is built in the same way, one eigenvalue at a time. For each $\lambda$, with $N=A-\lambda I$:
+1. Compute the $r_k$ until they stop growing, and with them the sizes of the blocks.
+2. Go through the levels from the highest one down. At level $k$, choose as many new vectors as there are blocks of size exactly $k$, inside $\ker N^k$, so that no nontrivial combination of them and of the level-$k$ vectors of the chains already started lies in $\ker N^{k-1}$.
+3. Each new vector $v$ starts a chain $v,\ Nv,\ N^2v,\dots,N^{k-1}v$, whose last vector is an eigenvector.
+
+One can prove that the chains of all the eigenvalues, together, form a basis, and that in it, ordering each chain from the eigenvector upward, the matrix is the Jordan form. In the example, level $3$ gave $e_4$, level $2$ needed no new vectors, because there are no blocks of size exactly $2$, and level $1$ gave $e_3$, which is not a combination of $e_1$, the level-$1$ vector of the chain already started.
+
 ## Powers of a Jordan block
 
 One reason to look for the Jordan form is to compute powers. If $A=PJP^{-1}$, then $A^m=PJ^mP^{-1}$, and the powers of $J$ are computed block by block. In a block, $J_e(\lambda)=\lambda I+N$ with $N^e=0$, and since $\lambda I$ and $N$ commute, the binomial theorem holds:
