@@ -18,4 +18,6 @@ Si la relación es $\sim$, la flecha de $a$ hacia $b$ indica $a \sim b$. En este
 - [[Relaciones de equivalencia]]
 - [[Particiones]]
 - [[Relaciones de orden]]
+- [[Elementos maximales y cadenas]]
+- [[Lema de Zorn]]
 - [[Relaciones de tolerancia]]

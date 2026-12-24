@@ -34,6 +34,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Relaciones de equivalencia | ☑ | ☑ | |
 | Particiones | ☑ | ☑ | El texto de sus figuras es algo más chico que el de las demás. |
 | Relaciones de orden | ☑ | ☑ | Completado (#16, 2026-12-23), con diagramas de Hasse. |
+| Elementos maximales y cadenas | ⧗ | ⧗ | Maximal y máximo, cotas superiores, cadenas, todo orden finito tiene maximales (figura). |
+| Lema de Zorn | ⧗ | ⧗ | Enunciado como axioma, receta de uso, existencia de ideales maximales (figura) y de bases. |
 | Relaciones de tolerancia | ☑ | ☑ | Escrito (#25): bloques, cuándo una tolerancia es equivalencia y clausura transitiva. |
 | Teoría de Grupos (índice) | ☑ | ☑ | Revisión de texto (#15). |
 | Introducción | ☑ | ☑ | |
@@ -96,8 +98,10 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Cuerpos finitos | ☑ | ☑ | Tamaño $p^n$, $\mathbb{F}_8$, $\mathbb{F}_9$ y grupo multiplicativo cíclico. |
 | Existencia y unicidad de los cuerpos finitos | ☑ | — | Un cuerpo donde un polinomio se factoriza, raíces de $x^q-x$ forman un cuerpo y son distintas, existencia y unicidad. |
 | Polinomios irreducibles sobre cuerpos finitos | ☑ | ☑ | Factorización de $x^{p^n}-x$, conteo $\sum d N_d=p^n$, hay irreducibles de todo grado; figura de $\mathbb{F}_{16}$. |
-| Los números algebraicos | ⧗ | ⧗ | Sumas y productos con la ley de la torre, $\overline{\mathbb{Q}}$ cuerpo de grado infinito (figura), algebraico sobre algebraicos, algebraicamente cerrado. |
-| Números trascendentes | ⧗ | ⧗ | $\overline{\mathbb{Q}}$ numerable, diagonal de Cantor, teorema de Liouville, $L=\sum 10^{-k!}$ (figura). |
+| Los números algebraicos | ☑ | ☑ | Sumas y productos con la ley de la torre, $\overline{\mathbb{Q}}$ cuerpo de grado infinito (figura), algebraico sobre algebraicos, algebraicamente cerrado. |
+| Números trascendentes | ☑ | ☑ | $\overline{\mathbb{Q}}$ numerable, diagonal de Cantor, teorema de Liouville, $L=\sum 10^{-k!}$ (figura). |
+| Teorema fundamental del álgebra | ⧗ | ⧗ | Demostración de d'Alembert y Argand: crecimiento, mínimo, lema de d'Alembert (figura). |
+| Polinomios con coeficientes reales | ⧗ | ⧗ | Raíces conjugadas (figura), irreducibles reales, factorización real, grado impar. |
 | Teoría de Galois (índice) | ☑ | ☑ | Sección nueva (#30). Todos los cuerpos son subcuerpos de $\mathbb{C}$. |
 | Automorfismos de cuerpos | ☑ | — | |
 | Cuerpo de descomposición | ☑ | ☑ | Incluye que los irreducibles no tienen raíces repetidas. |
@@ -134,6 +138,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Los funtores Tor | ☑ | — | $\mathrm{Tor}_1(\mathbb{Z}_n,B)$ es la $n$-torsión; módulos planos; $\mathbb{Q}$ plano (sin demostrar) y no proyectivo. |
 | Módulos inyectivos | ☑ | — | Extensión, sucesiones que empiezan en un inyectivo se parten, inyectivo ⇒ divisible; criterio de Baer sin demostrar. |
 | Grupos divisibles | ☑ | ☑ | $\mathbb{Q}$, $\mathbb{Q}/\mathbb{Z}$ y Prüfer (con figura), inmersión en un divisible. |
+| El lema de la serpiente | ⧗ | ⧗ | Conúcleos, conexión, demostración, lema de los cinco corto, multiplicación por n (figura). |
+| La sucesión exacta larga de homología | ⧗ | ⧗ | Homomorfismos de complejos, demostración con dos serpientes, ejemplo, Ext y Tor (figura). |
 | Teoría de Representaciones (índice) | ☑ | ☑ | Sección nueva (#32). Grupos finitos y espacios de dimensión finita sobre $\mathbb{C}$. |
 | Definición de representación | ☑ | ☑ | Trivial, signo, permutación, regular y triángulo; equivalencia y $\mathbb{C}[G]$-módulos. |
 | Subrepresentaciones y teorema de Maschke | ☑ | — | Complemento invariante por promedio. |
@@ -157,8 +163,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Cuerpo de fracciones | ☑ | — | Construcción, propiedad universal, $K(x)$, $\mathbb{Q}(i)$; falla en $\mathbb{Z}_6$. |
 | Localización | ☑ | — | $D[1/f]$, $D_P$, $\mathbb{Z}_{(p)}$; localizar conserva noetheriano. |
 | Anillos locales y lema de Nakayama | ☑ | — | Caracterización (Zorn sin demostrar para el caso general), $D_P$ local, Nakayama y generadores mínimos. |
-| Elementos enteros | ⧗ | ⧗ | Definición y ejemplos, criterio de los módulos con la adjunta, clausura entera, cúspide $K[t^2,t^3]$ (figura). |
-| Anillos íntegramente cerrados | ⧗ | ⧗ | DFU ⇒ íntegramente cerrado, $\mathbb{Z}[\sqrt{-3}]$ y $4=2·2$ (figura), entero sobre enteros, clausura entera íntegramente cerrada. |
+| Elementos enteros | ☑ | ☑ | Definición y ejemplos, criterio de los módulos con la adjunta, clausura entera, cúspide $K[t^2,t^3]$ (figura). |
+| Anillos íntegramente cerrados | ☑ | ☑ | DFU ⇒ íntegramente cerrado, $\mathbb{Z}[\sqrt{-3}]$ y $4=2·2$ (figura), entero sobre enteros, clausura entera íntegramente cerrada. |
 | Teoría de Categorías (índice) | ☑ | ☑ | Sección nueva (#34). Ejemplos tomados de las secciones anteriores. |
 | Definición de categoría | ☑ | — | Set, Grp, Ring, módulos, conjuntos ordenados y grupos como categorías; isomorfismos. |
 | Funtores | ☑ | — | Olvido, unidades, $GL_n$, abelianizado, representaciones; contravariantes: dual y Galois. |
@@ -167,8 +173,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Objetos libres y adjunciones | ☑ | — | Módulos libres, polinomios, grupos libres; lo libre es adjunto del olvido. |
 | Lema de Yoneda | ☑ | — | Representables (olvido de grupos y anillos, $\mathbb{Z}_n$), demostración completa, objetos con los mismos Hom. |
 | Límites y colímites | ☑ | ☑ | Conos, producto, terminal, igualador, núcleo, pullback (figura), y los duales. |
-| Los adjuntos preservan límites | ⧗ | ⧗ | Demostración general, olvido y productos, libre y producto libre, olvido de $\mathbf{Ab}$ sin adjunto derecho (figura). |
-| Equivalencias de categorías | ⧗ | ⧗ | $\mathbf{Vect}_{\mathrm{fd}} \simeq \mathbf{Mat}$ (figura), criterio pleno, fiel y esencialmente sobreyectivo con demostración. |
+| Los adjuntos preservan límites | ☑ | ☑ | Demostración general, olvido y productos, libre y producto libre, olvido de $\mathbf{Ab}$ sin adjunto derecho (figura). |
+| Equivalencias de categorías | ☑ | ☑ | $\mathbf{Vect}_{\mathrm{fd}} \simeq \mathbf{Mat}$ (figura), criterio pleno, fiel y esencialmente sobreyectivo con demostración. |
 | Teoría Algebraica de Números (índice) | ☑ | ☑ | Sección nueva, en el nivel avanzado. |
 | Enteros algebraicos | ☑ | — | Criterio del módulo; forman un anillo. |
 | Cuerpos cuadráticos | ☑ | ☑ | Norma, traza y anillo de enteros según $d$ módulo $4$. |

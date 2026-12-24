@@ -32,7 +32,7 @@ Para los proyectivos, la sección venía de levantar la identidad del módulo de
 >>[!demostracion] Demostración
 >> Sea $I$ inyectivo, $x \in I$ y $n \geq 1$. Sea $f: \mathbb{Z} \to \mathbb{Z}$ multiplicar por $n$, que es inyectivo, y sea $\varphi: \mathbb{Z} \to I$ el homomorfismo con $\varphi(1)=x$. Por ser inyectivo, existe $\psi: \mathbb{Z} \to I$ con $\psi(n)=\psi(f(1))=\varphi(1)=x$. Con $y=\psi(1)$ se tiene $ny=\psi(n)=x$.
 
-El recíproco también es cierto: todo grupo abeliano divisible es inyectivo. Se demuestra con el **criterio de Baer**, que dice que, para que un módulo $I$ sea inyectivo, basta poder extender los homomorfismos definidos en los ideales de $R$ a todo $R$. Sobre $\mathbb{Z}$, los ideales son los $n\mathbb{Z}$, y extender un homomorfismo $n\mathbb{Z} \to I$ es exactamente dividir por $n$ en $I$. La demostración del criterio de Baer usa el lema de Zorn, así que no la incluimos. Con él:
+El recíproco también es cierto: todo grupo abeliano divisible es inyectivo. Se demuestra con el **criterio de Baer**, que dice que, para que un módulo $I$ sea inyectivo, basta poder extender los homomorfismos definidos en los ideales de $R$ a todo $R$. Sobre $\mathbb{Z}$, los ideales son los $n\mathbb{Z}$, y extender un homomorfismo $n\mathbb{Z} \to I$ es exactamente dividir por $n$ en $I$. La demostración del criterio de Baer usa el [[Lema de Zorn]] de una forma más delicada, así que no la incluimos. Con él:
 
 >[!general] Inyectivos sobre los enteros
 >>[!teorema] Teorema

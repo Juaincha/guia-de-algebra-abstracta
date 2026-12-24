@@ -1,6 +1,6 @@
 ---
 title: Teoría de Cuerpos
-description: Los cuerpos, donde se puede sumar, restar, multiplicar y dividir, desde la definición hasta las extensiones, la ley de la torre, la imposibilidad de duplicar el cubo y de trisecar un ángulo, y los cuerpos finitos.
+description: Los cuerpos, donde se puede sumar, restar, multiplicar y dividir, desde la definición hasta las extensiones, la ley de la torre, la imposibilidad de duplicar el cubo y de trisecar un ángulo, los cuerpos finitos, y el teorema fundamental del álgebra.
 ---
 Un cuerpo es un conjunto donde se puede sumar, restar, multiplicar y dividir por cualquier elemento distinto de cero, como en $\mathbb{Q}$, $\mathbb{R}$ y $\mathbb{C}$. La idea central es mirar un cuerpo grande como un espacio vectorial sobre uno más pequeño, y medir con la dimensión cuánto más grande es. Con eso se resuelven problemas que estuvieron abiertos más de dos mil años, como el de duplicar el cubo con regla y compás.
 
@@ -31,3 +31,7 @@ Un cuerpo es un conjunto donde se puede sumar, restar, multiplicar y dividir por
 ### Parte 5: Números algebraicos y trascendentes
 - [[Los números algebraicos]]
 - [[Números trascendentes]]
+
+### Parte 6: El teorema fundamental del álgebra
+- [[Teorema fundamental del álgebra]]
+- [[Polinomios con coeficientes reales]]

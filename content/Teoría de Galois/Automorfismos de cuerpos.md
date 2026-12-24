@@ -5,7 +5,7 @@ La teoría de Galois estudia las simetrías de las raíces de un polinomio. Por 
 
 ## La convención de esta sección
 
-Para evitar complicaciones técnicas, en toda la sección **los cuerpos son subcuerpos de $\mathbb{C}$**. Todos contienen a $\mathbb{Q}$, por [[Característica y cuerpo primo]], y todo polinomio se puede factorizar en $\mathbb{C}$, por un resultado que usamos sin demostración:
+Para evitar complicaciones técnicas, en toda la sección **los cuerpos son subcuerpos de $\mathbb{C}$**. Todos contienen a $\mathbb{Q}$, por [[Característica y cuerpo primo]], y todo polinomio se puede factorizar en $\mathbb{C}$, por un resultado que se demuestra en [[Teorema fundamental del álgebra]]:
 
 >[!general] Teorema fundamental del álgebra
 >>[!teorema] Teorema

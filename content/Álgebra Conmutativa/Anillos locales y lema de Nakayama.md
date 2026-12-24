@@ -15,7 +15,7 @@ Todos los anillos son conmutativos.
 >> Un anillo $R$ con $1 \neq 0$ es local si y solo si los elementos que no son unidades forman un ideal. En ese caso, ese ideal es el ideal maximal.
 >
 >>[!demostracion] Demostración
->> Un elemento $a$ no es unidad si y solo si $\langle a \rangle$ es propio, y todo ideal propio está contenido en un ideal maximal. Esto último es fácil en los anillos noetherianos, por [[Anillos noetherianos]], y vale en general con el lema de Zorn, que usamos aquí sin demostrarlo.
+>> Un elemento $a$ no es unidad si y solo si $\langle a \rangle$ es propio, y todo ideal propio está contenido en un ideal maximal. Esto último es fácil en los anillos noetherianos, por [[Anillos noetherianos]], y vale en general por **existencia de ideales maximales**, de [[Lema de Zorn]].
 >>
 >> Si $R$ es local con ideal maximal $\mathfrak{m}$, todo elemento que no es unidad está en algún maximal, que tiene que ser $\mathfrak{m}$. Y ningún elemento de $\mathfrak{m}$ es unidad, porque $\mathfrak{m}$ es propio. Luego los no unidades son exactamente $\mathfrak{m}$. Al revés, si los no unidades forman un ideal $I$, todo ideal propio está formado por no unidades, así que está contenido en $I$. Luego $I$ es el único ideal maximal.
 

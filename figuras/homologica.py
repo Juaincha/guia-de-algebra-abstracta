@@ -129,9 +129,85 @@ def circulo_q_sobre_z():
     guardar(fig, "homologica-q-sobre-z.svg")
 
 
+def _flecha(ax, p, q, color=LINEA, lw=1.4, rad=0.0, ms=13):
+    ax.add_patch(FancyArrowPatch(p, q, arrowstyle="-|>", mutation_scale=ms, color=color,
+                                 lw=lw, shrinkA=0, shrinkB=0,
+                                 connectionstyle=f"arc3,rad={rad}"))
+
+
+def serpiente():
+    from matplotlib.path import Path
+    from matplotlib.patches import PathPatch
+    fig, ax = lienzo(9.4, 6.0)
+    xs = [2.2, 4.6, 7.0]
+    ys = [5.2, 3.9, 2.1, 0.8]
+    filas = [
+        [r"$\ker\alpha$", r"$\ker\beta$", r"$\ker\gamma$"],
+        ["$A$", "$B$", "$C$"],
+        ["$A'$", "$B'$", "$C'$"],
+        [r"$\mathrm{coker}\,\alpha$", r"$\mathrm{coker}\,\beta$", r"$\mathrm{coker}\,\gamma$"],
+    ]
+    colores = [TURQUESA, TINTA, TINTA, AZUL]
+    for j, fila in enumerate(filas):
+        for i, t in enumerate(fila):
+            ax.text(xs[i], ys[j], t, ha="center", va="center", fontsize=16, color=colores[j])
+    # flechas horizontales
+    for j in range(4):
+        col = LINEA if j in (1, 2) else GRIS
+        for i in range(2):
+            _flecha(ax, (xs[i] + 0.65, ys[j]), (xs[i + 1] - 0.65, ys[j]), color=col)
+    # 0 a la izquierda abajo y a la derecha arriba
+    ax.text(0.55, ys[2], "$0$", ha="center", va="center", fontsize=15, color=TINTA)
+    _flecha(ax, (0.8, ys[2]), (xs[0] - 0.45, ys[2]))
+    ax.text(8.75, ys[1], "$0$", ha="center", va="center", fontsize=15, color=TINTA)
+    _flecha(ax, (xs[2] + 0.4, ys[1]), (8.5, ys[1]))
+    # verticales
+    for i, nom in enumerate([r"\alpha", r"\beta", r"\gamma"]):
+        _flecha(ax, (xs[i], ys[0] - 0.35), (xs[i], ys[1] + 0.3), color=GRIS)
+        _flecha(ax, (xs[i], ys[1] - 0.3), (xs[i], ys[2] + 0.3))
+        ax.text(xs[i] + 0.22, 3.35, f"${nom}$", ha="left", va="center",
+                fontsize=14, color=TINTA)
+        _flecha(ax, (xs[i], ys[2] - 0.3), (xs[i], ys[3] + 0.35), color=GRIS)
+    # la serpiente: de ker gamma a coker alpha
+    yd = 2.95
+    M, L, Q = Path.MOVETO, Path.LINETO, Path.CURVE3
+    verts = [(xs[2] + 0.9, ys[0]), (9.2, ys[0]), (9.2, ys[0] - 0.5), (9.2, yd + 0.5),
+             (9.2, yd), (8.7, yd), (0.7, yd), (0.2, yd), (0.2, yd - 0.5), (0.2, ys[3] + 0.5),
+             (0.2, ys[3]), (0.7, ys[3])]
+    codes = [M, Q, Q, L, Q, Q, L, Q, Q, L, Q, Q]
+    ax.add_patch(PathPatch(Path(verts, codes), fc="none", ec=NARANJA, lw=2.4, zorder=0))
+    _flecha(ax, (0.68, ys[3]), (xs[0] - 0.95, ys[3]), color=NARANJA, lw=2.4, ms=16)
+    ax.text(3.4, yd, r"$\delta$", ha="center", va="center", fontsize=17, color=NARANJA,
+            bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none"))
+    guardar(fig, "homologica-serpiente.svg")
+
+
+def sucesion_larga():
+    fig, ax = lienzo(8.4, 4.6)
+    xs = [1.6, 4.2, 6.8]
+    ys = [3.7, 2.3, 0.9]
+    idx = ["n", "n-1", "n-2"]
+    for j, k in enumerate(idx):
+        for i, l in enumerate("ABC"):
+            ax.text(xs[i], ys[j], f"$H_{{{k}}}({l})$", ha="center", va="center", fontsize=16,
+                    color=TINTA)
+        for i in range(2):
+            _flecha(ax, (xs[i] + 0.78, ys[j]), (xs[i + 1] - 0.78, ys[j]), color=GRIS)
+        if j < 2:
+            _flecha(ax, (xs[2] - 0.2, ys[j] - 0.3), (xs[0] + 0.2, ys[j + 1] + 0.3),
+                    color=NARANJA, lw=1.8, ms=15)
+            ax.text((xs[0] + xs[2]) / 2 + 0.35, (ys[j] + ys[j + 1]) / 2 + 0.22, r"$\partial$",
+                    ha="center", va="center", fontsize=16, color=NARANJA)
+    ax.text(0.45, ys[0], r"$\cdots$", ha="center", va="center", fontsize=16, color=GRIS)
+    ax.text(7.95, ys[2], r"$\cdots$", ha="center", va="center", fontsize=16, color=GRIS)
+    guardar(fig, "homologica-sucesion-larga.svg")
+
+
 if __name__ == "__main__":
     circulo_q_sobre_z()
     homologia()
     levantamiento()
     exactitud()
     z4_y_klein()
+    serpiente()
+    sucesion_larga()

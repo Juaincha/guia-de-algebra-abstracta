@@ -60,7 +60,7 @@ Todo polinomio $g \in \mathbb{Q}[x]$ distinto de $0$ se escribe como $g=\frac{a}
 
 **Ejemplos.**
 - $x^5-6x+3$ es irreducible en $\mathbb{Q}[x]$, con $p=3$: $3 \nmid 1$, $3 \mid -6$, $3 \mid 3$ y $9 \nmid 3$.
-- Para todo $n \geq 1$, $x^n-2$ es irreducible en $\mathbb{Q}[x]$, con $p=2$. Así, en $\mathbb{Q}[x]$ hay polinomios irreducibles de todos los grados, a diferencia de $\mathbb{R}[x]$, donde, por el teorema fundamental del álgebra, los irreducibles tienen grado $1$ o $2$.
+- Para todo $n \geq 1$, $x^n-2$ es irreducible en $\mathbb{Q}[x]$, con $p=2$. Así, en $\mathbb{Q}[x]$ hay polinomios irreducibles de todos los grados, a diferencia de $\mathbb{R}[x]$, donde, por el teorema fundamental del álgebra, los irreducibles tienen grado $1$ o $2$, como se ve en [[Polinomios con coeficientes reales]].
 
 El criterio da una condición suficiente, no necesaria. Por ejemplo, $x^2+1$ es irreducible en $\mathbb{Q}[x]$, porque no tiene raíces racionales, pero ningún primo divide a su término constante $1$, así que Eisenstein no se aplica directamente. Por eso a veces conviene cambiar de variable, como en el último ejercicio de este artículo: $(x+1)^2+1=x^2+2x+2$ sí cumple el criterio con $p=2$.
 
