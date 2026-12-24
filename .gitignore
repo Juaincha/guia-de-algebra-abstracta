@@ -1,23 +1,49 @@
-.DS_Store
-.gitignore
+# Qué NO se sube a GitHub. Cada línea vale en cualquier carpeta del repositorio,
+# también dentro de content/, salvo las que empiezan con "/".
+
+# Lo que genera el sitio al construirse (se vuelve a crear en cada build)
 node_modules
 public
 prof
 tsconfig.tsbuildinfo
-.obsidian
-.trash/
 .quartz-cache
-private/
-.replit
-replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
 
-# Archivos del editor y respaldos
+# Obsidian: configuración, plugins y papelera de la bóveda (content/)
+.obsidian/
+.trash/
+
+# Notas privadas que no se publican
+private/
+
+# Configuración local de Claude Code (instrucciones y permisos de tu computador)
+.claude/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+ehthumbs.db
+# Windows crea desktop.ini al personalizar el ícono de una carpeta. El de la
+# raíz es el ícono de la carpeta del proyecto y sí se sube.
+desktop.ini
+!/desktop.ini
+
+# Archivos del editor, temporales y respaldos
 .vscode/
 *.bak
 *.bak-*
+*.tmp
+~$*
+
+# Variables de entorno y claves, si alguna vez hay
+.env
+.env.*
+
+# Otros entornos de desarrollo
+.replit
+replit.nix
 
 # Copias de conflicto de Google Drive, p. ej. "index (conflict 2026-09-22-19-37-06).md".
 # Drive las crea cuando el mismo archivo se edita en dos equipos a la vez. Son
