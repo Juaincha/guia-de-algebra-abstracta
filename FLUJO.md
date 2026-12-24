@@ -139,6 +139,9 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Conjuntos algebraicos | ☑ | ☑ | $V$, $I$ y radicales. |
 | Teorema de los ceros de Hilbert | ☑ | — | Forma débil por el argumento de dimensión numerable; forma fuerte con la variable extra. |
 | Componentes irreducibles | ☑ | — | Irreducibles y primos; descomposición finita y única. |
+| Cuerpo de fracciones | ⧗ | — | Construcción, propiedad universal, $K(x)$, $\mathbb{Q}(i)$; falla en $\mathbb{Z}_6$. |
+| Localización | ⧗ | — | $D[1/f]$, $D_P$, $\mathbb{Z}_{(p)}$; localizar conserva noetheriano. |
+| Anillos locales y lema de Nakayama | ⧗ | — | Caracterización (Zorn sin demostrar para el caso general), $D_P$ local, Nakayama y generadores mínimos. |
 | Teoría de Categorías (índice) | ☑ | ☑ | Sección nueva (#34). Ejemplos tomados de las secciones anteriores. |
 | Definición de categoría | ☑ | — | Set, Grp, Ring, módulos, conjuntos ordenados y grupos como categorías; isomorfismos. |
 | Funtores | ☑ | — | Olvido, unidades, $GL_n$, abelianizado, representaciones; contravariantes: dual y Galois. |
@@ -151,6 +154,9 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Unidades y factorización | ☑ | — | Unidades imaginarias, Pell y $6$ en $\mathbb{Z}[\sqrt{-5}]$. |
 | Ideales y norma | ☑ | — | Índice finito, norma de un principal con la forma de Smith, primos maximales. |
 | Factorización de ideales | ☑ | — | $\langle 6 \rangle=P^2QQ'$, Dedekind y grupo de clases (enunciados). |
+| Residuos cuadráticos | ⧗ | ⧗ | Mitad son residuos, Legendre, criterio de Euler, $(-1/p)$; figura módulo 11. |
+| Reciprocidad cuadrática | ⧗ | ⧗ | Lema de Gauss, regla del 2, demostración de Eisenstein con figura de la red. |
+| Primos en anillos cuadráticos | ⧗ | — | Inerte, se parte, se ramifica en $\mathbb{Z}[\sqrt d]$; $\mathbb{Z}[i]$ y $\mathbb{Z}[\sqrt{-5}]$. |
 | Presentaciones de Grupos (índice) | ⧗ | ⧗ | Sección nueva, en el nivel avanzado. Grafo de Cayley de $D_4$ (figuras/presentaciones.py). |
 | Grupos libres | ⧗ | ⧗ | Palabras reducidas, asociatividad con la acción sobre las palabras, propiedad universal; figura del árbol de $F_2$. |
 | Generadores y relaciones | ⧗ | — | Subgrupo normal generado, teorema de von Dyck, presentaciones de $\mathbb{Z}_n$, $\mathbb{Z}^2$ y $D_n$. |

@@ -18,3 +18,8 @@ Casi todos los ejemplos son cuerpos cuadráticos, donde todo se puede calcular a
 ### Parte 2: Ideales
 - [[Ideales y norma]]
 - [[Factorización de ideales]]
+
+### Parte 3: Residuos cuadráticos
+- [[Residuos cuadráticos]]
+- [[Reciprocidad cuadrática]]
+- [[Primos en anillos cuadráticos]]
