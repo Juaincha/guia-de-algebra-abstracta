@@ -17,6 +17,7 @@ quartz/cli/tui/dist/
 
 # Notas privadas que no se publican
 private/
+FLUJO.md
 
 # Configuración local de Claude Code (instrucciones y permisos de tu computador)
 .claude/
@@ -25,10 +26,9 @@ private/
 .DS_Store
 Thumbs.db
 ehthumbs.db
-# Windows crea desktop.ini al personalizar el ícono de una carpeta. El de la
-# raíz es el ícono de la carpeta del proyecto y sí se sube.
+# Windows crea desktop.ini al personalizar el ícono de una carpeta: es solo
+# de tu computador.
 desktop.ini
-!/desktop.ini
 
 # Archivos del editor, temporales y respaldos
 .vscode/
