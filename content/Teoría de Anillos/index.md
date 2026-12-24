@@ -29,7 +29,7 @@ Los enteros tienen dos operaciones, la suma y la multiplicación, pero un grupo 
 - [[Enteros de Gauss]]
 - [[Polinomios irreducibles]]
 
-### Parte 5: Anillos no conmutativos
+### Parte 5: Anillos no conmutativos *Recomendación: volver después de [[Teoría de Cuerpos/index|Teoría de Cuerpos]]*
 - [[Anillos de matrices]]
 - [[Anillos con división y cuaterniones]]
 - [[Ideales por un lado]]

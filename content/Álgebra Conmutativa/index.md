@@ -23,6 +23,6 @@ Todos los anillos son conmutativos y tienen uno.
 - [[Localización]]
 - [[Anillos locales y lema de Nakayama]]
 
-### Parte 4: Extensiones enteras
+### Parte 4: Extensiones enteras *Recomendación: volver después de la Parte 1 de [[Teoría Algebraica de Números/index|Teoría Algebraica de Números]]*
 - [[Elementos enteros]]
 - [[Anillos íntegramente cerrados]]

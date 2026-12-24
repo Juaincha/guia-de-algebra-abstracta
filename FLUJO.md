@@ -211,6 +211,8 @@ Las diez secciones están publicadas (las últimas, #30 a #34), y Teoría Algebr
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
+Desde el 24 de diciembre, cuando una parte de una sección (o un artículo de un índice sin partes) se apoya mucho en una sección que viene más adelante, su título lleva al lado una cursiva que empieza con "Recomendación:", con enlaces, por ejemplo `### Parte 3: Estructura *Recomendación: volver después de [[Relaciones/index|Relaciones]] y [[Teoría de Grupos/index|Teoría de Grupos]]*`. Quartz la muestra pequeña y en gris, y la quita del índice de la barra lateral. Hoy la llevan: Lógica, Parte 3; Relaciones, Lema de Zorn; Teoría de Anillos, Parte 5; Álgebra Conmutativa, Parte 4.
+
 Los artículos y los índices no llevan notas sobre su propia estructura: nada de "la sección se sostiene sola", "lo repetimos en corto", "usamos tal artículo" ni encabezados como "Lo que se usa" (el repaso de definiciones previas va bajo "Repaso"). Las convenciones matemáticas, como "todos los anillos son conmutativos", sí se mantienen.
 
 Otra idea pendiente de Central: rehacer las figuras de Particiones con el tamaño de letra de las demás. El índice de cada artículo en la barra lateral ya está publicado desde el 21 de noviembre (IndiceEnExplorador en quartz.ts).

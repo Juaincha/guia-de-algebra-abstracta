@@ -19,5 +19,5 @@ Si ya te manejas con demostraciones, puedes saltar directo a [[Relaciones/index|
 - [[Cuantificadores]]
 - [[Métodos de demostración]]
 
-### Parte 3: Estructura
+### Parte 3: Estructura *Recomendación: volver después de [[Relaciones/index|Relaciones]] y [[Teoría de Grupos/index|Teoría de Grupos]]*
 - [[Álgebra de Boole]]

@@ -330,6 +330,38 @@ config.plugins.transformers.push({
 } as never)
 
 // ════════════════════════════════════════════════════════════════════════
+//  Recomendaciones de orden
+//
+//  En los indices, una parte (o un articulo) que se apoya mucho en una
+//  seccion posterior lleva al lado de su titulo una cursiva que empieza
+//  con "Recomendación:", por ejemplo
+//    ### Parte 3: Estructura *Recomendación: volver después de [[...]]*
+//  Esa cursiva recibe la clase `recomendacion`, y custom.scss la muestra
+//  mas pequena, sin negrita y en gris. El indice de la barra lateral
+//  (IndiceEnExplorador) la quita, para que no alargue los titulos.
+// ════════════════════════════════════════════════════════════════════════
+
+function marcarRecomendaciones(nodo: NodoHast): void {
+  for (const hijo of nodo.children ?? []) {
+    if (hijo.type !== "element") continue
+    if (hijo.tagName === "em" && textoPlano(hijo).trim().startsWith("Recomendación:")) {
+      const props = (hijo.properties ??= {})
+      const cls = props.className
+      props.className = Array.isArray(cls) ? [...cls, "recomendacion"] : ["recomendacion"]
+      continue
+    }
+    marcarRecomendaciones(hijo)
+  }
+}
+
+config.plugins.transformers.push({
+  name: "Recomendaciones",
+  htmlPlugins() {
+    return [() => (arbol: NodoHast) => marcarRecomendaciones(arbol)]
+  },
+} as never)
+
+// ════════════════════════════════════════════════════════════════════════
 //  Puntuacion pegada a las formulas
 //
 //  Entre el final de un $...$ y el signo que va pegado detras hay un
@@ -623,7 +655,7 @@ const SCRIPT_INDICE_EXPLORADOR = `
         ul.dataset.ruta = location.pathname
         for (const h of encabezados) {
           const copia = h.cloneNode(true)
-          copia.querySelectorAll("[role=anchor], .katex-mathml").forEach((n) => n.remove())
+          copia.querySelectorAll("[role=anchor], .katex-mathml, .recomendacion").forEach((n) => n.remove())
           const item = document.createElement("li")
           item.className = "nivel-" + h.tagName.slice(1)
           const a = document.createElement("a")
