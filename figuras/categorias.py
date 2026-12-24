@@ -40,6 +40,22 @@ def producto():
     guardar(fig, "categorias-producto.svg")
 
 
+def composicion():
+    fig, ax = lienzo(5.6, 2.6)
+    a, b, c = (0.8, 1.7), (2.8, 1.7), (4.8, 1.7)
+    for p, t in [(a, r"$A$"), (b, r"$B$"), (c, r"$C$")]:
+        nodo(ax, p, t)
+    flecha(ax, a, b, AZUL, r"$f$", (1.8, 2.0), "center", enc=0.35)
+    flecha(ax, b, c, AZUL, r"$g$", (3.8, 2.0), "center", enc=0.35)
+    ax.add_patch(FancyArrowPatch(a, c, arrowstyle="-|>", mutation_scale=16, color=NARANJA,
+                                 lw=1.8, shrinkA=16, shrinkB=16,
+                                 connectionstyle="arc3,rad=0.45", zorder=3))
+    ax.text(2.8, 0.66, r"$g \circ f$", fontsize=15, color=NARANJA, ha="center",
+            va="center")
+    guardar(fig, "categorias-composicion.svg")
+
+
 if __name__ == "__main__":
     cuadrado_natural()
     producto()
+    composicion()

@@ -14,6 +14,8 @@ Desarrollando los productos, cada elemento es una suma finita de **monomios** $c
 
 ## El teorema
 
+La idea de la demostración es mirar solo los coeficientes principales, que viven en $R$, donde ya sabemos que los ideales son finitamente generados. Por ejemplo, en $\mathbb{Z}[x]$ sea $I=\langle 2,x \rangle$, los polinomios con término constante par. Los coeficientes principales de los polinomios de grado $0$ de $I$ son los pares, así que forman el ideal $2\mathbb{Z}$. En grado $1$, como $x \in I$, aparecen todos los enteros: $\mathbb{Z}$. Y lo mismo en todo grado mayor. La sucesión $2\mathbb{Z} \subseteq \mathbb{Z} \subseteq \mathbb{Z} \subseteq \cdots$ se estabiliza, y los generadores de los primeros pasos, $2$ en grado $0$ y $x$ en grado $1$, generan todo $I$. La demostración hace esto para cualquier ideal.
+
 >[!general] Teorema de la base de Hilbert
 >>[!teorema] Teorema
 >> Si $R$ es noetheriano, entonces $R[x]$ es noetheriano.

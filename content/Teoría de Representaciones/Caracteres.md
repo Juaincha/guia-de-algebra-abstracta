@@ -15,6 +15,14 @@ En particular, $\mathrm{tr}(PAP^{-1})=\mathrm{tr}(AP^{-1}P)=\mathrm{tr}(A)$, as�
 
 ## Las matrices de un grupo finito son diagonalizables
 
+La idea de la demostración se ve con $m=2$. Si $A^2=I$, todo vector se parte en dos pedazos:
+
+$$
+v=\frac{v+Av}{2}+\frac{v-Av}{2}.
+$$
+
+El primer pedazo cumple $A\frac{v+Av}{2}=\frac{Av+v}{2}$, así que es $0$ o un vector propio de valor propio $1$, y el segundo cumple $A\frac{v-Av}{2}=-\frac{v-Av}{2}$, de valor propio $-1$. Así, los vectores propios generan todo. Los polinomios $\frac{x+1}{2}$ y $\frac{1-x}{2}$ que aparecen valen $1$ en una de las raíces de $x^2-1$ y $0$ en la otra. La demostración general usa polinomios así para las $m$ raíces de $x^m-1$.
+
 >[!general] Diagonalización de un elemento
 >>[!teorema] Teorema
 >> Sea $A$ una matriz compleja de $n \times n$ con $A^m=I$ para algún $m \geq 1$. Luego $\mathbb{C}^n$ tiene una base de vectores propios de $A$, y sus valores propios son raíces $m$-ésimas de la unidad.

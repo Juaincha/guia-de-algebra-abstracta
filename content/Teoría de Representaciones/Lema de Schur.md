@@ -19,6 +19,8 @@ Un **homomorfismo de representaciones** de $\rho: G \to GL(V)$ en $\sigma: G \to
 >> 1. El núcleo de $T$ es invariante: si $T(v)=0$, entonces $T(\rho(g)v)=\sigma(g)T(v)=0$. Como $V$ es irreducible, $\ker T=\{0\}$ o $\ker T=V$. Del mismo modo, la imagen de $T$ es invariante, porque $\sigma(g)T(v)=T(\rho(g)v)$, así que es $\{0\}$ o $W$. Si $T \neq 0$, entonces $\ker T \neq V$ y la imagen no es $\{0\}$; luego $\ker T=\{0\}$ y la imagen es $W$, es decir, $T$ es biyectiva.
 >> 2. Sea $\lambda$ un valor propio de $T$. La función $T-\lambda I$ también es un homomorfismo de representaciones, porque $I$ conmuta con todo, y no es biyectiva. Por la parte 1, $T-\lambda I=0$.
 
+La parte 2 dice algo concreto sobre matrices. En la representación del triángulo, una matriz que conmuta con $\rho(s)=\mathrm{diag}(1,-1)$ tiene que ser diagonal, $\mathrm{diag}(a,b)$, y si además conmuta con $\rho(r)$, comparando las entradas fuera de la diagonal de $\mathrm{diag}(a,b)\rho(r)$ y $\rho(r)\mathrm{diag}(a,b)$ se obtiene $a=b$. El lema predice esto sin hacer la cuenta: una irreducible es tan "rígida" que lo único que conmuta con todas sus matrices son los múltiplos de la identidad.
+
 La parte 2 es la que usa que el cuerpo es $\mathbb{C}$: sobre $\mathbb{R}$, la rotación en $90^\circ$ conmuta con la representación de $\mathbb{Z}_4$ por rotaciones del plano, que es irreducible sobre $\mathbb{R}$, y no es un múltiplo de la identidad.
 
 ## Grupos abelianos

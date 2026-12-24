@@ -14,6 +14,14 @@ Este es el teorema que hace útiles a los caracteres. Dice que los caracteres de
 
 Cumple $\langle \varphi,\varphi \rangle=\frac{1}{|G|}\sum|\varphi(g)|^2 \geq 0$, con igualdad solo si $\varphi=0$; es lineal en la primera función, y $\langle \psi,\varphi \rangle=\overline{\langle \varphi,\psi \rangle}$. Para caracteres, como $\overline{\chi'(g)}=\chi'(g^{-1})$, se tiene $\langle \chi,\chi' \rangle=\frac{1}{|G|}\sum_g\chi(g)\chi'(g^{-1})$. Si $\varphi$ y $\psi$ son funciones de clase, la suma se puede agrupar por clases de conjugación: $\langle \varphi,\psi \rangle=\frac{1}{|G|}\sum_{C}|C|\,\varphi(C)\overline{\psi(C)}$.
 
+Antes del teorema, mirémoslo en la tabla de $S_3$ de [[Caracteres]]. Los caracteres trivial y signo valen $1,1,1$ y $1,-1,1$ en clases de tamaños $1,3,2$, así que
+
+$$
+\langle \chi_{\mathrm{triv}},\chi_{\mathrm{sgn}} \rangle=\frac{1}{6}\big(1·1·1+3·1·(-1)+2·1·1\big)=0, \qquad \langle \chi_{\mathrm{sgn}},\chi_{\mathrm{sgn}} \rangle=\frac{1}{6}(1+3+2)=1.
+$$
+
+En $\mathbb{Z}_3$, con $\omega=e^{2\pi i/3}$, el carácter trivial $(1,1,1)$ y el carácter $(1,\omega,\omega^2)$ dan $\frac{1}{3}(1+\overline{\omega}+\overline{\omega^2})=0$, porque las tres raíces cúbicas de la unidad suman $0$. El teorema dice que esto no es casualidad: los caracteres irreducibles distintos siempre son perpendiculares.
+
 ## El teorema
 
 >[!general] Ortogonalidad de los caracteres

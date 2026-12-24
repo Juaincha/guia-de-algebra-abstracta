@@ -16,6 +16,12 @@ A lo largo de la guía aparece una y otra vez el mismo patrón: hay estructuras,
 > - **Asociatividad:** $h \circ (g \circ f)=(h \circ g) \circ f$ cuando las composiciones tienen sentido.
 > - **Identidades:** $f \circ \mathrm{id}_A=f$ y $\mathrm{id}_B \circ f=f$ para toda $f: A \to B$.
 
+![[categorias-composicion.svg|Tres objetos A, B y C en fila, con una flecha f de A a B, una flecha g de B a C, y una flecha curva g compuesta con f que va directamente de A a C|420]]
+
+*Dos flechas que se encadenan, $f: A \to B$ y $g: B \to C$, se componen en una flecha $g \circ f: A \to C$. Se lee de derecha a izquierda, como la composición de funciones: primero $f$, después $g$.*
+
+Para ver la definición en un caso conocido: en los grupos, los objetos son los grupos, las flechas son los homomorfismos, componer es componer funciones, y la identidad es la función $a \mapsto a$. La asociatividad y las reglas de las identidades son las de siempre para funciones. La definición se queda solo con eso: no dice qué son los objetos por dentro, solo cómo se encadenan las flechas.
+
 Se dice "colección" y no "conjunto" porque, por ejemplo, no existe el conjunto de todos los conjuntos; para lo que haremos aquí, esa diferencia no importa.
 
 ## Ejemplos
