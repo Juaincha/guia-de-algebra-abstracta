@@ -41,6 +41,8 @@ Con esto se conocen todas las irreducibles de un grupo cíclico.
 >>[!demostracion] Demostración
 >> Cada $\rho_j$ es un homomorfismo, porque $(\omega^j)^n=1$, y tiene grado $1$, así que es irreducible. Sea $\rho$ irreducible. Por el teorema anterior, tiene grado $1$, y está determinada por $\rho(1)$, porque $\rho(k)=\rho(1)^k$. Como $\rho(1)^n=\rho(n·1)=\rho(0)=1$, $\rho(1)$ es una raíz $n$-ésima de la unidad, es decir, $\rho(1)=\omega^j$ para algún $j$, y $\rho=\rho_j$. Dos representaciones de grado $1$ son equivalentes solo si son iguales, porque $T\rho(g)T^{-1}=\rho(g)$ cuando todo es un número, y las $\rho_j$ son distintas porque $\rho_j(1)=\omega^j$ son distintos.
 
+En [[El grupo dual]] vemos los caracteres de cualquier grupo abeliano finito, y en [[La transformada de Fourier finita]] los usamos para descomponer funciones en $\mathbb{Z}_n$.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

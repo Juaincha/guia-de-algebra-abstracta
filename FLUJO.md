@@ -72,7 +72,7 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Ideales primos y maximales | ☑ | ☑ | Cocientes que son dominios o cuerpos. |
 | Anillos de polinomios | ☑ | — | División con resto, teorema del factor, cantidad de raíces y $\mathbb{C}=\mathbb{R}[x]/\langle x^2+1 \rangle$. |
 | Teorema chino del resto | ☑ | ☑ | Como isomorfismo de anillos, con sistemas de congruencias y unidades. |
-| Polinomios simétricos | ⧗ | ⧗ | Vieta, orden lexicográfico, teorema fundamental con algoritmo y ejemplo $x^3+y^3+z^3$, figura de los monomios de grado 3. |
+| Polinomios simétricos | ☑ | ☑ | Vieta, orden lexicográfico, teorema fundamental con algoritmo y ejemplo $x^3+y^3+z^3$, figura de los monomios de grado 3. |
 | Divisibilidad en un dominio | ☑ | — | Asociados, irreducibles y primos, con $6$ factorizado de dos maneras en $\mathbb{Z}[\sqrt{-5}]$. |
 | Dominios euclidianos | ☑ | ☑ | $\mathbb{Z}$, $K[x]$ y $\mathbb{Z}[i]$, con el algoritmo de Euclides. |
 | Dominios de ideales principales | ☑ | — | Máximo común divisor e identidad de Bézout demostrada; $\mathbb{Z}[x]$ no es DIP. |
@@ -104,7 +104,7 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Extensiones de Galois | ☑ | — | Caracterización y teorema de Artin. |
 | Teorema fundamental de Galois | ☑ | ☑ | Con $\mathbb{Q}(\sqrt{2},\sqrt{3})$ y el grupo de Klein. |
 | El grupo de Galois de x³-2 | ☑ | ☑ | $S_3$ y sus seis cuerpos intermedios. |
-| El discriminante | ⧗ | ⧗ | $\Delta\in K$, $\sigma(\delta)=\mathrm{sgn}\,\delta$, $G\le A_n$ ssi $\delta\in K$, cúbica $-4p^3-27q^2$, $A_3$ o $S_3$, signo y raíces reales (figura). |
+| El discriminante | ☑ | ☑ | $\Delta\in K$, $\sigma(\delta)=\mathrm{sgn}\,\delta$, $G\le A_n$ ssi $\delta\in K$, cúbica $-4p^3-27q^2$, $A_3$ o $S_3$, signo y raíces reales (figura). |
 | Grupos resolubles | ☑ | — | $S_n$ no es resoluble para $n \geq 5$. |
 | Resolubilidad por radicales | ☑ | ☑ | Teorema de Galois (una dirección) y $x^5-6x+3$ con grupo $S_5$. |
 | Extensiones ciclotómicas | ☑ | ☑ | $\mathrm{Gal}\cong\mathbb{Z}_n^\times$; $\Phi_p$ irreducible demostrado, $\Phi_n$ en general sin demostrar; $\mathbb{Q}(\zeta_5)$ con figura y $\mathbb{Q}(\zeta_8)$. |
@@ -144,6 +144,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | La tabla de caracteres de S4 | ☑ | ☑ | Las cinco irreducibles, con $S_4 \to S_3$ por las particiones en pares; tabla con colores. |
 | Diagramas de Young | ☑ | ☑ | Correspondencia y fórmula de los ganchos enunciadas sin demostración, comprobadas en $S_3$, $S_4$ y $S_5$. |
 | Representaciones inducidas | ☑ | — | Construcción, fórmula del carácter, reciprocidad de Frobenius, $S_3$ desde $\mathbb{Z}_3$. |
+| El grupo dual | ⧗ | ⧗ | Tablas de $\mathbb{Z}_4$ (figura de flechas) y $\mathbb{Z}_2^2$, $\widehat G$ grupo, $\widehat G\cong G$, ortogonalidad de filas y columnas, caracteres módulo 5 y Dirichlet. |
+| La transformada de Fourier finita | ⧗ | ⧗ | Definición, inversión, convolución, polinomios mod $x^n-1$, circulantes, ciclo $C_6$ (figura), Parseval. |
 | Álgebra Conmutativa (índice) | ☑ | ☑ | Sección nueva (#33). Anillos conmutativos con uno; puntos en $\mathbb{C}^n$. |
 | Anillos noetherianos | ☑ | — | Cadena ascendente, elementos maximales y existencia de ideales maximales sin Zorn. |
 | Teorema de la base de Hilbert | ☑ | — | $R$ noetheriano implica $R[x]$ noetheriano. |
