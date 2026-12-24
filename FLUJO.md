@@ -14,6 +14,8 @@ Este archivo no se publica en el sitio (Quartz solo publica `content/`). Describ
 
 Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo estilo que las publicadas (`figuras/estilo.py`). Para ajustar una figura basta cambiar su script y volver a correrlo, en vez de rehacerla a mano.
 
+Las figuras no llevan palabras, solo fórmulas, letras, números y símbolos, para que sirvan igual en español y en inglés. Lo que haga falta explicar va en el pie de imagen y en el texto alternativo.
+
 ## Estado de los artículos
 
 ☑ revisado y aprobado, ⧗ en un pull request abierto, ☐ pendiente.
