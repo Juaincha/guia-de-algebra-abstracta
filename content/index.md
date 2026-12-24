@@ -38,4 +38,5 @@ Temas que usan el nivel anterior como base y llevan a la matemática de investig
 - **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres y sus tablas de caracteres.
 - **[[Álgebra Conmutativa/index|Álgebra Conmutativa]]:** los anillos noetherianos y los dos teoremas de Hilbert, que unen los ideales de polinomios con la geometría.
 - **[[Teoría de Categorías/index|Teoría de Categorías]]:** el lenguaje común de toda la guía, con funtores, propiedades universales y adjunciones.
+- **[[Álgebra Homológica/index|Álgebra Homológica]]:** las sucesiones exactas, cuándo se parten, los funtores Hom y los módulos proyectivos.
 - **[[Teoría Algebraica de Números/index|Teoría Algebraica de Números]]:** los enteros algebraicos, los cuerpos cuadráticos y la factorización de ideales que recupera la unicidad perdida en $\mathbb{Z}[\sqrt{-5}]$.

@@ -104,6 +104,11 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Teorema de estructura de módulos | ☑ | ☑ | $R^r \oplus R/\langle d_1 \rangle \oplus \cdots$, con la red de $\mathbb{Z}^2/N \cong \mathbb{Z}_5$. |
 | Grupos abelianos finitamente generados | ☑ | — | Factores invariantes, divisores elementales y un cálculo con Smith. |
 | Matrices y formas canónicas | ☑ | — | Forma canónica racional y forma de Jordan. |
+| Álgebra Homológica (índice) | ⧗ | ⧗ | Sección nueva, en el nivel avanzado. Figuras en figuras/homologica.py. |
+| Sucesiones exactas | ⧗ | ⧗ | Exactitud, sucesiones cortas, $\mathbb{Z}_4$ y $\mathbb{Z}_2 \times \mathbb{Z}_2$ con las mismas piezas. |
+| Sucesiones exactas que se parten | ⧗ | — | Lema de partición; las que terminan en un libre se parten. |
+| Funtores Hom | ⧗ | — | Exactitud a la izquierda de $\mathrm{Hom}(M,-)$ y $\mathrm{Hom}(-,N)$, con contraejemplos a la derecha. |
+| Módulos proyectivos | ⧗ | ⧗ | Levantamiento, sumandos de libres, $\{0,3\}$ proyectivo no libre sobre $\mathbb{Z}_6$. |
 | Teoría de Representaciones (índice) | ☑ | ☑ | Sección nueva (#32). Grupos finitos y espacios de dimensión finita sobre $\mathbb{C}$. |
 | Definición de representación | ☑ | ☑ | Trivial, signo, permutación, regular y triángulo; equivalencia y $\mathbb{C}[G]$-módulos. |
 | Subrepresentaciones y teorema de Maschke | ☑ | — | Complemento invariante por promedio. |
