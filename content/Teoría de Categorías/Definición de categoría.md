@@ -1,0 +1,61 @@
+---
+description: "Qué es una categoría: objetos, flechas entre ellos y una composición asociativa con identidades, con los ejemplos de los conjuntos, los grupos, los anillos y los espacios vectoriales, y los isomorfismos como flechas invertibles."
+---
+A lo largo de la guía aparece una y otra vez el mismo patrón: hay estructuras, como los grupos, los anillos o los módulos, y funciones entre ellas que respetan la estructura, los homomorfismos. Los homomorfismos se componen, la identidad es uno de ellos, y un isomorfismo es un homomorfismo con inverso. La teoría de categorías toma ese patrón como objeto de estudio. En vez de mirar qué hay dentro de un grupo, mira cómo se relaciona con los demás grupos a través de sus flechas.
+
+## La definición
+
+>[!definicion] Definición
+> Una **categoría** $\mathcal{C}$ consiste en:
+> 1. Una colección de **objetos**.
+> 2. Para cada par de objetos $A,B$, un conjunto $\mathrm{Hom}(A,B)$ de **flechas** o **morfismos** de $A$ en $B$. Una flecha $f \in \mathrm{Hom}(A,B)$ se escribe $f: A \to B$.
+> 3. Para cada $f: A \to B$ y $g: B \to C$, una **composición** $g \circ f: A \to C$.
+> 4. Para cada objeto $A$, una flecha **identidad** $\mathrm{id}_A: A \to A$.
+>
+> Esto debe cumplir:
+> - **Asociatividad:** $h \circ (g \circ f)=(h \circ g) \circ f$ cuando las composiciones tienen sentido.
+> - **Identidades:** $f \circ \mathrm{id}_A=f$ y $\mathrm{id}_B \circ f=f$ para toda $f: A \to B$.
+
+Se dice "colección" y no "conjunto" porque, por ejemplo, no existe el conjunto de todos los conjuntos; para lo que haremos aquí, esa diferencia no importa.
+
+## Ejemplos
+
+- **Conjuntos.** La categoría $\mathbf{Set}$ tiene como objetos los conjuntos y como flechas las funciones, con la composición usual.
+- **Grupos.** La categoría $\mathbf{Grp}$ tiene como objetos los grupos y como flechas los homomorfismos de [[Homomorfismos e isomorfismos]]. La composición de homomorfismos es un homomorfismo: $(g \circ f)(ab)=g(f(a)f(b))=g(f(a))\,g(f(b))$. La categoría $\mathbf{Ab}$ de los grupos abelianos se define igual.
+- **Anillos.** La categoría $\mathbf{Ring}$ de los anillos conmutativos con uno y los homomorfismos de anillos de [[Homomorfismos de anillos]].
+- **Espacios vectoriales y módulos.** Para un cuerpo $K$, $\mathbf{Vect}_K$ tiene los espacios vectoriales sobre $K$ y las funciones lineales. Para un anillo $R$, $R\text{-}\mathbf{Mod}$ tiene los $R$-módulos y sus homomorfismos, de [[Homomorfismos de módulos]].
+- **Un conjunto ordenado.** Un conjunto con una relación de orden $\leq$, como en [[Relaciones de orden]], es una categoría: los objetos son sus elementos, y hay una única flecha $a \to b$ si $a \leq b$, y ninguna si no. La identidad existe por la reflexividad y la composición por la transitividad.
+- **Un grupo.** Un grupo $G$ es una categoría con un solo objeto $\ast$, con $\mathrm{Hom}(\ast,\ast)=G$ y la composición dada por la operación del grupo. La identidad es el neutro, y la asociatividad es la del grupo.
+
+Los dos últimos ejemplos muestran que las flechas no tienen por qué ser funciones.
+
+## Isomorfismos
+
+>[!definicion] Definición
+> Una flecha $f: A \to B$ es un **isomorfismo** si existe $g: B \to A$ con $g \circ f=\mathrm{id}_A$ y $f \circ g=\mathrm{id}_B$. En ese caso, $A$ y $B$ son **isomorfos**, y se escribe $A \cong B$.
+
+>[!general] El inverso es único
+>>[!teorema] Teorema
+>> Si $f: A \to B$ es un isomorfismo, la flecha $g$ de la definición es única. Se llama la **inversa** de $f$ y se escribe $f^{-1}$.
+>
+>>[!demostracion] Demostración
+>> Sean $g$ y $g'$ dos flechas con esa propiedad. Luego $g=g \circ \mathrm{id}_B=g \circ (f \circ g')=(g \circ f) \circ g'=\mathrm{id}_A \circ g'=g'$.
+
+Es la misma cuenta que demuestra que el inverso en un grupo es único, en [[Propiedades básicas]]. En $\mathbf{Grp}$, los isomorfismos son los isomorfismos de grupos de siempre: un homomorfismo biyectivo tiene una función inversa, y esa inversa es automáticamente un homomorfismo. En la categoría de un grupo $G$, toda flecha es un isomorfismo.
+
+## Ejercicios
+
+>[!ejercicio] Ejercicio
+> Demuestra que la composición de dos isomorfismos es un isomorfismo, con $(g \circ f)^{-1}=f^{-1} \circ g^{-1}$.
+>>[!demostracion]- Solución
+>> Por la asociatividad, $(f^{-1} \circ g^{-1}) \circ (g \circ f)=f^{-1} \circ (g^{-1} \circ g) \circ f=f^{-1} \circ f=\mathrm{id}$, y del mismo modo en el otro orden.
+
+>[!ejercicio] Ejercicio
+> En la categoría de un conjunto ordenado, ¿cuándo es $a \to b$ un isomorfismo?
+>>[!demostracion]- Solución
+>> Necesitamos una flecha $b \to a$, es decir, $b \leq a$. Como también $a \leq b$, la antisimetría da $a=b$. Luego los únicos isomorfismos son las identidades.
+
+>[!ejercicio] Ejercicio
+> Sean $f,g: \mathbb{Q} \to R$ homomorfismos de anillos que coinciden en $\mathbb{Z}$. Demuestra que $f=g$.
+>>[!demostracion]- Solución
+>> Sea $\frac{a}{b} \in \mathbb{Q}$. Como $f(b)f\left(\frac{1}{b}\right)=f(1)=1$, se tiene $f\left(\frac{1}{b}\right)=f(b)^{-1}$, y lo mismo con $g$. Como $f(a)=g(a)$ y $f(b)=g(b)$, se obtiene $f\left(\frac{a}{b}\right)=f(a)f(b)^{-1}=g(a)g(b)^{-1}=g\left(\frac{a}{b}\right)$. Así, la inclusión $\mathbb{Z} \to \mathbb{Q}$ se comporta como si fuera sobreyectiva, aunque no lo es: las propiedades de las flechas en una categoría no siempre coinciden con las de las funciones.

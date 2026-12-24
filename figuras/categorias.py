@@ -1,0 +1,45 @@
+"""Figuras de la sección «Teoría de Categorías»."""
+from matplotlib.patches import FancyArrowPatch
+
+from estilo import AZUL, LINEA, NARANJA, TINTA, VERDE, guardar, lienzo
+
+
+def flecha(ax, a, b, color, texto, pos, lado="left", punteada=False, enc=0.42):
+    ax.add_patch(FancyArrowPatch(a, b, arrowstyle="-|>", mutation_scale=16, color=color,
+                                 lw=1.8, shrinkA=enc * 45, shrinkB=enc * 45,
+                                 ls=(0, (4, 3)) if punteada else "-", zorder=3))
+    ax.text(pos[0], pos[1], texto, fontsize=15, color=color, ha=lado, va="center")
+
+
+def nodo(ax, p, texto):
+    ax.text(p[0], p[1], texto, fontsize=17, color=TINTA, ha="center", va="center")
+
+
+def cuadrado_natural():
+    fig, ax = lienzo(5.0, 3.6)
+    fa, fb, ga, gb = (1.1, 2.8), (3.9, 2.8), (1.1, 0.8), (3.9, 0.8)
+    for p, t in [(fa, r"$F(A)$"), (fb, r"$F(B)$"), (ga, r"$G(A)$"), (gb, r"$G(B)$")]:
+        nodo(ax, p, t)
+    flecha(ax, fa, fb, AZUL, r"$F(f)$", (2.5, 3.12), "center", enc=0.75)
+    flecha(ax, ga, gb, AZUL, r"$G(f)$", (2.5, 0.48), "center", enc=0.75)
+    flecha(ax, fa, ga, NARANJA, r"$\eta_A$", (0.62, 1.8), "right")
+    flecha(ax, fb, gb, NARANJA, r"$\eta_B$", (4.38, 1.8), "left")
+    guardar(fig, "categorias-cuadrado-natural.svg")
+
+
+def producto():
+    fig, ax = lienzo(5.2, 4.2)
+    x, p, a, b = (2.6, 3.6), (2.6, 2.0), (0.9, 0.6), (4.3, 0.6)
+    for q, t in [(x, r"$X$"), (p, r"$P$"), (a, r"$A$"), (b, r"$B$")]:
+        nodo(ax, q, t)
+    flecha(ax, x, a, AZUL, r"$f$", (1.45, 2.4), "right", enc=0.42)
+    flecha(ax, x, b, AZUL, r"$g$", (3.75, 2.4), "left", enc=0.42)
+    flecha(ax, x, p, NARANJA, r"$h$", (2.75, 2.8), "left", punteada=True, enc=0.3)
+    flecha(ax, p, a, VERDE, r"$p_A$", (1.75, 1.05), "right", enc=0.42)
+    flecha(ax, p, b, VERDE, r"$p_B$", (3.45, 1.05), "left", enc=0.42)
+    guardar(fig, "categorias-producto.svg")
+
+
+if __name__ == "__main__":
+    cuadrado_natural()
+    producto()

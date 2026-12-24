@@ -1,6 +1,6 @@
 ---
 title: Guía de Álgebra Abstracta
-description: Una guía de álgebra abstracta en español para matemáticos autodidactas, desde lógica y relaciones hasta teoría de grupos, de anillos, de cuerpos, de Galois, de módulos, de representaciones y álgebra conmutativa.
+description: Una guía de álgebra abstracta en español para matemáticos autodidactas, desde lógica y relaciones hasta teoría de grupos, de anillos, de cuerpos, de Galois, de módulos, de representaciones, álgebra conmutativa y categorías.
 aliases:
   - Guía de Álgebra Abstracta
 ---
@@ -49,3 +49,7 @@ Los grupos finitos escritos como grupos de matrices. Demuestra que toda represen
 ### 9. [[Álgebra Conmutativa/index|Álgebra Conmutativa]]
 
 Los polinomios en varias variables y las ecuaciones que definen. Estudia los anillos noetherianos, demuestra el teorema de la base de Hilbert y el teorema de los ceros de Hilbert, que pone en correspondencia los ideales radicales con los conjuntos de soluciones, y descompone esos conjuntos en piezas irreducibles.
+
+### 10. [[Teoría de Categorías/index|Teoría de Categorías]]
+
+El lenguaje común de toda la guía. Define las categorías, los funtores y las transformaciones naturales, y usa propiedades universales para explicar por qué los productos, las sumas directas y los objetos libres de las secciones anteriores son casos de una misma idea.
