@@ -18,6 +18,8 @@ Recordemos de [[Subanillos e ideales]] que un **ideal** de un anillo $R$ es un s
 
 Es un ideal: la suma de dos combinaciones es una combinación, y $r\sum r_ia_i=\sum(rr_i)a_i$. Es el ideal más pequeño que contiene a los $a_i$, porque todo ideal que los contiene contiene sus combinaciones. Por ejemplo, en $\mathbb{Z}$, $\langle 4,6 \rangle=\langle 2 \rangle$, porque $2=-4+6$.
 
+Un ejemplo de un ideal que no es principal: en $K[x,y]$, el ideal $\langle x,y \rangle$ de los polinomios sin término constante. Si fuera $\langle h \rangle$, $h$ dividiría a $x$ y a $y$. Un divisor de $x$ es una constante o un múltiplo constante de $x$, y $x$ no divide a $y$, así que $h$ sería una constante distinta de $0$, y entonces $\langle h \rangle$ contendría a $1$. Pero $1$ tiene término constante, así que no está en $\langle x,y \rangle$. Este ideal necesita dos generadores, pero le bastan dos.
+
 ## La definición
 
 >[!definicion] Definición

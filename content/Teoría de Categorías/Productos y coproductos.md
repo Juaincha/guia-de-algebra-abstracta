@@ -8,6 +8,8 @@ El producto cartesiano de conjuntos, el producto directo de grupos y la suma dir
 >[!definicion] Definición
 > Sean $A$ y $B$ objetos de una categoría. Un **producto** de $A$ y $B$ es un objeto $P$ con dos flechas $p_A: P \to A$ y $p_B: P \to B$, llamadas **proyecciones**, tales que para todo objeto $X$ y todo par de flechas $f: X \to A$, $g: X \to B$, existe una **única** flecha $h: X \to P$ con $p_A \circ h=f$ y $p_B \circ h=g$.
 
+La definición se lee así: $P$ es un objeto que "contiene" información de $A$ y de $B$, porque tiene flechas hacia ambos, y lo hace de la manera más económica posible, porque cualquier otro $X$ con flechas hacia $A$ y $B$ se las arregla pasando por $P$, de una sola forma. Por ejemplo, en conjuntos, si $f$ le asigna a cada estudiante su carrera y $g$ su año de ingreso, la función $h$ le asigna el par (carrera, año), y de ese par se recuperan $f$ y $g$ proyectando.
+
 ![[categorias-producto.svg|Un diagrama con X arriba, P al centro y A y B abajo a los lados; flechas f de X a A y g de X a B, la flecha punteada h de X a P, y las proyecciones de P a A y a B|380]]
 
 *La propiedad universal del producto: toda pareja $f,g$ pasa por $P$ de una única manera.*

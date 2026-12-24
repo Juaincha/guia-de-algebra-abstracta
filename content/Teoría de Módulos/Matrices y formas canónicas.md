@@ -64,6 +64,8 @@ $$
 J_e(\lambda)=\begin{pmatrix} \lambda & 1 & & \\ & \lambda & \ddots & \\ & & \ddots & 1 \\ & & & \lambda \end{pmatrix}.
 $$
 
+Un bloque de Jordan describe una cadena de vectores. Por ejemplo, con $A=\begin{pmatrix} 2 & 1 \\ 0 & 2 \end{pmatrix}$ y $\lambda=2$, sean $w_2=e_2=(0,1)$ y $w_1=(A-2I)w_2=(1,0)$. Entonces $Aw_1=2w_1$, así que $w_1$ es un vector propio, pero $Aw_2=(1,2)=2w_2+w_1$: el vector $w_2$ casi es propio, salvo que $A$ le agrega $w_1$. Aplicar $A-\lambda I$ baja por la cadena $w_2 \mapsto w_1 \mapsto 0$, y un bloque de tamaño $e$ es una cadena de $e$ vectores así. Cuando todas las cadenas tienen largo $1$, todos los vectores de la base son propios y la matriz es diagonal.
+
 >[!general] Forma de Jordan
 >>[!teorema] Teorema
 >> Todo operador lineal de un espacio de dimensión finita sobre $\mathbb{C}$ tiene una base en la que su matriz es diagonal por bloques, con bloques de Jordan $J_e(\lambda)$, donde los $\lambda$ son los valores propios de $T$.

@@ -29,6 +29,14 @@ Si $V=W_1 \oplus W_2$ como espacio vectorial, es decir, todo $v$ se escribe de u
 
 La idea es que todo subespacio invariante tiene un complemento invariante. Para construirlo, se elige cualquier complemento y se lo **promedia** sobre el grupo. Aquí se usa que $G$ es finito y que en $\mathbb{C}$ se puede dividir por $|G|$.
 
+Veamos el promedio en un caso chico antes de la demostración. Sea $\mathbb{Z}_2=\{0,1\}$ actuando en $\mathbb{C}^2$ con $\rho(1)(x,y)=(y,x)$, que intercambia las coordenadas, y sea $W$ la recta generada por $(1,1)$, que es invariante. Un complemento cualquiera es la recta del eje $y$, y la proyección sobre $W$ a lo largo de ella es $P(x,y)=(x,x)$, porque $(x,y)=x(1,1)+(0,y-x)$. Pero el eje $y$ no es invariante, porque el intercambio lo manda en el eje $x$. Promediando $P$ con su versión intercambiada, $\rho(1)P\rho(1)^{-1}(x,y)=\rho(1)P(y,x)=(y,y)$, se obtiene
+
+$$
+Q(x,y)=\tfrac{1}{2}\big((x,x)+(y,y)\big)=\left(\tfrac{x+y}{2},\tfrac{x+y}{2}\right),
+$$
+
+cuyo núcleo es la recta generada por $(1,-1)$, que sí es invariante. El promedio corrigió la mala elección del complemento.
+
 >[!general] Complemento invariante
 >>[!teorema] Teorema
 >> Sea $W$ un subespacio invariante de $V$. Luego existe un subespacio invariante $W'$ con $V=W \oplus W'$.

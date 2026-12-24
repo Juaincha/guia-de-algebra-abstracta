@@ -42,7 +42,7 @@ Un ideal propio $P$ es **primo** si $fg \in P$ implica $f \in P$ o $g \in P$, co
 >>
 >> _Unicidad._ Sean $X=X_1 \cup \cdots \cup X_r=X'_1 \cup \cdots \cup X'_s$ dos descomposiciones sin inclusiones entre sus piezas. Para cada $i$, $X_i=\bigcup_j(X_i \cap X'_j)$, y como $X_i$ es irreducible, aplicando la definición varias veces, $X_i=X_i \cap X'_j$ para algún $j$, es decir, $X_i \subseteq X'_j$. Del mismo modo, $X'_j \subseteq X_k$ para algún $k$, y como $X_i \subseteq X_k$, se tiene $i=k$ y $X_i=X'_j$. Así, cada pieza de una descomposición está en la otra, y viceversa.
 
-Del lado algebraico, esto dice que todo ideal radical de $A$ es la intersección de una cantidad finita de ideales primos: $I(X)=I(X_1) \cap \cdots \cap I(X_r)$.
+Del lado algebraico, esto dice que todo ideal radical de $A$ es la intersección de una cantidad finita de ideales primos: $I(X)=I(X_1) \cap \cdots \cap I(X_r)$. La analogía con los enteros se ve en un ejemplo. El polinomio $x^2y$ se factoriza como $x·x·y$, igual que $12=2·2·3$. Su conjunto de ceros es $V(x^2y)=V(x) \cup V(y)$, la cruz, con dos componentes, una por cada factor irreducible distinto. La repetición de $x$ se pierde, porque $V$ no ve potencias: $I(V(x^2y))=\sqrt{\langle x^2y \rangle}=\langle xy \rangle=\langle x \rangle \cap \langle y \rangle$.
 
 ## Ejercicios
 

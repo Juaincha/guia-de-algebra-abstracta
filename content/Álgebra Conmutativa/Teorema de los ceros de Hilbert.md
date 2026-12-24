@@ -11,6 +11,8 @@ Un sistema de ecuaciones polinomiales con coeficientes complejos o tiene una sol
 
 ## Los ideales maximales son puntos
 
+El plan es el siguiente. Si $\mathfrak{m}$ es un ideal maximal, $A/\mathfrak{m}$ es un cuerpo que contiene a $\mathbb{C}$, y queremos ver que es $\mathbb{C}$ mismo: entonces cada $x_i$ es igual, módulo $\mathfrak{m}$, a un número $a_i$, y $\mathfrak{m}$ es el ideal del punto $(a_1,\dots,a_n)$. ¿Qué podría salir mal? Que $A/\mathfrak{m}$ fuera un cuerpo más grande, como el cuerpo de las fracciones $\frac{p(t)}{q(t)}$ en una variable $t$. Pero ese cuerpo es "demasiado grande": contiene a $\frac{1}{t-a}$ para cada uno de los infinitos no numerables $a \in \mathbb{C}$, y esas fracciones son independientes. En cambio, $A/\mathfrak{m}$ está generado por los monomios, que son numerables. El primer teorema hace exacta esta comparación de tamaños.
+
 >[!general] Un cuerpo generado por una cantidad numerable de elementos
 >>[!teorema] Teorema
 >> Sea $L$ un cuerpo que contiene a $\mathbb{C}$ y que, como espacio vectorial sobre $\mathbb{C}$, está generado por una cantidad numerable de elementos. Luego $L=\mathbb{C}$.
@@ -37,6 +39,9 @@ Un sistema de ecuaciones polinomiales con coeficientes complejos o tiene una sol
 La parte 2 dice: si un sistema $f_1=\cdots=f_m=0$ no tiene soluciones en $\mathbb{C}^n$, entonces $\langle f_1,\dots,f_m \rangle=A$, es decir, existen polinomios $h_i$ con $h_1f_1+\cdots+h_mf_m=1$. Por ejemplo, $x=0$ y $x=1$ no tienen solución común, y $1·x+(-1)·(x-1)=1$. Sobre $\mathbb{R}$ esto falla: $x^2+1=0$ no tiene soluciones reales, pero $\langle x^2+1 \rangle$ no es todo $\mathbb{R}[x]$.
 
 ## La forma fuerte
+
+La forma fuerte se deduce de la débil con un truco de una línea, debido a Rabinowitsch. Decir que $f$ se anula en todos los ceros de $J$ es decir que el sistema "$f_1=\cdots=f_m=0$ y $f \neq 0$" no tiene solución. La condición $f \neq 0$ no es una ecuación, pero se puede escribir como una: $f \neq 0$ si y solo si existe $y$ con $yf=1$. Así, el sistema $f_1=\cdots=f_m=0$, $1-yf=0$, en una variable más, no tiene solución, y la forma débil da una combinación igual a $1$. Lo que queda es quitar la $y$ de esa combinación.
+
 
 >[!general] Teorema de los ceros de Hilbert
 >>[!teorema] Teorema

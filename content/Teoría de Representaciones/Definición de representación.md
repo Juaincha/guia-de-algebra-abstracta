@@ -19,7 +19,10 @@ Es decir, a cada $g \in G$ le corresponde una función lineal invertible $\rho(g
 1. **La representación trivial.** $\rho(g)=1$ para todo $g$, en $V=\mathbb{C}$.
 2. **El signo.** Por [[Signo de una permutación y grupo alternante]], $\mathrm{sgn}: S_n \to \{\pm 1\}$ es un homomorfismo, y $\{\pm 1\} \subseteq GL_1(\mathbb{C})$. Es una representación de grado $1$.
 3. **Los grupos cíclicos.** Sea $\mathbb{Z}_n$ y sea $\omega$ una raíz $n$-ésima de la unidad. La función $\rho(k)=\omega^k$ está bien definida porque $\omega^n=1$, y es un homomorfismo porque $\omega^{k+l}=\omega^k\omega^l$. Hay una para cada una de las $n$ raíces $n$-ésimas de la unidad.
-4. **Representaciones de permutación.** Si $G$ actúa sobre un conjunto finito $X$, sea $V$ el espacio con base $\{e_x \mid x \in X\}$ y sea $\rho(g)(e_x)=e_{g·x}$. Cada $\rho(g)$ permuta la base, así que es invertible, y $\rho(gh)(e_x)=e_{gh·x}=\rho(g)\rho(h)(e_x)$. Por ejemplo, $S_3$ actúa sobre $\{1,2,3\}$, lo que da una representación de grado $3$ por matrices de permutación.
+4. **Representaciones de permutación.** Si $G$ actúa sobre un conjunto finito $X$, sea $V$ el espacio con base $\{e_x \mid x \in X\}$ y sea $\rho(g)(e_x)=e_{g·x}$. Cada $\rho(g)$ permuta la base, así que es invertible, y $\rho(gh)(e_x)=e_{gh·x}=\rho(g)\rho(h)(e_x)$. Por ejemplo, $S_3$ actúa sobre $\{1,2,3\}$, lo que da una representación de grado $3$ por matrices de permutación. Por ejemplo, la transposición $(1\,2)$ intercambia $e_1$ con $e_2$ y deja fijo $e_3$, y el ciclo $(1\,2\,3)$ manda $e_1 \mapsto e_2 \mapsto e_3 \mapsto e_1$; sus matrices tienen esas imágenes como columnas:
+$$
+\rho\big((1\,2)\big)=\begin{pmatrix} 0 & 1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix}, \qquad \rho\big((1\,2\,3)\big)=\begin{pmatrix} 0 & 0 & 1 \\ 1 & 0 & 0 \\ 0 & 1 & 0 \end{pmatrix}.
+$$
 5. **La representación regular.** Es la representación de permutación de $G$ actuando sobre sí mismo por la izquierda, $g·x=gx$. Su espacio tiene una base $\{e_x \mid x \in G\}$, así que su grado es $|G|$.
 6. **Las simetrías del triángulo.** El grupo diedral $D_3$, de [[Grupo diedral]], está formado por las simetrías de un triángulo equilátero centrado en el origen de $\mathbb{R}^2$. Cada simetría es una función lineal del plano, y extendiéndola a $\mathbb{C}^2$ con las mismas matrices se obtiene una representación de grado $2$:
 $$
@@ -39,7 +42,7 @@ Dos representaciones pueden ser la misma escrita en bases distintas.
 
 Una función lineal $T$ con $T\rho(g)=\sigma(g)T$ para todo $g$, biyectiva o no, se llama un **homomorfismo de representaciones**: conmuta con la acción del grupo.
 
-**Representaciones y módulos.** Una representación es lo mismo que un módulo sobre el anillo del grupo. El **álgebra del grupo** $\mathbb{C}[G]$ es el espacio con base $\{g \mid g \in G\}$, con el producto que extiende al de $G$. Si $V$ es una representación, $V$ es un $\mathbb{C}[G]$-módulo con $\left(\sum a_gg\right)·v=\sum a_g\,\rho(g)(v)$, y al revés. Así, las representaciones son un caso de [[Definición de módulo]], aunque $\mathbb{C}[G]$ no es conmutativo si $G$ no es abeliano.
+**Representaciones y módulos.** Una representación es lo mismo que un módulo sobre el anillo del grupo. El **álgebra del grupo** $\mathbb{C}[G]$ es el espacio con base $\{g \mid g \in G\}$, con el producto que extiende al de $G$ usando la distributividad. Por ejemplo, en $\mathbb{C}[\mathbb{Z}_2]$, con $\mathbb{Z}_2=\{e,g\}$ y $g^2=e$, se tiene $(e+g)(e-g)=e-g+g-g^2=0$: este anillo tiene divisores de cero, aunque $\mathbb{C}$ no los tiene. Si $V$ es una representación, $V$ es un $\mathbb{C}[G]$-módulo con $\left(\sum a_gg\right)·v=\sum a_g\,\rho(g)(v)$, y al revés. Así, las representaciones son un caso de [[Definición de módulo]], aunque $\mathbb{C}[G]$ no es conmutativo si $G$ no es abeliano.
 
 ## Ejercicios
 
