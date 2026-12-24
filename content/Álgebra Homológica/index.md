@@ -1,6 +1,6 @@
 ---
 title: Álgebra Homológica
-description: "Las sucesiones exactas de módulos, que dicen de qué piezas está armado un módulo, cuándo esas piezas se separan en una suma directa, los funtores Hom y cuánta exactitud conservan, y los módulos proyectivos."
+description: "Las sucesiones exactas de módulos, que dicen de qué piezas está armado un módulo, cuándo esas piezas se separan en una suma directa, los funtores Hom y cuánta exactitud conservan, los módulos proyectivos, el producto tensorial y los funtores Ext y Tor."
 ---
 Muchos teoremas de la guía dicen que un objeto está "armado" con otros dos: un grupo $G$ con un subgrupo normal $N$ y el cociente $G/N$, un espacio vectorial con un subespacio y su cociente, un módulo con un submódulo. El álgebra homológica estudia esa situación con un lenguaje propio, el de las **sucesiones exactas**, cadenas de homomorfismos donde lo que una flecha produce es exactamente lo que la siguiente anula. La pregunta central es cuánto se puede saber de un módulo conociendo sus piezas, y la respuesta lleva a medir qué tan lejos está un módulo de ser libre.
 
@@ -17,3 +17,9 @@ En toda la sección, $R$ es un anillo conmutativo y los módulos son $R$-módulo
 ### Parte 2: Hom y proyectivos
 - [[Funtores Hom]]
 - [[Módulos proyectivos]]
+
+### Parte 3: Ext y Tor
+- [[Resoluciones proyectivas]]
+- [[Los funtores Ext]]
+- [[Producto tensorial]]
+- [[Los funtores Tor]]

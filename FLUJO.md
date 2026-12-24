@@ -114,6 +114,10 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Sucesiones exactas que se parten | ⧗ | — | Lema de partición; las que terminan en un libre se parten. |
 | Funtores Hom | ⧗ | — | Exactitud a la izquierda de $\mathrm{Hom}(M,-)$ y $\mathrm{Hom}(-,N)$, con contraejemplos a la derecha. |
 | Módulos proyectivos | ⧗ | ⧗ | Levantamiento, sumandos de libres, $\{0,3\}$ proyectivo no libre sobre $\mathbb{Z}_6$. |
+| Resoluciones proyectivas | ⧗ | ⧗ | Complejos, homología (con figura), resoluciones de $\mathbb{Z}_n$ y de $\mathbb{Z}_2$ sobre $\mathbb{Z}_4$. |
+| Los funtores Ext | ⧗ | — | $\mathrm{Ext}^0=\mathrm{Hom}$, $\mathrm{Ext}^1(\mathbb{Z}_n,B)=B/nB$, si $\mathrm{Ext}^1=0$ todo se parte. Independencia de la resolución sin demostrar. |
+| Producto tensorial | ⧗ | — | Construcción, propiedad universal, $\mathbb{Z}_m \otimes \mathbb{Z}_n$, exactitud a la derecha demostrada. |
+| Los funtores Tor | ⧗ | — | $\mathrm{Tor}_1(\mathbb{Z}_n,B)$ es la $n$-torsión; módulos planos; $\mathbb{Q}$ plano (sin demostrar) y no proyectivo. |
 | Teoría de Representaciones (índice) | ☑ | ☑ | Sección nueva (#32). Grupos finitos y espacios de dimensión finita sobre $\mathbb{C}$. |
 | Definición de representación | ☑ | ☑ | Trivial, signo, permutación, regular y triángulo; equivalencia y $\mathbb{C}[G]$-módulos. |
 | Subrepresentaciones y teorema de Maschke | ☑ | — | Complemento invariante por promedio. |
