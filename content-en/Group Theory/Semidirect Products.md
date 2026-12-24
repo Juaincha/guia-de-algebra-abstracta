@@ -68,17 +68,17 @@ If $\varphi$ is trivial, $N \rtimes_\varphi H=N \times H$. The interesting case 
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $S_3$ is the internal semidirect product of $A_3=\langle(1\,2\,3)\rangle$ and $\langle(1\,2)\rangle$.
 >>[!demostracion]- Solution
 >> $A_3$ has index $2$, so it is normal. Its intersection with $\langle(1\,2)\rangle$ is $\{e\}$, because $(1\,2)$ is odd and $A_3$ has only even permutations. Finally, $|A_3\langle(1\,2)\rangle|=\frac{3·2}{1}=6$, so the product is all of $S_3$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute $\mathrm{Aut}(\mathbb{Z}_8)$ and decide whether it is cyclic.
 >>[!demostracion]- Solution
 >> By the theorem, $\mathrm{Aut}(\mathbb{Z}_8) \cong \mathbb{Z}_8^\times=\{1,3,5,7\}$. Each element other than $1$ satisfies $u^2 \equiv 1 \pmod 8$: $9$, $25$ and $49$ are $\equiv 1$. Hence there are no elements of order $4$, and the group is $\mathbb{Z}_2 \times \mathbb{Z}_2$, which is not cyclic.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $\mathbb{Z}_4$ is not a semidirect product of two proper subgroups.
 >>[!demostracion]- Solution
 >> The only proper subgroup of $\mathbb{Z}_4$ other than $\{0\}$ is $\{0,2\}$. An internal semidirect product $NH=\mathbb{Z}_4$ with $N \cap H=\{0\}$ and both proper and nontrivial would have $N=H=\{0,2\}$, and then $N \cap H \neq \{0\}$. This is the same phenomenon as in [[Split Exact Sequences]]: the sequence $0 \to \mathbb{Z}_2 \to \mathbb{Z}_4 \to \mathbb{Z}_2 \to 0$ does not split.

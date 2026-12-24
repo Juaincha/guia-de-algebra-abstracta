@@ -60,17 +60,17 @@ $$
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Which of the regular polygons with $3$ to $20$ sides are constructible?
 >>[!demostracion]- Solution
 >> The $n$ with $\varphi(n)$ a power of $2$: $3,4,5,6,8,10,12,15,16,17,20$. The ones that are not are $7,9,11,13,14,18,19$, because $\varphi$ takes the values $6,6,10,12,6,6,18$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that if the $n$-gon and the $m$-gon are constructible and $\gcd(m,n)=1$, then the $mn$-gon is constructible.
 >>[!demostracion]- Solution
 >> By the [[Chinese Remainder Theorem]], $\mathbb{Z}_{mn}^\times \cong \mathbb{Z}_m^\times \times \mathbb{Z}_n^\times$, so $\varphi(mn)=\varphi(m)\varphi(n)$, which is a product of powers of $2$. By the theorem, the $mn$-gon is constructible. For example, from the triangle and the pentagon we get the $15$-gon.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that if $2^s+1$ is prime, then $s$ is a power of $2$.
 >>[!demostracion]- Solution
 >> If $s$ had an odd divisor $t>1$, with $s=tu$, then $x^t+1$ would be divisible by $x+1$, because $-1$ is a root when $t$ is odd. With $x=2^u$, the number $2^s+1$ would be divisible by $2^u+1$, which lies strictly between $1$ and $2^s+1$. Hence $s$ has no odd divisors greater than $1$, so it is a power of $2$.

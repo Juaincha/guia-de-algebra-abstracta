@@ -53,17 +53,17 @@ Así, en particular, el objeto que representa un funtor es único salvo isomorfi
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > ¿Qué objeto de $\mathbf{Grp}$ representa al funtor que manda cada grupo $G$ al conjunto de pares $(g,h) \in G \times G$?
 >>[!demostracion]- Solución
 >> El grupo libre $F_2$ con dos letras $a$ y $b$: por su propiedad universal, de [[Grupos libres]], un homomorfismo $F_2 \to G$ es lo mismo que elegir las imágenes de $a$ y $b$, es decir, un par $(g,h)$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Usa el lema de Yoneda para contar las transformaciones naturales del olvido $U: \mathbf{Grp} \to \mathbf{Set}$ en sí mismo.
 >>[!demostracion]- Solución
 >> Como $U \cong \mathrm{Hom}(\mathbb{Z},-)$, las transformaciones naturales $U \Rightarrow U$ corresponden a los elementos de $U(\mathbb{Z})=\mathbb{Z}$. La que corresponde a $n$ manda cada $g \in G$ en $g^n$. Son infinitas, una por cada entero.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que el funtor que manda cada anillo $R$ al conjunto de sus elementos con $a^2=a$ está representado por $\mathbb{Z}[x]/\langle x^2-x \rangle$.
 >>[!demostracion]- Solución
 >> Un homomorfismo $\mathbb{Z}[x] \to R$ es evaluar en un $a \in R$, y baja al cociente por $\langle x^2-x \rangle$ si y solo si $x^2-x$ va a $0$, es decir, si $a^2=a$. Así, los homomorfismos $\mathbb{Z}[x]/\langle x^2-x \rangle \to R$ corresponden a los $a$ con $a^2=a$, de manera natural en $R$.

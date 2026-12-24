@@ -76,17 +76,17 @@ The proof shows something more: each short exact sequence corresponds to an elem
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute $\mathrm{Ext}^1(\mathbb{Z}_4,\mathbb{Z}_6)$.
 >>[!demostracion]- Solution
 >> By the theorem, it is $\mathbb{Z}_6/4\mathbb{Z}_6$. The multiples of $4$ in $\mathbb{Z}_6$ are $0,4,8=2,12=0,\dots$, that is, $\{0,2,4\}$. So $\mathrm{Ext}^1(\mathbb{Z}_4,\mathbb{Z}_6) \cong \mathbb{Z}_6/\{0,2,4\} \cong \mathbb{Z}_2$. In general, $\mathrm{Ext}^1(\mathbb{Z}_m,\mathbb{Z}_n) \cong \mathbb{Z}_{\gcd(m,n)}$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Use the theorem **if Ext¹ vanishes, everything splits** to prove that every short exact sequence $0 \to \mathbb{Z}_3 \to B \to \mathbb{Z}_2 \to 0$ splits.
 >>[!demostracion]- Solution
 >> $\mathrm{Ext}^1(\mathbb{Z}_2,\mathbb{Z}_3) \cong \mathbb{Z}_3/2\mathbb{Z}_3$. Since $2$ is invertible modulo $3$, $2\mathbb{Z}_3=\mathbb{Z}_3$, and the quotient is $0$. So every sequence of that form splits, and $B \cong \mathbb{Z}_3 \oplus \mathbb{Z}_2 \cong \mathbb{Z}_6$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $\mathrm{Ext}^1(\mathbb{Z}_n,B)=0$ for all $n \geq 1$ if and only if $B$ is **divisible**, that is, if for every $b \in B$ and every $n \geq 1$ there is $c \in B$ with $nc=b$.
 >>[!demostracion]- Solution
 >> By the theorem, $\mathrm{Ext}^1(\mathbb{Z}_n,B) \cong B/nB$, which is $0$ if and only if $nB=B$, that is, if every $b$ is $nc$ for some $c$. Requiring this for every $n$ is the definition of divisible. For example, $\mathbb{Q}$ is divisible and $\mathbb{Z}$ is not.

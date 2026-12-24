@@ -49,17 +49,17 @@ Combining this with the second exercise of [[Injective Modules]]: since every gr
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that division in $\mathbb{Q}/\mathbb{Z}$ is not unique: find all $y$ with $3y=\frac{1}{2}$.
 >>[!demostracion]- Solution
 >> If $3y \equiv \frac{1}{2} \pmod 1$, then $3y=\frac{1}{2}+k$ with $k$ an integer, so $y=\frac{1}{6}+\frac{k}{3}$. Modulo $1$ there are three options: $y=\frac{1}{6}$, $\frac{1}{2}$ and $\frac{5}{6}$. Checking, $3·\frac{5}{6}=\frac{5}{2} \equiv \frac{1}{2}$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $\mathbb{Q}$ has no subgroups of finite index other than $\mathbb{Q}$.
 >>[!demostracion]- Solution
 >> If $H$ is a subgroup with finite index $[\mathbb{Q}:H]=n$, then $\mathbb{Q}/H$ is a finite group of order $n$, and it is divisible, being a quotient of $\mathbb{Q}$. But the only finite divisible group is $0$, so $\mathbb{Q}/H=0$ and $H=\mathbb{Q}$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Find a divisible group that contains a copy of $\mathbb{Z}_6$ and one that contains a copy of $\mathbb{Z}$.
 >>[!demostracion]- Solution
 >> The classes of $0,\frac{1}{6},\dots,\frac{5}{6}$ in $\mathbb{Q}/\mathbb{Z}$ form a copy of $\mathbb{Z}_6$. And $\mathbb{Z} \subseteq \mathbb{Q}$, which is divisible.

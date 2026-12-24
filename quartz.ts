@@ -849,6 +849,9 @@ function parcharBusqueda(script: string): string {
     }
     nuevo = nuevo.replace(antes, despues)
   }
+  // La etiqueta de la lista de resultados (la leen los lectores de pantalla)
+  // viene en inglés a fuego en el plugin.
+  if (!INGLES) nuevo = nuevo.replaceAll('"Search results"', '"Resultados de la búsqueda"')
   return ORDENAR_BUSQUEDA + "\n" + nuevo
 }
 

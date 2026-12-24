@@ -4,7 +4,10 @@
 // - En el <head> de cada página con par (según traduccion/paginas.tsv)
 //   agrega <link rel="alternate" hreflang="es|en|x-default">, para que los
 //   buscadores muestren a cada lector la versión en su idioma.
-// - En las páginas en inglés, los comentarios (giscus) pasan a inglés.
+// - En el <head>, además: la dirección canónica, el idioma para redes
+//   sociales (og:locale) y el título con el nombre del sitio.
+// - En las páginas en inglés, los comentarios (giscus) pasan a inglés, y en
+//   las en español, dos textos que los plugins traen en inglés.
 // - El mapa del sitio (sitemap.xml) pasa a incluir las páginas de los dos
 //   idiomas, cada una con sus alternativas. public/en/sitemap.xml se
 //   reescribe igual.
@@ -70,15 +73,44 @@ for (const [archivos, ingles] of [
     let html = fs.readFileSync(archivo, "utf-8")
     const slug = html.match(/<body[^>]* data-slug="([^"]*)"/)?.[1]?.toLowerCase()
     if (slug === undefined) continue // redirecciones de alias
+    if (!html.includes("</head>")) throw new Error(`${archivo}: no tiene </head>`)
+
+    if (ingles) html = html.replaceAll('data-lang="es"', 'data-lang="en"')
+    else {
+      // Dos textos que los plugins traen en inglés a fuego: el nombre del
+      // ícono de búsqueda (aparece al pasar el mouse) y la etiqueta de la
+      // ruta de navegación (la leen los lectores de pantalla).
+      html = html
+        .replaceAll("<title>Search</title>", "<title>Buscar</title>")
+        .replaceAll('aria-label="breadcrumbs"', 'aria-label="Ruta de navegación"')
+    }
+
     const par = (ingles ? enAEs : esAEn).get(slug)
-    if (par === undefined) continue // 404, etiquetas
+    if (par === undefined) {
+      fs.writeFileSync(archivo, html) // 404, etiquetas
+      continue
+    }
     const [slugEs, slugEn] = ingles ? [par, slug] : [slug, par]
+
+    // Título de la pestaña y del resultado de Google: "Subgrupos · Guía de
+    // Álgebra Abstracta". La portada ya se llama como el sitio.
+    const sitio = ingles ? "A Guide to Abstract Algebra" : "Guía de Álgebra Abstracta"
+    html = html.replace(/<title>([^<]*)<\/title>/, (todo, titulo) =>
+      titulo === sitio || titulo.endsWith(` · ${sitio}`)
+        ? todo
+        : `<title>${titulo} · ${sitio}</title>`,
+    )
+
+    const propia = url(ingles ? slugEn : slugEs, ingles)
     const links = alternativas(slugEs, slugEn)
       .map(([lang, href]) => `<link rel="alternate" hreflang="${lang}" href="${href}"/>`)
+      .concat([
+        `<link rel="canonical" href="${propia}"/>`,
+        `<meta property="og:locale" content="${ingles ? "en_US" : "es_ES"}"/>`,
+        `<meta property="og:locale:alternate" content="${ingles ? "es_ES" : "en_US"}"/>`,
+      ])
       .join("")
-    if (!html.includes("</head>")) throw new Error(`${archivo}: no tiene </head>`)
     html = html.replace("</head>", `${links}</head>`)
-    if (ingles) html = html.replaceAll('data-lang="es"', 'data-lang="en"')
     fs.writeFileSync(archivo, html)
     vistas[ingles ? "en" : "es"].add(slug)
     enlazadas++

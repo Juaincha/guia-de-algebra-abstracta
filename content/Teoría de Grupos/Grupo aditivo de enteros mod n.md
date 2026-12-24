@@ -22,7 +22,7 @@ En [[Particiones]] vimos que $\mathbb{Z}/\equiv_5\ =\{[0],[1],[2],[3],[4]\}$. An
 >>
 >> Habiendo verificado las dos direcciones, $[a]=[b] \iff a \equiv b \pmod{n}$.
 
-Para describir $\mathbb{Z}_n$ usaremos el **algoritmo de la división**, que aceptaremos sin demostración: para todo $a \in \mathbb{Z}$ y $n \in \mathbb{N}$ existen únicos $q,r \in \mathbb{Z}$ tales que $a=qn+r$ y $0 \leq r \leq n-1$. A $r$ se le llama el **resto** de dividir $a$ por $n$.
+Para describir $\mathbb{Z}_n$ usaremos el **algoritmo de la división**, que se demuestra en [[Divisibilidad y división con resto]]: para todo $a \in \mathbb{Z}$ y $n \in \mathbb{N}$ existen únicos $q,r \in \mathbb{Z}$ tales que $a=qn+r$ y $0 \leq r \leq n-1$. A $r$ se le llama el **resto** de dividir $a$ por $n$.
 
 >[!general] Los elementos de $\mathbb{Z}_n$
 >>[!teorema] Teorema

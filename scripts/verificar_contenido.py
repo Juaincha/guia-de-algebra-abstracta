@@ -1,7 +1,7 @@
 """Revisa la carpeta content/ antes de publicar.
 
 Busca enlaces [[...]] a páginas que no existen, imágenes ![[...]] que faltan,
-llamadas (callouts) con tipos desconocidos, signos $ sin cerrar en cada línea
+llamadas (callouts) con tipos desconocidos o sin título, signos $ sin cerrar en cada línea
 y páginas sin descripción. Termina con código 1 si encuentra errores.
 Uso: python3 scripts/verificar_contenido.py [carpeta]
 Las figuras se buscan en la carpeta y también en content/, porque la versión
@@ -53,6 +53,11 @@ for ruta in sorted(md):
     for m in re.finditer(r"\[!([a-zA-Z]+)\]", texto):
         if m.group(1).lower() not in TIPOS:
             errores.append(f"{rel}: tipo de llamada desconocido: {m.group(1)}")
+    # Una llamada sin título muestra su tipo tal cual ("Ejercicio"), en español
+    # también en el sitio en inglés. Por eso siempre lleva título.
+    for m in re.finditer(r"^>+ ?\[!([a-zA-Z]+)\][-+]?[ \t]*$", texto, re.M):
+        linea = texto[:m.start()].count("\n") + 1
+        errores.append(f"{rel}:{linea}: llamada [!{m.group(1)}] sin título")
     en_bloque = False
     for i, linea in enumerate(texto.splitlines(), 1):
         limpia = re.sub(r"\\\$", "", linea)

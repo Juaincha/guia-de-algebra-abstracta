@@ -89,17 +89,17 @@ En particular, todo grupo es un cociente de algún grupo libre: basta tomar $S=G
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Reduce la palabra $a^2b^{-1}a^{-1}ab a^{-1}b$ y calcula el inverso del resultado.
 >>[!demostracion]- Solución
 >> Se cancela $a^{-1}a$, que deja $a^2b^{-1}ba^{-1}b$, y después $b^{-1}b$, que deja $a^2a^{-1}b$. Finalmente $a^2a^{-1}=a$, así que la palabra reducida es $ab$. Su inverso es $b^{-1}a^{-1}$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > ¿Cuántos homomorfismos hay de $F_2$ a $\mathbb{Z}_3$? ¿Cuántos de ellos son sobreyectivos?
 >>[!demostracion]- Solución
 >> Por la propiedad universal, un homomorfismo $F_2 \to \mathbb{Z}_3$ es lo mismo que elegir las imágenes de las dos letras, así que hay $3^2=9$. Solo el que manda las dos letras a $0$ no es sobreyectivo, porque cualquier elemento distinto de $0$ genera $\mathbb{Z}_3$. Hay $8$ sobreyectivos.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que en $F_2$ el elemento $ab$ tiene orden infinito.
 >>[!demostracion]- Solución
 >> La palabra $(ab)^k=abab \cdots ab$ ya está reducida, porque nunca aparece una letra junto a su inverso. Tiene $2k$ letras, así que no es la palabra vacía para ningún $k \geq 1$.

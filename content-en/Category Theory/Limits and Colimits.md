@@ -41,17 +41,17 @@ Reversing all the arrows we get the **colimits**: a **cocone** has arrows from t
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that in $\mathbf{Set}$ the pullback of $f: A \to C$ and $g: B \to C$ is $P=\{(a,b) \mid f(a)=g(b)\}$.
 >>[!demostracion]- Solution
 >> With the projections $p_A(a,b)=a$ and $p_B(a,b)=b$, we have $f \circ p_A=g \circ p_B$ by the definition of $P$. If $u: X \to A$ and $v: X \to B$ satisfy $f \circ u=g \circ v$, then $h(x)=(u(x),v(x))$ lies in $P$, and it satisfies $p_A \circ h=u$ and $p_B \circ h=v$. It is the only one, because the two coordinates of $h(x)$ are forced to be $u(x)$ and $v(x)$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > In $\mathbf{Ring}$, prove that $\mathbb{Z}$ is the initial object and that the ring $\{0\}$ is the terminal object.
 >>[!demostracion]- Solution
 >> A ring homomorphism $\mathbb{Z} \to R$ has to send $1$ to $1$, and then $n \mapsto n·1$; it is unique, as in [[Characteristic and Prime Field]]. Into $\{0\}$ there is exactly one function from any ring, the constant $0$, and it is a homomorphism because $1=0$ holds in $\{0\}$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Describe the equalizer of $f,g: \mathbb{Z} \to \mathbb{Z}_6$, with $f(n)=n \bmod 6$ and $g(n)=3n \bmod 6$, in the category of abelian groups.
 >>[!demostracion]- Solution
 >> It is $\{n \mid n \equiv 3n \pmod 6\}=\{n \mid 2n \equiv 0 \pmod 6\}=\{n \mid 3 \mid n\}=3\mathbb{Z}$, with the inclusion into $\mathbb{Z}$. It is also the kernel of $f-g$, which is $n \mapsto -2n \bmod 6$.

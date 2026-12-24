@@ -77,17 +77,17 @@ porque componer con la multiplicación por $2$ multiplica $\varphi(1)$ por $2$. 
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula $\mathrm{Hom}(\mathbb{Z}_4,\mathbb{Z}_6)$.
 >>[!demostracion]- Solución
 >> Corresponde a los $x \in \mathbb{Z}_6$ con $4x=0$. Probando, $4·0=0$, $4·3=12=0$, y para los demás $4x \in \{4,2,4,2\}$, que no es $0$. Luego $\mathrm{Hom}(\mathbb{Z}_4,\mathbb{Z}_6) \cong \{0,3\} \cong \mathbb{Z}_2$. En general, $\mathrm{Hom}(\mathbb{Z}_m,\mathbb{Z}_n) \cong \mathbb{Z}_{\mathrm{mcd}(m,n)}$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ se parte, entonces $0 \to \mathrm{Hom}(M,A) \to \mathrm{Hom}(M,B) \to \mathrm{Hom}(M,C) \to 0$ es exacta corta.
 >>[!demostracion]- Solución
 >> Por el teorema de exactitud a la izquierda, solo falta que $g_*$ sea sobreyectivo. Sea $s$ una sección y sea $\varphi: M \to C$. Entonces $s \circ \varphi: M \to B$ cumple $g_*(s \circ \varphi)=g \circ s \circ \varphi=\varphi$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Aplica $\mathrm{Hom}(\mathbb{Z}_2,-)$ a la sucesión $0 \to \mathbb{Z}_2 \to \mathbb{Z}_4 \to \mathbb{Z}_2 \to 0$ de [[Sucesiones exactas]] y comprueba que la última flecha no es sobreyectiva.
 >>[!demostracion]- Solución
 >> $\mathrm{Hom}(\mathbb{Z}_2,\mathbb{Z}_2) \cong \mathbb{Z}_2$ y $\mathrm{Hom}(\mathbb{Z}_2,\mathbb{Z}_4) \cong \{0,2\}$. Un homomorfismo $\mathbb{Z}_2 \to \mathbb{Z}_4$ manda $1$ en $0$ o en $2$, que al reducir módulo $2$ dan $0$. Luego $g_*$ manda todo en $0$ y no es sobreyectiva: es otra forma de ver que la sucesión no se parte.

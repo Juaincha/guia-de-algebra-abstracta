@@ -91,6 +91,6 @@ porque $(-2i\,\mathrm{Im}\,\alpha_2)^2=-4(\mathrm{Im}\,\alpha_2)^2$. Así, una c
 >> Es irreducible por el **criterio de Eisenstein** con $p=2$, de [[Polinomios irreducibles]]. Con $p=-4$ y $q=2$, $\Delta=-4(-64)-27·4=256-108=148$, que no es un cuadrado, porque $12^2=144<148<169=13^2$. Luego el grupo no está en $A_3$, y es $S_3$.
 
 >[!ejercicio] Ejercicio
-> Demuestra que si el grupo de Galois de una cúbica irreducible es $A_3$, entonces sus tres raíces son reales.
+> Demuestra que si el grupo de Galois de una cúbica irreducible con coeficientes en un cuerpo $K \subseteq \mathbb{R}$ es $A_3$, entonces sus tres raíces son reales.
 >>[!demostracion]- Solución
 >> Si el grupo es $A_3$, $\Delta$ es un cuadrado en $K \subseteq \mathbb{R}$, así que $\Delta>0$, y por **el signo del discriminante**, las tres raíces son reales. Otra manera: la conjugación compleja, restringida a $L$, es un elemento de $G$, y si hubiera exactamente dos raíces no reales, sería la transposición que las intercambia, que no está en $A_3$.

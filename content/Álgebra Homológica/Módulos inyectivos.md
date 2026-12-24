@@ -42,17 +42,17 @@ Los ejemplos de [[Grupos divisibles]], como $\mathbb{Q}$ y $\mathbb{Q}/\mathbb{Z
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si $I_1$ e $I_2$ son inyectivos, entonces $I_1 \oplus I_2$ es inyectivo.
 >>[!demostracion]- Solución
 >> Sean $f: A \to B$ inyectivo y $\varphi: A \to I_1 \oplus I_2$, con coordenadas $\varphi_1$ y $\varphi_2$. Cada $\varphi_k$ se extiende a $\psi_k: B \to I_k$ con $\psi_k \circ f=\varphi_k$. Entonces $\psi(b)=(\psi_1(b),\psi_2(b))$ cumple $\psi \circ f=\varphi$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si $I$ es inyectivo y $I \subseteq B$, entonces $B \cong I \oplus B/I$.
 >>[!demostracion]- Solución
 >> La sucesión $0 \to I \to B \to B/I \to 0$, con la inclusión y la proyección, es exacta corta y empieza en un inyectivo, así que se parte por el teorema anterior, y el lema de partición da $B \cong I \oplus B/I$. Dicho de otra manera: un inyectivo siempre es un sumando directo de cualquier módulo que lo contenga.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\mathrm{Ext}^1(C,I)=0$ para todo $C$ si $I$ es inyectivo.
 >>[!demostracion]- Solución
 >> Sea $\cdots \to P_2 \xrightarrow{d_2} P_1 \xrightarrow{d_1} P_0 \to C \to 0$ una resolución proyectiva, y sea $\beta: P_1 \to I$ con $\beta \circ d_2=0$. Entonces $\beta$ se anula en $\mathrm{Im}\,d_2=\ker d_1$, así que define $\bar{\beta}: P_1/\ker d_1 \to I$. Por el primer teorema de isomorfía, $P_1/\ker d_1 \cong \mathrm{Im}\,d_1 \subseteq P_0$, así que $\bar{\beta}$ es un homomorfismo definido en un submódulo de $P_0$. Como $I$ es inyectivo, se extiende a $h: P_0 \to I$, y entonces $h \circ d_1=\beta$. Luego $\beta \in \mathrm{Im}\,d_1^*$, y la homología en ese lugar, $\mathrm{Ext}^1(C,I)$, es $0$.

@@ -72,17 +72,17 @@ Los tamaños suman $1+6+3+8+6=24$, como deben.
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula $\sigma(1\,2\,3\,4)\sigma^{-1}$ con $\sigma=(1\,3)(2\,5)$, en $S_5$.
 >>[!demostracion]- Solución
 >> Se reemplaza cada número por su imagen: $1 \mapsto 3$, $2 \mapsto 5$, $3 \mapsto 1$ y $4 \mapsto 4$. Queda $(3\,5\,1\,4)$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula los tamaños de las siete clases de $S_5$ y comprueba que suman $120$.
 >>[!demostracion]- Solución
 >> Con la fórmula: $5$ da $\frac{120}{5}=24$; $4+1$ da $\frac{120}{4}=30$; $3+2$ da $\frac{120}{3·2}=20$; $3+1+1$ da $\frac{120}{3·2!}=20$; $2+2+1$ da $\frac{120}{2^2·2!}=15$; $2+1+1+1$ da $\frac{120}{2·3!}=10$; y $1+1+1+1+1$ da $1$. La suma es $24+30+20+20+15+10+1=120$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que en $S_n$ todo elemento es conjugado a su inverso.
 >>[!demostracion]- Solución
 >> El inverso de un ciclo $(a_1\,\dots\,a_k)$ es $(a_k\,\dots\,a_1)$, que tiene el mismo largo. Luego $\alpha$ y $\alpha^{-1}$ tienen el mismo tipo de ciclos, y por el teorema son conjugados. Una consecuencia es que todos los caracteres de $S_n$ son números reales, porque $\chi(g^{-1})=\overline{\chi(g)}$.

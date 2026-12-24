@@ -41,7 +41,7 @@ Supongamos que $\langle 2,x \rangle=\langle f \rangle$. Como $2 \in \langle f \r
 >>[!demostracion] Demostración
 >> El ideal $\langle a,b \rangle$ es principal, así que existe $d$ con $\langle a,b \rangle=\langle d \rangle$. Como $d \in \langle a,b \rangle$, existen $r,s$ con $d=r·a+s·b$. Como $a,b \in \langle d \rangle$, $d \mid a$ y $d \mid b$. Si $c \mid a$ y $c \mid b$, entonces $c$ divide a $r·a+s·b=d$. Por lo tanto $d$ es un máximo común divisor.
 
-En $\mathbb{Z}$, esta es la **identidad de Bézout** que en [[Grupos cíclicos]] aceptamos sin demostración: ahora queda demostrada. En un dominio euclidiano, el algoritmo de Euclides de [[Dominios euclidianos]] calcula $d$ y la combinación $r·a+s·b$.
+En $\mathbb{Z}$, esta es la **identidad de Bézout** de [[Máximo común divisor]], y ahora vale en todo dominio de ideales principales. En un dominio euclidiano, el algoritmo de Euclides de [[Dominios euclidianos]] calcula $d$ y la combinación $r·a+s·b$.
 
 ## Irreducibles y primos en un DIP
 

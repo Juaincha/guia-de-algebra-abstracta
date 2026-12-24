@@ -49,17 +49,17 @@ Juntando con el segundo ejercicio de [[Módulos inyectivos]]: como todo grupo $G
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que la división en $\mathbb{Q}/\mathbb{Z}$ no es única: encuentra todos los $y$ con $3y=\frac{1}{2}$.
 >>[!demostracion]- Solución
 >> Si $3y \equiv \frac{1}{2} \pmod 1$, entonces $3y=\frac{1}{2}+k$ con $k$ entero, así que $y=\frac{1}{6}+\frac{k}{3}$. Módulo $1$ hay tres opciones: $y=\frac{1}{6}$, $\frac{1}{2}$ y $\frac{5}{6}$. Comprobando, $3·\frac{5}{6}=\frac{5}{2} \equiv \frac{1}{2}$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\mathbb{Q}$ no tiene subgrupos de índice finito distintos de $\mathbb{Q}$.
 >>[!demostracion]- Solución
 >> Si $H$ es un subgrupo con $[\mathbb{Q}:H]=n$ finito, entonces $\mathbb{Q}/H$ es un grupo finito de orden $n$, y es divisible por ser cociente de $\mathbb{Q}$. Pero el único grupo finito divisible es $0$, así que $\mathbb{Q}/H=0$ y $H=\mathbb{Q}$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Encuentra un grupo divisible que contenga una copia de $\mathbb{Z}_6$ y uno que contenga una copia de $\mathbb{Z}$.
 >>[!demostracion]- Solución
 >> Las clases de $0,\frac{1}{6},\dots,\frac{5}{6}$ en $\mathbb{Q}/\mathbb{Z}$ forman una copia de $\mathbb{Z}_6$. Y $\mathbb{Z} \subseteq \mathbb{Q}$, que es divisible.

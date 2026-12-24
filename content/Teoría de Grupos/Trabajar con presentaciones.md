@@ -57,17 +57,17 @@ En 1955 y 1958, Novikov y Boone demostraron por separado que, en general, ese pr
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\langle a,b \mid a^2, b^3, ab=ba \rangle$ y $\langle a,b \mid a^2, b^3, aba^{-1}=b^{-1} \rangle$ no son isomorfos, contando los homomorfismos hacia $\mathbb{Z}_3$.
 >>[!demostracion]- Solución
 >> En ambos casos, $2a=0$ en $\mathbb{Z}_3$ obliga a $a=0$, y $3b=0$ se cumple para todo $b$. En el primero, $a+b=b+a$ siempre se cumple, así que hay $3$ homomorfismos. En el segundo, la relación $aba^{-1}=b^{-1}$ queda $a+b-a=-b$, es decir, $2b=0$, y entonces $b=0$: hay $1$ homomorfismo. Luego no son isomorfos. El primero es $\mathbb{Z}_6$ y el segundo es $D_3$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\langle a,b \mid a^2, b^2, (ab)^2 \rangle$ es abeliano y tiene $4$ elementos.
 >>[!demostracion]- Solución
 >> Como $a^2=b^2=e$, se tiene $a^{-1}=a$ y $b^{-1}=b$. De $(ab)^2=e$ sale $ab=(ab)^{-1}=b^{-1}a^{-1}=ba$, así que los generadores conmutan y el grupo es abeliano. Esta es la presentación del primer ejercicio de [[Generadores y relaciones]], así que es $\mathbb{Z}_2 \times \mathbb{Z}_2$, con $4$ elementos.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que en $\langle x,y \mid x^2=y^3 \rangle$ el elemento $x^2$ conmuta con $x$ y con $y$.
 >>[!demostracion]- Solución
 >> Es claro que $x^2$ conmuta con $x$, porque $x^2·x=x^3=x·x^2$. Para $y$, usamos que $x^2=y^3$: $x^2·y=y^3·y=y^4=y·y^3=y·x^2$. Como $x^2$ conmuta con los dos generadores, conmuta con todo el grupo.

@@ -48,17 +48,17 @@ Con la [[Reciprocidad cuadrática]], decidir qué hace un primo es un cálculo r
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Decide qué pasa con $p=13$ y $p=19$ en $\mathbb{Z}[\sqrt{2}]$.
 >>[!demostracion]- Solución
 >> Por la regla para el $2$ de [[Reciprocidad cuadrática]]: $13 \equiv 5 \pmod 8$, así que $\left(\frac{2}{13}\right)=-1$ y $13$ es inerte. $19 \equiv 3 \pmod 8$, así que $19$ también es inerte. En cambio, $7 \equiv 7 \pmod 8$ se parte: $3^2=9 \equiv 2 \pmod 7$, y $7=(3+\sqrt{2})(3-\sqrt{2})$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > En $\mathbb{Z}[\sqrt{-5}]$, escribe $\langle 7 \rangle$ como producto de dos ideales.
 >>[!demostracion]- Solución
 >> Como $3^2=9 \equiv -5 \pmod 7$, por el teorema $\langle 7 \rangle=\langle 7,3+\sqrt{-5} \rangle\langle 7,3-\sqrt{-5} \rangle$. Estos ideales no son principales: un generador tendría norma $7$, y $a^2+5b^2=7$ no tiene soluciones enteras.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si $p$ es inerte en $\mathbb{Z}[\sqrt{d}]$, el cuerpo $\mathbb{Z}[\sqrt{d}]/\langle p \rangle$ tiene $p^2$ elementos.
 >>[!demostracion]- Solución
 >> Por el primer teorema, es $\mathbb{Z}_p[x]/\langle x^2-d \rangle$, cuyos elementos son las clases de los polinomios $a+bx$ con $a,b \in \mathbb{Z}_p$, de grado menor que $2$. Hay $p^2$, como en [[Cuerpos finitos]].

@@ -67,12 +67,12 @@ The **center** of a ring $R$ is $Z(R)=\{z \in R \mid zr=rz \text{ for all } r \i
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute $E_{23}E_{31}E_{12}$ and $E_{12}E_{31}E_{23}$ in $M_3(\mathbb{R})$.
 >>[!demostracion]- Solution
 >> Chaining the indices, $E_{23}E_{31}=E_{21}$ and $E_{21}E_{12}=E_{22}$. On the other hand, $E_{12}E_{31}=0$, because $2 \neq 3$, so the second product is $0$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that the upper triangular matrices $\begin{pmatrix} a & b \\ 0 & c \end{pmatrix}$, with $a,b,c \in \mathbb{R}$, form a subring of $M_2(\mathbb{R})$ that is not commutative.
 >>[!demostracion]- Solution
 >> They contain $I$, and the difference of two of them is upper triangular. So is the product:
@@ -81,7 +81,7 @@ The **center** of a ring $R$ is $Z(R)=\{z \in R \mid zr=rz \text{ for all } r \i
 >> $$
 >> It is not commutative because $E_{11}$ and $E_{12}$ are upper triangular, and $E_{11}E_{12}=E_{12}$ while $E_{12}E_{11}=0$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Let $N$ be a nilpotent element of a ring, with $N^m=0$. Prove that $1-N$ is a unit.
 >>[!demostracion]- Solution
 >> As with the geometric sum, $(1-N)(1+N+N^2+\cdots+N^{m-1})=1-N^m=1$, because the intermediate terms cancel in pairs. The same happens when multiplying in the other order, so $1+N+\cdots+N^{m-1}$ is the inverse of $1-N$. For example, $I-E_{12}$ has inverse $I+E_{12}$.

@@ -68,17 +68,17 @@ A module has many different resolutions. The remarkable fact, which we use in [[
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute the homology of the complex $0 \to \mathbb{Z} \xrightarrow{\cdot 6} \mathbb{Z} \xrightarrow{\cdot 0} \mathbb{Z} \xrightarrow{\cdot 3} \mathbb{Z} \to 0$ at each of the four places.
 >>[!demostracion]- Solution
 >> Number them from left to right. At the first, $\ker(\cdot 6)=0$, so $H=0$. At the second, the kernel of multiplication by $0$ is all of $\mathbb{Z}$ and the image of multiplication by $6$ is $6\mathbb{Z}$, so $H \cong \mathbb{Z}_6$. At the third, $\ker(\cdot 3)=0$, so $H=0$. At the fourth, the kernel of the arrow to $0$ is all of $\mathbb{Z}$ and the image of multiplication by $3$ is $3\mathbb{Z}$, so $H \cong \mathbb{Z}_3$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Find a free resolution of $\mathbb{Z}_2 \oplus \mathbb{Z}_3$ over $\mathbb{Z}$ with $P_0=\mathbb{Z}^2$.
 >>[!demostracion]- Solution
 >> Let $\varepsilon: \mathbb{Z}^2 \to \mathbb{Z}_2 \oplus \mathbb{Z}_3$ be the reduction in each coordinate. Its kernel is $2\mathbb{Z} \oplus 3\mathbb{Z}$, which is the image of $d_1: \mathbb{Z}^2 \to \mathbb{Z}^2$, $d_1(x,y)=(2x,3y)$, and $d_1$ is injective. So $0 \to \mathbb{Z}^2 \xrightarrow{d_1} \mathbb{Z}^2 \xrightarrow{\varepsilon} \mathbb{Z}_2 \oplus \mathbb{Z}_3 \to 0$ is a free resolution.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that if $P$ is projective, then $0 \to P \xrightarrow{\mathrm{id}} P \to 0$ is a projective resolution of $P$, and that if a projective resolution of $M$ is $0 \to P_0 \to M \to 0$, then $M$ is projective.
 >>[!demostracion]- Solution
 >> The identity is injective and surjective, so the sequence is exact, with $P_0=P$ and $P_k=0$ for $k \geq 1$. Conversely, if $0 \to P_0 \xrightarrow{\varepsilon} M \to 0$ is exact, then $\varepsilon$ is injective and surjective, that is, an isomorphism, and a module isomorphic to a projective one is projective.

@@ -77,17 +77,17 @@ because composing with multiplication by $2$ multiplies $\varphi(1)$ by $2$. The
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute $\mathrm{Hom}(\mathbb{Z}_4,\mathbb{Z}_6)$.
 >>[!demostracion]- Solution
 >> It corresponds to the $x \in \mathbb{Z}_6$ with $4x=0$. Trying them, $4·0=0$, $4·3=12=0$, and for the others $4x \in \{4,2,4,2\}$, which is not $0$. So $\mathrm{Hom}(\mathbb{Z}_4,\mathbb{Z}_6) \cong \{0,3\} \cong \mathbb{Z}_2$. In general, $\mathrm{Hom}(\mathbb{Z}_m,\mathbb{Z}_n) \cong \mathbb{Z}_{\gcd(m,n)}$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that if $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ splits, then $0 \to \mathrm{Hom}(M,A) \to \mathrm{Hom}(M,B) \to \mathrm{Hom}(M,C) \to 0$ is short exact.
 >>[!demostracion]- Solution
 >> By the left exactness theorem, all that remains is for $g_*$ to be surjective. Let $s$ be a section and let $\varphi: M \to C$. Then $s \circ \varphi: M \to B$ satisfies $g_*(s \circ \varphi)=g \circ s \circ \varphi=\varphi$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Apply $\mathrm{Hom}(\mathbb{Z}_2,-)$ to the sequence $0 \to \mathbb{Z}_2 \to \mathbb{Z}_4 \to \mathbb{Z}_2 \to 0$ from [[Exact Sequences]] and check that the last arrow is not surjective.
 >>[!demostracion]- Solution
 >> $\mathrm{Hom}(\mathbb{Z}_2,\mathbb{Z}_2) \cong \mathbb{Z}_2$ and $\mathrm{Hom}(\mathbb{Z}_2,\mathbb{Z}_4) \cong \{0,2\}$. A homomorphism $\mathbb{Z}_2 \to \mathbb{Z}_4$ sends $1$ to $0$ or to $2$, which reduce to $0$ modulo $2$. So $g_*$ sends everything to $0$ and is not surjective: this is another way to see that the sequence does not split.

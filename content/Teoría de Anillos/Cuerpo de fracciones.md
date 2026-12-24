@@ -50,17 +50,17 @@ En palabras: el cuerpo de fracciones es el cuerpo más pequeño que contiene a $
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que el cuerpo de fracciones de $\mathbb{Z}[\sqrt{2}]$ es $\mathbb{Q}(\sqrt{2})$.
 >>[!demostracion]- Solución
 >> Como en el ejemplo de $\mathbb{Z}[i]$, la inclusión en $\mathbb{R}$ identifica $\mathrm{Frac}(\mathbb{Z}[\sqrt{2}])$ con los cocientes $\frac{a+b\sqrt{2}}{c+d\sqrt{2}}$. Multiplicando arriba y abajo por $c-d\sqrt{2}$, que no es $0$ porque $\sqrt{2}$ es irracional, el denominador queda $c^2-2d^2 \in \mathbb{Z}$, distinto de $0$. Luego cada cociente es $r+s\sqrt{2}$ con $r,s \in \mathbb{Q}$. Al revés, $r+s\sqrt{2}$ con $r=\frac{m}{k}$ y $s=\frac{n}{k}$ es $\frac{m+n\sqrt{2}}{k}$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > ¿Por qué la construcción no funciona para $\mathbb{Z}_6$?
 >>[!demostracion]- Solución
 >> Falla la transitividad. Con $a=2$, $b=1$, $c=0$, $d=3$, $e=0$, $f=1$: $(2,1) \sim (0,3)$ porque $2·3=0=1·0$, y $(0,3) \sim (0,1)$ porque $0·1=3·0$, pero $(2,1) \not\sim (0,1)$, porque $2·1 \neq 1·0$. Es decir, $2$ "sería igual a $0$" por pasar por $\frac{0}{3}$. El problema es el divisor de cero: $2·3=0$. De hecho, ningún anillo con divisores de cero está dentro de un cuerpo.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que todo cuerpo $K$ de característica $0$ contiene una copia de $\mathbb{Q}$.
 >>[!demostracion]- Solución
 >> Por [[Característica y cuerpo primo]], el homomorfismo $\mathbb{Z} \to K$, $n \mapsto n·1$, es inyectivo si la característica es $0$. Por la propiedad universal, se extiende a un homomorfismo inyectivo $\mathbb{Q}=\mathrm{Frac}(\mathbb{Z}) \to K$, porque todo homomorfismo de cuerpos es inyectivo.

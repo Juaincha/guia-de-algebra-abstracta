@@ -74,7 +74,7 @@ Así, para cada primo $p$ hay un cuerpo con $p$ elementos, que se suele escribir
 ## Ejercicios
 
 >[!ejercicio] Ejercicio
-> Demuestra que $[a]$ es una unidad de $\mathbb{Z}_n$ si y solo si $\mathrm{mcd}(a,n)=1$. Usa que $\mathrm{mcd}(a,n)=1$ si y solo si existen enteros $x,y$ con $ax+ny=1$. Esta es la identidad de Bézout, que se demuestra en [[Dominios de ideales principales]]; por ejemplo, $\mathrm{mcd}(5,7)=1$ y $3·5-2·7=1$.
+> Demuestra que $[a]$ es una unidad de $\mathbb{Z}_n$ si y solo si $\mathrm{mcd}(a,n)=1$. Usa que $\mathrm{mcd}(a,n)=1$ si y solo si existen enteros $x,y$ con $ax+ny=1$. Esta es la identidad de Bézout, que se demuestra en [[Máximo común divisor]]; por ejemplo, $\mathrm{mcd}(5,7)=1$ y $3·5-2·7=1$.
 >>[!demostracion]- Solución
 >> Si $\mathrm{mcd}(a,n)=1$, existen $x,y$ con $ax+ny=1$. Luego $[a]·[x]=[ax]=[1-ny]=[1]$, así que $[a]$ es una unidad con inverso $[x]$. Recíprocamente, si $[a]·[x]=[1]$, entonces $n$ divide a $ax-1$, es decir, $ax-1=ny$ para algún $y$, y $ax-ny=1$. Luego $\mathrm{mcd}(a,n)=1$. Por ejemplo, las unidades de $\mathbb{Z}_6$ son $[1]$ y $[5]$, como muestra la figura.
 

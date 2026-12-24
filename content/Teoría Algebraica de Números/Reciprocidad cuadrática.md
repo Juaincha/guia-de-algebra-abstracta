@@ -88,17 +88,17 @@ Como $29 \equiv 5 \pmod 8$, $\left(\frac{2}{29}\right)=-1$, y el resultado es $-
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Decide si $5$ es un cuadrado módulo $29$, y encuentra una raíz si lo es.
 >>[!demostracion]- Solución
 >> Como $5 \equiv 1 \pmod 4$, $\left(\frac{5}{29}\right)=\left(\frac{29}{5}\right)=\left(\frac{4}{5}\right)=1$, porque $4=2^2$. Es un cuadrado. Probando, $11^2=121=4·29+5$, así que $11^2 \equiv 5$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $3$ es un cuadrado módulo $p$, para $p>3$ primo, si y solo si $p \equiv \pm 1 \pmod{12}$.
 >>[!demostracion]- Solución
 >> Por la reciprocidad, $\left(\frac{3}{p}\right)=\left(\frac{p}{3}\right)(-1)^{\frac{p-1}{2}}$. El primer factor es $1$ si $p \equiv 1 \pmod 3$ y $-1$ si $p \equiv 2 \pmod 3$. El segundo es $1$ si $p \equiv 1 \pmod 4$ y $-1$ si $p \equiv 3 \pmod 4$. El producto es $1$ cuando los dos coinciden: $p \equiv 1 \pmod{12}$ o $p \equiv 11 \pmod{12}$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Usa el lema de Gauss para calcular $\left(\frac{3}{7}\right)$.
 >>[!demostracion]- Solución
 >> Con $h=3$, los números son $3,6,9$, con restos $3,6,2$ módulo $7$. Los mayores que $3.5$ son solo el $6$, así que $\mu=1$ y $\left(\frac{3}{7}\right)=-1$. En efecto, los cuadrados módulo $7$ son $1,2,4$.

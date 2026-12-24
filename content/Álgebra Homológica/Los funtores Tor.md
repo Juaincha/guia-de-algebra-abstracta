@@ -65,17 +65,17 @@ Todo módulo proyectivo es plano, pero no al revés: $\mathbb{Q}$ es plano y no 
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula $\mathrm{Tor}_1(\mathbb{Z}_6,\mathbb{Z}_4)$ y $\mathrm{Tor}_1(\mathbb{Z}_6,\mathbb{Z}_2 \oplus \mathbb{Z}_3 \oplus \mathbb{Z})$.
 >>[!demostracion]- Solución
 >> Los $b \in \mathbb{Z}_4$ con $6b=0$ son los de $2b=0$, es decir, $\{0,2\}$, así que el primero es $\mathbb{Z}_2$. En el segundo, $6b=0$ en cada coordenada: en $\mathbb{Z}_2$ y en $\mathbb{Z}_3$ se cumple siempre, y en $\mathbb{Z}$ solo para $0$. Luego es $\mathbb{Z}_2 \oplus \mathbb{Z}_3 \cong \mathbb{Z}_6$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\mathrm{Tor}_1(\mathbb{Z}_m,\mathbb{Z}_n)$ y $\mathbb{Z}_m \otimes \mathbb{Z}_n$ son isomorfos.
 >>[!demostracion]- Solución
 >> Por el teorema **producto de grupos cíclicos**, $\mathbb{Z}_m \otimes \mathbb{Z}_n \cong \mathbb{Z}_d$ con $d=\mathrm{mcd}(m,n)$. Por el cálculo de este artículo, $\mathrm{Tor}_1(\mathbb{Z}_m,\mathbb{Z}_n)$ son los $b \in \mathbb{Z}_n$ con $mb \equiv 0 \pmod n$, es decir, los múltiplos de $n/d$, que forman un grupo cíclico de orden $d$. Los dos son $\mathbb{Z}_d$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si $M$ es plano y $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ es exacta corta, entonces $0 \to M \otimes A \to M \otimes B \to M \otimes C \to 0$ también lo es.
 >>[!demostracion]- Solución
 >> Por el teorema **el producto tensorial es exacto a la derecha**, la sucesión es exacta en $M \otimes B$ y en $M \otimes C$. Falta que $\mathrm{id} \otimes f$ sea inyectivo, y eso es justo lo que dice que $M$ sea plano, porque $f$ es inyectivo.

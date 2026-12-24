@@ -45,17 +45,17 @@ Los cinco grupos no son isomorfos entre sí:
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $A_4$ no tiene ningún subgrupo de orden $6$, aunque $6$ divide a $12$.
 >>[!demostracion]- Solución
 >> Un subgrupo $H$ de orden $6$ tendría índice $2$, así que, como en la demostración del caso $n_3=4$, contendría el cuadrado de todo elemento de $A_4$, y en particular los ocho $3$-ciclos. Pero $8>6$. Es el ejemplo clásico de que el recíproco del teorema de Lagrange es falso.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > En $\mathbb{Z}_3 \rtimes \mathbb{Z}_4$, sean $a=(1,0)$ y $b=(0,1)$. Calcula el orden de $b^2$ y demuestra que $b^2$ conmuta con $a$.
 >>[!demostracion]- Solución
 >> $b$ tiene orden $4$, así que $b^2$ tiene orden $2$. La acción de $b^2$ es la de $b$ aplicada dos veces, $k \mapsto -(-k)=k$, que es la identidad. Luego $b^2ab^{-2}=a$, es decir, $b^2$ conmuta con $a$. De hecho $b^2$ está en el centro del grupo.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > ¿Cuál de los cinco grupos de orden $12$ es el grupo de rotaciones del tetraedro regular?
 >>[!demostracion]- Solución
 >> Las rotaciones del tetraedro tienen ocho rotaciones de orden $3$, alrededor de los ejes que pasan por un vértice, como en la figura de [[Teoría de Grupos/index|Teoría de Grupos]]. Cada eje da un subgrupo de orden $3$, y hay cuatro ejes, así que hay cuatro $3$-subgrupos de Sylow. Por el caso $n_3=4$, es $A_4$.

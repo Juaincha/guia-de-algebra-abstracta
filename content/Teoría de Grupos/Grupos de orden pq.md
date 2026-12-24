@@ -48,17 +48,17 @@ Con $p=2$, siempre $2 \mid q-1$, y el grupo no abeliano es $D_q$: la acción no 
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que todo grupo de orden $15$ es cíclico, y da otro orden de la forma $pq$ con la misma propiedad.
 >>[!demostracion]- Solución
 >> $15=3·5$ y $3 \nmid 4$, así que por el teorema el grupo es $\mathbb{Z}_{15}$. Otro ejemplo es $35=5·7$, porque $5 \nmid 6$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > ¿Cuántos grupos de orden $39$ hay, salvo isomorfismo?
 >>[!demostracion]- Solución
 >> $39=3·13$ y $3 \mid 12$, así que hay dos: $\mathbb{Z}_{39}$ y un producto semidirecto no abeliano $\mathbb{Z}_{13} \rtimes \mathbb{Z}_3$. Para construirlo hace falta un elemento de orden $3$ en $\mathbb{Z}_{13}^\times$, como $3$, porque $3^3=27 \equiv 1 \pmod{13}$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > En el grupo no abeliano de orden $21$, con $a$ de orden $7$, $b$ de orden $3$ y $bab^{-1}=a^2$, calcula $b^2ab^{-2}$ y comprueba que $b^3ab^{-3}=a$.
 >>[!demostracion]- Solución
 >> Conjugar por $b$ eleva $a$ al cuadrado, así que conjugar dos veces lo eleva a la cuarta: $b^2ab^{-2}=b(a^2)b^{-1}=(bab^{-1})^2=a^4$. Tres veces da $a^8=a$, porque $a^7=e$. Es coherente con $b^3=e$.

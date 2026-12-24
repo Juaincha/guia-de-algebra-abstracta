@@ -66,10 +66,10 @@ We should add that the permutation that moves no element, or, put another way, t
 
 After this introduction, it is time to interpret the permutations of a set as a group.
 
->[!teorema]
+>[!teorema] Theorem
 > Let $(S_n,\circ)$ be the set of all permutations of a set of $n$ elements together with the operation of function composition. Then $(S_n, \circ)$ is a group.
 
->[!demostracion]
+>[!demostracion] Proof
 > Consider the set $A=\{1,2,3,\dots,n\}$. Let $S_n$ be the set of permutations of this set. Let $\alpha, \beta, \gamma \in S_n$. Then:
 >
 > 1. Since $\beta$ rearranges the elements of $A$ without repeating or losing any, and then $\alpha$ does the same with the result, $\alpha \circ \beta$ also rearranges the elements of $A$ without repeating or losing any. That is, $\alpha \circ \beta$ is a permutation of $A$, and therefore $\alpha \circ \beta \in S_n$. So there is closure.

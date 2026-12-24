@@ -60,17 +60,17 @@ $$
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > ¿Cuáles de los polígonos regulares de $3$ a $20$ lados son construibles?
 >>[!demostracion]- Solución
 >> Los $n$ con $\varphi(n)$ potencia de $2$: $3,4,5,6,8,10,12,15,16,17,20$. No lo son $7,9,11,13,14,18,19$, porque $\varphi$ vale $6,6,10,12,6,6,18$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si el $n$-ágono y el $m$-ágono son construibles y $\mathrm{mcd}(m,n)=1$, entonces el $mn$-ágono es construible.
 >>[!demostracion]- Solución
 >> Por el [[Teorema chino del resto]], $\mathbb{Z}_{mn}^\times \cong \mathbb{Z}_m^\times \times \mathbb{Z}_n^\times$, así que $\varphi(mn)=\varphi(m)\varphi(n)$, que es producto de potencias de $2$. Por el teorema, el $mn$-ágono es construible. Por ejemplo, del triángulo y el pentágono sale el $15$-ágono.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si $2^s+1$ es primo, entonces $s$ es una potencia de $2$.
 >>[!demostracion]- Solución
 >> Si $s$ tuviera un divisor impar $t>1$, con $s=tu$, entonces $x^t+1$ es divisible por $x+1$, porque $-1$ es raíz cuando $t$ es impar. Con $x=2^u$, el número $2^s+1$ sería divisible por $2^u+1$, que está estrictamente entre $1$ y $2^s+1$. Luego $s$ no tiene divisores impares mayores que $1$, así que es una potencia de $2$.

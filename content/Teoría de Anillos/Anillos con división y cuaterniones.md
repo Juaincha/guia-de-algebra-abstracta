@@ -77,17 +77,17 @@ Las soluciones forman una esfera de radio $1$ en el espacio de coordenadas $(b,c
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula el inverso de $q=1+i+j+k$ y comprueba el resultado.
 >>[!demostracion]- Solución
 >> $N(q)=1+1+1+1=4$ y $\overline{q}=1-i-j-k$, así que $q^{-1}=\frac{1}{4}(1-i-j-k)$. Comprobando, $q\overline{q}=N(q)=4$, porque los términos con $i$, $j$, $k$ se cancelan como en la demostración.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que el centro de $\mathbb{H}$ son los cuaterniones reales $a+0i+0j+0k$.
 >>[!demostracion]- Solución
 >> Los reales conmutan con todo. Sea $q=a+bi+cj+dk$ en el centro. Entonces $qi=iq$. Como $a$ e $i$ conmutan con $i$, esto dice que $(cj+dk)i=i(cj+dk)$, es decir, $-ck+dj=ck-dj$, así que $c=d=0$. Del mismo modo, $qj=jq$ da $b=0$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que el grupo $Q_8$ está contenido en el grupo $\mathbb{H}^\times$ y que los elementos de norma $1$ forman un subgrupo de $\mathbb{H}^\times$.
 >>[!demostracion]- Solución
 >> Los ocho elementos $\pm1,\pm i,\pm j,\pm k$ tienen norma $1$, así que son distintos de $0$ y están en $\mathbb{H}^\times$, y el producto es el mismo. Si $N(p)=N(q)=1$, entonces $N(pq)=N(p)N(q)=1$, y $N(q^{-1})=1$ porque $N(q)N(q^{-1})=N(1)=1$. Además $N(1)=1$, así que es un subgrupo.

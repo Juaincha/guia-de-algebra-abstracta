@@ -91,6 +91,6 @@ because $(-2i\,\mathrm{Im}\,\alpha_2)^2=-4(\mathrm{Im}\,\alpha_2)^2$. So a real 
 >> It is irreducible by **Eisenstein's criterion** with $p=2$, from [[Irreducible Polynomials]]. With $p=-4$ and $q=2$, $\Delta=-4(-64)-27·4=256-108=148$, which is not a square, because $12^2=144<148<169=13^2$. Hence the group is not contained in $A_3$, and it is $S_3$.
 
 >[!ejercicio] Exercise
-> Prove that if the Galois group of an irreducible cubic is $A_3$, then its three roots are real.
+> Prove that if the Galois group of an irreducible cubic with coefficients in a field $K \subseteq \mathbb{R}$ is $A_3$, then its three roots are real.
 >>[!demostracion]- Solution
 >> If the group is $A_3$, $\Delta$ is a square in $K \subseteq \mathbb{R}$, so $\Delta>0$, and by **the sign of the discriminant**, the three roots are real. Another way: complex conjugation, restricted to $L$, is an element of $G$, and if there were exactly two non-real roots, it would be the transposition that swaps them, which is not in $A_3$.

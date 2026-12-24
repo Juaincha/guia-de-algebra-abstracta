@@ -45,17 +45,17 @@ Por ejemplo, los ganchos de $(3,1,1)$ son $5,2,1$ en la primera fila y $2$ y $1$
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula el grado de $V_{(2,2,1)}$ y de $V_{(3,2)}$ con la fórmula de los ganchos, y explica por qué coinciden.
 >>[!demostracion]- Solución
 >> Para $(3,2)$, los ganchos son $4,3,1$ en la primera fila y $2,1$ en la segunda: producto $24$, grado $\frac{120}{24}=5$. Para $(2,2,1)$, son $4,2$, luego $3,1$, luego $1$: producto $24$, grado $5$. Coinciden porque $(2,2,1)$ es el transpuesto de $(3,2)$, así que sus representaciones difieren en el producto por el signo, que no cambia el grado.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra con la fórmula de los ganchos que $V_{(n-1,1)}$ tiene grado $n-1$.
 >>[!demostracion]- Solución
 >> En la primera fila, la casilla de la esquina tiene gancho $n$: las $n-2$ casillas a su derecha, la de abajo y ella misma. Las demás casillas de la primera fila tienen ganchos $n-2,n-3,\dots,1$, y la casilla de la segunda fila tiene gancho $1$. El producto es $n·(n-2)!$, y $\frac{n!}{n·(n-2)!}=n-1$, que es el grado de la estándar.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Usa la fórmula de los ganchos para calcular los grados de las irreducibles de $S_3$, y compáralos con la tabla de caracteres de $S_3$ de [[Tablas de caracteres]].
 >>[!demostracion]- Solución
 >> Las particiones de $3$ son $(3)$, $(2,1)$ y $(1,1,1)$. Para $(3)$ y $(1,1,1)$ los ganchos son $3,2,1$, con producto $6$, y el grado es $1$. Para $(2,1)$ son $3,1$ en la primera fila y $1$ en la segunda, con producto $3$, y el grado es $\frac{6}{3}=2$. Son la trivial, el signo y el triángulo, que es la estándar $V_{(2,1)}$ de $S_3$.

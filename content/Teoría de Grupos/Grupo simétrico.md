@@ -66,10 +66,10 @@ Falta añadir que la permutación que no mueve a ningún elemento, o, dicho de o
 
 Luego de esta introducción, es momento de interpretar las permutaciones de un conjunto como un grupo.
 
->[!teorema]
+>[!teorema] Teorema
 > Sea $(S_n,\circ)$ el conjunto de todas las permutaciones de un conjunto de $n$ elementos junto a la operación de composición de funciones. Luego, $(S_n, \circ)$ es un grupo.
 
->[!demostracion]
+>[!demostracion] Demostración
 > Tengamos el conjunto $A=\{1,2,3,\dots,n\}$. Sea $S_n$ el conjunto de las permutaciones del conjunto. Sean $\alpha, \beta, \gamma \in S_n$. Luego:
 >
 > 1. Como $\beta$ reordena los elementos de $A$ sin repetir ni perder ninguno, y luego $\alpha$ hace lo mismo con el resultado, $\alpha \circ \beta$ también reordena los elementos de $A$ sin repetir ni perder ninguno. Es decir, $\alpha \circ \beta$ es una permutación de $A$, y por lo tanto $\alpha \circ \beta \in S_n$. Por lo tanto hay clausura.

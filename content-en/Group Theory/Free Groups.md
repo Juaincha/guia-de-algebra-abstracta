@@ -89,17 +89,17 @@ In particular, every group is a quotient of some free group: just take $S=G$. Th
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Reduce the word $a^2b^{-1}a^{-1}ab a^{-1}b$ and compute the inverse of the result.
 >>[!demostracion]- Solution
 >> The pair $a^{-1}a$ cancels, leaving $a^2b^{-1}ba^{-1}b$, and then $b^{-1}b$, leaving $a^2a^{-1}b$. Finally $a^2a^{-1}=a$, so the reduced word is $ab$. Its inverse is $b^{-1}a^{-1}$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > How many homomorphisms are there from $F_2$ to $\mathbb{Z}_3$? How many of them are surjective?
 >>[!demostracion]- Solution
 >> By the universal property, a homomorphism $F_2 \to \mathbb{Z}_3$ is the same as choosing the images of the two letters, so there are $3^2=9$. Only the one that sends both letters to $0$ is not surjective, because any element other than $0$ generates $\mathbb{Z}_3$. There are $8$ surjective ones.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that in $F_2$ the element $ab$ has infinite order.
 >>[!demostracion]- Solution
 >> The word $(ab)^k=abab \cdots ab$ is already reduced, because a letter never appears next to its inverse. It has $2k$ letters, so it is not the empty word for any $k \geq 1$.

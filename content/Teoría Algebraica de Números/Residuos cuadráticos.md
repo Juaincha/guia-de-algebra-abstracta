@@ -51,17 +51,17 @@ Por ejemplo, módulo $13$, $5^2=25 \equiv -1$, y módulo $11$ el $-1 \equiv 10$ 
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Usa el criterio de Euler para decidir si $3$ es residuo cuadrático módulo $13$.
 >>[!demostracion]- Solución
 >> Hay que calcular $3^6 \bmod 13$. $3^3=27 \equiv 1$, así que $3^6 \equiv 1$, y $3$ es residuo. En efecto, $4^2=16 \equiv 3$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que el producto de todos los residuos cuadráticos módulo $p$ es $\equiv (-1)^{(p+1)/2} \pmod p$.
 >>[!demostracion]- Solución
 >> Con un generador $g$, los residuos son $g^0,g^2,\dots,g^{p-3}$, y su producto es $g^{2(0+1+\cdots+\frac{p-3}{2})}=g^{\frac{p-1}{2}·\frac{p-3}{2}}$. Como $g^{(p-1)/2}=-1$, esto es $(-1)^{(p-3)/2}=(-1)^{(p+1)/2}$, porque $\frac{p-3}{2}$ y $\frac{p+1}{2}$ difieren en $2$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que si $p \equiv 3 \pmod 4$ y $a$ es residuo, entonces $x=a^{(p+1)/4}$ cumple $x^2 \equiv a$.
 >>[!demostracion]- Solución
 >> $x^2=a^{(p+1)/2}=a·a^{(p-1)/2} \equiv a·1=a$, por el criterio de Euler. El exponente $\frac{p+1}{4}$ es entero porque $p \equiv 3 \pmod 4$. Es una fórmula explícita para la raíz cuadrada módulo $p$ en ese caso.

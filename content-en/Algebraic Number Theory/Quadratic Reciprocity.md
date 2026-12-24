@@ -88,17 +88,17 @@ Since $29 \equiv 5 \pmod 8$, $\left(\frac{2}{29}\right)=-1$, and the result is $
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Decide whether $5$ is a square modulo $29$, and find a root if it is.
 >>[!demostracion]- Solution
 >> Since $5 \equiv 1 \pmod 4$, $\left(\frac{5}{29}\right)=\left(\frac{29}{5}\right)=\left(\frac{4}{5}\right)=1$, because $4=2^2$. It is a square. Trying values, $11^2=121=4·29+5$, so $11^2 \equiv 5$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that $3$ is a square modulo $p$, for a prime $p>3$, if and only if $p \equiv \pm 1 \pmod{12}$.
 >>[!demostracion]- Solution
 >> By reciprocity, $\left(\frac{3}{p}\right)=\left(\frac{p}{3}\right)(-1)^{\frac{p-1}{2}}$. The first factor is $1$ if $p \equiv 1 \pmod 3$ and $-1$ if $p \equiv 2 \pmod 3$. The second is $1$ if $p \equiv 1 \pmod 4$ and $-1$ if $p \equiv 3 \pmod 4$. The product is $1$ when the two agree: $p \equiv 1 \pmod{12}$ or $p \equiv 11 \pmod{12}$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Use Gauss's lemma to compute $\left(\frac{3}{7}\right)$.
 >>[!demostracion]- Solution
 >> With $h=3$, the numbers are $3,6,9$, with remainders $3,6,2$ modulo $7$. The only one greater than $3.5$ is $6$, so $\mu=1$ and $\left(\frac{3}{7}\right)=-1$. Indeed, the squares modulo $7$ are $1,2,4$.

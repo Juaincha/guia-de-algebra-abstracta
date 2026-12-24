@@ -76,17 +76,17 @@ For example, $S_4$ is solvable, because its factors are $\mathbb{Z}_2,\mathbb{Z}
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Find all the composition series of $\mathbb{Z}_{30}$ and check that they have the same factors.
 >>[!demostracion]- Solution
 >> A composition series of $\mathbb{Z}_{30}$ removes one prime at each step. The primes of $30$ are $2,3,5$, which can be removed in $3!=6$ orders. For example, $\mathbb{Z}_{30} \trianglerighteq \langle 2 \rangle \trianglerighteq \langle 6 \rangle \trianglerighteq \{0\}$ has factors $\mathbb{Z}_2,\mathbb{Z}_3,\mathbb{Z}_5$. The six series have the factors $\mathbb{Z}_2$, $\mathbb{Z}_3$ and $\mathbb{Z}_5$, in different orders.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Use the Jordan-Hölder theorem to prove the uniqueness of the prime factorization of an integer $n \geq 2$.
 >>[!demostracion]- Solution
 >> If $n=p_1 \cdots p_r$ with primes $p_i$, the chain $\mathbb{Z}_n \trianglerighteq \langle p_1 \rangle \trianglerighteq \langle p_1p_2 \rangle \trianglerighteq \cdots \trianglerighteq \{0\}$ is a composition series of $\mathbb{Z}_n$ with factors $\mathbb{Z}_{p_1},\dots,\mathbb{Z}_{p_r}$. Another factorization $n=q_1 \cdots q_s$ gives another series with factors $\mathbb{Z}_{q_j}$. By Jordan-Hölder they have the same length and the same factors up to order, so $r=s$ and the $q_j$ are the $p_i$ reordered.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that the length of a composition series of a group of order $p^k$, with $p$ prime, is $k$.
 >>[!demostracion]- Solution
 >> A $p$-group is solvable, because its center is nontrivial and one can apply induction with [[Class Equation and Center of a Group]] and the theorems from [[Solvable Groups]]. By the previous theorem, its composition factors are cyclic of prime order, and since their orders divide $p^k$, they are all $\mathbb{Z}_p$. The product of the orders of the factors is $|G|=p^k$, so there are $k$ factors.

@@ -58,17 +58,17 @@ Las cinco filas son distintas e irreducibles, y son tantas como las clases, así
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Comprueba que la fila del triángulo es ortogonal a la del signo, y que tiene norma $1$.
 >>[!demostracion]- Solución
 >> Con el signo: $\frac{1}{24}(1·2·1+6·0·(-1)+3·2·1+8·(-1)·1+6·0·(-1))=\frac{1}{24}(2+6-8)=0$. Su norma: $\frac{1}{24}(4+0+3·4+8·1+0)=\frac{24}{24}=1$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Descompón la representación de permutación de $S_4$ en $\mathbb{C}^4$, y la representación de $S_4$ que permuta las tres particiones en pares.
 >>[!demostracion]- Solución
 >> La primera es trivial más estándar, por construcción. La segunda tiene carácter igual a la cantidad de particiones fijas: $3,1,3,0,1$. Su producto con la trivial es $\frac{1}{24}(3+6+9+0+6)=1$ y con el triángulo es $\frac{1}{24}(6+0+18+0+0)=1$, y $1+2=3$ es el grado. Luego es trivial más triángulo, igual que la representación de permutación de $S_3$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > El grupo de rotaciones del cubo es isomorfo a $S_4$. Usando la tabla, ¿qué representación de grado $3$ de $S_4$ es la de las rotaciones del cubo, sabiendo que una rotación de $180°$ alrededor de un eje por los centros de dos caras opuestas tiene traza $-1$ y corresponde a un par de transposiciones, y una rotación de $90°$ tiene traza $1$ y corresponde a un $4$-ciclo?
 >>[!demostracion]- Solución
 >> Las dos de grado $3$ valen $-1$ en los pares de transposiciones, pero en los $4$-ciclos la estándar vale $-1$ y la estándar por el signo vale $1$. Como la rotación de $90°$ tiene traza $1$, la representación del cubo es la estándar por el signo.

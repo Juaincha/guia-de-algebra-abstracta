@@ -5,7 +5,7 @@ Schur's lemma is a short observation with far-reaching consequences: almost ever
 
 ## Review
 
-A **homomorphism of representations** from $\rho: G \to GL(V)$ to $\sigma: G \to GL(W)$ is a linear map $T: V \to W$ with $T\rho(g)=\sigma(g)T$ for all $g$. A representation is **irreducible** if it is not $\{0\}$ and its only invariant subspaces are $\{0\}$ and itself, as in [[Subrepresentations and Maschke's Theorem]]. We also use that every complex square matrix has an eigenvalue: its characteristic polynomial $\det(xI-A)$ has degree $n \geq 1$, and by the **fundamental theorem of algebra**, which is discussed in [[Splitting Field]], it has a root $\lambda$, for which $A-\lambda I$ is not invertible.
+A **homomorphism of representations** from $\rho: G \to GL(V)$ to $\sigma: G \to GL(W)$ is a linear map $T: V \to W$ with $T\rho(g)=\sigma(g)T$ for all $g$. A representation is **irreducible** if it is not $\{0\}$ and its only invariant subspaces are $\{0\}$ and itself, as in [[Subrepresentations and Maschke's Theorem]]. We also use that every complex square matrix has an eigenvalue: its characteristic polynomial $\det(xI-A)$ has degree $n \geq 1$, and by the **fundamental theorem of algebra**, which is proved in [[Fundamental Theorem of Algebra]], it has a root $\lambda$, for which $A-\lambda I$ is not invertible.
 
 ## The Lemma
 

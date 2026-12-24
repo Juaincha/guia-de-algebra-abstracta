@@ -67,17 +67,17 @@ This is the character $(2,0,-1)$ of the triangle, from the table of $S_3$ in [[C
 
 ## Exercises
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Compute the character induced from the trivial character of $A_3$ to $S_3$ and decompose it.
 >>[!demostracion]- Solution
 >> With the first formula: at $e$ it is $2$, on the transpositions $0$, and on the $3$-cycles $1+1=2$. The character $(2,0,2)$ is the sum of the trivial one $(1,1,1)$ and the sign $(1,-1,1)$. It is the representation of $S_3$ that permutes the two cosets of $A_3$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Use Frobenius reciprocity to prove that every irreducible representation of $G$ appears in the representation induced from some irreducible of $H$.
 >>[!demostracion]- Solution
 >> Let $\chi$ be an irreducible of $G$. Its restriction to $H$ is a representation of $H$ other than $0$, so by Maschke it contains some irreducible $\psi$ of $H$, with $\langle \psi,\chi|_H \rangle_H \geq 1$. By reciprocity, $\langle \mathrm{Ind}\,\psi,\chi \rangle_G \geq 1$, so $\chi$ appears in $\mathrm{Ind}\,\psi$.
 
->[!ejercicio]
+>[!ejercicio] Exercise
 > Prove that the degree of an irreducible representation of $G$ is at most $[G:H]$ if $H$ is abelian.
 >>[!demostracion]- Solution
 >> The irreducibles of an abelian group have degree $1$, by [[Schur's Lemma]]. By the previous exercise, every irreducible $\chi$ of $G$ appears in $\mathrm{Ind}\,\psi$ for some $\psi$ of degree $1$, whose degree is $[G:H]·1$. Hence $\chi(e) \leq [G:H]$.

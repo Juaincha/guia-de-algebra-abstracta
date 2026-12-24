@@ -68,17 +68,17 @@ Si $\varphi$ es trivial, $N \rtimes_\varphi H=N \times H$. El caso interesante e
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $S_3$ es el producto semidirecto interno de $A_3=\langle(1\,2\,3)\rangle$ y $\langle(1\,2)\rangle$.
 >>[!demostracion]- Solución
 >> $A_3$ tiene índice $2$, así que es normal. La intersección con $\langle(1\,2)\rangle$ es $\{e\}$, porque $(1\,2)$ es impar y $A_3$ solo tiene permutaciones pares. Por último, $|A_3\langle(1\,2)\rangle|=\frac{3·2}{1}=6$, así que el producto es todo $S_3$.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Calcula $\mathrm{Aut}(\mathbb{Z}_8)$ y decide si es cíclico.
 >>[!demostracion]- Solución
 >> Por el teorema, $\mathrm{Aut}(\mathbb{Z}_8) \cong \mathbb{Z}_8^\times=\{1,3,5,7\}$. Cada elemento distinto de $1$ cumple $u^2 \equiv 1 \pmod 8$: $9$, $25$ y $49$ son $\equiv 1$. Luego no hay elementos de orden $4$, y el grupo es $\mathbb{Z}_2 \times \mathbb{Z}_2$, que no es cíclico.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que $\mathbb{Z}_4$ no es un producto semidirecto de dos subgrupos propios.
 >>[!demostracion]- Solución
 >> Los subgrupos propios distintos de $\{0\}$ de $\mathbb{Z}_4$ son solo $\{0,2\}$. Un producto semidirecto interno $NH=\mathbb{Z}_4$ con $N \cap H=\{0\}$ y los dos propios no triviales tendría $N=H=\{0,2\}$, y entonces $N \cap H \neq \{0\}$. Es el mismo fenómeno de [[Sucesiones exactas que se parten]]: la sucesión $0 \to \mathbb{Z}_2 \to \mathbb{Z}_4 \to \mathbb{Z}_2 \to 0$ no se parte.

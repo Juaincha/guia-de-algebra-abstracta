@@ -76,17 +76,17 @@ Por ejemplo, $S_4$ es resoluble, porque sus factores son $\mathbb{Z}_2,\mathbb{Z
 
 ## Ejercicios
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Encuentra todas las series de composición de $\mathbb{Z}_{30}$ y comprueba que tienen los mismos factores.
 >>[!demostracion]- Solución
 >> Una serie de composición de $\mathbb{Z}_{30}$ quita un primo en cada paso. Los primos de $30$ son $2,3,5$, que se pueden quitar en $3!=6$ órdenes. Por ejemplo, $\mathbb{Z}_{30} \trianglerighteq \langle 2 \rangle \trianglerighteq \langle 6 \rangle \trianglerighteq \{0\}$ tiene factores $\mathbb{Z}_2,\mathbb{Z}_3,\mathbb{Z}_5$. Las seis series tienen los factores $\mathbb{Z}_2$, $\mathbb{Z}_3$ y $\mathbb{Z}_5$, en distinto orden.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Usa el teorema de Jordan-Hölder para demostrar la unicidad de la factorización en primos de un entero $n \geq 2$.
 >>[!demostracion]- Solución
 >> Si $n=p_1 \cdots p_r$ con primos $p_i$, la cadena $\mathbb{Z}_n \trianglerighteq \langle p_1 \rangle \trianglerighteq \langle p_1p_2 \rangle \trianglerighteq \cdots \trianglerighteq \{0\}$ es una serie de composición de $\mathbb{Z}_n$ con factores $\mathbb{Z}_{p_1},\dots,\mathbb{Z}_{p_r}$. Otra factorización $n=q_1 \cdots q_s$ da otra serie con factores $\mathbb{Z}_{q_j}$. Por Jordan-Hölder tienen el mismo largo y los mismos factores salvo el orden, así que $r=s$ y los $q_j$ son los $p_i$ reordenados.
 
->[!ejercicio]
+>[!ejercicio] Ejercicio
 > Demuestra que el largo de una serie de composición de un grupo de orden $p^k$, con $p$ primo, es $k$.
 >>[!demostracion]- Solución
 >> Un $p$-grupo es resoluble, porque su centro no es trivial y se puede aplicar inducción con [[Ecuación de clases y centro de un grupo]] y los teoremas de [[Grupos resolubles]]. Por el teorema anterior, sus factores de composición son cíclicos de orden primo, y como sus órdenes dividen a $p^k$, son todos $\mathbb{Z}_p$. El producto de los órdenes de los factores es $|G|=p^k$, así que hay $k$ factores.
