@@ -1,0 +1,22 @@
+---
+title: Teoría de Representaciones
+description: "Los grupos finitos vistos como grupos de matrices: representaciones, el teorema de Maschke, el lema de Schur, los caracteres y sus relaciones de ortogonalidad, hasta las tablas de caracteres de S_3, D_4 y Q_8."
+---
+Una representación de un grupo es una manera de escribir cada uno de sus elementos como una matriz invertible, respetando la operación. Eso permite estudiar un grupo con las herramientas del álgebra lineal. El resultado central es que basta mirar la traza de cada matriz: esos números, los caracteres, se comportan como vectores ortonormales, determinan la representación y se ordenan en una tabla cuadrada, la tabla de caracteres, que resume buena parte de la estructura del grupo.
+
+La sección se sostiene sola: parte desde la definición de representación, y lo que usa de [[Teoría de Grupos/index|Teoría de Grupos]], de [[Teoría de Cuerpos/index|Teoría de Cuerpos]] y de [[Teoría de Módulos/index|Teoría de Módulos]] lo repite en corto, con enlaces. Todos los grupos son finitos y todos los espacios vectoriales son de dimensión finita sobre $\mathbb{C}$.
+
+![[representaciones-tabla-s3.svg|La tabla de caracteres de S_3 con colores: tres filas, trivial, signo y triángulo, y tres columnas, la identidad, las transposiciones y los 3-ciclos; las casillas positivas en tonos verdes, las negativas en tonos rojos y los ceros en gris|420]]
+
+*La tabla de caracteres de $S_3$, que resume sus tres representaciones irreducibles.*
+
+### Parte 1: Representaciones
+- [[Definición de representación]]
+- [[Subrepresentaciones y teorema de Maschke]]
+- [[Lema de Schur]]
+
+### Parte 2: Caracteres
+- [[Caracteres]]
+- [[Relaciones de ortogonalidad]]
+- [[La representación regular]]
+- [[Tablas de caracteres]]
