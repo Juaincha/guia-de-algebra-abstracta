@@ -278,6 +278,57 @@ def liouville():
     guardar(fig, "cuerpos-liouville.svg")
 
 
+def dalembert():
+    import numpy as np
+    fig, ax = lienzo(8.0, 4.4)
+    o = (1.2, 2.2)
+    u = 2.2
+    ejes(ax, o, -0.3, 2.85, -0.85, 0.9, u)
+    ax.text(o[0] + u * 2.85, o[1] - 0.3, r"$\mathrm{Re}$", ha="center", va="center", fontsize=13,
+            color=GRIS)
+    ax.text(o[0] - 0.35, o[1] + u * 0.9, r"$\mathrm{Im}$", ha="center", va="center",
+            fontsize=13, color=GRIS)
+    ph = np.linspace(0, 2 * np.pi, 400)
+    w = 0.3 * np.exp(1j * ph)
+    f = 2 - 2 * w + w ** 3
+    ax.plot(o[0] + u * f.real, o[1] + u * f.imag, color=NARANJA, lw=2.2)
+    def P(z):
+        return (o[0] + u * z.real, o[1] + u * z.imag)
+    ax.add_patch(Circle(P(0j), 0.07, fc=TINTA, ec="none", zorder=5))
+    ax.text(o[0] - 0.2, o[1] - 0.3, "$0$", ha="center", va="center", fontsize=14, color=TINTA)
+    ax.add_patch(Circle(P(2 + 0j), 0.07, fc=AZUL, ec="none", zorder=5))
+    ax.text(*P(2.06 + 0.16j), r"$f(0)=2$", ha="left", va="center", fontsize=14, color=AZUL)
+    z1 = 2 - 0.6 + 0.027
+    ax.add_patch(Circle(P(z1 + 0j), 0.07, fc=NARANJA, ec="none", zorder=5))
+    flecha(ax, P(1.96 + 0j), P(z1 + 0.05 + 0j), AZUL, lw=1.8)
+    ax.text(*P(z1 - 0.05 - 0.22j), r"$f(0.3)$", ha="right", va="center", fontsize=14,
+            color=NARANJA)
+    guardar(fig, "cuerpos-dalembert.svg")
+
+
+def raices_conjugadas():
+    import numpy as np
+    fig, ax = lienzo(6.0, 5.0)
+    o = (3.0, 2.5)
+    u = 1.55
+    ejes(ax, o, -1.45, 1.6, -1.45, 1.45, u)
+    raices = np.roots([1, 0, 0, 0, -1, -1])
+    for r in raices:
+        x, y = o[0] + u * r.real, o[1] + u * r.imag
+        if abs(r.imag) < 1e-9:
+            ax.add_patch(Circle((x, y), 0.09, fc=AZUL, ec="none", zorder=5))
+        else:
+            ax.add_patch(Circle((x, y), 0.09, fc=NARANJA, ec="none", zorder=5))
+            if r.imag > 0:
+                ax.plot([x, x], [y, o[1] - u * r.imag], color=NARANJA, lw=1.2, ls=(0, (3, 3)),
+                        zorder=2)
+    ax.text(o[0] + u * 1.17, o[1] - 0.3, r"$1.17$", ha="center", va="center", fontsize=13,
+            color=AZUL)
+    ax.text(o[0] + u * 1.6, o[1] - 0.25, r"$\mathbb{R}$", ha="center", va="center",
+            fontsize=13, color=GRIS)
+    guardar(fig, "cuerpos-raices-conjugadas.svg")
+
+
 if __name__ == "__main__":
     c_como_plano()
     torre()
@@ -287,3 +338,5 @@ if __name__ == "__main__":
     f16_por_polinomio()
     numeros_algebraicos()
     liouville()
+    dalembert()
+    raices_conjugadas()

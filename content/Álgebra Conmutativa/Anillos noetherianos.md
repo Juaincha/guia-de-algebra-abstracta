@@ -57,7 +57,7 @@ Esta forma de la definición se usa así: para demostrar algo en un anillo noeth
 >>[!demostracion] Demostración
 >> Sea $I$ propio, y sea $\mathcal{F}$ el conjunto de los ideales propios que contienen a $I$, que no es vacío porque contiene a $I$. Por los **elementos maximales**, tiene un elemento maximal $M$. Si $J$ es un ideal con $M \subsetneq J$, entonces $J$ contiene a $I$ y no está en $\mathcal{F}$, así que $J=R$. Luego $M$ es un ideal maximal de $R$ que contiene a $I$.
 
-El resultado vale en todo anillo con uno, pero sin la hipótesis noetheriana la demostración necesita el lema de Zorn.
+El resultado vale en todo anillo con uno, pero sin la hipótesis noetheriana la demostración necesita el lema de Zorn, como se ve en [[Lema de Zorn]].
 
 ## Cocientes
 
