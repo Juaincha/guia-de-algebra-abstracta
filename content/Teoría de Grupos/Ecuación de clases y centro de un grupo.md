@@ -56,6 +56,8 @@ El centro $Z(G)$, que definimos en un ejercicio de [[Subgrupos]], es el conjunto
 
 Por ejemplo, $D_4$, $\mathbb{Z}_8$ y $\mathbb{Z}_2 \times \mathbb{Z}_2$ son $2$-grupos, y $\mathbb{Z}_9$ es un $3$-grupo. Para ellos, la ecuación de clases tiene una consecuencia fuerte. Antes de verla, demostremos un resultado sobre acciones que usaremos varias veces en esta parte de la guía.
 
+La idea se ve en un ejemplo chico. El grupo $\mathbb{Z}_2$ actúa sobre los cinco vértices de un pentágono con la reflexión $s_A$, que deja fijo $A$ e intercambia los demás de a pares. Las órbitas son $\{A\}$, $\{B,E\}$ y $\{C,D\}$. Las que no son puntos fijos tienen $2$ elementos, porque, por el **teorema órbita-estabilizador**, su tamaño divide a $|\mathbb{Z}_2|=2$ y no es $1$. Así, al contar los $5$ vértices, los que no están fijos vienen de a dos, y $5 \equiv 1 \pmod 2$, donde $1$ es la cantidad de puntos fijos. Con un $p$-grupo pasa lo mismo: toda órbita que no es un punto fijo tiene un tamaño que es una potencia de $p$ mayor que $1$, es decir, un múltiplo de $p$.
+
 >[!general] Puntos fijos de un p-grupo
 >>[!teorema] Teorema
 >> Sea $P$ un $p$-grupo que actúa sobre un conjunto finito $X$, y sea $X^P=\{x \in X \mid g \star x=x \text{ para todo } g \in P\}$ el conjunto de puntos fijos de la acción. Luego $|X| \equiv |X^P| \pmod p$.

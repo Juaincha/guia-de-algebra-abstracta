@@ -68,7 +68,7 @@ Para estudiar los generadores de un grupo cíclico finito, usaremos dos hechos d
 >>[!demostracion] Demostración
 >> Sea $d=\mathrm{mcd}(n,k)$, y escribamos $n=dn'$ y $k=dk'$, donde $\mathrm{mcd}(n',k')=1$. Sea $m \in \mathbb{N}$. Por **producto de exponentes**, $(a^k)^m=a^{km}$, y por **potencias que dan el neutro** de [[Biyectividad del producto y orden]], $a^{km}=e \iff n \mid km$. Ahora, $n \mid km \iff dn' \mid dk'm \iff n' \mid k'm$. Como $\mathrm{mcd}(n',k')=1$, por el **lema de Euclides**, $n' \mid k'm \iff n' \mid m$. Luego $(a^k)^m=e \iff n' \mid m$, y el menor natural que cumple esto es $m=n'$. Por lo tanto $\mathrm{ord}(a^k)=n'=\frac{n}{\mathrm{mcd}(n,k)}$.
 
-Este teorema explica la tabla de órdenes de $\mathbb{Z}_{12}$ del ejercicio de [[Biyectividad del producto y orden]]: en notación aditiva, $\mathrm{ord}(k[1])=\frac{12}{\mathrm{mcd}(12,k)}$. Juntándolo con el teorema de los **grupos cíclicos finitos**, obtenemos los generadores de $\mathbb{Z}_n$:
+La fórmula se entiende en el reloj de $\mathbb{Z}_{12}$: tomar $a^k$ con $k=8$ es avanzar de $8$ en $8$. Se vuelve al $0$ la primera vez que el total recorrido es múltiplo de $12$, y el menor múltiplo de $8$ que también es múltiplo de $12$ es $24=\mathrm{mcm}(8,12)$, que se alcanza en $3$ pasos. Por eso $\mathrm{ord}([8])=3=\frac{12}{\mathrm{mcd}(12,8)}$. Este teorema explica la tabla de órdenes de $\mathbb{Z}_{12}$ del ejercicio de [[Biyectividad del producto y orden]]: en notación aditiva, $\mathrm{ord}(k[1])=\frac{12}{\mathrm{mcd}(12,k)}$. Juntándolo con el teorema de los **grupos cíclicos finitos**, obtenemos los generadores de $\mathbb{Z}_n$:
 
 >[!general] Generadores de $\mathbb{Z}_n$
 >>[!teorema] Teorema

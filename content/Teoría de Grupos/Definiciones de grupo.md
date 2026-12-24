@@ -12,6 +12,8 @@ description: La definición de grupo con sus cuatro axiomas, la bilateralidad de
 
 Una operación binaria es simplemente una operación que toma dos elementos y entrega un resultado. Cuando el grupo es $G$ y la operación es $·$, el grupo se denota $(G,·)$. Generalmente, cuando el grupo es abstracto, $·$ se llama multiplicación o simplemente operación. De esta definición se desprenden varias propiedades. Es muy importante considerar que si $a=b$, entonces podemos aplicar la regla de sustitución ya que son exactamente el mismo objeto, y también podemos realizar la misma operación a ambos lados. Ahora, las propiedades fundamentales de los grupos son:
 
+Antes de seguir, vale la pena notar algo extraño de esta definición: el neutro y el inverso se piden solo por la izquierda, con $e·a=a$ y $b·a=e$. En los números estamos acostumbrados a que el orden no importe, pero en las simetrías del triángulo sí importa: hacer $r$ y después $s$ no es lo mismo que hacer $s$ y después $r$. Entonces cabe la duda de si un $b$ con $b·a=e$ también cumple $a·b=e$. Los dos teoremas que siguen muestran que sí, usando solo los cuatro axiomas. La idea clave es aplicar el axioma del inverso dos veces: una vez a $a$, para obtener $b$, y otra vez a $b$, para obtener un $c$ con $c·b=e$.
+
 >[!general] Bilateralidad del inverso
 >>[!teorema] Teorema
 >> Para todo $a \in G$ existe un $a^{-1} \in G$ tal que $a^{-1}·a=a·a^{-1}=e$.
