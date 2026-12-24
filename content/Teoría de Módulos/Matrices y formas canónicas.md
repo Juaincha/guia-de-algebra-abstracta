@@ -20,7 +20,7 @@ $$
 V_T \cong K[x]/\langle d_1 \rangle \oplus \cdots \oplus K[x]/\langle d_k \rangle,
 $$
 
-con $d_1 \mid \cdots \mid d_k$, que podemos tomar mónicos, multiplicando por constantes. Son los **factores invariantes** de $T$. El último, $d_k$, anula a todos los sumandos, y es el **polinomio mínimo** de $T$: el polinomio mónico de menor grado con $d_k(T)=0$. En [[Factores invariantes de una matriz]] vemos cómo calcularlos a partir de la matriz de $T$.
+con $d_1 \mid \cdots \mid d_k$, que podemos tomar mónicos, multiplicando por constantes. Son los **factores invariantes** de $T$. El último, $d_k$, es el **polinomio mínimo** de $T$: el polinomio mónico de menor grado con $d_k(T)=0$. En efecto, $d_k$ anula a cada sumando $K[x]/\langle d_i \rangle$, porque $d_i \mid d_k$, así que $d_k·v=0$ para todo $v$, es decir, $d_k(T)=0$. Y si $f(T)=0$, entonces $f$ anula en particular a la clase de $1$ en el último sumando, $K[x]/\langle d_k \rangle$, es decir, $f·1=f \in \langle d_k \rangle$, así que $d_k \mid f$. Luego $d_k$ divide a todo polinomio que anula a $T$, y es el de menor grado. En [[Factores invariantes de una matriz]] vemos cómo calcularlos a partir de la matriz de $T$.
 
 ## La forma canónica racional
 
@@ -43,7 +43,7 @@ Juntando las bases de los sumandos, se obtiene:
 >>[!teorema] Teorema
 >> Existe una base de $V$ en la que la matriz de $T$ es la matriz por bloques diagonal con bloques $C(d_1),\dots,C(d_k)$, donde $d_1 \mid \cdots \mid d_k$ son los factores invariantes de $T$.
 
-Como los factores invariantes de un módulo son únicos, dos matrices $A$ y $B$ de $n \times n$ son **semejantes**, es decir, $B=PAP^{-1}$ con $P$ invertible, si y solo si tienen los mismos factores invariantes.
+Como los factores invariantes de un módulo son únicos, dos matrices $A$ y $B$ de $n \times n$ son **semejantes**, es decir, $B=PAP^{-1}$ con $P$ invertible, si y solo si tienen los mismos factores invariantes. La razón es que, por **homomorfismos que conmutan con el operador**, de [[Homomorfismos de módulos]], una matriz invertible $P$ con $PA=BP$ es lo mismo que un isomorfismo entre el $K[x]$-módulo de $A$ y el de $B$, y dos módulos son isomorfos exactamente cuando tienen los mismos factores invariantes.
 
 **Ejemplo.** La rotación $T(a,b)=(-b,a)$ de $\mathbb{R}^2$, cuyo módulo en [[Homomorfismos de módulos]] vimos que es $\mathbb{R}[x]/\langle x^2+1 \rangle$, tiene un solo factor invariante, $x^2+1$, y su forma canónica racional es $C(x^2+1)=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, que es su propia matriz en la base usual.
 

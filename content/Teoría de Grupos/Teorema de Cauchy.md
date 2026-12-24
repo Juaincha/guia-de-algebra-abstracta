@@ -44,6 +44,8 @@ Sea $\gamma$ la función que gira un collar una posición, $\gamma(a_1,a_2,\dots
 
 ## El teorema
 
+La idea de la demostración es la siguiente. Buscamos un $a \neq e$ con $a^p=e$, y por los **collares fijos**, eso es lo mismo que encontrar un collar fijo distinto de $(e,\dots,e)$. Los collares que no son fijos vienen agrupados en órbitas de exactamente $p$ collares, como los dos grupos de tres de la figura, así que al contar módulo $p$ no aportan nada. Como $|X|$ es múltiplo de $p$, la cantidad de collares fijos también lo es, y entonces no puede ser solo uno.
+
 >[!general] Teorema de Cauchy
 >>[!teorema] Teorema
 >> Si $p$ divide a $|G|$, entonces $G$ tiene un elemento de orden $p$.
@@ -54,6 +56,8 @@ Sea $\gamma$ la función que gira un collar una posición, $\gamma(a_1,a_2,\dots
 >> Por los **collares fijos**, $(e,\dots,e) \in X^{\mathbb{Z}_p}$, así que $|X^{\mathbb{Z}_p}| \geq 1$, y como es múltiplo de $p$, $|X^{\mathbb{Z}_p}| \geq p \geq 2$. Luego hay otro punto fijo, que por los **collares fijos** es de la forma $(a,\dots,a)$ con $a \neq e$ y $a^p=e$. El orden de $a$ divide a $p$ y no es $1$, así que es $p$. Por lo tanto $G$ tiene un elemento de orden $p$.
 
 En el ejemplo de la figura, los puntos fijos son $3$, que es múltiplo de $3$, y los dos que no son el neutro dan los elementos $[1]$ y $[2]$, que son justamente los elementos de orden $3$ de $\mathbb{Z}_3$. En general, la demostración da algo más que la existencia: la cantidad de elementos $a$ con $a^p=e$ es un múltiplo de $p$.
+
+Que $p$ sea primo es esencial. El grupo $\mathbb{Z}_2 \times \mathbb{Z}_2$ tiene orden $4$, pero todos sus elementos distintos del neutro tienen orden $2$, así que no hay elementos de orden $4$. En la demostración, el primo se usa en los **puntos fijos de un p-grupo**: si giráramos collares de $4$ cuentas, una órbita podría tener $2$ collares, como la de $(a,b,a,b)$, que al girar dos veces vuelve a quedar igual, y $2$ no es múltiplo de $4$.
 
 ## Consecuencias
 

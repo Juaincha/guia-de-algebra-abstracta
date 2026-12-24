@@ -7,6 +7,8 @@ En el grupo libre $F(\{r,s\})$ no se cumple ninguna regla. Si queremos que se cu
 
 Si declaramos que una palabra $\rho$ vale $e$, entonces también tienen que valer $e$ su inverso $\rho^{-1}$, cualquier conjugado $g\rho g^{-1}$ (porque $g\,e\,g^{-1}=e$), y cualquier producto de estas palabras. No basta con el subgrupo generado por $\rho$: para poder tomar el cociente necesitamos un subgrupo normal.
 
+Por ejemplo, en $F(\{a,b\})$ el subgrupo generado por $a$ está formado por las potencias $a^k$, y no es normal: $bab^{-1}$ es una palabra reducida que no es una potencia de $a$. Si declaramos que $a$ vale $e$, entonces $bab^{-1}$ también tiene que valer $e$, y por eso hay que agregar todos los conjugados.
+
 >[!definicion] Definición
 > Sea $G$ un grupo y sea $R \subseteq G$. El **subgrupo normal generado** por $R$, que escribimos $\langle\langle R \rangle\rangle$, es el conjunto de todos los productos finitos
 > $$
@@ -87,6 +89,11 @@ La demostración tiene la misma forma que las anteriores, y es la forma típica:
 Un mismo grupo puede tener muchas presentaciones. Por ejemplo, $D_n$ también es $\langle s,t \mid s^2, t^2, (st)^n \rangle$, con dos reflexiones $s$ y $t=sr$ como generadores, como se ve en el ejercicio de abajo. Para grupos que no son finitos o cuyas reglas no llevan a una forma normal, reconocer el grupo puede ser muy difícil, y en [[Trabajar con presentaciones]] vemos algunas técnicas.
 
 ## Ejercicios
+
+>[!ejercicio] Ejercicio
+> Demuestra que $\langle a,b \mid a \rangle \cong \mathbb{Z}$: declarar que una letra vale $e$ es lo mismo que borrarla.
+>>[!demostracion]- Solución
+>> En $\mathbb{Z}$, los elementos $0$ y $1$ cumplen la relación, porque la palabra $a$ se reemplaza por $0$, y generan $\mathbb{Z}$. Por el teorema de von Dyck hay un homomorfismo sobreyectivo $\varphi$ desde el grupo presentado hacia $\mathbb{Z}$, con $a \mapsto 0$ y $b \mapsto 1$. En el grupo presentado, $a=e$, así que toda palabra es igual a la que se obtiene borrando las letras $a^{\pm 1}$, que es una potencia $b^k$. Como $\varphi(b^k)=k$, dos potencias distintas de $b$ tienen imágenes distintas, y $\varphi$ es inyectivo. Luego es un isomorfismo.
 
 >[!ejercicio] Ejercicio
 > Demuestra que $\langle a,b \mid a^2, b^2, ab=ba \rangle \cong \mathbb{Z}_2 \times \mathbb{Z}_2$.

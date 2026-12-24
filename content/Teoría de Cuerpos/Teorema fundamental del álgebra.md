@@ -78,6 +78,10 @@ Este es el centro de la demostración, y se debe a d'Alembert y Argand. La figur
 >> $$
 >> Si además $t\,C<|b|$, el paréntesis es positivo y $|q(w)|<1$. Esas tres condiciones sobre $t$ se cumplen para todo $t>0$ suficientemente pequeño. Así, $z=z_0+w$ cumple $|f(z)|=|f(z_0)|\,|q(w)|<|f(z_0)|$.
 
+La idea es que, muy cerca de $w=0$, el polinomio $q(w)$ se parece a $1+b\,w^k$: los términos de grado mayor que $k$ son mucho más pequeños. Por ejemplo, con $t=0{,}01$, se tiene $t^k=10^{-2k}$ y $t^{k+1}=10^{-2k-2}$, cien veces menos. Y $1+b\,w^k$ se puede hacer menor que $1$ en módulo eligiendo bien la dirección de $w$, porque al girar $w$ en un ángulo $\varphi$, el número $w^k$ gira en $k\varphi$, y así $b\,w^k$ apunta hacia donde uno quiera.
+
+Veamos la demostración con el polinomio de la figura, $f(x)=x^3-2x+2$ y $z_0=0$. Ahí $q(w)=\frac{f(w)}{2}=1-w+\frac{1}{2}w^3$, así que $b=-1$, $k=1$ y $h(w)=\frac{1}{2}w$. Como $b=e^{i\pi}$, se tiene $\theta=\pi$ y $\varphi=\frac{\pi-\pi}{1}=0$: hay que moverse en la dirección real positiva. Con $t=0{,}3$, $f(0{,}3)=0{,}027-0{,}6+2=1{,}427$, que es menor que $f(0)=2$, como muestra la figura.
+
 ## La demostración
 
 >[!general] Demostración del teorema fundamental

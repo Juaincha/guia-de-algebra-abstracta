@@ -21,7 +21,7 @@ Un **homomorfismo de representaciones** de $\rho: G \to GL(V)$ en $\sigma: G \to
 
 La parte 2 dice algo concreto sobre matrices. En la representación del triángulo, una matriz que conmuta con $\rho(s)=\mathrm{diag}(1,-1)$ tiene que ser diagonal, $\mathrm{diag}(a,b)$, y si además conmuta con $\rho(r)$, comparando las entradas fuera de la diagonal de $\mathrm{diag}(a,b)\rho(r)$ y $\rho(r)\mathrm{diag}(a,b)$ se obtiene $a=b$. El lema predice esto sin hacer la cuenta: una irreducible es tan "rígida" que lo único que conmuta con todas sus matrices son los múltiplos de la identidad.
 
-La parte 2 es la que usa que el cuerpo es $\mathbb{C}$: sobre $\mathbb{R}$, la rotación en $90^\circ$ conmuta con la representación de $\mathbb{Z}_4$ por rotaciones del plano, que es irreducible sobre $\mathbb{R}$, y no es un múltiplo de la identidad.
+La parte 2 es la que usa que el cuerpo es $\mathbb{C}$: sobre $\mathbb{R}$, la rotación en $90^\circ$ conmuta con la representación de $\mathbb{Z}_4$ por rotaciones del plano, que es irreducible sobre $\mathbb{R}$, y no es un múltiplo de la identidad. En detalle, sea $R=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ y $\rho(k)=R^k$ en $\mathbb{R}^2$. Una recta invariante estaría generada por un vector propio real de $R$, pero $R$ gira todo vector en $90^\circ$, así que no tiene ninguno: la representación es irreducible sobre $\mathbb{R}$. La matriz $T=R$ conmuta con todas las $R^k$ y no es $\lambda I$. La demostración falla justo en su primer paso, porque el polinomio característico de $R$ es $x^2+1$, que no tiene raíces reales. Sobre $\mathbb{C}$, $R$ tiene los vectores propios $(1,-i)$ y $(1,i)$, que generan dos rectas invariantes, y la representación se parte en dos de grado $1$.
 
 ## Grupos abelianos
 

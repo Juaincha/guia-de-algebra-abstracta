@@ -12,7 +12,7 @@ Si en el grupo libre queremos que $x^{-1}$ sea el inverso de $x$, entonces $axx^
 >[!definicion] Definición
 > Una palabra es **reducida** si en ella nunca aparece $x$ justo al lado de $x^{-1}$, en ningún orden. **Reducir** una palabra es borrar, una y otra vez, un par $xx^{-1}$ o $x^{-1}x$ que esté junto, hasta que no quede ninguno.
 
-Por ejemplo, $ab^{-1}ba \to aa$ y $abb^{-1}a^{-1} \to aa^{-1} \to e$. Cuando una palabra tiene varios pares para borrar, el orden en que se borran podría cambiar el resultado, y más abajo demostramos que no lo cambia. Mientras tanto, abreviamos $aa$ como $a^2$, $a^{-1}a^{-1}$ como $a^{-2}$, y así.
+Por ejemplo, $ab^{-1}ba \to aa$ y $abb^{-1}a^{-1} \to aa^{-1} \to e$. Cuando una palabra tiene varios pares para borrar, el orden en que se borran podría cambiar el resultado. Por ejemplo, en $abb^{-1}a^{-1}a$ se puede borrar primero $bb^{-1}$, lo que deja $aa^{-1}a$, o primero $a^{-1}a$, lo que deja $abb^{-1}$. Aquí los dos caminos terminan en $a$, pero no es evidente que eso pase siempre, porque cada borrado junta letras que antes estaban separadas y puede crear pares nuevos. Más abajo demostramos que el resultado nunca depende del orden. Mientras tanto, abreviamos $aa$ como $a^2$, $a^{-1}a^{-1}$ como $a^{-2}$, y así.
 
 >[!definicion] Definición
 > Sea $F(S)$ el conjunto de las palabras reducidas en las letras de $S$. El **producto** de dos palabras reducidas $u$ y $v$ es la palabra que resulta de escribir $u$ seguida de $v$ y reducir.
@@ -41,7 +41,7 @@ El neutro es la palabra vacía, y el inverso de $x_1x_2 \cdots x_n$ es la palabr
 >> Toda palabra se reduce a una única palabra reducida, sin importar el orden en que se borren los pares. Con el producto anterior, $F(S)$ es un grupo.
 >
 >>[!demostracion] Demostración
->> Sea $W$ el conjunto de las palabras reducidas. Para cada símbolo $x$ (de la forma $s$ o $s^{-1}$) definimos $L_x: W \to W$ así: si la palabra $w$ empieza con el inverso de $x$, $L_x(w)$ es $w$ sin esa primera letra; si no, $L_x(w)=xw$. En ambos casos el resultado es reducido.
+>> Sea $W$ el conjunto de las palabras reducidas. Para cada símbolo $x$ (de la forma $s$ o $s^{-1}$) definimos $L_x: W \to W$ así: si la palabra $w$ empieza con el inverso de $x$, $L_x(w)$ es $w$ sin esa primera letra; si no, $L_x(w)=xw$. En ambos casos el resultado es reducido. Es decir, $L_x$ es "multiplicar por $x$ a la izquierda y reducir". Por ejemplo, $L_b(b^{-1}a)=a$ y $L_a(a)=a^2$.
 >>
 >> Primero, $L_{x^{-1}}$ deshace $L_x$. Si $w$ no empieza con $x^{-1}$, entonces $L_x(w)=xw$, que empieza con $x$, y $L_{x^{-1}}$ le quita esa $x$. Si $w=x^{-1}w'$, entonces $L_x(w)=w'$, y $w'$ no empieza con $x$ porque $w$ era reducida, así que $L_{x^{-1}}(w')=x^{-1}w'=w$. Luego $L_{x^{-1}} \circ L_x$ es la identidad, y por simetría también $L_x \circ L_{x^{-1}}$.
 >>

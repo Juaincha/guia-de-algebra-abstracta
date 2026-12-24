@@ -5,7 +5,9 @@ En [[Clases de conjugación del grupo simétrico]] vimos que las clases de $S_n$
 
 ## Una irreducible por partición
 
-Recordemos que el **diagrama de Young** de una partición $\lambda$ de $n$ tiene una fila de casillas por cada sumando, de la más larga arriba a la más corta abajo, alineadas a la izquierda. La correspondencia es:
+Recordemos que el **diagrama de Young** de una partición $\lambda$ de $n$ tiene una fila de casillas por cada sumando, de la más larga arriba a la más corta abajo, alineadas a la izquierda.
+
+Que las cantidades coincidan ya lo sabemos: por [[Clases de conjugación del grupo simétrico]], las clases de $S_n$ son los tipos de ciclos, que son las particiones de $n$, y por **irreducibles y clases de conjugación**, de [[Tablas de caracteres]], hay tantas irreducibles como clases. Pero eso solo dice que hay una biyección, sin decir cuál. Por ejemplo, la clase de los $4$-ciclos de $S_4$, de partición $(4)$, no tiene nada que ver con la irreducible $V_{(4)}$, que es la trivial. Lo que dice el teorema siguiente es que hay una manera de construir, a partir de cada diagrama, una irreducible concreta. La correspondencia es:
 
 >[!general] Irreducibles del grupo simétrico
 >>[!teorema] Teorema
@@ -36,6 +38,10 @@ Para $S_4$, esto calza con la tabla: $(4)$ es la trivial, $(1,1,1,1)$ es el sign
 En el diagrama de la figura, el producto de los ganchos es $6·4·2·1·3·1·1=144$, así que la irreducible $V_{(4,2,1)}$ de $S_7$ tiene grado $\frac{5040}{144}=35$.
 
 **Comprobación en $S_4$.** Los ganchos de $(3,1)$ son $4,2,1$ en la primera fila y $1$ en la segunda, con producto $8$, y $\frac{24}{8}=3$. Los de $(2,2)$ son $3,2$ y $2,1$, con producto $12$, y $\frac{24}{12}=2$. Para $(4)$ los ganchos son $4,3,2,1$ y el grado es $\frac{24}{24}=1$. Los grados $1,3,2,3,1$ son los de la tabla.
+
+![[representaciones-ganchos-s4.svg|Los cinco diagramas de Young de las particiones de 4, cada casilla con el largo de su gancho, y debajo de cada uno el cociente de 24 por el producto de los ganchos: 1, 3, 2, 3 y 1. La fila de cuatro y la columna de cuatro están en turquesa, los diagramas 3+1 y 2+1+1 en azul, y el cuadrado 2+2 en naranja|720]]
+
+*Los cinco diagramas de $S_4$ con el largo del gancho en cada casilla y el grado que da la fórmula. Los diagramas del mismo color son transpuestos uno del otro y tienen el mismo grado: en turquesa, la trivial y el signo; en azul, la estándar y la estándar por el signo. El cuadrado $2+2$, en naranja, es su propio transpuesto.*
 
 **Una predicción para $S_5$.** Las siete particiones de $5$ dan los grados
 $$

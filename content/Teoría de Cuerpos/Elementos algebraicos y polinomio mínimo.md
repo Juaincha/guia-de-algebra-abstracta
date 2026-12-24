@@ -73,6 +73,26 @@ $$
 
 Para multiplicar se usa $\alpha^3=2$. Por ejemplo, $(1+\alpha)(1-\alpha+\alpha^2)=1+\alpha^3=3$, así que $(1+\sqrt[3]{2})^{-1}=\frac{1}{3}-\frac{1}{3}\sqrt[3]{2}+\frac{1}{3}\sqrt[3]{4}$.
 
+**Un inverso sin trucos.** En el ejemplo anterior adivinamos el factor $1-\alpha+\alpha^2$ gracias a la fórmula $1+a^3=(1+a)(1-a+a^2)$. Cuando no se ve un truco así, la demostración del teorema da un método que siempre funciona: encontrar $u,v$ con $u·f+v·m=1$ dividiendo como en el algoritmo de Euclides, y entonces $f(\alpha)^{-1}=u(\alpha)$. Hagámoslo para $f=x^2+1$, es decir, para invertir $1+\sqrt[3]{4}$, con $m=x^3-2$:
+
+$$
+x^3-2=x\,(x^2+1)+(-x-2), \qquad x^2+1=(-x+2)(-x-2)+5.
+$$
+
+El último resto es la constante $5$. Despejando hacia atrás,
+
+$$
+5=(x^2+1)-(-x+2)(-x-2)=(x^2+1)-(-x+2)\big((x^3-2)-x(x^2+1)\big)=(-x^2+2x+1)(x^2+1)+(x-2)(x^3-2).
+$$
+
+Evaluando en $\alpha$, el último término se anula porque $\alpha^3-2=0$, y queda $5=(-\alpha^2+2\alpha+1)(\alpha^2+1)$. Luego
+
+$$
+(1+\sqrt[3]{4})^{-1}=\frac{1}{5}+\frac{2}{5}\sqrt[3]{2}-\frac{1}{5}\sqrt[3]{4}.
+$$
+
+Se puede comprobar multiplicando y usando $\alpha^3=2$ y $\alpha^4=2\alpha$: $(\alpha^2+1)(-\alpha^2+2\alpha+1)=-\alpha^4+2\alpha^3+2\alpha+1=-2\alpha+4+2\alpha+1=5$.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

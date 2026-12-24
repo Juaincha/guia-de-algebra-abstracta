@@ -29,7 +29,17 @@ $$
 \mathbf{1}=\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix},\quad I=\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix},\quad J=\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix},\quad K=\begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix}.
 $$
 
-Multiplicando matrices se obtiene $I^2=J^2=K^2=-\mathbf{1}$, y también $IJ=K$, $JK=I$, $KI=J$, mientras que $JI=-K$, $KJ=-I$ e $IK=-J$.
+Multiplicando matrices se obtiene $I^2=J^2=K^2=-\mathbf{1}$, y también $IJ=K$, $JK=I$, $KI=J$, mientras que $JI=-K$, $KJ=-I$ e $IK=-J$. Por ejemplo,
+
+$$
+IJ=\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}=\begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix}=K, \qquad JI=\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}=\begin{pmatrix} 0 & -i \\ -i & 0 \end{pmatrix}=-K.
+$$
+
+Los seis productos se recuerdan con un dibujo.
+
+![[grupos-cuaterniones-ciclo.svg|Las letras I, J y K en los vértices de un triángulo, unidas por flechas naranjas curvas que van de I a J, de J a K y de K a I|300]]
+
+*Multiplicar dos de $I$, $J$ y $K$ en el sentido de las flechas naranjas da el tercero, y en contra da el tercero con signo menos: $IJ=K$ y $JI=-K$, $JK=I$ y $KJ=-I$, $KI=J$ e $IK=-J$.*
 
 >[!definicion] Definición
 > El **grupo de los cuaterniones** es $Q_8=\{\pm\mathbf{1},\pm I,\pm J,\pm K\}$ con la multiplicación de matrices.
@@ -45,7 +55,7 @@ En $Q_8$, el único elemento de orden $2$ es $-\mathbf{1}$, porque los seis elem
 >> Sea $p$ un primo impar y sea $|G|=2p$. Luego $G \cong \mathbb{Z}_{2p}$ o $G \cong D_p$.
 >
 >>[!demostracion] Demostración
->> Por el teorema de **grupos de orden 2p** de [[Teorema de Cauchy]], existen $a \in G$ de orden $p$ y $b \in G$ de orden $2$, con $N=\langle a \rangle \trianglelefteq G$ y $b \notin N$. Como $N$ es normal, $b·a·b^{-1} \in N$, y como tiene el mismo orden que $a$, es $a^u$ con $1 \leq u \leq p-1$. Como $b^2=e$, $a=b^2·a·b^{-2}=b·a^u·b^{-1}=(b·a·b^{-1})^u=a^{u^2}$. Luego $a^{u^2-1}=e$, y $p$ divide a $u^2-1=(u-1)(u+1)$. Como $p$ es primo, divide a $u-1$ o a $u+1$, y como $1 \leq u \leq p-1$, $u=1$ o $u=p-1$.
+>> Por el teorema de **grupos de orden 2p** de [[Teorema de Cauchy]], existen $a \in G$ de orden $p$ y $b \in G$ de orden $2$, con $N=\langle a \rangle \trianglelefteq G$ y $b \notin N$. Como $N$ es normal, $b·a·b^{-1} \in N$. Además tiene el mismo orden que $a$, porque conjugar por $b$ es un isomorfismo, así que no es $e$ y es $a^u$ con $1 \leq u \leq p-1$. Como $b^2=e$, $a=b^2·a·b^{-2}=b·a^u·b^{-1}=(b·a·b^{-1})^u=a^{u^2}$. Luego $a^{u^2-1}=e$, y $p$ divide a $u^2-1=(u-1)(u+1)$. Como $p$ es primo, divide a $u-1$ o a $u+1$, y como $1 \leq u \leq p-1$, $u=1$ o $u=p-1$.
 >>
 >> Si $u=1$, $a$ y $b$ conmutan. Como todo elemento de $G$ es de la forma $a^i·b^j$, $G$ es abeliano, y como $2p$ no tiene factores repetidos, por lo visto en [[Grupos abelianos finitos]], $G \cong \mathbb{Z}_{2p}$.
 >>

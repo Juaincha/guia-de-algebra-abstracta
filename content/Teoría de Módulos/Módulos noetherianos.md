@@ -68,6 +68,8 @@ La segunda parte es la que más se usa: para ver que un módulo es noetheriano, 
 
 Este teorema generaliza **los submódulos de $R^n$ son finitamente generados**, de [[Teorema de estructura de módulos]], que allí se demostró para un dominio euclidiano, al caso de cualquier anillo noetheriano. Sin la hipótesis sobre $R$ es falso: con $R$ el anillo de polinomios en infinitas variables, $R$ está generado por $1$, y el ideal $\langle x_1,x_2,\dots \rangle$ no es finitamente generado.
 
+El teorema se usa sin nombrarlo en muchas partes de la guía. Por ejemplo, con $R=\mathbb{Z}$: todo subgrupo de un grupo abeliano finitamente generado es finitamente generado. Así, todo ideal de $\mathbb{Z}[\sqrt{-5}]$, que como grupo es un subgrupo de $\mathbb{Z}+\mathbb{Z}\sqrt{-5} \cong \mathbb{Z}^2$, está generado como grupo por una cantidad finita de elementos, que es parte de lo que se usa en [[Ideales y norma]]. Y por el [[Teorema de la base de Hilbert]], los anillos de polinomios $K[x_1,\dots,x_n]$ en una cantidad finita de variables son noetherianos, así que el teorema vale también para los módulos finitamente generados sobre ellos.
+
 ## Módulos artinianos
 
 Si en la condición de cadena se invierten las inclusiones, se obtiene otra clase de módulos, que lleva el nombre de Emil Artin.

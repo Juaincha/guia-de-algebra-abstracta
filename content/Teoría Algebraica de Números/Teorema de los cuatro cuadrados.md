@@ -19,7 +19,13 @@ Forman un anillo con división $\mathbb{H}$ que no es conmutativo. El **conjugad
 $$
 N(q)=q\overline{q}=a^2+b^2+c^2+d^2.
 $$
-La norma es multiplicativa: $N(pq)=N(p)N(q)$. El conjugado también respeta productos, pero invirtiendo el orden: $\overline{pq}=\overline{q}\,\overline{p}$. Así, $N(\overline{q})=N(q)$.
+El conjugado respeta productos, pero invirtiendo el orden: $\overline{pq}=\overline{q}\,\overline{p}$. Con eso, la norma es multiplicativa aunque $\mathbb{H}$ no sea conmutativo:
+
+$$
+N(pq)=pq\,\overline{pq}=p\,(q\overline{q})\,\overline{p}=p\,N(q)\,\overline{p}=N(q)\,p\overline{p}=N(p)N(q),
+$$
+
+donde usamos que $N(q)$ es un número real, y los reales conmutan con todos los cuaterniones. Además, $N(\overline{q})=N(q)$, porque cambiar los signos de $b,c,d$ no cambia $a^2+b^2+c^2+d^2$.
 
 Lo que nos importa es que un entero $n$ es suma de cuatro cuadrados exactamente cuando es la norma de un cuaternión con coordenadas enteras, igual que, para dos cuadrados, $n$ es suma de dos cuadrados cuando es la norma de un entero de Gauss. Y si $p$ y $q$ tienen coordenadas enteras, también $pq$ las tiene, porque las reglas de multiplicación solo suman y restan productos de coordenadas.
 
@@ -94,7 +100,11 @@ Por ejemplo, con $p=7$, $2^2+3^2+1=14=2·7$, y con $p=17$, $5^2+5^2+1=51=3·17$.
 >> $$
 >> N(\alpha\overline{\beta})=N(\alpha)N(\beta)=mp·mr=m^2pr.
 >> $$
->> Las coordenadas de $\alpha\overline{\beta}$ son múltiplos de $m$: como $y_i \equiv x_i$, cada coordenada de $\alpha\overline{\beta}$ es congruente módulo $m$ con la de $\alpha\overline{\alpha}=N(\alpha)=mp$, que tiene coordenadas $mp,0,0,0$. Luego $\alpha\overline{\beta}=m\gamma$ con $\gamma$ de coordenadas enteras, y
+>> Las coordenadas de $\alpha\overline{\beta}$ son múltiplos de $m$. En efecto, son las $z_i$ de la **identidad de Euler**, que son sumas y restas de productos $x_iy_j$, y si en ellas cambiamos cada $y_j$ por $x_j$, que tiene el mismo resto módulo $m$, se obtiene
+>> $$
+>> z_1 \equiv x_1^2+x_2^2+x_3^2+x_4^2=mp \equiv 0, \qquad z_2 \equiv x_2x_1-x_1x_2+x_4x_3-x_3x_4=0,
+>> $$
+>> y del mismo modo $z_3 \equiv 0$ y $z_4 \equiv 0 \pmod m$. Es decir, las coordenadas de $\alpha\overline{\beta}$ son congruentes con las de $\alpha\overline{\alpha}=N(\alpha)=mp$, que son $mp,0,0,0$. Luego $\alpha\overline{\beta}=m\gamma$ con $\gamma$ de coordenadas enteras, y
 >> $$
 >> m^2pr=N(m\gamma)=m^2N(\gamma),
 >> $$

@@ -16,6 +16,8 @@ Un grupo tiene una sola operación. Pero los objetos más familiares de las mate
 
 Como en los grupos, muchas veces escribimos $ab$ en vez de $a·b$, y $a-b$ en vez de $a+(-b)$. Algunos libros no piden el neutro multiplicativo y llaman a lo que definimos aquí "anillo con unidad". En esta guía todos los anillos tienen $1$.
 
+La idea detrás de la lista de axiomas es que son exactamente las reglas que usamos, casi sin darnos cuenta, al hacer cuentas con enteros. Por ejemplo, para desarrollar $(a+b)(c+d)$ aplicamos la distributividad dos veces y obtenemos $ac+ad+bc+bd$. Si un conjunto cumple los axiomas, todas las cuentas que solo usan esas reglas valen en él, sin importar qué sean sus elementos: números, clases de restos, matrices o polinomios. Notemos que la conmutatividad de la multiplicación no está en la lista. La razón es que hay ejemplos muy importantes donde falla, como las matrices, y queremos que la teoría los incluya.
+
 ## Ejemplos
 
 - **Los enteros.** $(\mathbb{Z},+,·)$ es un anillo conmutativo. Es el ejemplo modelo: casi todo lo que se estudia de anillos generaliza alguna propiedad de $\mathbb{Z}$.
@@ -23,6 +25,7 @@ Como en los grupos, muchas veces escribimos $ab$ en vez de $a·b$, y $a-b$ en ve
 - **Los enteros módulo $n$.** En [[Grupo aditivo de enteros mod n]] vimos que $(\mathbb{Z}_n,+)$ es un grupo abeliano. Ahora también multiplicamos: $[a]·[b] \coloneqq [a·b]$. Hay que verificar que el resultado no depende de los representantes elegidos. Si $[a]=[a']$ y $[b]=[b']$, entonces $a'=a+kn$ y $b'=b+ln$, y $a'b'=ab+(al+kb+kln)n$, que es $ab$ más un múltiplo de $n$, así que $[a'b']=[ab]$. Las propiedades de la multiplicación se heredan de las de $\mathbb{Z}$, y $\mathbb{Z}_n$ es un anillo conmutativo, con neutro multiplicativo $[1]$.
 - **Las matrices.** El conjunto $M_2(\mathbb{R})$ de las matrices de $2 \times 2$ con entradas reales, con la suma entrada por entrada y el producto de matrices, es un anillo con neutro la matriz identidad $I=\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$. Recordemos que el producto se calcula fila por columna: $\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} e & f \\ g & h \end{pmatrix}=\begin{pmatrix} ae+bg & af+bh \\ ce+dg & cf+dh \end{pmatrix}$. Este anillo no es conmutativo: por ejemplo, $\begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}\begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$, mientras que en el otro orden se obtiene $\begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}$.
 - **Los polinomios.** El conjunto $\mathbb{R}[x]$ de los polinomios con coeficientes reales, con la suma y el producto usuales, es un anillo conmutativo. Lo estudiamos en [[Anillos de polinomios]].
+- **Las funciones.** El conjunto $\mathcal{F}(\mathbb{R},\mathbb{R})$ de todas las funciones $f: \mathbb{R} \to \mathbb{R}$, con la suma y el producto punto a punto, $(f+g)(x)=f(x)+g(x)$ y $(f·g)(x)=f(x)·g(x)$, es un anillo conmutativo. Cada axioma se verifica punto a punto, porque vale en $\mathbb{R}$. El cero es la función constante $0$ y el uno es la función constante $1$, no la identidad $x \mapsto x$. En este anillo pasa algo que no pasa en $\mathbb{R}$: si $f(x)=0$ para $x \leq 0$ y $f(x)=x$ para $x>0$, y $g(x)=x$ para $x \leq 0$ y $g(x)=0$ para $x>0$, entonces ninguna de las dos es la función $0$, pero $f·g=0$, porque en cada punto alguno de los dos factores vale $0$.
 - **El anillo cero.** El conjunto $\{0\}$, con $0+0=0$ y $0·0=0$, es un anillo en el que $1=0$. Es el único anillo con esa propiedad, como veremos enseguida.
 - **Producto de anillos.** Si $R$ y $S$ son anillos, $R \times S$ con las operaciones componente a componente, $(r,s)+(r',s')=(r+r',s+s')$ y $(r,s)·(r',s')=(rr',ss')$, es un anillo con neutro $(1,1)$. Es la versión para anillos del [[Producto directo de grupos]].
 
@@ -79,7 +82,13 @@ En un anillo no todo elemento tiene inverso multiplicativo: en $\mathbb{Z}$, el 
 >>[!demostracion] Demostración
 >> Sean $u,u' \in R^{\times}$, con inversos $v$ y $v'$. Luego $(u·u')·(v'·v)=u·(u'·v')·v=u·1·v=u·v=1$, y del mismo modo $(v'·v)·(u·u')=1$, así que $u·u' \in R^{\times}$ y hay **clausura**. La multiplicación es **asociativa** por ser un anillo. Como $1·1=1$, $1 \in R^{\times}$ es el **neutro**. Por último, si $u \in R^{\times}$ con inverso $v$, la misma igualdad $u·v=v·u=1$ dice que $v \in R^{\times}$ con inverso $u$, así que hay **inverso**. Por lo tanto $R^{\times}$ es un grupo.
 
-Por ejemplo, $\mathbb{Z}^{\times}=\{1,-1\}$, que es isomorfo a $\mathbb{Z}_2$, y $\mathbb{R}^{\times}=\mathbb{R} \setminus \{0\}$. En $\mathbb{Z}_n$, las unidades son las clases $[a]$ con $\mathrm{mcd}(a,n)=1$, como se ve en un ejercicio de [[Dominios de integridad y cuerpos]].
+Hay que tener cuidado con el nombre: una **unidad** es cualquier elemento con inverso multiplicativo, no solo el $1$. El $1$ es una unidad, pero en general hay muchas más. Algunos libros llaman "unidad" al $1$; en esta guía lo llamamos siempre neutro multiplicativo, o simplemente uno.
+
+Por ejemplo, $\mathbb{Z}^{\times}=\{1,-1\}$, que es isomorfo a $\mathbb{Z}_2$, y $\mathbb{R}^{\times}=\mathbb{R} \setminus \{0\}$. En $\mathbb{Z}_4$, la tabla de la figura muestra que $[1]·[1]=[1]$ y $[3]·[3]=[9]=[1]$, mientras que en las filas del $[0]$ y del $[2]$ no aparece el $[1]$, así que $\mathbb{Z}_4^{\times}=\{[1],[3]\}$. En general, en $\mathbb{Z}_n$ las unidades son las clases $[a]$ con $\mathrm{mcd}(a,n)=1$, como se ve en un ejercicio de [[Dominios de integridad y cuerpos]]. En $M_2(\mathbb{R})$, una matriz $A=\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ con $ad-bc \neq 0$ es una unidad, porque
+$$
+\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}=\begin{pmatrix} ad-bc & 0 \\ 0 & ad-bc \end{pmatrix},
+$$
+y lo mismo en el otro orden, así que basta dividir la segunda matriz por $ad-bc$ para obtener el inverso. En cambio, $\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ no es una unidad: al multiplicarla por cualquier matriz a la derecha, la segunda fila del resultado es $0$, así que nunca se obtiene $I$.
 
 ## Ejercicios
 

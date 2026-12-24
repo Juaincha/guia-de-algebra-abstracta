@@ -7,6 +7,8 @@ En $\mathbb{Z}$, todo entero se factoriza en primos de una sola manera, salvo el
 
 En un dominio, un elemento distinto de $0$ y no unidad es **irreducible** si no se puede escribir como producto de dos no unidades, y es **primo** si cada vez que divide a un producto divide a uno de los factores, como en [[Divisibilidad en un dominio]]. Por **todo primo es irreducible**, en un dominio los primos son irreducibles. Por un ejercicio de [[Cuerpos cuadráticos]], $\alpha \in \mathcal{O}$ es una unidad si y solo si $N(\alpha)=\pm 1$.
 
+La norma convierte preguntas de divisibilidad en $\mathcal{O}$ en preguntas sobre enteros. Si $\beta$ divide a $\alpha$ en $\mathcal{O}$, es decir, $\alpha=\beta\gamma$ con $\gamma \in \mathcal{O}$, entonces $N(\alpha)=N(\beta)N(\gamma)$, y como las tres normas son enteras, **$N(\beta)$ divide a $N(\alpha)$ en $\mathbb{Z}$**. Así, para buscar los divisores de $\alpha$ basta mirar los elementos cuya norma divide a $N(\alpha)$, que son pocos. Lo usaremos varias veces.
+
 ## Unidades
 
 >[!general] Unidades de los cuerpos cuadráticos imaginarios
@@ -23,6 +25,8 @@ En un dominio, un elemento distinto de $0$ y no unidad es **irreducible** si no 
 >> - Si $d=-1$: $a^2+b^2=4$ con $b \neq 0$ da $a=0$, $b=\pm 2$, es decir, $\alpha=\pm i$.
 >> - Si $d=-2$: $a^2+2b^2=4$ con $b \neq 0$ obliga a $2b^2 \leq 4$, $b=\pm 1$ y $a^2=2$, que no tiene solución.
 >> - Si $d=-3$: $a^2+3b^2=4$ con $b \neq 0$ da $b=\pm 1$, $a=\pm 1$, que son los cuatro números $\frac{\pm 1 \pm \sqrt{-3}}{2}$, es decir, $\pm\omega$ y $\pm\omega^2$.
+
+La demostración tiene una lectura geométrica. Si $d<0$, la norma $N(\alpha)=|\alpha|^2$ es el cuadrado de la distancia al origen en el plano complejo, así que las unidades son los puntos del anillo sobre el círculo de radio $1$. Como los puntos del anillo forman una red, como en la figura de [[Cuerpos cuadráticos]], el círculo solo puede pasar por una cantidad finita de ellos: cuatro en $\mathbb{Z}[i]$, seis en $\mathbb{Z}[\omega]$ y dos en los demás. Si $d>0$, en cambio, $N(a+b\sqrt{d})=a^2-db^2=\pm 1$ describe hipérbolas, que no son acotadas, y pueden pasar por infinitos puntos del anillo.
 
 En los cuerpos cuadráticos reales pasa lo contrario: siempre hay infinitas unidades. Por ejemplo, las de $\mathbb{Z}[\sqrt{2}]$ son exactamente los $\pm(1+\sqrt{2})^n$ con $n \in \mathbb{Z}$. Que existan unidades distintas de $\pm 1$ equivale a que la **ecuación de Pell** $a^2-db^2=\pm 1$ tenga soluciones con $b \neq 0$, y en [[La ecuación de Pell]] demostramos que siempre las tiene, aunque la más pequeña puede ser enorme: para $d=61$, es $a=29718$, $b=3805$, con norma $-1$.
 
@@ -41,7 +45,7 @@ $$
 6=2·3=(1+\sqrt{-5})(1-\sqrt{-5}).
 $$
 
-Como se ve en [[Divisibilidad en un dominio]], los cuatro factores son irreducibles: sus normas son $4$, $9$, $6$ y $6$, y no hay elementos de norma $2$ ni $3$, porque $a^2+5b^2$ nunca vale $2$ ni $3$. Y no son asociados: las únicas unidades son $\pm 1$, por el teorema anterior, y $2$ no es $\pm(1 \pm \sqrt{-5})$. Así, $\mathbb{Z}[\sqrt{-5}]$ no es un dominio de factorización única. En particular, $2$ es irreducible pero no es primo: divide a $(1+\sqrt{-5})(1-\sqrt{-5})=6$ y no divide a ninguno de los dos factores, porque $\frac{1 \pm \sqrt{-5}}{2} \notin \mathbb{Z}[\sqrt{-5}]$.
+Como se ve en [[Divisibilidad en un dominio]], los cuatro factores son irreducibles. Por ejemplo, si $1+\sqrt{-5}=\beta\gamma$ con $\beta,\gamma$ no unidades, sus normas serían divisores de $N(1+\sqrt{-5})=6$ distintos de $1$, con producto $6$, es decir, $2$ y $3$. Pero no hay elementos de norma $2$ ni $3$, porque $a^2+5b^2$ nunca vale $2$ ni $3$: si $b \neq 0$, ya $5b^2 \geq 5$, y si $b=0$, $a^2$ no es $2$ ni $3$. Lo mismo pasa con $2$, de norma $4=2·2$, y con $3$, de norma $9=3·3$. Y no son asociados: las únicas unidades son $\pm 1$, por el teorema anterior, y $2$ no es $\pm(1 \pm \sqrt{-5})$. Así, $\mathbb{Z}[\sqrt{-5}]$ no es un dominio de factorización única. En particular, $2$ es irreducible pero no es primo: divide a $(1+\sqrt{-5})(1-\sqrt{-5})=6$ y no divide a ninguno de los dos factores, porque $\frac{1 \pm \sqrt{-5}}{2} \notin \mathbb{Z}[\sqrt{-5}]$.
 
 Este fenómeno fue el que llevó a Kummer y a Dedekind a inventar los ideales: en [[Factorización de ideales]] veremos que, aunque los elementos no se factorizan de manera única, los ideales sí.
 

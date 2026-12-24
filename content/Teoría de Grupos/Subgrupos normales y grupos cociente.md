@@ -61,6 +61,19 @@ Como en $\mathbb{Z}_n$, una clase tiene muchos nombres, así que hay que verific
 >>[!demostracion] Demostración
 >> Sean $aN,bN,cN \in G/N$. Por el teorema anterior, la operación está bien definida, y $aN·bN=(a·b)N \in G/N$, así que hay **clausura**. Por la asociatividad en $G$, $(aN·bN)·cN=((a·b)·c)N=(a·(b·c))N=aN·(bN·cN)$, así que hay **asociatividad**. Como $eN·aN=(e·a)N=aN$, $eN$ es el **neutro**. Como $a^{-1}N·aN=(a^{-1}·a)N=eN$, $a^{-1}N$ es el **inverso** de $aN$. Por último, $G/N$ tiene un elemento por cada clase lateral distinta, así que $|G/N|=[G:N]$, y por el **teorema de Lagrange**, $[G:N]=\frac{|G|}{|N|}$.
 
+## La proyección al cociente
+
+En $G/N$, los elementos $a$ y $a·n$, con $n \in N$, nombran la misma clase. Es decir, calcular en $G/N$ es calcular en $G$ haciendo como si los elementos de $N$ fueran el neutro. Esta idea se formaliza con la función que manda cada elemento a su clase, que aparece una y otra vez al trabajar con cocientes.
+
+>[!general] La proyección al cociente
+>>[!teorema] Teorema
+>> Sea $N \trianglelefteq G$. La función $\pi: G \to G/N$ definida por $\pi(a)=aN$, llamada **proyección**, es un homomorfismo sobreyectivo con $\ker \pi=N$. En particular, los subgrupos normales de $G$ son exactamente los núcleos de los homomorfismos que salen de $G$.
+>
+>>[!demostracion] Demostración
+>> Por la definición de la operación del cociente, $\pi(a·b)=(a·b)N=aN·bN=\pi(a)·\pi(b)$, así que $\pi$ es un homomorfismo. Todo elemento de $G/N$ es de la forma $aN=\pi(a)$, así que es sobreyectivo. El neutro de $G/N$ es $eN=N$, y por el teorema de que **las clases laterales son clases de equivalencia** de [[Clases laterales y teorema de Lagrange]], $aN=eN$ si y solo si $e^{-1}·a=a \in N$. Luego $\ker \pi=N$.
+>>
+>> Así, todo subgrupo normal es el núcleo de un homomorfismo, que es $\pi$. Recíprocamente, en los ejemplos vimos que el núcleo de cualquier homomorfismo es normal.
+
 ## Ejemplos de cocientes
 
 **$\mathbb{Z}/n\mathbb{Z}$.** En $(\mathbb{Z},+)$, que es abeliano, $n\mathbb{Z}$ es normal. Sus clases laterales $a+n\mathbb{Z}$ son exactamente las clases $[a]$ de la congruencia módulo $n$, y la operación del cociente, $(a+n\mathbb{Z})+(b+n\mathbb{Z})=(a+b)+n\mathbb{Z}$, es la suma $[a]+[b]=[a+b]$. Es decir, el grupo $\mathbb{Z}_n$ que construimos en [[Grupo aditivo de enteros mod n]] es el cociente $\mathbb{Z}/n\mathbb{Z}$, y la demostración de que la suma está bien definida era un caso particular del teorema de arriba.

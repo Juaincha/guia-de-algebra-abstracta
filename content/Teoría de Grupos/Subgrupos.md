@@ -56,6 +56,8 @@ Cuando $H$ es finito, basta con la clausura:
 >>[!demostracion] Demostración
 >> Sea $a \in H$. Por clausura, todas las potencias $a,a^2,a^3,\dots$ están en $H$. Como $H$ es finito, el mismo argumento del **orden finito en grupos finitos** de [[Biyectividad del producto y orden]] muestra que existe un $n \in \mathbb{N}$ tal que $a^n=e$. Luego $e=a^n \in H$. Además, si $n=1$, $a=e$ y $a^{-1}=e \in H$. Si $n \geq 2$, $a^{n-1} \in H$ y $a^{n-1}·a=a^n=e$, así que $a^{-1}=a^{n-1} \in H$. Se cumplen los tres puntos del **criterio del subgrupo**, así que $H \leq G$.
 
+La hipótesis de que $H$ sea finito es necesaria. En $(\mathbb{Z},+)$, el conjunto $\mathbb{N}_0=\{0,1,2,\dots\}$ no es vacío y es cerrado bajo la suma, pero no es un subgrupo, porque $1$ no tiene inverso dentro de $\mathbb{N}_0$. Lo que falla en la demostración es que las potencias de $1$, que en notación aditiva son $1,2,3,\dots$, nunca se repiten, así que nunca se vuelve al neutro.
+
 ## Ejemplos
 
 >[!ejercicio] Ejercicio

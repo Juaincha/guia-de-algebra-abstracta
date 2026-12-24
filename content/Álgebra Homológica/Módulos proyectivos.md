@@ -18,6 +18,8 @@ $$
 $$
 también es exacta corta: lo único que faltaba era la sobreyectividad de la última flecha.
 
+**Un levantamiento concreto.** Sea $g: \mathbb{Z} \to \mathbb{Z}_4$ la reducción módulo $4$, y sea $\varphi: \mathbb{Z} \to \mathbb{Z}_4$ el homomorfismo con $\varphi(1)=3$, es decir, $\varphi(k)=3k \bmod 4$. Un levantamiento $\psi: \mathbb{Z} \to \mathbb{Z}$ queda determinado por $\psi(1)$, y lo único que se pide es $g(\psi(1))=\varphi(1)=3$. Sirve $\psi(1)=3$, y entonces $\psi(k)=3k$, pero también sirven $\psi(1)=7$ o $\psi(1)=-1$. Así, el levantamiento casi nunca es único: dos levantamientos $\psi$ y $\psi'$ cumplen $g \circ (\psi-\psi')=0$, así que difieren en algo que cae en $\ker g$. La definición pide que exista alguno. Aquí funcionó porque en $\mathbb{Z}$ basta decidir a dónde va el $1$, y nada obliga a esa elección a cumplir alguna relación; con $\mathbb{Z}_4$ en el lugar de $P$ y $\varphi$ la identidad, el $1$ tendría que ir a un elemento $x$ con $4x=0$, y en $\mathbb{Z}$ el único es $0$.
+
 ## Los libres son proyectivos
 
 >[!general] Todo módulo libre es proyectivo
@@ -45,6 +47,8 @@ Es el mismo argumento con el que, en [[Sucesiones exactas que se parten]], vimos
 Sobre $\mathbb{Z}$, todo módulo proyectivo finitamente generado es libre: por la caracterización, es un sumando de un libre, así que no tiene torsión, y por el teorema de [[Grupos abelianos finitamente generados]] un grupo así es $\mathbb{Z}^n$. Pero sobre otros anillos hay proyectivos que no son libres.
 
 Sea $R=\mathbb{Z}_6$, como módulo sobre sí mismo, y sean $P=\{0,3\}$ y $Q=\{0,2,4\}$. Son submódulos, porque multiplicar un múltiplo de $3$ por cualquier elemento da un múltiplo de $3$, y lo mismo con $2$. Todo elemento de $\mathbb{Z}_6$ se escribe de forma única como un elemento de $P$ más uno de $Q$: por ejemplo, $1=3+4$ y $5=3+2$. Luego $\mathbb{Z}_6=P \oplus Q$, como en el [[Teorema chino del resto]], y $\mathbb{Z}_6$ es libre con base $\{1\}$. Por la caracterización, **$P$ es proyectivo**.
+
+Llama la atención que $2·3=0$ en $P$: el escalar $2 \neq 0$ anula a todo $P$. Sobre $\mathbb{Z}$ eso no puede pasar en un proyectivo, porque un sumando de un libre no tiene torsión. Sobre $\mathbb{Z}_6$ no es un obstáculo, porque el propio anillo, que es libre, ya tiene elementos así: $2·3=0$ en $\mathbb{Z}_6$.
 
 Pero $P$ **no es libre**: un $\mathbb{Z}_6$-módulo libre con una base de $n$ elementos es isomorfo a $\mathbb{Z}_6^n$, que tiene $6^n$ elementos, y $P$ tiene $2$. Así, los proyectivos son una clase más amplia que los libres, y la diferencia entre ser proyectivo y ser libre depende del anillo. Medir qué tan lejos está un módulo de ser proyectivo es el punto de partida de los funtores $\mathrm{Ext}$, que miden cuánta exactitud se pierde al aplicar $\mathrm{Hom}$.
 

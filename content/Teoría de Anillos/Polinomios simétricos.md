@@ -30,6 +30,8 @@ Los elementales aparecen al multiplicar factores lineales. Desarrollando $(t-x_1
 >> (t-x_1)(t-x_2)\cdots(t-x_n)=t^n-e_1t^{n-1}+e_2t^{n-2}-\cdots+(-1)^ne_n.
 >> $$
 
+Por ejemplo, con $x_1=1$, $x_2=2$ y $x_3=3$, se tiene $e_1=6$, $e_2=1·2+1·3+2·3=11$ y $e_3=6$, y efectivamente $(t-1)(t-2)(t-3)=t^3-6t^2+11t-6$.
+
 Evaluando en las raíces de un polinomio, esto dice: si $f=t^n+c_{n-1}t^{n-1}+\cdots+c_0$ se factoriza como $(t-\alpha_1)\cdots(t-\alpha_n)$, entonces $e_k(\alpha_1,\dots,\alpha_n)=(-1)^kc_{n-k}$. Por ejemplo, para $t^3+pt+q$, la suma de las raíces es $0$, la suma de los productos de a dos es $p$, y el producto es $-q$.
 
 ## El teorema fundamental
@@ -40,13 +42,19 @@ Evaluando en las raíces de un polinomio, esto dice: si $f=t^n+c_{n-1}t^{n-1}+\c
 
 La demostración es un algoritmo, y conviene verlo primero en un ejemplo. Ordenamos los monomios como en un diccionario, el **orden lexicográfico**: $x_1^{a_1}\cdots x_n^{a_n}$ va antes que $x_1^{b_1}\cdots x_n^{b_n}$ si en el primer índice donde los exponentes difieren, $a_i>b_i$. Por ejemplo, $x^3$ va antes que $x^2y$, que va antes que $xyz$. El **monomio principal** de un polinomio es el primero en ese orden.
 
-**Ejemplo.** Sea $f=x^3+y^3+z^3$. Su monomio principal es $x^3$, con exponentes $(3,0,0)$. El producto $e_1^3$ también empieza con $x^3$, así que restamos:
+**Ejemplo.** Sea $f=x^3+y^3+z^3$. Su monomio principal es $x^3$, con exponentes $(3,0,0)$. El producto $e_1^3$ también empieza con $x^3$. Para restarlo hay que desarrollarlo: al elegir un sumando de cada uno de los tres factores $x+y+z$, se obtiene $x^3$ de una sola manera, $x^2y$ de tres maneras, según en qué factor se elija la $y$, y $xyz$ de $3!=6$ maneras. Escribiendo $\sum x^2y$ para la suma de los seis monomios $x^2y+x^2z+y^2x+y^2z+z^2x+z^2y$, que se obtienen unos de otros permutando las variables,
 
 $$
-f-e_1^3=-3(x^2y+x^2z+xy^2+\cdots)-6xyz.
+e_1^3=\sum x^3+3\sum x^2y+6xyz, \qquad f-e_1^3=-3\sum x^2y-6xyz.
 $$
 
-El nuevo monomio principal es $-3x^2y$, con exponentes $(2,1,0)$. El producto $e_1e_2$ empieza con $x·xy=x^2y$, así que sumamos $3e_1e_2$. Al desarrollar, todos los términos con $x^2y$ se cancelan y queda $3xyz$, que es $3e_3$. En total,
+El nuevo monomio principal es $-3x^2y$, con exponentes $(2,1,0)$. El producto $e_1e_2$ empieza con $x·xy=x^2y$. Desarrollándolo del mismo modo, cada $x^2y$ aparece una vez, como $x·xy$, y $xyz$ aparece tres veces, como $x·yz$, $y·zx$ y $z·xy$, así que $e_1e_2=\sum x^2y+3xyz$. Sumando $3e_1e_2$,
+
+$$
+f-e_1^3+3e_1e_2=-3\sum x^2y-6xyz+3\sum x^2y+9xyz=3xyz=3e_3.
+$$
+
+En total,
 
 $$
 x^3+y^3+z^3=e_1^3-3e_1e_2+3e_3.

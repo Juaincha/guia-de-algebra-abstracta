@@ -41,6 +41,18 @@ Un ejemplo de un ideal que no es principal: en $K[x,y]$, el ideal $\langle x,y \
 >>
 >> _Si toda cadena se estabiliza._ Sea $I$ un ideal, y supongamos que no es finitamente generado. Sea $a_1 \in I$. Como $\langle a_1 \rangle \neq I$, hay un $a_2 \in I$ fuera de $\langle a_1 \rangle$; como $\langle a_1,a_2 \rangle \neq I$, hay un $a_3$ fuera, y así sucesivamente. La cadena $\langle a_1 \rangle \subsetneq \langle a_1,a_2 \rangle \subsetneq \cdots$ no se estabiliza, una contradicción. Luego $I$ es finitamente generado.
 
+En los polinomios en infinitas variables, la cadena
+$$
+\langle x_1 \rangle \subsetneq \langle x_1,x_2 \rangle \subsetneq \langle x_1,x_2,x_3 \rangle \subsetneq \cdots
+$$
+no se estabiliza: cada paso es estricto porque $x_{n+1} \notin \langle x_1,\dots,x_n \rangle$, por el mismo argumento de evaluar del ejemplo de arriba. Es la otra cara de que el ideal $\langle x_1,x_2,\dots \rangle$ no sea finitamente generado.
+
+La condición es solo sobre cadenas que **suben**. Las que bajan pueden no estabilizarse, incluso en $\mathbb{Z}$, que es noetheriano:
+$$
+\mathbb{Z} \supsetneq \langle 2 \rangle \supsetneq \langle 4 \rangle \supsetneq \langle 8 \rangle \supsetneq \cdots
+$$
+Subir en $\mathbb{Z}$ es pasar a un divisor, y un número tiene finitos divisores. Bajar es pasar a un múltiplo, y eso se puede hacer para siempre.
+
 Esta forma de la definición se usa así: para demostrar algo en un anillo noetheriano, se toma un ideal "lo más grande posible" con alguna propiedad, y la condición de cadena garantiza que existe.
 
 >[!general] Elementos maximales

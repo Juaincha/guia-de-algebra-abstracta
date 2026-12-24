@@ -19,9 +19,23 @@ Ahora, si llamamos $s_A$ a la reflexión respecto al eje que pasa por el vértic
 
 *La rotación $r$ gira el pentágono 72° en sentido antihorario. La reflexión $s_A$ es respecto al eje que pasa por $A$, y $s_{AB}$, respecto al que pasa por el punto medio de $\overline{AB}$.*
 
-Una observación importante es que reflejar a través del eje que pasa por cualquier vértice y el centro es equivalente a hacer una serie de rotaciones y después reflejar a través del eje que pasa por $A$ y el centro. Por ejemplo, en el pentágono de la figura, $s_B = s_A \circ r^{3}$ (¡verifícalo tú mismo!). Para evitar trabajar con tantos símbolos, no se escribe el símbolo de composición y se asume que si dos elementos están juntos es porque hay que hacer su composición. Esto se llama yuxtaposición. Luego tenemos $s_B=s_A \: r^{3}$. De esta misma forma, podemos obtener $s_C =s_A \: r$, $s_{AB}=s_Ar^4$, etc. Esto no es una demostración, pero se intuye que todas las reflexiones se pueden escribir como combinación de rotaciones y $s_A$. Por eso, lo que se suele hacer es olvidar el resto de reflexiones y llamar $s_A=s$.
+Una observación importante es que reflejar a través del eje que pasa por cualquier vértice y el centro es equivalente a hacer una serie de rotaciones y después reflejar a través del eje que pasa por $A$ y el centro. Por ejemplo, en el pentágono de la figura, $s_B = s_A \circ r^{3}$. Para verificarlo, sigamos a los vértices $A$ y $B$. La rotación $r^3$ lleva $A$ a la posición de $D$, y $s_A$ intercambia la posición de $D$ con la de $C$, así que $s_A \circ r^3$ deja $A$ donde estaba $C$, igual que $s_B$. Del mismo modo, $r^3$ lleva $B$ a la posición de $E$, y $s_A$ la devuelve a la posición de $B$, así que $B$ no se mueve, igual que con $s_B$. Seguir dos vértices vecinos basta, porque una simetría queda determinada por dónde los deja. Para evitar trabajar con tantos símbolos, no se escribe el símbolo de composición y se asume que si dos elementos están juntos es porque hay que hacer su composición. Esto se llama yuxtaposición. Luego tenemos $s_B=s_A \: r^{3}$. De esta misma forma, podemos obtener $s_C =s_A \: r$, $s_{AB}=s_Ar^4$, etc. Esto no es una demostración, pero se intuye que todas las reflexiones se pueden escribir como combinación de rotaciones y $s_A$. Por eso, lo que se suele hacer es olvidar el resto de reflexiones y llamar $s_A=s$.
 
 Con todo esto, el conjunto de todas las rotaciones y reflexiones del $n$-gono es $\{e,r,r^2,\dots,s_A,s_{AB},\dots\}=\{e,r,r^2,\dots,r^{n-1},s,sr,sr^2,\dots,sr^{n-1}\}$. Las potencias de $r$ llegan hasta $r^{n-1}$ porque $r^n=e$ y, por lo tanto, para cualquier $k$, $r^{n+k}=r^k$, de modo que ir más allá de $r^{n-1}$ da una potencia de $r$ que ya había aparecido en el conjunto.
+
+## Cuántas simetrías hay
+
+La lista anterior tiene $2n$ nombres. Veamos que corresponden a $2n$ simetrías distintas y que no hay otras, de modo que $D_n$ tiene exactamente $2n$ elementos.
+
+Primero, una simetría queda determinada por dónde deja dos vértices vecinos, como $A$ y $B$. Una simetría no deforma el polígono, así que dos vértices unidos por una arista siguen unidos por una arista. Si sabemos dónde quedan $A$ y $B$, el vértice $C$, que es el otro vecino de $B$, tiene que quedar en la otra posición vecina a la de $B$. Con $C$ ubicado, lo mismo pasa con $D$, que es el otro vecino de $C$, y así sucesivamente hasta recorrer todo el polígono.
+
+Ahora contemos. El vértice $A$ puede quedar en cualquiera de las $n$ posiciones. Una vez ubicado $A$, el vértice $B$ tiene que quedar en una de las dos posiciones vecinas. Luego hay a lo más $n·2=2n$ simetrías.
+
+![[grupo-diedral-contar-simetrias.svg|Tres pentágonos con los vértices A, B, C, D y E en círculos de colores y una flecha gris en el centro; en el segundo y el tercero, A está en la misma esquina y B en esquinas vecinas distintas, y la flecha del tercero gira al revés|640]]
+
+*A la izquierda, el pentágono original. Al centro, después de $r^2$, y a la derecha, después de la reflexión $s_B$. En ambos casos $A$ quedó en la misma esquina, pero $B$ quedó en vecinos distintos. Con $r^2$ las letras se siguen leyendo en sentido antihorario, como indica la flecha gris, y con $s_B$ se leen en sentido horario. Una vez ubicados $A$ y $B$, las demás letras quedan obligadas.*
+
+Por último, los $2n$ elementos de la lista son distintos. Las rotaciones $e,r,\dots,r^{n-1}$ son distintas entre sí, porque mueven $A$ a posiciones distintas. Las rotaciones mantienen el sentido antihorario en que se leen $A,B,C,\dots$, mientras que $s$ lo invierte, así que cada $sr^k$ también lo invierte, y ninguna $sr^k$ es una rotación. Y si $sr^j=sr^k$, multiplicando por $s$ por la izquierda y usando $s^2=e$, obtenemos $r^j=r^k$. Por lo tanto $D_n$ tiene exactamente $2n$ elementos: el pentágono tiene $10$ simetrías y el triángulo, como vimos en [[Introducción]], tiene $6$.
 
 ## Propiedad mixta
 
@@ -32,6 +46,8 @@ Falta una propiedad fundamental del grupo diedral que es más fácil de explicar
 *Arriba se aplican $s$, $r$ y $s$, en ese orden, y abajo se aplica $r^{-1}$. Los dos caminos terminan igual, así que $srs=r^{-1}$.*
 
 Al reflejar, rotar y volver a reflejar, obtenemos lo mismo que rotar en el sentido contrario. Es decir, $srs=r^{-1}$. Con esto tenemos tres propiedades fundamentales de las rotaciones y reflexiones: $r^n=e$, $s^2=e$ y $srs=r^{-1}$, con las cuales se puede describir completamente el grupo diedral. Por ejemplo, en $D_3$, para calcular $(sr)(sr^2)$ no hace falta mover el triángulo: reagrupando, $(sr)(sr^2)=(srs)r^2=r^{-1}r^2=r$. Las tres reglas permiten reducir cualquier producto a la forma $r^k$ o $sr^k$.
+
+Una consecuencia inmediata es que $D_n$ no es abeliano cuando $n \geq 3$. Multiplicando $srs=r^{-1}$ por $s$ por la izquierda y usando $s^2=e$, obtenemos $rs=sr^{-1}$. Si fuera $rs=sr$, tendríamos $sr=sr^{-1}$, y multiplicando otra vez por $s$ por la izquierda, $r=r^{-1}$, es decir, $r^2=e$. Pero $r^2$ mueve cada vértice dos posiciones, así que no es $e$ cuando $n \geq 3$. En palabras: rotar y después reflejar no es lo mismo que reflejar y después rotar.
 
 ## Demostración con números complejos
 

@@ -65,6 +65,18 @@ La convolución aparece al multiplicar polinomios "dando la vuelta". Si $p(x)=\s
 >> \widehat{f*g}(j)=\sum_m f(m)\,\omega^{-jm}\sum_l g(l)\,\omega^{-jl}=\hat{f}(j)\,\hat{g}(j).
 >> $$
 
+**Ejemplo.** En $\mathbb{Z}_4$, la función $f=(1,1,0,0)$ del ejemplo anterior corresponde al polinomio $1+x$. Su cuadrado es $(1+x)^2=1+2x+x^2$, así que $f*f=(1,2,1,0)$. Por el teorema, $\widehat{f*f}=\hat{f}^2$, que vale
+$$
+2^2=4, \qquad (1-i)^2=-2i, \qquad 0^2=0, \qquad (1+i)^2=2i,
+$$
+y la inversión, con $\omega=i$, devuelve los coeficientes:
+$$
+\tfrac{1}{4}\big(4-2i+0+2i\big)=1, \qquad \tfrac{1}{4}\big(4+(-2i)i+0+(2i)(-i)\big)=\tfrac{1}{4}(4+2+2)=2,
+$$
+y del mismo modo salen $1$ y $0$ para $x^2$ y $x^3$.
+
+Como $1+2x+x^2$ tiene grado $2<4$, al reducir con $x^4=1$ no hubo nada que "dar vuelta", y la convolución dio el producto verdadero. Si el grado llega a $n$ o más, los coeficientes se mezclan: en $\mathbb{Z}_4$, $(1+x)^4=1+4x+6x^2+4x^3+x^4$ se reduce a $2+4x+6x^2+4x^3$. Por eso, para multiplicar de verdad dos polinomios de grados $a$ y $b$, se elige $n>a+b$ y se completan sus coeficientes con ceros.
+
 Así, para multiplicar dos polinomios se pueden transformar sus coeficientes, multiplicar punto a punto y volver con la inversión. Calculada directamente, una transformada cuesta unas $n^2$ multiplicaciones, como la convolución. Pero hay un algoritmo, la **transformada rápida de Fourier**, que la calcula con unas $n\log n$, partiendo $\mathbb{Z}_n$ en mitades cuando $n$ es una potencia de $2$. Por eso los computadores multiplican números enormes con este método.
 
 ## Matrices circulantes

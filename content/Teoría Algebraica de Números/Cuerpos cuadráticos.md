@@ -42,7 +42,7 @@ Uno esperaría que los enteros de $\mathbb{Q}(\sqrt{d})$ fueran los $a+b\sqrt{d}
 >> 2. Si $d \equiv 1 \pmod 4$, entonces $\mathcal{O}=\mathbb{Z}\left[\frac{1+\sqrt{d}}{2}\right]=\left\{\frac{a+b\sqrt{d}}{2} \mid a,b \in \mathbb{Z},\ a \equiv b \pmod 2\right\}$.
 >
 >>[!demostracion] Demostración
->> Sea $\alpha=a+b\sqrt{d}$ con $a,b \in \mathbb{Q}$. Por **enteros y norma**, $\alpha \in \mathcal{O}$ si y solo si $2a \in \mathbb{Z}$ y $a^2-db^2 \in \mathbb{Z}$. Escribamos $a=\frac{A}{2}$ con $A \in \mathbb{Z}$. Entonces $4(a^2-db^2)=A^2-d(2b)^2$ es entero, así que $d(2b)^2 \in \mathbb{Z}$, y como $d$ es libre de cuadrados, $2b=B \in \mathbb{Z}$: si el denominador de $2b$ tuviera un primo $p$, $p^2$ dividiría a $d$. La condición queda $A^2-dB^2 \equiv 0 \pmod 4$.
+>> Sea $\alpha=a+b\sqrt{d}$ con $a,b \in \mathbb{Q}$. Por **enteros y norma**, $\alpha \in \mathcal{O}$ si y solo si $2a \in \mathbb{Z}$ y $a^2-db^2 \in \mathbb{Z}$. Escribamos $a=\frac{A}{2}$ con $A \in \mathbb{Z}$. Entonces $4(a^2-db^2)=A^2-d(2b)^2$ es entero, así que $d(2b)^2 \in \mathbb{Z}$. Veamos que eso obliga a $2b \in \mathbb{Z}$. Escribamos $2b=\frac{u}{v}$ con $\mathrm{mcd}(u,v)=1$ y $v \geq 1$. Que $\frac{du^2}{v^2}$ sea entero dice que $v^2 \mid du^2$, y como $v$ no tiene factores comunes con $u$, $v^2 \mid d$. Como $d$ es libre de cuadrados, $v=1$. Así, $2b=B \in \mathbb{Z}$. La condición queda $A^2-dB^2 \equiv 0 \pmod 4$.
 >>
 >> Los cuadrados módulo $4$ son $0$ y $1$, según la paridad.
 >> - Si $d \equiv 2$ o $3 \pmod 4$: si $B$ es impar, $A^2-dB^2 \equiv A^2-d$, que es $A^2-2$ o $A^2-3$ módulo $4$, y nunca es $0$. Luego $B$ es par, y entonces $A^2 \equiv 0$, así que $A$ es par. Es decir, $a,b \in \mathbb{Z}$.
@@ -55,6 +55,24 @@ Uno esperaría que los enteros de $\mathbb{Q}(\sqrt{d})$ fueran los $a+b\sqrt{d}
 ![[numeros-redes-cuadraticas.svg|Dos redes de puntos en el plano complejo: a la izquierda los enteros de Gauss formando una cuadrícula de cuadrados, y a la derecha los enteros de Q de raíz de menos 3 formando una red de triángulos equiláteros, con los puntos de Z de raíz de menos 3 marcados más grandes|560]]
 
 *A la izquierda, $\mathbb{Z}[i]$. A la derecha, $\mathbb{Z}[\omega]$: los puntos grandes forman $\mathbb{Z}[\sqrt{-3}]$, que deja fuera la mitad de los enteros del cuerpo.*
+
+## Por qué hay que tomar todos los enteros
+
+Podría parecer más cómodo trabajar siempre con $\mathbb{Z}[\sqrt{d}]$ y olvidarse de los denominadores. El caso $d=-3$ muestra que eso sale caro. En $\mathbb{Z}[\sqrt{-3}]$,
+
+$$
+4=2·2=(1+\sqrt{-3})(1-\sqrt{-3}).
+$$
+
+Los tres factores tienen norma $4$, y en $\mathbb{Z}[\sqrt{-3}]$ no hay elementos de norma $2$, porque $a^2+3b^2=2$ no tiene soluciones enteras. Así, ninguno se puede partir en dos factores que no sean unidades, porque las normas de esos factores tendrían que ser $2$ y $2$. Además, $2$ y $1 \pm \sqrt{-3}$ no se obtienen uno del otro multiplicando por $\pm 1$, que son las únicas unidades de $\mathbb{Z}[\sqrt{-3}]$. Son dos factorizaciones de $4$ que no tienen nada que ver.
+
+En $\mathbb{Z}[\omega]$ el problema desaparece. El número $\frac{1+\sqrt{-3}}{2}=-\omega^2$ tiene norma $\frac{1+3}{4}=1$, así que es una unidad, y
+
+$$
+1+\sqrt{-3}=2·\frac{1+\sqrt{-3}}{2}, \qquad 1-\sqrt{-3}=2·\frac{1-\sqrt{-3}}{2},
+$$
+
+con ambos factores de la derecha unidades. Es decir, en $\mathbb{Z}[\omega]$, $1+\sqrt{-3}$ y $1-\sqrt{-3}$ son $2$ multiplicado por una unidad, y las dos factorizaciones de $4$ son la misma. De hecho, $\mathbb{Z}[\omega]$ tiene factorización única, como se ve en [[Factorización de ideales]]. Los denominadores que agrega el teorema no son un detalle técnico: son los elementos que le faltaban a $\mathbb{Z}[\sqrt{-3}]$ para que su aritmética funcione.
 
 ## Ejercicios
 

@@ -82,6 +82,10 @@ En lo que sigue, $D$ es un anillo con división finito, y $Z=Z(D)$ es su centro.
 
 La idea geométrica del final es que $\Phi_n(q)$ es el producto de las distancias de $q$ a varios puntos del círculo unitario, todos distintos de $1$, y cada una de esas distancias ya es mayor que la distancia $q-1$ de $q$ al punto $1$.
 
+![[anillos-wedderburn-distancias.svg|El círculo de radio uno con las seis raíces sextas de la unidad; las dos primitivas, zeta y su conjugado, en azul, unidas a q igual a 2 en el eje real por segmentos azules; el punto 1 en naranjo, unido a q por un segmento naranjo más corto de largo q menos 1|500]]
+
+*El caso $n=6$ y $q=2$. Las raíces sextas primitivas de la unidad son $\zeta=e^{\pi i/3}$ y $\overline{\zeta}$, en azul, y $\Phi_6(2)=|2-\zeta|·|2-\overline{\zeta}|=|2-\zeta|^2$. Cada segmento azul es más largo que el segmento naranjo, que mide $q-1=1$, así que $\Phi_6(2)>1$. En números, $|2-\zeta|^2=\left(2-\frac{1}{2}\right)^2+\left(\frac{\sqrt{3}}{2}\right)^2=3$, que coincide con $\Phi_6(2)=2^2-2+1$ del primer ejercicio, y $3$ no divide a $q-1=1$.*
+
 Combinado con [[Cuerpos finitos]], el teorema dice que los anillos con división finitos son exactamente los cuerpos $\mathbb{F}_{p^n}$. Por eso no existen "cuaterniones finitos": si se intenta copiar la construcción de $\mathbb{H}$ con coeficientes en $\mathbb{Z}_p$, el resultado siempre tiene divisores de cero.
 
 ## Ejercicios

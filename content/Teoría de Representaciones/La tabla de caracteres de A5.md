@@ -33,7 +33,15 @@ Si se ve $A_5$ como el grupo de rotaciones del icosaedro, cosa que usamos sin de
 - Tercios de vuelta en torno a ejes por los centros de caras opuestas, que son los $20$ de orden $3$: traza $1+2\cos\frac{2\pi}{3}=0$.
 - Quintos de vuelta en torno a ejes por vértices opuestos, que son los $24$ de orden $5$. Si un elemento $g$ gira en $\frac{2\pi}{5}$, su cuadrado gira en $\frac{4\pi}{5}$, así que las dos clases de orden $5$ corresponden a esos dos ángulos.
 
-Elegimos la identificación de modo que $(12345)$ gire en $\frac{2\pi}{5}$. Como $2\cos\frac{2\pi}{5}=\varphi-1$ y $2\cos\frac{4\pi}{5}=-\varphi$, el carácter es
+Elegimos la identificación de modo que $(12345)$ gire en $\frac{2\pi}{5}$. Los dos cosenos que aparecen se calculan sin trigonometría. Sea $\zeta=e^{2\pi i/5}$, y sean $c=\zeta+\zeta^4=2\cos\frac{2\pi}{5}$ y $c'=\zeta^2+\zeta^3=2\cos\frac{4\pi}{5}$. Como $1+\zeta+\zeta^2+\zeta^3+\zeta^4=0$, porque $\zeta$ es raíz de $x^5-1=(x-1)(x^4+x^3+x^2+x+1)$ y no es $1$,
+$$
+c+c'=\zeta+\zeta^2+\zeta^3+\zeta^4=-1, \qquad cc'=\zeta^3+\zeta^4+\zeta^6+\zeta^7=\zeta^3+\zeta^4+\zeta+\zeta^2=-1.
+$$
+Así, $c$ y $c'$ son las raíces de $x^2+x-1$, que son $\frac{-1 \pm \sqrt{5}}{2}$. Como $\frac{2\pi}{5}<\frac{\pi}{2}$, $c>0$, así que
+$$
+2\cos\frac{2\pi}{5}=\frac{\sqrt{5}-1}{2}=\varphi-1, \qquad 2\cos\frac{4\pi}{5}=-\frac{1+\sqrt{5}}{2}=-\varphi.
+$$
+Con esto, el carácter es
 $$
 \chi_3=(3,\,-1,\,0,\,\varphi,\,1-\varphi).
 $$

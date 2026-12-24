@@ -55,6 +55,11 @@ que tiene coeficientes reales y discriminante $4a^2-4(a^2+b^2)=-4b^2<0$.
 
 **Ejemplos.**
 - $x^3-1=(x-1)(x^2+x+1)$. El segundo factor tiene discriminante $-3$, y sus raíces son las raíces cúbicas de la unidad no reales.
+- $x^3-2$ tiene la raíz real $a=\sqrt[3]{2}$, y dividiendo por $x-a$, o usando $x^3-a^3=(x-a)(x^2+ax+a^2)$,
+$$
+x^3-2=\big(x-\sqrt[3]{2}\big)\big(x^2+\sqrt[3]{2}\,x+\sqrt[3]{4}\big).
+$$
+El segundo factor tiene discriminante $a^2-4a^2=-3a^2<0$, así que es irreducible en $\mathbb{R}[x]$; sus raíces son los dos números complejos $\sqrt[3]{2}\,e^{\pm 2\pi i/3}$, conjugados entre sí. En $\mathbb{Q}[x]$, en cambio, $x^3-2$ no se factoriza, como vimos en [[Elementos algebraicos y polinomio mínimo]]: la factorización depende del cuerpo.
 - $x^4+1$ no tiene raíces reales, pero no es irreducible en $\mathbb{R}[x]$: sus raíces son $\frac{\pm 1 \pm i}{\sqrt{2}}$, y agrupando los pares conjugados,
 $$
 x^4+1=\big(x^2+\sqrt{2}\,x+1\big)\big(x^2-\sqrt{2}\,x+1\big).

@@ -33,6 +33,12 @@ Así, $\mathbb{Q}(\sqrt{2},\sqrt{3})$, $\mathbb{Q}(\sqrt[3]{2},\omega)$ y $\math
 >>[!demostracion] Demostración
 >> Si $L$ es el cuerpo de descomposición de $f \in K[x]$ sobre $K$, también lo es sobre $F$: $f \in F[x]$, y $F(\alpha_1,\dots,\alpha_n)=L$ porque $K \subseteq F \subseteq L$. Por la caracterización, $L/F$ es de Galois.
 
+Hay que tener cuidado con lo que el teorema **no** dice. Primero, la parte de abajo, $F/K$, no tiene por qué ser de Galois: en $\mathbb{Q} \subseteq \mathbb{Q}(\sqrt[3]{2}) \subseteq \mathbb{Q}(\sqrt[3]{2},\omega)$, la extensión de arriba es de Galois y la de abajo no. Segundo, ser de Galois no pasa de un piso al siguiente. En la torre
+$$
+\mathbb{Q} \subseteq \mathbb{Q}(\sqrt{2}) \subseteq \mathbb{Q}(\sqrt[4]{2}),
+$$
+cada paso tiene grado $2$, y por el primer ejercicio de este artículo, cada uno es de Galois. Pero $\mathbb{Q}(\sqrt[4]{2})/\mathbb{Q}$ no lo es: el $\mathbb{Q}$-homomorfismo que manda $\sqrt[4]{2}$ en $i\sqrt[4]{2}$, que existe por **extensiones a $K(\alpha)$** porque $i\sqrt[4]{2}$ es raíz del polinomio mínimo $x^4-2$, tiene una imagen que contiene a un número no real, así que no es $\mathbb{Q}(\sqrt[4]{2}) \subseteq \mathbb{R}$, y falla la condición 2 de la caracterización.
+
 ## Cuerpos fijos
 
 >[!definicion] Definición

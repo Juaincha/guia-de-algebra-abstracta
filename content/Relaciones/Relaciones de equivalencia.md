@@ -1,6 +1,8 @@
 ---
 description: Qué es una relación de equivalencia (reflexiva, simétrica y transitiva), con la igualdad, la semejanza de triángulos y la congruencia módulo n como ejemplos.
 ---
+Muchas veces dos objetos distintos "dan lo mismo" para lo que nos interesa. Dos fracciones como $\frac{1}{2}$ y $\frac{2}{4}$ se escriben distinto pero valen lo mismo; dos horas que se diferencian en $24$ horas marcan lo mismo en el reloj; dos triángulos de distinto tamaño pero con los mismos ángulos tienen la misma forma. Una relación de equivalencia es la manera precisa de decir "dan lo mismo", y pide justamente las tres propiedades que esperamos de esa frase: todo da lo mismo que sí mismo, si $a$ da lo mismo que $b$ entonces $b$ da lo mismo que $a$, y si $a$ da lo mismo que $b$ y $b$ que $c$, entonces $a$ da lo mismo que $c$. En este artículo vemos la definición, ejemplos y no-ejemplos. En la guía aparecen en todas partes: los enteros módulo $n$, las clases laterales de un subgrupo y los grupos cociente se construyen agrupando elementos que son equivalentes.
+
 ## Definición
 
 >[!definicion] Relación de equivalencia
@@ -33,6 +35,9 @@ Para entender una definición ayuda ver qué pasa cuando falla cada una de sus c
 - **"$a \leq b$"** es reflexiva y transitiva, pero no simétrica: $1 \leq 2$ y no $2 \leq 1$. Las relaciones así son las [[Relaciones de orden]].
 - **"$|a-b| \leq 1$"**, es decir, "están a distancia a lo más $1$", es reflexiva y simétrica, pero no transitiva: $0$ está cerca de $1$ y $1$ está cerca de $2$, pero $0$ no está cerca de $2$. Las relaciones así son las [[Relaciones de tolerancia]].
 - **"$a<b$"** no es reflexiva, porque ningún número es menor que sí mismo.
+- **"$ab>0$"**, es decir, "$a$ y $b$ son distintos de $0$ y tienen el mismo signo", es simétrica, porque $ab=ba$, y transitiva: si $ab>0$ y $bc>0$, entonces $a$ y $c$ tienen los dos el signo de $b$, así que $ac>0$. Pero no es reflexiva, porque $0·0=0$ no es mayor que $0$.
+
+El último ejemplo desarma un error frecuente. Parece que la reflexividad se deduce de las otras dos: "si $a \sim b$, por simetría $b \sim a$, y por transitividad $a \sim a$". El argumento es correcto, pero solo sirve para los $a$ que están relacionados con **algún** $b$. En el ejemplo, el $0$ no está relacionado con nadie, y por eso el argumento no se puede empezar. La reflexividad es una condición aparte, y hay que verificarla.
 
 Las tres condiciones juntas son las que permiten agrupar los elementos en bloques que no se mezclan, como se ve en [[Particiones]].
 
@@ -88,6 +93,20 @@ Hay muchas otras relaciones de equivalencia. ¡Aquí te dejamos algunas para que
 
 >[!ejercicio] Ejercicio
 >Demostrar que la paridad es una relación de equivalencia. Es decir, si para todo $a,b \in \mathbb{Z}$ definimos $a \sim b \iff$ ($a$ es par y $b$ es par) o ($a$ es impar y $b$ es impar), entonces $\sim$ es una relación de equivalencia.
+>>[!demostracion]- Solución
+>> Sean $a,b,c \in \mathbb{Z}$. Todo entero es par o impar, pero no ambas cosas.
+>> 1. Si $a$ es par, "$a$ es par y $a$ es par" es verdadera; si es impar, lo es "$a$ es impar y $a$ es impar". En los dos casos $a \sim a$.
+>> 2. Si $a \sim b$, entonces ($a$ y $b$ son pares) o ($a$ y $b$ son impares). Por la conmutatividad de "y", eso es ($b$ y $a$ son pares) o ($b$ y $a$ son impares), es decir, $b \sim a$.
+>> 3. Supongamos $a \sim b$ y $b \sim c$. Si $b$ es par, de $a \sim b$ se obtiene que $a$ es par, porque si $a$ fuera impar, $b$ también tendría que serlo; del mismo modo, de $b \sim c$ se obtiene que $c$ es par. Luego $a$ y $c$ son pares, y $a \sim c$. Si $b$ es impar, el mismo argumento da que $a$ y $c$ son impares, y $a \sim c$.
+>>
+>> Otra forma de verlo: $a \sim b$ si y solo si $a \equiv b \pmod 2$, y la congruencia módulo $2$ es de equivalencia por el último teorema.
 
 >[!ejercicio] Ejercicio
 >Demostrar que la relación $\sim$ en $\mathbb{R}^2$, definida para todo par de puntos $P=(p_1,p_2)$, $Q=(q_1,q_2)$ por $P \sim Q \iff \sqrt{p_1^2+p_2^2}= \sqrt{q_1^2+q_2^2}$, es una relación de equivalencia. Pista: $P \sim Q$ significa que $P$ y $Q$ están a la misma distancia del origen.
+>>[!demostracion]- Solución
+>> Para cada punto $P=(p_1,p_2)$ sea $d(P)=\sqrt{p_1^2+p_2^2}$, su distancia al origen. Por definición, $P \sim Q$ si y solo si $d(P)=d(Q)$. Como la igualdad de números reales es reflexiva, simétrica y transitiva, por el primer teorema:
+>> 1. $d(P)=d(P)$, así que $P \sim P$.
+>> 2. Si $d(P)=d(Q)$, entonces $d(Q)=d(P)$, así que $P \sim Q$ implica $Q \sim P$.
+>> 3. Si $d(P)=d(Q)$ y $d(Q)=d(R)$, entonces $d(P)=d(R)$, así que $P \sim Q$ y $Q \sim R$ implican $P \sim R$.
+>>
+>> Es el mismo argumento de la semejanza de triángulos: siempre que $a \sim b$ se define como "$a$ y $b$ tienen el mismo valor de algo", la relación hereda las tres propiedades de la igualdad. Las clases de equivalencia son las circunferencias centradas en el origen, más el origen solo.

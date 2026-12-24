@@ -7,13 +7,21 @@ Sea $D$ un dominio de integridad, como en [[Dominios de integridad y cuerpos]].
 
 ## La construcción
 
+Antes de la definición conviene entender de dónde sale la regla. Una fracción se escribe con dos enteros, pero muchas parejas distintas representan el mismo número: $\frac{1}{2}$, $\frac{2}{4}$ y $\frac{-3}{-6}$ son lo mismo. Si ya supiéramos dividir, diríamos que $\frac{a}{b}=\frac{c}{d}$ cuando $a·b^{-1}=c·d^{-1}$. Pero en $D$ no hay inversos, así que multiplicamos esa igualdad por $bd$ para quitarlos, y queda $ad=bc$, una condición que solo usa la multiplicación de $D$. La idea es entonces tomar todos los pares $(a,b)$ y declarar iguales a los que cumplen esa condición, es decir, formar las clases de una [[Relaciones de equivalencia|relación de equivalencia]].
+
+La figura muestra el caso $D=\mathbb{Z}$, dibujando el par $(a,b)$ en el punto de coordenadas $(b,a)$. La condición $ad=bc$ dice que $(b,a)$ y $(d,c)$ están en una misma recta que pasa por el origen, así que cada fracción es una recta, y su pendiente $\frac{a}{b}$ es justamente el número racional que representa.
+
+![[anillos-fracciones-como-rectas.svg|Una cuadrícula de puntos con coordenadas enteras b, horizontal, y a, vertical; el eje vertical está punteado porque ahí b es cero; varias rectas de colores pasan por el origen y por los puntos que representan la misma fracción, con las etiquetas un medio, uno, cero y menos dos|440]]
+
+*Cada par $(a,b)$ con $b \neq 0$ es un punto. Los pares equivalentes caen en la misma recta por el origen: en azul los de $\frac{1}{2}$, como $(1,2)$, $(2,4)$ y $(-2,-4)$; en verde los de $1$; en morado los de $-2$; en naranjo, sobre el eje horizontal, los de $0$. El eje vertical, punteado, no tiene fracciones, porque ahí el denominador es $0$.*
+
 >[!definicion] Definición
 > En el conjunto de los pares $(a,b)$ con $a,b \in D$ y $b \neq 0$, definimos $(a,b) \sim (c,d)$ si $ad=bc$. La clase de $(a,b)$ se escribe $\frac{a}{b}$, y el conjunto de las clases es el **cuerpo de fracciones** $\mathrm{Frac}(D)$, con las operaciones
 > $$
 > \frac{a}{b}+\frac{c}{d}=\frac{ad+bc}{bd}, \qquad \frac{a}{b}·\frac{c}{d}=\frac{ac}{bd}.
 > $$
 
-Hay tres cosas que comprobar, y en todas se usa que $D$ no tiene divisores de cero.
+Las fórmulas de las operaciones son las de la escuela: para sumar se pasa a un denominador común $bd$. En el enunciado aparece la palabra **homomorfismo**: una función $\varphi$ entre anillos que respeta la suma, el producto y el uno, es decir, $\varphi(a+b)=\varphi(a)+\varphi(b)$, $\varphi(ab)=\varphi(a)\varphi(b)$ y $\varphi(1)=1$. Se estudian con detalle en [[Homomorfismos de anillos]]; aquí basta esa definición. Hay varias cosas que comprobar, y en casi todas se usa que $D$ no tiene divisores de cero. Que las operaciones estén **bien definidas** quiere decir que el resultado no depende de qué par se elija para representar cada fracción: si en vez de $\frac{1}{2}$ escribimos $\frac{2}{4}$, la suma tiene que dar la misma fracción, aunque la escribamos con otro par.
 
 >[!general] El cuerpo de fracciones
 >>[!teorema] Teorema
@@ -24,7 +32,11 @@ Hay tres cosas que comprobar, y en todas se usa que $D$ no tiene divisores de ce
 >>
 >> **Las operaciones.** Los denominadores $bd$ no son $0$, porque $D$ es un dominio. Si $\frac{a}{b}=\frac{a'}{b'}$, es decir, $ab'=a'b$, entonces $(ad+bc)b'd=(a'd+b'c)bd$, porque al desarrollar los dos lados dan $ab'd^2+bb'cd$ y $a'bd^2+bb'cd$, que son iguales. Así la suma no depende del representante de la primera fracción, y por simetría tampoco del de la segunda. Lo mismo pasa con el producto: $ac·b'd=a'c·bd$.
 >>
->> **Es un cuerpo.** Los axiomas de anillo conmutativo salen de los de $D$ con las mismas cuentas que para $\mathbb{Q}$, con neutros $\frac{0}{1}$ y $\frac{1}{1}$. Si $\frac{a}{b} \neq 0$, entonces $a \neq 0$, y $\frac{b}{a}$ es su inverso, porque $\frac{a}{b}·\frac{b}{a}=\frac{ab}{ab}=\frac{1}{1}$.
+>> **Es un cuerpo.** Una herramienta útil es que se puede **simplificar**: si $c \neq 0$, entonces $\frac{ac}{bc}=\frac{a}{b}$, porque $(ac)·b=(bc)·a$. Los axiomas de anillo conmutativo salen de los de $D$, con neutros $\frac{0}{1}$ y $\frac{1}{1}$. Por ejemplo, para la distributividad,
+>> $$
+>> \frac{a}{b}·\frac{c}{d}+\frac{a}{b}·\frac{e}{f}=\frac{ac}{bd}+\frac{ae}{bf}=\frac{acbf+bdae}{b^2df}=\frac{b·a(cf+de)}{b·bdf}=\frac{a(cf+de)}{bdf}=\frac{a}{b}·\left(\frac{c}{d}+\frac{e}{f}\right),
+>> $$
+>> donde en el penúltimo paso simplificamos por $b \neq 0$. La conmutatividad de las dos operaciones es inmediata de las fórmulas, porque $D$ es conmutativo, y la asociatividad sale igual, desarrollando los dos lados: por ejemplo, ambas formas de sumar tres fracciones dan $\frac{adf+bcf+bde}{bdf}$. El inverso aditivo de $\frac{a}{b}$ es $\frac{-a}{b}$, porque $\frac{a}{b}+\frac{-a}{b}=\frac{ab-ba}{b^2}=\frac{0}{b^2}$, y $\frac{0}{b^2}=\frac{0}{1}$ porque $0·1=b^2·0$. Además $\frac{1}{1} \neq \frac{0}{1}$, porque $1·1 \neq 1·0$. Por último, si $\frac{a}{b} \neq \frac{0}{1}$, entonces $a \neq 0$, y $\frac{b}{a}$ es su inverso, porque $\frac{a}{b}·\frac{b}{a}=\frac{ab}{ab}=\frac{1}{1}$, simplificando por $ab \neq 0$.
 >>
 >> **La inclusión.** $\frac{a}{1}+\frac{c}{1}=\frac{a+c}{1}$ y $\frac{a}{1}·\frac{c}{1}=\frac{ac}{1}$, y si $\frac{a}{1}=\frac{0}{1}$, entonces $a·1=0·1$, así que $a=0$.
 
@@ -37,7 +49,11 @@ Identificamos cada $a \in D$ con $\frac{a}{1}$, de modo que $D \subseteq \mathrm
 >> Sea $\iota: D \to K$ un homomorfismo inyectivo de $D$ en un cuerpo $K$. Entonces existe un único homomorfismo $\bar{\iota}: \mathrm{Frac}(D) \to K$ que extiende a $\iota$, dado por $\bar{\iota}\left(\frac{a}{b}\right)=\iota(a)\iota(b)^{-1}$.
 >
 >>[!demostracion] Demostración
->> Como $\iota$ es inyectivo, $\iota(b) \neq 0$ para $b \neq 0$, así que $\iota(b)^{-1}$ existe en $K$. La fórmula está bien definida: si $ad=bc$, entonces $\iota(a)\iota(d)=\iota(b)\iota(c)$, y dividiendo por $\iota(b)\iota(d)$, $\iota(a)\iota(b)^{-1}=\iota(c)\iota(d)^{-1}$. Respeta las operaciones por las mismas cuentas con fracciones en $K$. Es única porque un homomorfismo de cuerpos que extiende a $\iota$ tiene que mandar $\frac{a}{b}=a·b^{-1}$ en $\iota(a)\iota(b)^{-1}$.
+>> Como $\iota$ es inyectivo, $\iota(b) \neq 0$ para $b \neq 0$, así que $\iota(b)^{-1}$ existe en $K$. La fórmula está bien definida: si $ad=bc$, entonces $\iota(a)\iota(d)=\iota(b)\iota(c)$, y dividiendo por $\iota(b)\iota(d)$, $\iota(a)\iota(b)^{-1}=\iota(c)\iota(d)^{-1}$. Respeta las operaciones porque en el cuerpo $K$ valen las reglas usuales de las fracciones. Por ejemplo, para la suma, escribiendo $x=\iota(a)$, $y=\iota(b)$, $z=\iota(c)$ y $w=\iota(d)$,
+>> $$
+>> \bar{\iota}\left(\frac{a}{b}+\frac{c}{d}\right)=\iota(ad+bc)\,\iota(bd)^{-1}=(xw+yz)(yw)^{-1}=xy^{-1}+zw^{-1}=\bar{\iota}\left(\frac{a}{b}\right)+\bar{\iota}\left(\frac{c}{d}\right),
+>> $$
+>> donde usamos que $(yw)^{-1}=y^{-1}w^{-1}$ en $K$. El producto es más directo: $\iota(ac)\iota(bd)^{-1}=xz·y^{-1}w^{-1}=(xy^{-1})(zw^{-1})$. Además, $\bar{\iota}\left(\frac{1}{1}\right)=1$. Es única porque un homomorfismo de cuerpos que extiende a $\iota$ tiene que mandar $\frac{a}{b}=a·b^{-1}$ en $\iota(a)\iota(b)^{-1}$.
 
 En palabras: el cuerpo de fracciones es el cuerpo más pequeño que contiene a $D$. Todo cuerpo $K$ que contiene una copia de $D$ contiene una copia de $\mathrm{Frac}(D)$, formada por los cocientes de elementos de esa copia.
 
@@ -63,4 +79,4 @@ En palabras: el cuerpo de fracciones es el cuerpo más pequeño que contiene a $
 >[!ejercicio] Ejercicio
 > Demuestra que todo cuerpo $K$ de característica $0$ contiene una copia de $\mathbb{Q}$.
 >>[!demostracion]- Solución
->> Por [[Característica y cuerpo primo]], el homomorfismo $\mathbb{Z} \to K$, $n \mapsto n·1$, es inyectivo si la característica es $0$. Por la propiedad universal, se extiende a un homomorfismo inyectivo $\mathbb{Q}=\mathrm{Frac}(\mathbb{Z}) \to K$, porque todo homomorfismo de cuerpos es inyectivo.
+>> Por [[Característica y cuerpo primo]], el homomorfismo $\mathbb{Z} \to K$, $n \mapsto n·1$, es inyectivo si la característica es $0$. Por la propiedad universal, se extiende a un homomorfismo $\mathbb{Q}=\mathrm{Frac}(\mathbb{Z}) \to K$, que es inyectivo porque todo homomorfismo que sale de un cuerpo hacia un anillo no nulo es inyectivo, como se ve en un ejercicio de [[Homomorfismos de anillos]].

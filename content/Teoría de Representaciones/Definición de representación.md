@@ -40,6 +40,14 @@ Dos representaciones pueden ser la misma escrita en bases distintas.
 >[!definicion] Definición
 > Dos representaciones $\rho: G \to GL(V)$ y $\sigma: G \to GL(W)$ son **equivalentes** si existe una función lineal biyectiva $T: V \to W$ con $T\rho(g)=\sigma(g)T$ para todo $g \in G$. En matrices, $\sigma(g)=P\rho(g)P^{-1}$ con la misma $P$ invertible para todos los $g$.
 
+La condición $T\rho(g)=\sigma(g)T$ dice que da lo mismo actuar con $g$ y después traducir con $T$, o traducir primero y actuar después. Si $T$ es biyectiva, $T$ es un "diccionario" entre $V$ y $W$ que respeta la acción, y las dos representaciones son la misma salvo el nombre de los vectores.
+
+**Ejemplo.** Sea $\mathbb{Z}_2=\{0,1\}$. La representación $\rho$ en $\mathbb{C}^2$ que intercambia las coordenadas, $\rho(1)(x,y)=(y,x)$, y la representación $\sigma$ con $\sigma(1)(x,y)=(x,-y)$ se ven distintas, pero son equivalentes. Sea $T(x,y)=(x+y,\,x-y)$, que es biyectiva. Entonces
+$$
+T\rho(1)(x,y)=T(y,x)=(x+y,\,y-x), \qquad \sigma(1)T(x,y)=\sigma(1)(x+y,\,x-y)=(x+y,\,y-x),
+$$
+y para $0$ ambas funciones son la identidad. Lo que hace $T$ es escribir los vectores en la base $(1,1)$, $(1,-1)$, en la que el intercambio fija al primero y le cambia el signo al segundo. En cambio, la representación trivial y la de $\rho(1)=-1$, ambas de grado $1$, no son equivalentes: en grado $1$, $T$ es un número distinto de $0$ y $T\rho(g)T^{-1}=\rho(g)$, así que dos representaciones de grado $1$ son equivalentes solo si son iguales.
+
 Una función lineal $T$ con $T\rho(g)=\sigma(g)T$ para todo $g$, biyectiva o no, se llama un **homomorfismo de representaciones**: conmuta con la acción del grupo.
 
 **Representaciones y módulos.** Una representación es lo mismo que un módulo sobre el anillo del grupo. El **álgebra del grupo** $\mathbb{C}[G]$ es el espacio con base $\{g \mid g \in G\}$, con el producto que extiende al de $G$ usando la distributividad. Por ejemplo, en $\mathbb{C}[\mathbb{Z}_2]$, con $\mathbb{Z}_2=\{e,g\}$ y $g^2=e$, se tiene $(e+g)(e-g)=e-g+g-g^2=0$: este anillo tiene divisores de cero, aunque $\mathbb{C}$ no los tiene. Si $V$ es una representación, $V$ es un $\mathbb{C}[G]$-módulo con $\left(\sum a_gg\right)·v=\sum a_g\,\rho(g)(v)$, y al revés. Así, las representaciones son un caso de [[Definición de módulo]], aunque $\mathbb{C}[G]$ no es conmutativo si $G$ no es abeliano.

@@ -18,7 +18,11 @@ En [[Grupos de orden pequeño]] definimos el grupo de los cuaterniones $Q_8$ con
 $$
 \mathbf{1}=\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix},\quad I=\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix},\quad J=\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix},\quad K=\begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix},
 $$
-que cumplen $I^2=J^2=K^2=-\mathbf{1}$, $IJ=K$, $JK=I$, $KI=J$, y $JI=-K$, $KJ=-I$, $IK=-J$. Ahora tomamos todas sus combinaciones con coeficientes reales.
+que cumplen $I^2=J^2=K^2=-\mathbf{1}$, $IJ=K$, $JK=I$, $KI=J$, y $JI=-K$, $KJ=-I$, $IK=-J$. Cada una de estas reglas es una multiplicación de matrices de $2 \times 2$; por ejemplo,
+$$
+IJ=\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}=\begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix}=K, \qquad JI=\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}=\begin{pmatrix} 0 & -i \\ -i & 0 \end{pmatrix}=-K.
+$$
+Ahora tomamos todas sus combinaciones con coeficientes reales.
 
 >[!definicion] Definición
 > Los **cuaterniones** son el conjunto $\mathbb{H}=\{a\mathbf{1}+bI+cJ+dK \mid a,b,c,d \in \mathbb{R}\}$, con la suma y el producto de matrices.

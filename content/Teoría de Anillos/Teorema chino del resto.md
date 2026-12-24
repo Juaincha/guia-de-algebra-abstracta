@@ -47,6 +47,19 @@ En el lenguaje de anillos, $e_1=[v·n]_{mn}$ y $e_2=[u·m]_{mn}$ son los element
 
 **Ejemplo.** Busquemos $x$ con $x \equiv 2 \pmod 3$ y $x \equiv 3 \pmod 5$. Primero hay que encontrar $u$ y $v$ con $3u+5v=1$. Con números chicos basta probar: los múltiplos de $3$ son $3,6,9,\dots$, y $6$ es uno más que $5$, así que $2·3+(-1)·5=1$, con $u=2$ y $v=-1$. Con números grandes se usa el algoritmo de Euclides, que se explica en [[Dominios euclidianos]]. Luego $x=3·2·3+2·(-1)·5=18-10=8$. Efectivamente, $8=2·3+2$ y $8=1·5+3$, y en la figura, $8$ está en la fila $2$ y la columna $3$. Las demás soluciones son $8+15k$.
 
+## Más de dos congruencias
+
+El problema original del *Sunzi Suanjing* pide un número que deja resto $2$ al dividir por $3$, resto $3$ al dividir por $5$ y resto $2$ al dividir por $7$. Son tres congruencias, y se resuelven de a dos. Por el ejemplo anterior, las dos primeras equivalen a $x \equiv 8 \pmod{15}$, es decir, $x=8+15k$. Como $\mathrm{mcd}(15,7)=1$, podemos aplicar el teorema otra vez, ahora con $15$ y $7$: buscamos $k$ con $8+15k \equiv 2 \pmod 7$. Como $15=2·7+1 \equiv 1$ y $8 \equiv 1$, esto es $1+k \equiv 2$, así que $k \equiv 1 \pmod 7$. Luego $x=8+15=23$, y las soluciones son $23+105k$. Efectivamente, $23=7·3+2=4·5+3=3·7+2$.
+
+En general, el mismo argumento da el teorema para varios módulos.
+
+>[!general] Teorema chino del resto para varios módulos
+>>[!teorema] Teorema
+>> Sean $n_1,\dots,n_r \in \mathbb{N}$ con $\mathrm{mcd}(n_i,n_j)=1$ para todo $i \neq j$, y sea $n=n_1 \cdots n_r$. Luego $\mathbb{Z}_n \cong \mathbb{Z}_{n_1} \times \cdots \times \mathbb{Z}_{n_r}$ como anillos, mediante $[a]_n \mapsto ([a]_{n_1},\dots,[a]_{n_r})$.
+>
+>>[!demostracion] Demostración
+>> Por inducción sobre $r$. Para $r=1$ no hay nada que demostrar. Sea $r \geq 2$ y sea $m=n_1 \cdots n_{r-1}$. Primero, $\mathrm{mcd}(m,n_r)=1$: si un primo $p$ dividiera a $m$ y a $n_r$, por el **lema de Euclides** de [[Grupos cíclicos]] dividiría a algún $n_i$ con $i<r$, y entonces $p$ dividiría a $n_i$ y a $n_r$, que son coprimos. Por el **teorema chino del resto**, $\mathbb{Z}_n \cong \mathbb{Z}_m \times \mathbb{Z}_{n_r}$, mediante $[a]_n \mapsto ([a]_m,[a]_{n_r})$. Por la hipótesis de inducción, $\mathbb{Z}_m \cong \mathbb{Z}_{n_1} \times \cdots \times \mathbb{Z}_{n_{r-1}}$, mediante $[a]_m \mapsto ([a]_{n_1},\dots,[a]_{n_{r-1}})$. Combinando los dos isomorfismos, que actúan componente a componente, se obtiene el isomorfismo del enunciado.
+
 ## Las unidades
 
 Un isomorfismo de anillos manda unidades en unidades, y en un producto, $(a,b)$ es una unidad si y solo si $a$ y $b$ lo son, porque $(a,b)·(c,d)=(1,1)$ significa $a·c=1$ y $b·d=1$. Por lo tanto:
@@ -58,7 +71,7 @@ Un isomorfismo de anillos manda unidades en unidades, y en un producto, $(a,b)$ 
 >>[!demostracion] Demostración
 >> Sea $\varphi$ el isomorfismo del **teorema chino del resto**. Si $u$ es una unidad con inverso $v$, entonces $\varphi(u)·\varphi(v)=\varphi(1)=(1,1)$, así que $\varphi(u)$ es una unidad, y lo mismo para $\varphi^{-1}$. Luego $\varphi$ se restringe a una biyección entre $\mathbb{Z}_{mn}^\times$ y las unidades de $\mathbb{Z}_m \times \mathbb{Z}_n$, que respeta la multiplicación. Por lo anterior, las unidades del producto son $\mathbb{Z}_m^\times \times \mathbb{Z}_n^\times$.
 
-Por ejemplo, $\mathbb{Z}_3$ tiene $2$ unidades y $\mathbb{Z}_5$ tiene $4$, así que $\mathbb{Z}_{15}$ tiene $8$: son $1,2,4,7,8,11,13,14$, los números entre $1$ y $14$ coprimos con $15$.
+Por ejemplo, $\mathbb{Z}_3$ tiene $2$ unidades y $\mathbb{Z}_5$ tiene $4$, así que $\mathbb{Z}_{15}$ tiene $8$: son $1,2,4,7,8,11,13,14$, los números entre $1$ y $14$ coprimos con $15$. Con la **función $\varphi$ de Euler** de [[Teoremas de Fermat y Euler]], que cuenta las unidades de $\mathbb{Z}_n$, el teorema dice que $\varphi(mn)=\varphi(m)\varphi(n)$ cuando $\mathrm{mcd}(m,n)=1$. Por ejemplo, $\varphi(15)=\varphi(3)\varphi(5)=2·4=8$.
 
 ## Ejercicios
 

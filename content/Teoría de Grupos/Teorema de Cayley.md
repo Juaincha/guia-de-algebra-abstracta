@@ -68,7 +68,7 @@ Si $G$ tiene $n$ elementos, $S_G$ es "el mismo" grupo que $S_n$: basta numerar l
 >>
 >> Por el **teorema de Cayley**, $G \cong H$ para algún $H \leq S_G$. Componiendo con $\Phi$, $G \cong \Phi(H)$, y $\Phi(H)=\mathrm{Im}\,(\Phi \circ \lambda) \leq S_n$. Por lo tanto $G$ es isomorfo a un subgrupo de $S_n$.
 
-El teorema es importante en la teoría, pero no es muy eficiente: $S_n$ tiene $n!$ elementos, muchísimos más que $G$. Por ejemplo, $\mathbb{Z}_6$ queda dentro de $S_6$, que tiene $720$ elementos, aunque en realidad ya cabe dentro de $S_5$, que tiene $120$: el ciclo $(12)(345)$ tiene orden $6$ y genera una copia de $\mathbb{Z}_6$.
+El teorema es importante en la teoría, pero no es muy eficiente: $S_n$ tiene $n!$ elementos, muchísimos más que $G$. Por ejemplo, $\mathbb{Z}_6$ queda dentro de $S_6$, que tiene $720$ elementos, aunque en realidad ya cabe dentro de $S_5$, que tiene $120$: la permutación $\sigma=(12)(345)$ tiene orden $6$ y genera una copia de $\mathbb{Z}_6$. En efecto, $(12)$ y $(345)$ no comparten elementos, así que conmutan, y $\sigma^k=(12)^k(345)^k$. El primer factor mueve solo el $1$ y el $2$, y el segundo solo el $3$, el $4$ y el $5$, así que $\sigma^k=\mathrm{id}$ si y solo si $(12)^k=\mathrm{id}$ y $(345)^k=\mathrm{id}$, es decir, si $2 \mid k$ y $3 \mid k$. El menor $k$ natural que cumple ambas cosas es $6$.
 
 ## Ejercicios
 

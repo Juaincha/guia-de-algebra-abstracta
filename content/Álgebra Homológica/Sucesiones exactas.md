@@ -22,6 +22,14 @@ El módulo $0$, con un solo elemento, aparece mucho en los extremos. Hay un úni
 - $0 \to A \xrightarrow{f} B$ es exacta si y solo si $\ker f=\{0\}$, es decir, si $f$ es **inyectivo**.
 - $B \xrightarrow{g} C \to 0$ es exacta si y solo si $\mathrm{Im}\,g=C$, es decir, si $g$ es **sobreyectivo**.
 
+Juntando los dos, $0 \to A \xrightarrow{f} B \to 0$ es exacta si y solo si $f$ es un **isomorfismo**, y $0 \to A \to 0$ es exacta si y solo si $A=0$. Así, una frase como "$f$ es inyectivo y $g$ es sobreyectivo" se puede escribir como una sola sucesión exacta, y por eso este lenguaje se usa tanto: muchas condiciones distintas quedan como un solo tipo de enunciado.
+
+**Un no-ejemplo.** La sucesión
+$$
+\mathbb{Z} \xrightarrow{\ \cdot 2\ } \mathbb{Z} \xrightarrow{\ \pi\ } \mathbb{Z}_4,
+$$
+con $\pi$ la reducción módulo $4$, **no** es exacta en el $\mathbb{Z}$ del medio. La imagen de la primera flecha es $2\mathbb{Z}$ y el núcleo de la segunda es $4\mathbb{Z}$. Una de las dos inclusiones se cumple, $4\mathbb{Z} \subseteq 2\mathbb{Z}$: todo lo que se anula en $\mathbb{Z}_4$ viene de la primera flecha. La otra falla: $2$ está en la imagen de multiplicar por $2$, y $\pi(2)=2 \neq 0$, así que ni siquiera se cumple $\pi \circ (\cdot 2)=0$. Para arreglarla hay que cambiar una de las dos flechas: con la reducción módulo $2$ en vez de módulo $4$, o con la multiplicación por $4$ en vez de por $2$, la sucesión sí es exacta.
+
 ## Sucesiones exactas cortas
 
 >[!definicion] Definición

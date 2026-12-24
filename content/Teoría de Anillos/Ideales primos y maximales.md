@@ -46,6 +46,8 @@ Como **todo cuerpo es un dominio**, de [[Dominios de integridad y cuerpos]], se 
 >>[!demostracion] Demostración
 >> Por **ideales maximales y cuerpos**, $R/M$ es un cuerpo, así que es un dominio de integridad. Por **ideales primos y dominios**, $M$ es primo.
 
+Antes de ver el recíproco, un ejemplo de un ideal que no es primo fuera de los enteros. En $\mathbb{R}[x]$, el ideal $\langle x^2 \rangle$ de los múltiplos de $x^2$ no es primo: $x·x=x^2$ está en el ideal, pero $x$ no, porque un múltiplo $q·x^2$ distinto de $0$ tiene grado al menos $2$. En el cociente se ve el mismo fenómeno: la clase de $x$ no es $0$, pero su cuadrado sí, así que es un divisor de cero de $\mathbb{R}[x]/\langle x^2 \rangle$.
+
 El recíproco es falso. En $\mathbb{Z}$, el ideal $\{0\}$ es primo, porque $a·b=0$ implica $a=0$ o $b=0$, pero no es maximal, porque $\{0\} \subsetneq 2\mathbb{Z} \subsetneq \mathbb{Z}$. En términos de cocientes, $\mathbb{Z}/\{0\}$ es una copia de $\mathbb{Z}$, que es un dominio pero no un cuerpo.
 
 ## Los ideales primos y maximales de Z
@@ -65,7 +67,7 @@ En $\mathbb{Z}_n$, por **todo dominio finito es un cuerpo**, todo cociente que s
 
 *Los ideales maximales de $\mathbb{Z}_{12}$ son los que están justo debajo de $\mathbb{Z}_{12}$: $\langle [2] \rangle$ y $\langle [3] \rangle$, en naranjo, uno por cada primo que divide a $12$.*
 
-Sus cocientes son $\mathbb{Z}_{12}/\langle [2] \rangle \cong \mathbb{Z}_2$ y $\mathbb{Z}_{12}/\langle [3] \rangle \cong \mathbb{Z}_3$, que son cuerpos. En cambio, $\langle [4] \rangle$ no es primo, porque $[2]·[2]=[4] \in \langle [4] \rangle$ y $[2] \notin \langle [4] \rangle$, y su cociente es $\mathbb{Z}_4$, que tiene el divisor de cero $[2]$. En general, los ideales maximales de $\mathbb{Z}_n$ son los $\langle [p] \rangle$ con $p$ primo que divide a $n$.
+Sus cocientes son $\mathbb{Z}_{12}/\langle [2] \rangle \cong \mathbb{Z}_2$ y $\mathbb{Z}_{12}/\langle [3] \rangle \cong \mathbb{Z}_3$, que son cuerpos. En cambio, $\langle [4] \rangle$ no es primo, porque $[2]·[2]=[4] \in \langle [4] \rangle$ y $[2] \notin \langle [4] \rangle$, y su cociente es $\mathbb{Z}_4$, que tiene el divisor de cero $[2]$. En general, los ideales maximales de $\mathbb{Z}_n$ son los $\langle [p] \rangle$ con $p$ primo que divide a $n$. Para verlo, recordemos de [[Subanillos e ideales]] que todo ideal de $\mathbb{Z}_n$ es $\langle [d] \rangle$ con $d$ un divisor positivo de $n$. Para un tal $d$, la función $\psi: \mathbb{Z}_n \to \mathbb{Z}_d$, $\psi([k]_n)=[k]_d$, está bien definida, porque si $[k]_n=[k']_n$, entonces $n \mid k-k'$, y como $d \mid n$, también $d \mid k-k'$. Respeta la suma, el producto y el uno, porque en ambos lados se opera con representantes, y es sobreyectiva. Su núcleo son las $[k]_n$ con $d \mid k$, es decir, $\langle [d] \rangle$. Por el **primer teorema de isomorfía para anillos** de [[Homomorfismos de anillos]], $\mathbb{Z}_n/\langle [d] \rangle \cong \mathbb{Z}_d$. Este cociente es un cuerpo si y solo si $d$ es primo, así que, por **ideales maximales y cuerpos**, $\langle [d] \rangle$ es maximal si y solo si $d$ es un primo que divide a $n$. Con $d=1$ se obtiene el ideal $\mathbb{Z}_n$, que no es propio, y con $d=n$, el ideal $\{[0]\}$, que es maximal solo si $n$ es primo.
 
 ## Ejercicios
 

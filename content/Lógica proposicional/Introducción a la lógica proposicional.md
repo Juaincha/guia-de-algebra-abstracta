@@ -72,6 +72,16 @@ La tabla de $A \Rightarrow B$ es la menos intuitiva. Pensemos en $A \Rightarrow 
 | F | V | V | V | F | F |
 | F | F | V | V | V | V |
 
+Las dos filas con $A$ falsa son las que más cuesta aceptar, pero son las que hacen funcionar las afirmaciones matemáticas. Pensemos en "si $n$ es múltiplo de $4$, entonces $n$ es par", que queremos que sea verdadera **para todo** entero $n$. Probemos con tres valores:
+
+- Con $n=8$, la hipótesis es V y la conclusión es V. Es la primera fila.
+- Con $n=6$, la hipótesis es F y la conclusión es V. Es la tercera fila.
+- Con $n=3$, la hipótesis es F y la conclusión es F. Es la cuarta fila.
+
+Si las filas tercera y cuarta dieran F, la afirmación sería falsa para $n=6$ y para $n=3$, y no podríamos decir que "todo múltiplo de $4$ es par". Lo único que nunca ocurre es la segunda fila: un múltiplo de $4$ que no sea par. Eso es exactamente lo que afirma la implicación.
+
+Notemos también que $A \Rightarrow B$ no dice que $A$ sea la causa de $B$, ni que tengan algo que ver: "si $2+2=4$, entonces $7$ es primo" es verdadera, porque ambas partes lo son. La implicación solo habla de los valores de verdad.
+
 La tabla muestra que $A \Rightarrow B \equiv \neg A \lor B$ y que $A \Leftarrow B \equiv A \lor \neg B$. La implicación recíproca $A \Leftarrow B$ es simplemente $B \Rightarrow A$. Por último, "$A$ si y solo si $B$" significa que $A$ implica $B$ y que $A$ se deduce de $B$, así que $A \Leftrightarrow B$ es $(A \Rightarrow B) \land (A \Leftarrow B)$.
 
 ## Los axiomas
@@ -127,6 +137,8 @@ Las columnas quinta y sexta son iguales, así que podemos definir la equivalenci
 
 >[!definicion] Definición
 > $A \equiv B \coloneqq (A \land B) \lor (\neg A \land \neg B)$.
+
+Si se compara con la tabla de la implicación, la columna de $A \equiv B$ es V en las filas $(\mathrm{V},\mathrm{V})$ y $(\mathrm{F},\mathrm{F})$, igual que la de $A \Leftrightarrow B$: las dos son verdaderas cuando $A$ y $B$ "van juntas". En [[Teoremas básicos de la lógica]] se demuestra, sin tablas, que $(A \equiv B) \equiv (A \Leftrightarrow B)$. Por eso en la práctica se usan casi como sinónimos.
 
 Con los axiomas y estas definiciones, todas las propiedades de la lógica proposicional se pueden demostrar con cadenas de equivalencias, sin volver a hacer tablas. Eso es lo que hacemos en [[Teoremas básicos de la lógica]].
 

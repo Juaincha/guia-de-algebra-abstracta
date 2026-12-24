@@ -17,6 +17,8 @@ Varios funtores conocidos son representables:
 
 ## El lema de Yoneda
 
+Dados dos funtores $F,G: \mathcal{C} \to \mathcal{D}$, escribimos $\mathrm{Nat}(F,G)$ para el conjunto de las [[Transformaciones naturales]] $F \Rightarrow G$. El lema responde una pregunta concreta: ¿cuántas transformaciones naturales hay de $\mathrm{Hom}(A,-)$ a otro funtor $F$, y cómo se describen?
+
 >[!general] Lema de Yoneda
 >>[!teorema] Teorema
 >> Sean $F: \mathcal{C} \to \mathbf{Set}$ un funtor y $A$ un objeto de $\mathcal{C}$. La función
@@ -39,6 +41,12 @@ Varios funtores conocidos son representables:
 >> que es la condición de naturalidad. Y $\eta_A(\mathrm{id}_A)=F(\mathrm{id}_A)(u)=u$. Luego $\Phi$ es sobreyectiva.
 
 La idea es que la identidad $\mathrm{id}_A$ es un elemento "universal" de $\mathrm{Hom}(A,A)$: toda flecha $\varphi: A \to X$ se obtiene de ella aplicando $\varphi_*$, así que basta saber a dónde va ella.
+
+**Un ejemplo: las operaciones naturales en los anillos.** Sea $U: \mathbf{Ring} \to \mathbf{Set}$ el olvido, que está representado por $\mathbb{Z}[x]$. Una transformación natural $\eta: U \Rightarrow U$ es una "operación" que en cada anillo $R$ da una función $\eta_R: R \to R$, compatible con todos los homomorfismos: $\eta_S(\varphi(a))=\varphi(\eta_R(a))$ para todo $\varphi: R \to S$. Por ejemplo, $a \mapsto a^2+3a$ es una, porque los homomorfismos respetan sumas y productos. El lema dice que no hay otras: todas son de la forma $a \mapsto p(a)$ con $p \in \mathbb{Z}[x]$. La demostración, en este caso, es la del lema. Sea $p=\eta_{\mathbb{Z}[x]}(x)$, la imagen de la variable en el anillo de polinomios. Dado $a \in R$, sea $\varphi_a: \mathbb{Z}[x] \to R$ el homomorfismo de evaluación, con $\varphi_a(x)=a$. La naturalidad para $\varphi_a$ da
+$$
+\eta_R(a)=\eta_R(\varphi_a(x))=\varphi_a\big(\eta_{\mathbb{Z}[x]}(x)\big)=\varphi_a(p)=p(a).
+$$
+Así, una operación que funciona igual en todos los anillos queda determinada por lo que hace con la variable $x$ en el anillo "más general" $\mathbb{Z}[x]$, que juega el papel de $\mathrm{id}_A$. Por eso, por ejemplo, no hay ninguna operación natural que en $\mathbb{R}$ sea $a \mapsto |a|$: tendría que ser $a \mapsto p(a)$ para un polinomio $p$, y entonces $p(a)=a$ para infinitos $a>0$ y $p(a)=-a$ para infinitos $a<0$, lo que obliga a $p=x$ y a $p=-x$ a la vez.
 
 ## Consecuencia: un objeto es sus flechas
 

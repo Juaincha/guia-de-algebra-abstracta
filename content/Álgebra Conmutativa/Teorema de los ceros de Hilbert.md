@@ -60,6 +60,12 @@ La forma fuerte se deduce de la débil con un truco de una línea, debido a Rabi
 >>
 >> Como $(yf)^k-1$ es múltiplo de $yf-1$, cambiar cada $(yf)^k$ por $1$ cambia el lado derecho en un múltiplo de $1-yf$. Así, con $G_i=\sum_kg_{ik}f^{N-k} \in A$, el polinomio $f^N-\sum_iG_if_i$ está en $A$ y es múltiplo de $1-yf$. Pero un múltiplo $q·(1-yf)$ con $q \neq 0$ tiene grado al menos $1$ en $y$, porque el coeficiente de $y$ de mayor grado es el de $q$ por $-f$, que no es $0$. Luego $f^N-\sum_iG_if_i=0$, es decir, $f^N \in J$ y $f \in \sqrt{J}$.
 
+Veamos el truco en el caso más pequeño. Sea $J=\langle x^2 \rangle \subseteq \mathbb{C}[x]$ y $f=x$, que se anula en $V(J)=\{0\}$. En $\mathbb{C}[x,y]$, el sistema $x^2=0$, $1-yx=0$ no tiene solución, y en efecto
+$$
+1=y^2·x^2+(1+yx)(1-yx),
+$$
+porque $(1+yx)(1-yx)=1-y^2x^2$. Aquí $g_1=y^2$, así que $N=2$. Multiplicando por $f^2=x^2$, el primer término queda $(yx)^2·x^2$, y cambiando $(yx)^2$ por $1$ queda $x^2=1·x^2$: la conclusión $f^2 \in J$, que en este caso ya se veía a simple vista. La $y$ solo sirvió para escribir "$f \neq 0$" como una ecuación, y al final se elimina.
+
 ## La correspondencia
 
 >[!general] Ideales radicales y conjuntos algebraicos

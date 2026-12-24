@@ -19,6 +19,12 @@ Es el cuerpo más pequeño donde $f$ se descompone en factores de grado $1$, y e
 >>[!demostracion] Demostración
 >> Sea $K_i=K(\alpha_1,\dots,\alpha_i)$, de modo que $K_0=K$, $K_n=L$ y $K_i=K_{i-1}(\alpha_i)$. Sobre $K_{i-1}$, el polinomio $f$ ya tiene las raíces $\alpha_1,\dots,\alpha_{i-1}$, así que, por el **teorema del factor**, $f=(x-\alpha_1)\cdots(x-\alpha_{i-1})·g_i$ con $g_i \in K_{i-1}[x]$ de grado $n-i+1$, y $\alpha_i$ es raíz de $g_i$. Luego el grado de $\alpha_i$ sobre $K_{i-1}$ es a lo más $n-i+1$, y por la [[Ley de la torre]], $[L:K] \leq n(n-1)\cdots 1=n!$.
 
+La cota $n!$ es la peor situación posible: en cada paso, la raíz nueva tiene el mayor grado que se le permite. Muchas veces el grado es mucho menor, porque una raíz ya agregada obliga a otras. Para $f=(x^2-2)(x^2-3)$, con las raíces en el orden $\sqrt{2},-\sqrt{2},\sqrt{3},-\sqrt{3}$, los pasos de la demostración tienen grados
+$$
+[K_1:K_0]=2, \qquad [K_2:K_1]=1, \qquad [K_3:K_2]=2, \qquad [K_4:K_3]=1,
+$$
+porque $-\sqrt{2}$ ya está en $\mathbb{Q}(\sqrt{2})$ y $-\sqrt{3}$ ya está en $\mathbb{Q}(\sqrt{2},\sqrt{3})$. El grado total es $4$, muy lejos de $4!=24$. En los ejemplos que siguen se ven los dos extremos.
+
 ## Ejemplos
 
 **$x^2-2$ sobre $\mathbb{Q}$.** Las raíces son $\pm\sqrt{2}$, y el cuerpo de descomposición es $\mathbb{Q}(\sqrt{2},-\sqrt{2})=\mathbb{Q}(\sqrt{2})$, de grado $2$.
@@ -37,7 +43,7 @@ $$
 [\mathbb{Q}(\sqrt[3]{2},\omega):\mathbb{Q}]=2·3=6=3!.
 $$
 
-**$x^p-1$ sobre $\mathbb{Q}$, con $p$ primo.** Sea $\zeta=e^{2\pi i/p}$. Las raíces de $x^p-1$ son $1,\zeta,\zeta^2,\dots,\zeta^{p-1}$, las **raíces $p$-ésimas de la unidad**: cada una cumple $(\zeta^k)^p=(\zeta^p)^k=1$, y son $p$ números distintos, repartidos en la circunferencia de radio $1$ a ángulos de $\frac{360°}{p}$, así que son todas las raíces. Por lo tanto el cuerpo de descomposición es $\mathbb{Q}(\zeta)$. Como $x^p-1=(x-1)(x^{p-1}+\cdots+x+1)$ y el segundo factor es irreducible en $\mathbb{Q}[x]$, como se ve con el **criterio de Eisenstein** en un ejercicio de [[Polinomios irreducibles]] para $p=5$ (y del mismo modo para todo $p$), el grado es $[\mathbb{Q}(\zeta):\mathbb{Q}]=p-1$.
+**$x^p-1$ sobre $\mathbb{Q}$, con $p$ primo.** Sea $\zeta=e^{2\pi i/p}$. Las raíces de $x^p-1$ son $1,\zeta,\zeta^2,\dots,\zeta^{p-1}$, las **raíces $p$-ésimas de la unidad**: cada una cumple $(\zeta^k)^p=(\zeta^p)^k=1$, y son $p$ números distintos, repartidos en la circunferencia de radio $1$ a ángulos de $\frac{360°}{p}$, así que son todas las raíces. Por lo tanto el cuerpo de descomposición es $\mathbb{Q}(\zeta)$. Como $x^p-1=(x-1)(x^{p-1}+\cdots+x+1)$ y el segundo factor es irreducible en $\mathbb{Q}[x]$, como se ve con el **criterio de Eisenstein** en un ejercicio de [[Polinomios irreducibles]] para $p=5$, y para todo $p$ en **el ciclotómico de un primo es irreducible**, de [[Extensiones ciclotómicas]], el grado es $[\mathbb{Q}(\zeta):\mathbb{Q}]=p-1$.
 
 ## Raíces simples
 

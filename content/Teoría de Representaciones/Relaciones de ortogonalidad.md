@@ -22,6 +22,8 @@ $$
 
 En $\mathbb{Z}_3$, con $\omega=e^{2\pi i/3}$, el carácter trivial $(1,1,1)$ y el carácter $(1,\omega,\omega^2)$ dan $\frac{1}{3}(1+\overline{\omega}+\overline{\omega^2})=0$, porque las tres raíces cúbicas de la unidad suman $0$. El teorema dice que esto no es casualidad: los caracteres irreducibles distintos siempre son perpendiculares.
 
+La idea de la demostración es el promedio de [[Subrepresentaciones y teorema de Maschke]]. Si se toma cualquier función lineal $A$ entre los espacios de dos representaciones y se la promedia sobre el grupo, se obtiene un homomorfismo de representaciones. Por el [[Lema de Schur]], entre irreducibles no equivalentes el único homomorfismo es $0$, y de una irreducible en sí misma solo hay múltiplos de la identidad. Al escribir esas dos frases entrada por entrada, aparecen sumas sobre $G$ de productos de entradas de las matrices, y sumando las de la diagonal aparecen las trazas, es decir, los caracteres.
+
 ## El teorema
 
 >[!general] Ortogonalidad de los caracteres
@@ -75,6 +77,17 @@ $$
 $$
 
 y la representación del triángulo es irreducible. El carácter de permutación vale $3,1,0$, así que su producto con el trivial es $\frac{1}{6}(3+3+0)=1$ y con el del triángulo es $\frac{1}{6}(6+0+0)=1$: contiene una vez a cada uno, como ya sabíamos.
+
+**Un ejemplo sin saber la respuesta.** $S_3$ permuta las variables de los polinomios en $x_1,x_2,x_3$, y en particular actúa en el espacio de dimensión $6$ con base $x_1^2,x_2^2,x_3^2,x_1x_2,x_1x_3,x_2x_3$, mandando cada monomio en otro monomio. Es una representación de permutación, así que su carácter cuenta los monomios fijos:
+- La identidad fija los $6$.
+- $(1\,2)$ fija $x_3^2$ y $x_1x_2$, e intercambia $x_1^2$ con $x_2^2$ y $x_1x_3$ con $x_2x_3$: vale $2$.
+- $(1\,2\,3)$ no fija ningún monomio: vale $0$.
+
+Con el carácter $(6,2,0)$, en clases de tamaños $1,3,2$,
+$$
+\langle \chi,\chi_{\mathrm{triv}} \rangle=\tfrac{1}{6}(6+6+0)=2, \qquad \langle \chi,\chi_{\mathrm{sgn}} \rangle=\tfrac{1}{6}(6-6+0)=0, \qquad \langle \chi,\chi_3 \rangle=\tfrac{1}{6}(12+0+0)=2.
+$$
+Así, el espacio es dos copias de la trivial más dos copias del triángulo, y los grados calzan: $2·1+2·2=6$. Las dos copias de la trivial se pueden tomar como las rectas generadas por $x_1^2+x_2^2+x_3^2$ y por $x_1x_2+x_1x_3+x_2x_3$, que no cambian al permutar las variables, pero el cálculo dio la cantidad de copias sin tener que encontrarlas.
 
 ## Ejercicios
 

@@ -43,6 +43,18 @@ Para $d=2$ la solución se encuentra probando, pero para $d=61$ la más pequeña
 >> |x-y\sqrt{d}|=|r_k-r_l|<\frac{1}{N}.
 >> $$
 
+Veamos el argumento con $d=2$ y $N=5$. Las partes fraccionarias de $k\sqrt{2}$, para $k=0,\dots,5$, son aproximadamente
+
+$$
+r_0=0,\quad r_1=0{,}414,\quad r_2=0{,}828,\quad r_3=0{,}243,\quad r_4=0{,}657,\quad r_5=0{,}071.
+$$
+
+Son seis números repartidos en cinco intervalos de largo $\frac{1}{5}$, y $r_0$ y $r_5$ caen en el mismo, $\left[0,\frac{1}{5}\right)$. Con $y=5-0=5$ y $x=\lfloor 5\sqrt{2} \rfloor-\lfloor 0 \rfloor=7$, se obtiene $|7-5\sqrt{2}| \approx 0{,}071<\frac{1}{5}$. De paso, $N(7+5\sqrt{2})=49-50=-1$, una norma muy pequeña.
+
+![[numeros-dirichlet-raiz-2.svg|El intervalo de 0 a 1 partido en cinco tramos de largo un quinto, con seis puntos marcados r0 a r5; r0 y r5 caen en el primer tramo, sombreado, y los otros cuatro caen cada uno en un tramo distinto|620]]
+
+*Las partes fraccionarias $r_k$ de $k\sqrt{2}$ para $k=0,\dots,5$. Como hay seis puntos y cinco tramos, dos caen en el mismo; aquí son $r_0$ y $r_5$, en naranjo, y su diferencia da la aproximación $7-5\sqrt{2}$.*
+
 Con estas aproximaciones, la norma de $x+y\sqrt{d}$ queda acotada: como $|x-y\sqrt{d}|<\frac{1}{N} \leq \frac{1}{y}$ y $x+y\sqrt{d}<2y\sqrt{d}+1$,
 
 $$
@@ -50,6 +62,8 @@ $$
 $$
 
 Además, hay infinitos pares así. Dado uno, como $\sqrt{d}$ es irracional, $|x-y\sqrt{d}|>0$, y eligiendo $N$ con $\frac{1}{N}<|x-y\sqrt{d}|$, la aproximación de Dirichlet da un par nuevo, más cercano. Todos tienen $x \geq 1$, porque $x>y\sqrt{d}-1>0$.
+
+Tenemos entonces infinitos elementos de norma pequeña, pero queremos uno de norma exactamente $1$. La estrategia es dividir: si $\alpha_1$ y $\alpha_2$ tienen la misma norma, el cociente $\frac{\alpha_1}{\alpha_2}$ tiene norma $1$, por la multiplicatividad. El problema es que el cociente puede no tener coeficientes enteros, y para eso se eligen $\alpha_1$ y $\alpha_2$ "parecidos" módulo la norma, de modo que la división sea exacta.
 
 >[!general] La ecuación de Pell tiene solución
 >>[!teorema] Teorema

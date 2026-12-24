@@ -21,6 +21,8 @@ La herramienta principal de la teoría de cuerpos es mirar un cuerpo grande como
 
 Como en un cuerpo, de los axiomas se deduce que $0v=0$ y $(-1)v=-v$: por ejemplo, $0v=(0+0)v=0v+0v$, y restando $0v$ se obtiene $0v=0$.
 
+Un **subespacio** de $V$ es un subconjunto $W \subseteq V$ que contiene al $0$ y es cerrado bajo sumas y bajo multiplicación por escalares: si $u,w \in W$ y $\lambda \in K$, entonces $u+w \in W$ y $\lambda w \in W$. Con las mismas operaciones, $W$ es un espacio vectorial sobre $K$, porque los axiomas se heredan de $V$. Por ejemplo, si $K \subseteq F \subseteq L$ son cuerpos, $F$ es un subespacio de $L$ mirado como espacio vectorial sobre $K$: la suma de dos elementos de $F$ y el producto de un elemento de $K$ por uno de $F$ quedan en $F$. Así, $\mathbb{Q}(\sqrt{2})$ es un subespacio de $\mathbb{R}$ sobre $\mathbb{Q}$.
+
 ## Combinaciones lineales y bases
 
 >[!definicion] Definición
@@ -31,6 +33,14 @@ Como en un cuerpo, de los axiomas se deduce que $0v=0$ y $(-1)v=-v$: por ejemplo
 > 4. Una **base** de $V$ es una lista de vectores linealmente independientes que generan $V$.
 
 Por ejemplo, $1$ e $i$ forman una base de $\mathbb{C}$ sobre $\mathbb{R}$: todo $z$ es $a·1+b·i$, y si $a·1+b·i=0$ con $a,b$ reales, entonces $a=b=0$.
+
+La independencia dice, en palabras, que **ningún vector de la lista sobra**: los $v_i$ son linealmente dependientes si y solo si alguno de ellos es combinación lineal de los demás. En efecto, si $\lambda_1v_1+\cdots+\lambda_nv_n=0$ con $\lambda_j \neq 0$, despejando,
+
+$$
+v_j=-\lambda_j^{-1}\sum_{i \neq j}\lambda_iv_i,
+$$
+
+y recíprocamente, si $v_j=\sum_{i \neq j}\mu_iv_i$, entonces $\sum_{i \neq j}\mu_iv_i-1·v_j=0$ es una combinación con un coeficiente $-1 \neq 0$. Aquí se usa que $\lambda_j$ tiene inverso, es decir, que $K$ es un cuerpo. Por ejemplo, en $\mathbb{R}$ sobre $\mathbb{Q}$, los números $1$, $\sqrt{2}$ y $\sqrt{8}$ son dependientes, porque $\sqrt{8}=2\sqrt{2}$, es decir, $0·1+2·\sqrt{2}-1·\sqrt{8}=0$. Sobre $\mathbb{Q}$, el vector $\sqrt{8}$ no aporta nada que $\sqrt{2}$ no tuviera.
 
 ![[cuerpos-c-como-plano.svg|El plano complejo con los vectores 1 en el eje real e i en el eje imaginario dibujados en azul, y el número 3 más 2i dibujado como la suma de 3 veces 1 y 2 veces i, en naranjo|420]]
 

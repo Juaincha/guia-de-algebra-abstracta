@@ -27,11 +27,23 @@ Los cuerpos que aparecen en la teoría de Galois se suelen generar con varios el
 >>
 >> En general, $L=K(\alpha_1,\dots,\alpha_r)$ para algunos $\alpha_i$, por ejemplo una base. Aplicando el caso anterior a $K(\alpha_1,\alpha_2)=K(\gamma_2)$, luego a $K(\gamma_2,\alpha_3)=K(\gamma_3)$, y así sucesivamente, se obtiene $L=K(\gamma_r)$.
 
+La demostración deja un criterio práctico: **$\gamma \in L$ es un elemento primitivo de $L/K$ si y solo si sus $n=[L:K]$ imágenes por los $K$-homomorfismos de $L$ en $\mathbb{C}$ son distintas.** Si son distintas, el último párrafo de la demostración da $L=K(\gamma)$. Al revés, si $L=K(\gamma)$, cada homomorfismo queda determinado por la imagen de $\gamma$, y como hay $n$ homomorfismos distintos, hay $n$ imágenes distintas. En palabras: $\gamma$ genera todo el cuerpo justo cuando ninguna simetría "se le escapa", es decir, cuando dos homomorfismos distintos nunca coinciden en $\gamma$.
+
 La hipótesis que se usó es que hay $n$ homomorfismos distintos, que viene de que los polinomios irreducibles no tienen raíces repetidas, y que $K$ es infinito. En característica $p$, con cuerpos infinitos, el teorema puede fallar.
 
 ## Ejemplos
 
 **$\mathbb{Q}(\sqrt{2},\sqrt{3})$.** Con $c=1$, $\gamma=\sqrt{2}+\sqrt{3}$. Los cuatro homomorfismos mandan $\gamma$ en $\pm\sqrt{2}\pm\sqrt{3}$, que son cuatro números distintos, así que $\mathbb{Q}(\sqrt{2},\sqrt{3})=\mathbb{Q}(\sqrt{2}+\sqrt{3})$. Esto mismo se verificó a mano en un ejercicio de [[Ley de la torre]].
+
+El criterio también da el polinomio mínimo de $\gamma$: tiene grado $4$ y sus raíces son las imágenes de $\gamma$, así que es
+$$
+\prod_{\pm,\pm}\big(x-(\pm\sqrt{2}\pm\sqrt{3})\big)=\big(x^2-(\sqrt{2}+\sqrt{3})^2\big)\big(x^2-(\sqrt{2}-\sqrt{3})^2\big)=(x^2-5)^2-24=x^4-10x^2+1.
+$$
+Y se puede despejar cada generador en función de $\gamma$. Como $\gamma^3=(\sqrt{2}+\sqrt{3})^3=11\sqrt{2}+9\sqrt{3}$, se tiene $\gamma^3-9\gamma=2\sqrt{2}$, así que
+$$
+\sqrt{2}=\frac{\gamma^3-9\gamma}{2}, \qquad \sqrt{3}=\gamma-\sqrt{2}=\frac{11\gamma-\gamma^3}{2}.
+$$
+El teorema garantiza que estas fórmulas existen, aunque no diga cuáles son.
 
 **$\mathbb{Q}(\sqrt[3]{2},\omega)$.** Los seis homomorfismos mandan $\sqrt[3]{2}$ en una de las tres raíces $\sqrt[3]{2}\,\omega^k$ de $x^3-2$, y $\omega$ en una de las dos raíces $\omega,\omega^2$ de $x^2+x+1$. Con $c=1$, las imágenes de $\gamma=\sqrt[3]{2}+\omega$ son los seis números $\sqrt[3]{2}\,\omega^k+\omega^l$, con $k \in \{0,1,2\}$ y $l \in \{1,2\}$. Son distintos. Si $\sqrt[3]{2}\,\omega^k+\omega^l=\sqrt[3]{2}\,\omega^{k'}+\omega^{l'}$ con $l=l'$, entonces $\omega^k=\omega^{k'}$ y $k=k'$. Si $l \neq l'$, entonces $\omega^{l'}-\omega^l=\pm(\omega-\omega^2)=\pm i\sqrt{3}$, que tiene módulo $\sqrt{3}$, y debe ser igual a $\sqrt[3]{2}\,(\omega^k-\omega^{k'})$. Si $k=k'$ esto es $0$, y si no, $|\omega^k-\omega^{k'}|=\sqrt{3}$, porque es la distancia entre dos vértices del triángulo equilátero de la figura de [[Cuerpo de descomposición]] con radio $1$, así que el módulo es $\sqrt[3]{2}\,\sqrt{3} \neq \sqrt{3}$. En ambos casos hay una contradicción. Luego $\mathbb{Q}(\sqrt[3]{2},\omega)=\mathbb{Q}(\sqrt[3]{2}+\omega)$.
 

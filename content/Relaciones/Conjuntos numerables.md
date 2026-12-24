@@ -53,7 +53,7 @@ La equipotencia es una relación de equivalencia, como en [[Relaciones de equiva
 >> El conjunto $\mathbb{Q}$ de los números racionales es numerable.
 >
 >>[!demostracion] Demostración
->> Para cada entero $q \geq 1$, el conjunto $A_q=\big\{\frac{p}{q} : p \in \mathbb{Z}\big\}$ es numerable, porque $p \mapsto \frac{p}{q}$ es una biyección de $\mathbb{Z}$ en $A_q$. Todo racional está en algún $A_q$, así que $\mathbb{Q}$ es la unión de los $A_q$, y por **uniones numerables**, es numerable.
+>> Para cada entero $q \geq 1$, el conjunto $A_q=\big\{\frac{p}{q} : p \in \mathbb{Z}\big\}$ es numerable, porque $p \mapsto \frac{p}{q}$ es una biyección de $\mathbb{Z}$ en $A_q$. Todo racional está en algún $A_q$, así que $\mathbb{Q}$ es la unión de los $A_q$, y por **uniones numerables**, es numerable. Los $A_q$ se superponen, por ejemplo $\frac{1}{2} \in A_2$ y $\frac{2}{4} \in A_4$ son el mismo número, pero eso no importa, porque la demostración de **uniones numerables** borra las repeticiones.
 
 Esto es sorprendente: entre dos racionales cualesquiera hay infinitos racionales, y aun así se pueden poner en una lista. La lista no los ordena de menor a mayor, porque no hay un "siguiente" racional, sino que los recorre en otro orden.
 
@@ -65,6 +65,14 @@ Esto es sorprendente: entre dos racionales cualesquiera hay infinitos racionales
 >
 >>[!demostracion] Demostración
 >> Supongamos que hay una lista $x_0,x_1,x_2,\dots$ de todos los números de $[0,1)$, y escribamos cada uno en decimal, $x_n=0.d_{n0}d_{n1}d_{n2}\dots$, sin terminar en infinitos $9$. Construimos un número $y=0.e_0e_1e_2\dots$ cambiando la diagonal: $e_n=5$ si $d_{nn} \neq 5$, y $e_n=4$ si $d_{nn}=5$. Entonces $y \in [0,1)$, no termina en $9$, y su $n$-ésimo decimal es distinto del de $x_n$, así que $y \neq x_n$ para todo $n$. Eso contradice que la lista tenga todos los números de $[0,1)$. Si $\mathbb{R}$ fuera numerable, su subconjunto $[0,1)$ también lo sería, por **uniones numerables**.
+
+![[relaciones-diagonal-de-cantor.svg|Una tabla con los decimales de x0 a x5, una fila por número, con el primer dígito de x0, el segundo de x1, el tercero de x2 y así sucesivamente resaltados en naranjo formando una diagonal. Debajo, separado por una línea, el número y con los dígitos 5, 4, 5, 5, 5, 5 en turquesa|520]]
+
+*El comienzo de una lista cualquiera de números de $[0,1)$, con la diagonal en naranjo. El número $y$, en turquesa, tiene en el lugar $n$ un $5$, salvo cuando la diagonal tiene un $5$, donde pone un $4$. Así, $y$ difiere de $x_0$ en el primer decimal, de $x_1$ en el segundo, y en general de $x_n$ en el decimal $n+1$, y no puede estar en ninguna fila.*
+
+Dos detalles de la demostración merecen una explicación. El primero es por qué se piden decimales que no terminen en infinitos $9$: un mismo número puede tener dos escrituras, como $0.1999\ldots=0.2000\ldots$, y si se permitieran las dos, $y$ podría diferir de $x_n$ en un dígito y aun así ser el mismo número. Con la condición, cada número de $[0,1)$ tiene una sola escritura, y dos escrituras distintas son dos números distintos. El segundo es por qué los dígitos nuevos son $4$ y $5$: así $y$ no tiene ningún $9$, ni ningún $0$, y su escritura es de las permitidas, de modo que diferir en un dígito sí significa ser un número distinto.
+
+La demostración no dice que a la lista le falte **un** número: dice que a **cualquier** lista le falta alguno. Si se agrega $y$ al principio de la lista, el argumento aplicado a la lista nueva fabrica otro número que falta.
 
 Esta es la **diagonal de Cantor**. Junto con que los números algebraicos son numerables, da la existencia de números trascendentes, como se ve en [[Números trascendentes]].
 

@@ -59,6 +59,18 @@ El algoritmo tiene un dibujo. Para un rectángulo de lados $a$ y $b$, se cortan 
 
 La última parte da otra forma de pensar el máximo común divisor: no solo es el mayor de los divisores comunes, sino que todos los demás lo dividen. Esa es la forma que se generaliza a otros anillos, en [[Dominios euclidianos]].
 
+La identidad de Bézout responde una pregunta natural: ¿qué números se pueden obtener sumando y restando copias de $a$ y de $b$?
+
+>[!general] Las combinaciones son los múltiplos del mcd
+>>[!teorema] Teorema
+>> Sean $a,b \in \mathbb{Z}$, no ambos $0$, y sea $d=\mathrm{mcd}(a,b)$. Un entero $c$ se escribe como $c=ax+by$ con $x,y \in \mathbb{Z}$ si y solo si $d \mid c$.
+>
+>>[!demostracion] Demostración
+>> - _Sentido $\Rightarrow$_: $d$ divide a $a$ y a $b$, así que divide a $ax+by$, por las **reglas de la divisibilidad**.
+>> - _Sentido $\Leftarrow$_: si $c=dk$, por la **identidad de Bézout** hay $x,y$ con $ax+by=d$, y multiplicando por $k$, $a(xk)+b(yk)=dk=c$.
+
+Por ejemplo, si solo existieran monedas de $6$ y de $10$ pesos, pagando y recibiendo vuelto se podrían pagar exactamente las cantidades pares, porque $\mathrm{mcd}(6,10)=2$: un pago con $x$ monedas de $6$ y $y$ de $10$, contando con signo negativo las que se reciben de vuelto, es $6x+10y=2(3x+5y)$, que es par, y cualquier cantidad par se alcanza, como $2=6·2+10·(-1)$: se pagan dos monedas de $6$ y se recibe una de $10$. En cambio, con monedas de $3$ y de $5$ pesos se puede pagar cualquier cantidad entera, porque son coprimos y $1=3·2+5·(-1)$. En particular, $a$ y $b$ son coprimos si y solo si $ax+by=1$ tiene solución, que es la forma en que se usa la coprimalidad en casi todas las demostraciones.
+
 **Cómo encontrar $x$ e $y$.** Se recorre el algoritmo de Euclides hacia atrás. En el ejemplo de $252$ y $198$, despejando cada resto:
 $$
 \begin{aligned}

@@ -58,7 +58,11 @@ Hay una forma natural de arreglar un anillo con huecos: agregarle todos los elem
 >> Sean $A \subseteq B$ dominios. Si $c \in B$ es raíz de un polinomio mónico cuyos coeficientes son enteros sobre $A$, entonces $c$ es entero sobre $A$.
 >
 >>[!demostracion] Demostración
->> Sea $c^n+b_{n-1}c^{n-1}+\cdots+b_0=0$ con los $b_i$ enteros sobre $A$, de grados $d_i$. Sea $M$ el $A$-submódulo generado por los productos $b_0^{e_0}\cdots b_{n-1}^{e_{n-1}}c^{f}$ con $0 \leq e_i<d_i$ y $0 \leq f<n$, que son finitos y contienen a $1$. Multiplicar por $b_i$ no se sale de $M$, porque la ecuación de $b_i$ reduce las potencias $b_i^{d_i}$, y multiplicar por $c$ tampoco, porque la ecuación de $c$ reduce $c^n$ a una combinación con coeficientes $b_i$, que ya se pueden absorber. Por el **criterio de los módulos** de [[Elementos enteros]], $c$ es entero sobre $A$.
+>> Sea $c^n+b_{n-1}c^{n-1}+\cdots+b_0=0$ con los $b_i$ enteros sobre $A$, de grados $d_i$. Sea $M$ el $A$-submódulo generado por los productos $b_0^{e_0}\cdots b_{n-1}^{e_{n-1}}c^{f}$ con $0 \leq e_i<d_i$ y $0 \leq f<n$, que son finitos y contienen a $1$. Multiplicar por $b_i$ no se sale de $M$: si el exponente $e_i$ sube a $d_i$, la ecuación mónica de $b_i$ escribe $b_i^{d_i}$ como combinación, con coeficientes en $A$, de $1,b_i,\dots,b_i^{d_i-1}$, y cada término vuelve a ser un generador de $M$ por un elemento de $A$. Multiplicar por $c$ tampoco se sale: si el exponente de $c$ sube a $n$, en un generador $\beta c^{n-1}$, con $\beta$ el producto de potencias de los $b_i$, la ecuación de $c$ da
+>> $$
+>> \beta c^n=-\sum_{i=0}^{n-1}b_i\,\beta c^i,
+>> $$
+>> y cada $\beta c^i$ está en $M$, así que $b_i\,\beta c^i$ también, por lo anterior. Por el **criterio de los módulos** de [[Elementos enteros]], $c$ es entero sobre $A$.
 
 >[!general] La clausura entera es íntegramente cerrada
 >>[!teorema] Teorema

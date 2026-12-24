@@ -73,7 +73,20 @@ $$
 
 que es $P(k+1)$. Por el principio de inducción, $P(n)$ es verdadera para todo $n \in \mathbb{N}$.
 
-Hay una variante, la **inducción fuerte**, en la que para deducir $P(k+1)$ se puede suponer no solo $P(k)$ sino $P(1),\dots,P(k)$ a la vez. Es equivalente a la inducción usual, aplicada al predicado "$P(1) \land \cdots \land P(n)$".
+**Empezar en otro número.** Si una afirmación vale solo desde cierto $n_0$ en adelante, se demuestra $P(n_0)$ como caso base y $P(k) \Rightarrow P(k+1)$ para todo $k \geq n_0$. Es la misma idea con las fichas: si cae la ficha $n_0$, caen todas las que vienen después. Por ejemplo, $2^n>n^2$ es falsa para $n=2,3,4$ (con $n=4$ da $16>16$), pero vale para todo $n \geq 5$: el caso base es $32>25$, y si $2^k>k^2$ con $k \geq 5$, entonces $2^{k+1}=2·2^k>2k^2=k^2+k·k \geq k^2+5k>k^2+2k+1=(k+1)^2$, usando que $5k>2k+1$.
+
+**Por qué hacen falta las dos partes.** Un paso inductivo sin caso base no demuestra nada: "si $k+1=k$, entonces $(k+1)+1=k+1$" es una implicación verdadera para todo $k$, pero $n+1=n$ es falsa para todo $n$, porque ninguna ficha cae primero. Y el paso inductivo tiene que valer para **todo** $k$. Un ejemplo clásico de error es "todos los caballos tienen el mismo color", por inducción en la cantidad $n$ de caballos de un grupo: el caso $n=1$ es cierto, y para pasar de $k$ a $k+1$ se separan los $k+1$ caballos en los primeros $k$ y los últimos $k$, que por hipótesis de inducción tienen cada grupo un solo color, y como los dos grupos comparten caballos, todos tienen el mismo color. El error está en el paso de $k=1$ a $k+1=2$: los "primeros $k$" son el primer caballo y los "últimos $k$" son el segundo, y no comparten ninguno. La cadena de fichas se corta entre la primera y la segunda.
+
+Hay una variante, la **inducción fuerte**, en la que para deducir $P(k+1)$ se puede suponer no solo $P(k)$ sino $P(1),\dots,P(k)$ a la vez. Sirve cuando el caso $k+1$ se apoya en un caso anterior cualquiera, no necesariamente en el inmediatamente anterior.
+
+>[!general] Inducción fuerte
+>>[!teorema] Teorema
+>> Sea $P(n)$ un predicado sobre $\mathbb{N}$. Si $P(1)$ es verdadera y, para todo $k \in \mathbb{N}$, $(P(1) \land \cdots \land P(k)) \Rightarrow P(k+1)$, entonces $P(n)$ es verdadera para todo $n \in \mathbb{N}$.
+>
+>>[!demostracion] Demostración
+>> Sea $Q(n)$ el predicado "$P(1) \land \cdots \land P(n)$", es decir, "$P$ vale para todos los números de $1$ a $n$". Aplicamos la inducción usual a $Q$. El caso base $Q(1)$ es $P(1)$, que es verdadera. Para el paso inductivo, supongamos $Q(k)$. Por la hipótesis del teorema, $Q(k)$ implica $P(k+1)$, así que $P(1),\dots,P(k),P(k+1)$ son todas verdaderas, que es $Q(k+1)$. Por el principio de inducción, $Q(n)$ es verdadera para todo $n$, y en particular $P(n)$ lo es.
+
+**Ejemplo.** Todo entero $n \geq 2$ es primo o un producto de primos. Si $n=2$, es primo. Supongamos que la afirmación vale para todos los enteros de $2$ a $k$, y veamos $k+1$. Si $k+1$ es primo, ya está. Si no, $k+1=ab$ con $2 \leq a,b \leq k$. Por la hipótesis de inducción, $a$ y $b$ son primos o productos de primos, así que $ab$ también es un producto de primos. Aquí la inducción usual no basta: para $k+1=12=3·4$ hace falta saber la afirmación para $3$ y para $4$, no para $11$. Este es el primer paso del **teorema fundamental de la aritmética** de [[Números primos y factorización]].
 
 En la guía, la inducción se usa en [[Propiedades básicas]] para las leyes de los exponentes, en [[Grupo diedral]] para las potencias de una rotación, y la inducción fuerte en [[Teoremas de Sylow]] para el primer teorema de Sylow y en [[Grupos abelianos finitos]].
 
@@ -92,4 +105,4 @@ En la guía, la inducción se usa en [[Propiedades básicas]] para las leyes de 
 >[!ejercicio] Ejercicio
 > Demuestra por contradicción que hay infinitos números primos.
 >>[!demostracion]- Solución
->> Supongamos que hay una cantidad finita de primos, $p_1,\dots,p_k$. Sea $N=p_1 \cdots p_k+1$. Como $N>1$, tiene algún factor primo, que es algún $p_i$. Luego $p_i$ divide a $N$ y a $p_1 \cdots p_k$, así que divide a su diferencia, que es $1$, lo cual es una contradicción. Por lo tanto hay infinitos números primos.
+>> Supongamos que hay una cantidad finita de primos, $p_1,\dots,p_k$. Sea $N=p_1 \cdots p_k+1$. Como $N>1$, tiene algún factor primo, por el ejemplo de inducción fuerte de este artículo, y ese factor es algún $p_i$. Luego $p_i$ divide a $N$ y a $p_1 \cdots p_k$, así que divide a su diferencia, que es $1$, lo cual es una contradicción. Por lo tanto hay infinitos números primos.

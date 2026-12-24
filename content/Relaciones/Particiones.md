@@ -98,6 +98,25 @@ Con esta intuición, podemos hablar de la relación de equivalencia determinada 
 
 Para aterrizar esto, podemos pensar en la relación de equivalencia $\equiv \pmod{5}$. Como $0 \equiv 5 \pmod{5}$, $0 \equiv 10 \pmod{5}$, $0 \equiv 15 \pmod{5}$, etc., podemos establecer: $[0]= \{\dots,-10,-5,0,5,10,15,\dots\}$. Además, $0 \equiv 5k \pmod{5}$, $1 \equiv 5k+1 \pmod{5}$, $2 \equiv 5k+2 \pmod{5}$, $3 \equiv 5k+3 \pmod{5}$ y $4 \equiv 5k+4 \pmod{5}$ para todo $k\in \mathbb{Z}$, y todo número entero se puede escribir de una de estas cinco formas. Luego todo entero pertenece a $[0],[1],[2],[3]$ o $[4]$. Con esto concluimos que la partición determinada por $\equiv \pmod{5}$ es $\{ [0],[1],[2],[3],[4] \}$.
 
+Notemos que una misma clase tiene muchos nombres: $[2]$, $[7]$ y $[-3]$ son el mismo conjunto $\{\dots,-8,-3,2,7,12,\dots\}$. Cualquier elemento de una clase sirve para nombrarla, y se llama un **representante** de la clase. El siguiente teorema reúne lo que se usa en la práctica para trabajar con clases, y está escondido en el paso 1.3 de la demostración anterior.
+
+>[!general] Clases iguales
+>>[!teorema] Teorema
+>> Sea $\sim$ una relación de equivalencia en $A$ y sean $x,y \in A$. Las siguientes afirmaciones son equivalentes:
+>> 1. $x \sim y$.
+>> 2. $y \in [x]$.
+>> 3. $[x]=[y]$.
+>> 4. $[x] \cap [y] \neq \emptyset$.
+>
+>>[!demostracion] Demostración
+>> Demostramos el ciclo $1 \Rightarrow 2 \Rightarrow 3 \Rightarrow 4 \Rightarrow 1$, como en [[Métodos de demostración]].
+>> - $1 \Rightarrow 2$: es la definición de $[x]=\{y \in A \mid x \sim y\}$.
+>> - $2 \Rightarrow 3$: si $y \in [x]$, entonces $x \sim y$. Sea $z \in [y]$, es decir, $y \sim z$. Por transitividad, $x \sim z$, así que $z \in [x]$. Luego $[y] \subseteq [x]$. Por simetría, $y \sim x$, y el mismo argumento con los papeles de $x$ e $y$ intercambiados da $[x] \subseteq [y]$. Por doble inclusión, $[x]=[y]$.
+>> - $3 \Rightarrow 4$: por reflexividad, $y \in [y]=[x]$, así que $y \in [x] \cap [y]$.
+>> - $4 \Rightarrow 1$: si $z \in [x] \cap [y]$, entonces $x \sim z$ e $y \sim z$. Por simetría, $z \sim y$, y por transitividad, $x \sim y$.
+
+En particular, dos clases son iguales o disjuntas, sin término medio: si comparten un solo elemento, son la misma. Y para decidir si dos clases son iguales no hace falta comparar conjuntos infinitos: basta ver si sus representantes están relacionados. Por ejemplo, $[7]=[-3]$ en el ejemplo anterior porque $7 \equiv -3 \pmod 5$, y $[7] \neq [9]$ porque $7 \not\equiv 9 \pmod 5$. Este teorema se usa cada vez que en la guía se trabaja con clases, como en [[Grupo aditivo de enteros mod n]].
+
 ## Conjunto cociente
 
 >[!definicion] Definición
@@ -108,3 +127,15 @@ Es decir, $A/\sim$ es la partición de $A$ dada por $\sim$. En el ejemplo anteri
 ![[particiones-modulo-5.svg|Los enteros separados en cinco clases de colores según su resto al dividir por 5, todas dentro de una elipse que representa a los enteros|420]]
 
 *El conjunto cociente $\mathbb{Z}/\equiv_5\ = \{[0],[1],[2],[3],[4]\}$.*
+
+## Ejercicios
+
+>[!ejercicio] Ejercicio
+> En $\mathbb{Z}$, sea $a \sim b$ si $a^2=b^2$. Demuestra que es una relación de equivalencia y describe su conjunto cociente.
+>>[!demostracion]- Solución
+>> La relación dice que $a$ y $b$ tienen el mismo cuadrado, así que hereda de la igualdad la reflexividad, la simetría y la transitividad, como en los ejercicios de [[Relaciones de equivalencia]]. Como $a^2=b^2$ si y solo si $(a-b)(a+b)=0$, es decir, si y solo si $b=a$ o $b=-a$, la clase de $a$ es $[a]=\{a,-a\}$. Así, $[0]=\{0\}$ tiene un elemento y las demás clases tienen dos, como $[3]=[-3]=\{3,-3\}$. El conjunto cociente es $\{[0],[1],[2],[3],\dots\}$, y cada clase tiene exactamente un representante en $\{0,1,2,\dots\}$.
+
+>[!ejercicio] Ejercicio
+> ¿Cuántas relaciones de equivalencia hay en el conjunto $\{a,b,c\}$? Escribe sus particiones.
+>>[!demostracion]- Solución
+>> Por el **teorema de correspondencia**, hay tantas relaciones de equivalencia como particiones. Las particiones de $\{a,b,c\}$ son cinco: $\{\{a,b,c\}\}$; las tres de la forma un par y un elemento solo, $\{\{a,b\},\{c\}\}$, $\{\{a,c\},\{b\}\}$ y $\{\{b,c\},\{a\}\}$; y $\{\{a\},\{b\},\{c\}\}$. La primera corresponde a la relación en que todos están relacionados con todos, y la última a la igualdad. Luego hay $5$ relaciones de equivalencia, de las $2^9=512$ relaciones que hay en total en un conjunto de $3$ elementos.

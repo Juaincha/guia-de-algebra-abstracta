@@ -81,7 +81,11 @@ Cuando la operación de un grupo es una suma, se acostumbra cambiar la notación
 >
 > Reunidos los cuatro axiomas y la conmutatividad, $(\mathbb{Z}_n,+)$ es un grupo abeliano.
 
-Notemos que cada axioma se hereda de $(\mathbb{Z},+)$, que ya sabemos que es un grupo por [[Definiciones de grupo]]. Lo único que hubo que trabajar fue demostrar que la suma está bien definida. Además, como $(n-a)-(-a)=n=1·n$, tenemos $[-a]=[n-a]$, así que el inverso de $[a]$ también se puede escribir con su representante canónico como $[n-a]$. Por ejemplo, en $\mathbb{Z}_5$, $-[3]=[2]$, ya que $[3]+[2]=[5]=[0]$.
+Notemos que cada axioma se hereda de $(\mathbb{Z},+)$, que ya sabemos que es un grupo por [[Definiciones de grupo]]. Lo único que hubo que trabajar fue demostrar que la suma está bien definida.
+
+Esto explica por qué construimos $\mathbb{Z}_n$ con clases de equivalencia, en vez de tomar simplemente el conjunto $\{0,1,\dots,n-1\}$ con la regla "sumar y quedarse con el resto". Las dos ideas dan los mismos resultados, pero con la segunda la asociatividad no es evidente: habría que demostrar que el resto de dividir por $n$ el número "resto de $a+b$, más $c$" es igual al resto de dividir por $n$ el número "$a$, más el resto de $b+c$", lo que es cierto pero requiere trabajo. Con las clases, en cambio, las cuentas se hacen en $\mathbb{Z}$, donde ya sabemos que todo funciona, y la clase se toma al final.
+
+Además, como $(n-a)-(-a)=n=1·n$, tenemos $[-a]=[n-a]$, así que el inverso de $[a]$ también se puede escribir con su representante canónico como $[n-a]$. Por ejemplo, en $\mathbb{Z}_5$, $-[3]=[2]$, ya que $[3]+[2]=[5]=[0]$.
 
 Como $\mathbb{Z}_n$ es finito, podemos escribir todas las sumas en una tabla, poniendo en la fila de $[a]$ y la columna de $[b]$ el resultado de $[a]+[b]$:
 

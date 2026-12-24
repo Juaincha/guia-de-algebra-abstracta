@@ -39,6 +39,8 @@ Esto permite reemplazar un número por cualquier otro congruente, en cualquier m
 
 Lo que no se puede hacer siempre es **cancelar**. $2·3 \equiv 2·0 \pmod 6$, pero $3 \not\equiv 0 \pmod 6$. El problema es que $2$ y $6$ no son coprimos, como vemos ahora.
 
+Tampoco se pueden reducir los **exponentes** módulo $n$. La regla permite cambiar la base de una potencia por otra congruente, pero el exponente cuenta cuántas veces se multiplica, y no es un número "módulo $n$". Por ejemplo, $5 \equiv 0 \pmod 5$, pero $2^5=32 \equiv 2 \pmod 5$, mientras que $2^0=1$. En el ejemplo de $3^{100}$ lo que se usó no fue reducir $100$ módulo $7$, sino que $3^6 \equiv 1$, lo que permite descartar bloques de $6$ en el exponente. Cuándo pasa eso en general es el tema de [[Teoremas de Fermat y Euler]].
+
 ## Inversos módulo n
 
 >[!general] Inversos módulo n
@@ -70,9 +72,25 @@ En particular, si $p$ es primo, todo $a \not\equiv 0 \pmod p$ tiene inverso mód
 >> Si $m$ y $n$ son coprimos, el sistema $x \equiv a \pmod m$, $x \equiv b \pmod n$ tiene solución, y dos soluciones son congruentes módulo $mn$.
 >
 >>[!demostracion] Demostración
->> Por la **identidad de Bézout**, $mu+nv=1$. Sea $x=a\,nv+b\,mu$. Módulo $m$, $nv=1-mu \equiv 1$, así que $x \equiv a$. Módulo $n$, $mu \equiv 1$, así que $x \equiv b$. Si $x$ y $x'$ son soluciones, $m$ y $n$ dividen a $x-x'$, y como son coprimos, por el **lema de Euclides** $mn \mid x-x'$.
+>> Por la **identidad de Bézout**, $mu+nv=1$. Sea $x=a\,nv+b\,mu$. Módulo $m$, $nv=1-mu \equiv 1$, así que $x \equiv a$. Módulo $n$, $mu \equiv 1$, así que $x \equiv b$. Si $x$ y $x'$ son soluciones, $m$ y $n$ dividen a $x-x'$. Escribiendo $x-x'=mk$, como $n \mid mk$ y $\mathrm{mcd}(n,m)=1$, por el **lema de Euclides** $n \mid k$, digamos $k=nt$, y entonces $x-x'=mnt$, es decir, $mn \mid x-x'$.
 
-Por ejemplo, para $x \equiv 2 \pmod 3$ y $x \equiv 3 \pmod 5$: de $3·2+5·(-1)=1$, $x=2·5·(-1)+3·3·2=8$, y efectivamente $8$ deja resto $2$ al dividirlo por $3$ y resto $3$ al dividirlo por $5$. Todas las soluciones son los $8+15t$. La versión general, con cualquier cantidad de módulos y en cualquier anillo, está en [[Teorema chino del resto]].
+La fórmula $x=a\,nv+b\,mu$ tiene una idea simple. El número $e_1=nv$ es $\equiv 1 \pmod m$ y $\equiv 0 \pmod n$, y el número $e_2=mu$ es al revés, $\equiv 0 \pmod m$ y $\equiv 1 \pmod n$. Funcionan como interruptores: $e_1$ "enciende" la primera congruencia sin tocar la segunda, y $e_2$ al revés. Por eso $a\,e_1+b\,e_2$ tiene resto $a$ módulo $m$ y resto $b$ módulo $n$.
+
+Por ejemplo, para $x \equiv 2 \pmod 3$ y $x \equiv 3 \pmod 5$: de $3·2+5·(-1)=1$, $x=2·5·(-1)+3·3·2=8$, y efectivamente $8$ deja resto $2$ al dividirlo por $3$ y resto $3$ al dividirlo por $5$. Todas las soluciones son los $8+15t$.
+
+Una forma de ver el teorema es ubicar cada número $k$ de $0$ a $mn-1$ en una tabla, en la fila de su resto módulo $m$ y en la columna de su resto módulo $n$. El teorema dice que, cuando $m$ y $n$ son coprimos, cada una de las $mn$ casillas recibe exactamente un número: existencia es que ninguna casilla queda vacía, y unicidad módulo $mn$ es que ninguna recibe dos.
+
+![[anillos-teorema-chino-15.svg|Cuadrícula de 3 filas y 5 columnas con los números del 0 al 14, cada uno en la fila de su resto al dividir por 3 y en la columna de su resto al dividir por 5; cada casilla tiene exactamente un número|480]]
+
+*Los números de $0$ a $14$ según su resto módulo $3$ (fila) y módulo $5$ (columna). Cada casilla tiene un solo número: por ejemplo, el $8$ está en la fila $2$ y la columna $3$, como en el ejemplo.*
+
+Si $m$ y $n$ no son coprimos, la tabla se llena solo en parte. Con $m=4$ y $n=6$, los números de $0$ a $11$ ya repiten todas las combinaciones posibles, porque $12$ es múltiplo de $4$ y de $6$ y se comporta como $0$. Como la tabla tiene $24$ casillas, la mitad queda vacía. Por ejemplo, ningún número cumple $x \equiv 0 \pmod 4$ y $x \equiv 1 \pmod 6$: lo primero lo hace par y lo segundo impar.
+
+![[aritmetica-chino-4-y-6.svg|Cuadrícula de 4 filas y 6 columnas en la que los números del 0 al 11 están ubicados en la fila de su resto al dividir por 4 y en la columna de su resto al dividir por 6; solo doce de las veinticuatro casillas tienen un número y las demás están grises|520]]
+
+*Los números de $0$ a $11$ según su resto módulo $4$ (fila) y módulo $6$ (columna). Las casillas grises corresponden a sistemas sin solución: como $4$ y $6$ son pares, un número y sus dos restos tienen siempre la misma paridad, así que solo se ocupan las casillas en que fila y columna tienen la misma paridad.*
+
+La versión general, con cualquier cantidad de módulos y en cualquier anillo, está en [[Teorema chino del resto]].
 
 ## Ejercicios
 

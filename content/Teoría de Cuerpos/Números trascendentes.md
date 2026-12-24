@@ -19,7 +19,7 @@ La idea de Cantor es que hay "más" números reales que algebraicos. Un conjunto
 >> El intervalo $[0,1)$ no es numerable.
 >
 >>[!demostracion] Demostración
->> Supongamos que $a_1,a_2,a_3,\dots$ es una lista de todos los números de $[0,1)$. Escribamos cada uno en decimal, $a_n=0{,}d_{n1}d_{n2}d_{n3}\dots$, sin colas infinitas de nueves. Construyamos $b=0{,}b_1b_2b_3\dots$ con $b_n=5$ si $d_{nn} \neq 5$ y $b_n=4$ si $d_{nn}=5$. Entonces $b \in [0,1)$, y $b$ difiere de cada $a_n$ en el decimal $n$-ésimo, así que no está en la lista. Esto contradice que la lista tuviera todos los números.
+>> Supongamos que $a_1,a_2,a_3,\dots$ es una lista de todos los números de $[0,1)$. Escribamos cada uno en decimal, $a_n=0{,}d_{n1}d_{n2}d_{n3}\dots$, sin colas infinitas de nueves. Construyamos $b=0{,}b_1b_2b_3\dots$ con $b_n=5$ si $d_{nn} \neq 5$ y $b_n=4$ si $d_{nn}=5$. Entonces $b \in [0,1)$, y $b$ difiere de cada $a_n$ en el decimal $n$-ésimo. Eso basta para que $b \neq a_n$, porque un número de $[0,1)$ tiene una sola escritura decimal sin colas infinitas de nueves: dos escrituras distintas solo dan el mismo número en casos como $0{,}4999\ldots=0{,}5$, donde una de ellas termina en nueves. La escritura de $b$ solo usa los dígitos $4$ y $5$, así que no termina en nueves, y la de $a_n$ tampoco, por cómo la elegimos. Luego $b$ no está en la lista. Esto contradice que la lista tuviera todos los números.
 
 Juntando los dos teoremas: si todos los números de $[0,1)$ fueran algebraicos, serían numerables. Luego **existen números reales trascendentes**, y de hecho son la gran mayoría, en el sentido de que los algebraicos caben en una lista y los reales no. Pero el argumento no dice cuál número es trascendente.
 
@@ -50,6 +50,8 @@ Para construir un trascendente, Liouville usó una propiedad de los algebraicos:
 >>
 >> Con $c=\min(1,\frac{1}{M})$: si $|\alpha-\frac{p}{q}| \leq 1$, queda $|\alpha-\frac{p}{q}| \geq \frac{1}{Mq^n} \geq \frac{c}{q^n}$, y si $|\alpha-\frac{p}{q}|>1$, entonces $|\alpha-\frac{p}{q}|>1 \geq \frac{c}{q^n}$.
 
+Para entender qué dice el teorema, pensemos en $\sqrt{2}$, de grado $2$. Sus mejores aproximaciones, como $\frac{3}{2}$, $\frac{7}{5}$, $\frac{17}{12}$ y $\frac{41}{29}$, tienen errores $\left|\sqrt{2}-\frac{p}{q}\right|$ de aproximadamente $\frac{0{,}34}{q^2}$, $\frac{0{,}36}{q^2}$, $\frac{0{,}35}{q^2}$ y $\frac{0{,}35}{q^2}$. El denominador crece, y el error baja, pero siempre como una constante dividida por $q^2$: nunca baja de $\frac{c}{q^2}$ con $c=\frac{1}{4}$, como se pide demostrar en un ejercicio. La intuición de la demostración es que $f\left(\frac{p}{q}\right)$ es una fracción con denominador $q^n$ que no es $0$, así que no puede ser más chica que $\frac{1}{q^n}$; y si $\frac{p}{q}$ estuviera demasiado cerca de la raíz $\alpha$, $f\left(\frac{p}{q}\right)$ estaría demasiado cerca de $f(\alpha)=0$. Para construir un trascendente, entonces, basta un número que se pueda aproximar mejor que $\frac{c}{q^n}$, para todo $n$.
+
 ## El número de Liouville
 
 El número de Liouville tiene un $1$ en los decimales de posiciones $1!=1$, $2!=2$, $3!=6$, $4!=24$, y así, y $0$ en las demás:
@@ -62,6 +64,8 @@ $$
 
 *Los primeros decimales de $L$. Los unos están en las posiciones $1$, $2$, $6$, $24$, $120,\dots$, y los tramos de ceros entre ellos crecen tan rápido que cortar la suma en un uno da una fracción muy cercana a $L$.*
 
+Por ejemplo, cortando después del segundo uno se obtiene $\frac{11}{100}$, con $q=100$, y el error es $L-0{,}11=0{,}000001000\ldots$, cerca de $10^{-6}=\frac{1}{q^3}$. Cortando después del tercero se obtiene $\frac{110001}{10^6}$, con $q=10^6$, y el error está cerca de $10^{-24}=\frac{1}{q^4}$. Cada corte da un error del orden de $\frac{1}{q^{m+1}}$, con un exponente cada vez mayor. Un número algebraico de grado $n$ no puede hacer eso más allá del exponente $n$.
+
 >[!general] El número de Liouville es trascendente
 >>[!teorema] Teorema
 >> $L$ es trascendente.
@@ -73,7 +77,13 @@ $$
 >> 0<L-\frac{p_m}{q_m}=\sum_{k>m}10^{-k!}<2·10^{-(m+1)!}=\frac{2}{q_m^{m+1}},
 >> $$
 >>
->> porque $10^{-(m+1)!}$ es el primer término, y los siguientes suman menos que él, ya que $(m+2)!-(m+1)! \geq 1$ y así sucesivamente, como en una serie geométrica de razón a lo más $\frac{1}{10}$.
+>> porque $10^{-(m+1)!}$ es el primer término y los siguientes son mucho más pequeños. Más precisamente, los exponentes $k!$ con $k>m$ son enteros distintos y mayores o iguales que $(m+1)!$, así que la suma es a lo más la de todos los $10^{-j}$ con $j \geq (m+1)!$:
+>>
+>> $$
+>> \sum_{k>m}10^{-k!} \leq \sum_{j \geq (m+1)!}10^{-j}=10^{-(m+1)!}\left(1+\tfrac{1}{10}+\tfrac{1}{100}+\cdots\right)=\tfrac{10}{9}·10^{-(m+1)!}<2·10^{-(m+1)!}.
+>> $$
+>>
+>> Además, $10^{-(m+1)!}=\left(10^{m!}\right)^{-(m+1)}=q_m^{-(m+1)}$, porque $(m+1)!=(m+1)·m!$.
 >>
 >> _La contradicción._ Si $L$ fuera algebraico de grado $n$, por el **teorema de Liouville** habría un $c>0$ con $\frac{c}{q_m^n} \leq \frac{2}{q_m^{m+1}}$ para todo $m$, es decir, $c \leq 2\,q_m^{\,n-m-1}$. Para $m>n$, el exponente es negativo, y como $q_m \to \infty$, el lado derecho tiende a $0$. Eso contradice que $c>0$.
 

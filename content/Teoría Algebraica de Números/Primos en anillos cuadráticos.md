@@ -34,6 +34,10 @@ En todo el artículo, $d \neq 0,1$ es un entero libre de cuadrados y $p$ es un p
 >> Los dos ideales son distintos: si fueran iguales, ese ideal contendría a $(a+\sqrt{d})-(a-\sqrt{d})=2\sqrt{d}$, y entonces a $2\sqrt{d}·\sqrt{d}=2d$ y a $2a$, que no son múltiplos de $p$, así que el ideal contendría a $1$ y sería todo el anillo; pero entonces su producto también lo sería, y no es $\langle p \rangle$. Por último, $p$ divide a $(a+\sqrt{d})(a-\sqrt{d})=a^2-d$ sin dividir a ninguno de los factores, porque el coeficiente de $\sqrt{d}$ en ellos es $\pm 1$. Luego $p$ no es primo.
 >> 3. El cuadrado de $\langle p,\sqrt{d} \rangle$ está generado por $p^2$, $p\sqrt{d}$ y $d$, todos múltiplos de $p$. Como $d$ es libre de cuadrados, $d=pd'$ con $p \nmid d'$, así que $\mathrm{mcd}(p^2,d)=p$, y por Bézout $p$ está en el cuadrado. Luego el cuadrado es $\langle p \rangle$.
 
+Los nombres vienen de cómo se ve $p$ dentro del anillo grande. Un primo **inerte** no cambia: sigue siendo primo. Uno que **se parte** se descompone en dos ideales primos distintos, como $5=(2+i)(2-i)$. Uno que **se ramifica** también da dos factores, pero son iguales, como dos ramas que se juntan.
+
+Contar clases confirma el cuadro. En el caso que se parte, cada uno de los dos ideales $\langle p,a \pm \sqrt{d} \rangle$ tiene norma $p$. Por ejemplo, en el cociente por $I=\langle p,a+\sqrt{d} \rangle$ se tiene $\sqrt{d} \equiv -a$, así que todo $x+y\sqrt{d}$ es congruente con el entero $x-ay$, y los enteros solo importan módulo $p$: hay a lo más $p$ clases. Hay exactamente $p$, porque si un entero $n$ no múltiplo de $p$ estuviera en $I$, por Bézout también $1$ lo estaría, y entonces $I$ sería todo el anillo y el producto de los dos ideales sería $\langle p,a-\sqrt{d} \rangle$, que no es $\langle p \rangle$ porque $a-\sqrt{d}$ no es múltiplo de $p$. Así, $\langle p \rangle$, que tiene norma $p^2$, se parte en dos ideales de norma $p$, y en el caso inerte $\langle p \rangle$ mismo es primo, de norma $p^2$.
+
 ## Ejemplos
 
 **Los enteros de Gauss.** Con $d=-1$, por la regla de $-1$ de [[Residuos cuadráticos]]: un primo $p \equiv 3 \pmod 4$ es inerte, y uno $p \equiv 1 \pmod 4$ se parte. En $\mathbb{Z}[i]$, que es un dominio de ideales principales, cada ideal $\langle p,a+i \rangle$ es principal, generado por un $\pi=x+yi$, y $p=\pi\bar{\pi}=x^2+y^2$: es el teorema de Fermat sobre las sumas de dos cuadrados. El primo $2$ queda fuera del teorema por ser par, pero $2=-i(1+i)^2$ se ramifica.
@@ -45,6 +49,16 @@ En todo el artículo, $d \neq 0,1$ es un entero libre de cuadrados y $p$ es un p
 - $p=11$: $-5 \equiv 6 \pmod{11}$, y $6$ no es un cuadrado módulo $11$, así que $11$ es inerte.
 
 Con la [[Reciprocidad cuadrática]], decidir qué hace un primo es un cálculo rápido incluso para primos grandes.
+
+## Cuando d ≡ 1 módulo 4
+
+Si $d \equiv 1 \pmod 4$, el anillo de enteros no es $\mathbb{Z}[\sqrt{d}]$ sino $\mathbb{Z}[\theta]$, con $\theta=\frac{1+\sqrt{d}}{2}$, por el **anillo de enteros de un cuerpo cuadrático**. La regla para los primos impares es la misma. El número $\theta$ es raíz de $f(x)=x^2-x+\frac{1-d}{4}$, que tiene coeficientes enteros, y la demostración de **reducir módulo $p$** funciona igual con $f$ en lugar de $x^2-d$: $\mathbb{Z}[\theta]/\langle p \rangle \cong \mathbb{Z}_p[x]/\langle f \rangle$. Completando el cuadrado,
+
+$$
+4f(x)=(2x-1)^2-d,
+$$
+
+y como $2$ y $4$ son invertibles módulo $p$, $f$ tiene una raíz en $\mathbb{Z}_p$ si y solo si $d$ es un cuadrado módulo $p$. Por ejemplo, en $\mathbb{Z}[\omega]$, con $d=-3$: el $7$ se parte, porque $-3 \equiv 4=2^2 \pmod 7$, y en efecto $7=(2+\sqrt{-3})(2-\sqrt{-3})$; el $5$ es inerte, porque $-3 \equiv 2 \pmod 5$ no es un cuadrado; y el $3$ se ramifica, porque $3=-\sqrt{-3}^{\,2}$.
 
 ## Ejercicios
 

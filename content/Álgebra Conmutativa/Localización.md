@@ -25,6 +25,12 @@ D_P=\left\{\frac{a}{s} \,\middle|\, a \in D,\ s \notin P\right\}.
 $$
 Con $D=\mathbb{Z}$ y $P=\langle p \rangle$, el anillo $\mathbb{Z}_{\langle p \rangle}$, que suele escribirse $\mathbb{Z}_{(p)}$, son los racionales $\frac{a}{s}$ cuyo denominador no es múltiplo de $p$. Hay que no confundirlo con $\mathbb{Z}_p$, los enteros módulo $p$. Por ejemplo, $\frac{1}{3} \in \mathbb{Z}_{(2)}$ y $\frac{1}{2} \notin \mathbb{Z}_{(2)}$.
 
+**Funciones cerca de un punto.** El nombre se entiende mejor con polinomios. Sea $D=\mathbb{C}[x]$, sea $a \in \mathbb{C}$ y sea $P=\langle x-a \rangle$, que es primo porque $\mathbb{C}[x]/\langle x-a \rangle \cong \mathbb{C}$ es un cuerpo: el isomorfismo es evaluar en $a$. Por el **teorema del factor**, de [[Anillos de polinomios]], un polinomio $g$ está en $P$ si y solo si $g(a)=0$. Así,
+$$
+\mathbb{C}[x]_{\langle x-a \rangle}=\left\{\frac{f}{g} \,\middle|\, f,g \in \mathbb{C}[x],\ g(a) \neq 0\right\}
+$$
+son las funciones racionales que se pueden evaluar en $a$. Por ejemplo, con $a=0$, la función $\frac{1}{x-1}$ está en el anillo, aunque explota en $x=1$, pero $\frac{1}{x}$ no está. Este anillo no ve lo que pasa lejos de $a$: los polinomios que no se anulan en $a$ se volvieron unidades, y solo importa cuánto se anula una función en el punto $a$.
+
 ## Los ideales de una localización
 
 >[!general] Ideales de la localización

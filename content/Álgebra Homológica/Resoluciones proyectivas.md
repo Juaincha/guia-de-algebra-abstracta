@@ -64,6 +64,22 @@ $$
 $$
 Es exacta en cada lugar, porque el núcleo y la imagen de multiplicar por $2$ son ambos $\{0,2\}$. Esta resolución no termina nunca: sobre $\mathbb{Z}_4$, las relaciones entre las relaciones nunca se acaban.
 
+![[homologica-resolucion-z4.svg|Cuatro columnas de puntos: tres copias de Z4 con los elementos 0, 1, 2 y 3, y una copia de Z2 con 0 y 1. Flechas azules llevan cada elemento de un Z4 a su doble en el siguiente, y flechas naranjas llevan cada elemento del último Z4 a su resto módulo 2. En cada Z4, el 0 y el 2 están en turquesa|640]]
+
+*Las flechas azules multiplican por $2$ y las naranjas reducen módulo $2$. En cada $\mathbb{Z}_4$, los elementos turquesa, $0$ y $2$, son a la vez los que llegan desde la izquierda y los que la flecha siguiente manda a $0$: por eso la sucesión es exacta en todas partes.*
+
+La diferencia con $\mathbb{Z}_n$ sobre $\mathbb{Z}$ está en el primer núcleo. Sobre $\mathbb{Z}$, el núcleo de la reducción, $n\mathbb{Z}$, es libre, y la resolución se detiene. Sobre $\mathbb{Z}_4$, el núcleo $\{0,2\}$ es una copia de $\mathbb{Z}_2$, el mismo módulo con el que empezamos, y por eso el proceso se repite igual en cada paso.
+
+## Por qué se borra el módulo
+
+Una resolución es exacta, así que su homología es $0$ en todas partes y no dice nada. Lo que se usa es el complejo que queda al **borrar** $M$:
+$$
+\cdots \to P_2 \xrightarrow{\ d_2\ } P_1 \xrightarrow{\ d_1\ } P_0 \to 0.
+$$
+Este complejo ya no es exacto en $P_0$, y su homología ahí es $P_0/\mathrm{Im}\,d_1=P_0/\ker \varepsilon \cong M$, por el primer teorema de isomorfía aplicado a $\varepsilon$, que es sobreyectivo. En los demás lugares sigue siendo $0$. Así, el complejo borrado está hecho solo de proyectivos y aun así "recuerda" a $M$: toda la información de $M$ está en su homología en $P_0$. La estrategia de [[Los funtores Ext]] y [[Los funtores Tor]] es aplicarle $\mathrm{Hom}$ o el producto tensorial a este complejo, que tiene la ventaja de estar hecho de módulos que se portan bien, y mirar qué homología aparece.
+
+Por ejemplo, con la resolución de $\mathbb{Z}_n$ sobre $\mathbb{Z}$, el complejo borrado es $0 \to \mathbb{Z} \xrightarrow{\cdot n} \mathbb{Z} \to 0$, cuya homología es $0$ en el primer lugar y $\mathbb{Z}/n\mathbb{Z}=\mathbb{Z}_n$ en el segundo.
+
 Un módulo tiene muchas resoluciones distintas. Lo notable, que usamos en [[Los funtores Ext]] y en [[Los funtores Tor]] sin demostrarlo, es que la homología que se obtiene al aplicarles $\mathrm{Hom}$ o el producto tensorial no depende de la resolución elegida.
 
 ## Ejercicios

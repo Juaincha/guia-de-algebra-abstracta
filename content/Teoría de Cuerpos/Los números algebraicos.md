@@ -12,7 +12,7 @@ En todo el artículo, $K \subseteq L$ son cuerpos, y algebraico significa algebr
 >> Si $\alpha,\beta \in L$ son algebraicos sobre $K$, entonces $\alpha+\beta$, $\alpha-\beta$, $\alpha\beta$ y, si $\beta \neq 0$, $\alpha/\beta$ también lo son.
 >
 >>[!demostracion] Demostración
->> Sea $m$ el grado de $\alpha$ sobre $K$ y $n$ el de $\beta$. Por la **base de K(α)**, $[K(\alpha):K]=m$. Como $\beta$ es algebraico sobre $K$, también lo es sobre $K(\alpha)$, con el mismo polinomio, y su grado sobre $K(\alpha)$ es a lo más $n$. Así, $[K(\alpha,\beta):K(\alpha)] \leq n$, y por la **ley de la torre**,
+>> Sea $m$ el grado de $\alpha$ sobre $K$ y $n$ el de $\beta$. Por la **base de K(α)**, $[K(\alpha):K]=m$. Como $\beta$ es algebraico sobre $K$, también lo es sobre $K(\alpha)$, con el mismo polinomio, porque $K \subseteq K(\alpha)$. Su polinomio mínimo sobre $K(\alpha)$ divide a ese polinomio, por el **polinomio mínimo**, así que su grado sobre $K(\alpha)$ es a lo más $n$. Además, $K(\alpha,\beta)=K(\alpha)(\beta)$, porque los dos son el subcuerpo más pequeño de $L$ que contiene a $K$, a $\alpha$ y a $\beta$. Por la **base de K(α)** aplicada sobre $K(\alpha)$, $[K(\alpha,\beta):K(\alpha)] \leq n$, y por la **ley de la torre**,
 >>
 >> $$
 >> [K(\alpha,\beta):K]=[K(\alpha,\beta):K(\alpha)]·[K(\alpha):K] \leq nm.
@@ -20,12 +20,14 @@ En todo el artículo, $K \subseteq L$ son cuerpos, y algebraico significa algebr
 >>
 >> El cuerpo $K(\alpha,\beta)$ contiene a $\alpha+\beta$, $\alpha-\beta$, $\alpha\beta$ y $\alpha/\beta$, y es una extensión finita de $K$. Por **las extensiones finitas son algebraicas**, todos sus elementos son algebraicos.
 
-La demostración da además una cota: el grado de $\alpha+\beta$ es a lo más $mn$, porque divide a $[K(\alpha,\beta):K]$. Para $\sqrt{2}+\sqrt{3}$ la cota es $4$, y el polinomio $x^4-10x^2+1$ que encontramos tiene ese grado.
+La demostración da además una cota: el grado de $\alpha+\beta$ es a lo más $mn$, porque divide a $[K(\alpha,\beta):K]$. Para $\sqrt{2}+\sqrt{3}$ la cota es $4$, y el polinomio $x^4-10x^2+1$ que encontramos tiene ese grado. La cota no siempre se alcanza: $\sqrt{2}$ y $\sqrt{8}$ tienen grado $2$, y su suma $3\sqrt{2}$ también tiene grado $2$, no $4$, porque $\sqrt{8}=2\sqrt{2}$ ya está en $\mathbb{Q}(\sqrt{2})$; y $\sqrt{2}+(-\sqrt{2})=0$ tiene grado $1$.
+
+Lo valioso de la demostración es que no construye ningún polinomio. Saber que $\sqrt{2}+\sqrt[3]{5}$ es algebraico, y de grado a lo más $6$, no requiere ninguna cuenta: basta con que $K(\alpha,\beta)$ sea un espacio vectorial de dimensión finita, porque entonces las potencias $1,\gamma,\gamma^2,\dots$ de cualquiera de sus elementos $\gamma$ terminan siendo linealmente dependientes, y una dependencia lineal entre potencias es un polinomio que se anula en $\gamma$.
 
 >[!definicion] Definición
 > El conjunto de los números complejos algebraicos sobre $\mathbb{Q}$ se escribe $\overline{\mathbb{Q}}$, y sus elementos se llaman **números algebraicos**.
 
-Por el teorema, $\overline{\mathbb{Q}}$ es un subcuerpo de $\mathbb{C}$, por el **criterio del subcuerpo** de [[Subcuerpos y homomorfismos de cuerpos]]. Contiene a todos los cuerpos que hemos visto en las secciones de cuerpos y de Galois, como $\mathbb{Q}(\sqrt{2})$, $\mathbb{Q}(i)$ y $\mathbb{Q}(\sqrt[3]{2},\omega)$, pero no a $\mathbb{R}$ ni a $\mathbb{C}$.
+Por el teorema, $\overline{\mathbb{Q}}$ es un subcuerpo de $\mathbb{C}$, por el **criterio del subcuerpo** de [[Subcuerpos y homomorfismos de cuerpos]]. Contiene a todos los cuerpos que hemos visto en las secciones de cuerpos y de Galois, como $\mathbb{Q}(\sqrt{2})$, $\mathbb{Q}(i)$ y $\mathbb{Q}(\sqrt[3]{2},\omega)$, pero no a $\mathbb{R}$ ni a $\mathbb{C}$, porque hay números reales que no son algebraicos, como vemos en [[Números trascendentes]].
 
 ![[cuerpos-numeros-algebraicos.svg|Un diagrama de cuerpos de abajo hacia arriba: Q abajo; encima, Q de raíz de 2 y Q de i; encima, los algebraicos reales y Q barra; arriba de todo, R y C; líneas unen cada cuerpo con los que lo contienen|480]]
 
@@ -44,7 +46,7 @@ Un número que es raíz de un polinomio cuyos coeficientes son algebraicos, como
 >> Si $\gamma$ es raíz de un polinomio $c_0+c_1x+\cdots+c_nx^n$ distinto de $0$ cuyos coeficientes $c_i$ son algebraicos sobre $K$, entonces $\gamma$ es algebraico sobre $K$.
 >
 >>[!demostracion] Demostración
->> Sea $F=K(c_0,\dots,c_n)$. Agregando los coeficientes de a uno, y usando cada vez el argumento de **sumas y productos de algebraicos**, $[F:K]$ es finito. Como $\gamma$ es raíz de un polinomio con coeficientes en $F$, es algebraico sobre $F$, y $[F(\gamma):F]$ es finito. Por la **ley de la torre**, $[F(\gamma):K]$ es finito, y por **las extensiones finitas son algebraicas**, $\gamma$ es algebraico sobre $K$.
+>> Sea $F=K(c_0,\dots,c_n)$. Agreguemos los coeficientes de a uno: $F_0=K$ y $F_{i+1}=F_i(c_i)$, de modo que $F_{n+1}=F$. Cada $c_i$ es algebraico sobre $K$, así que también sobre $F_i \supseteq K$, y por la **base de K(α)**, $[F_{i+1}:F_i]$ es finito. Por la **ley de la torre**, aplicada paso a paso, $[F:K]=[F_{n+1}:F_n]\cdots[F_1:F_0]$ es finito. Como $\gamma$ es raíz de un polinomio con coeficientes en $F$, es algebraico sobre $F$, y $[F(\gamma):F]$ es finito. Por la **ley de la torre**, $[F(\gamma):K]$ es finito, y por **las extensiones finitas son algebraicas**, $\gamma$ es algebraico sobre $K$.
 
 Con esto, $\overline{\mathbb{Q}}$ tiene una propiedad que $\mathbb{Q}$ y $\mathbb{R}$ no tienen: todo polinomio con coeficientes en $\overline{\mathbb{Q}}$ tiene todas sus raíces en $\overline{\mathbb{Q}}$. En efecto, por el [[Teorema fundamental del álgebra]], sus raíces están en $\mathbb{C}$, y por el teorema son algebraicas. Un cuerpo con esta propiedad se llama **algebraicamente cerrado**: $\mathbb{C}$ lo es, y $\overline{\mathbb{Q}}$ es el más pequeño que contiene a $\mathbb{Q}$.
 

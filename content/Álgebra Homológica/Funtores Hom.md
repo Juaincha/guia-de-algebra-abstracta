@@ -21,11 +21,13 @@ Fijemos un módulo $M$. Un homomorfismo $h: N \to N'$ produce una función
 $$
 h_*: \mathrm{Hom}(M,N) \to \mathrm{Hom}(M,N'), \qquad h_*(\varphi)=h \circ \varphi,
 $$
-que compone con $h$ por la izquierda. Es un homomorfismo de módulos, cumple $(h \circ k)_*=h_* \circ k_*$ y $(\mathrm{id})_*=\mathrm{id}$. En el lenguaje de [[Funtores]], $\mathrm{Hom}(M,-)$ es un funtor de los $R$-módulos en los $R$-módulos.
+que compone con $h$ por la izquierda. Es un homomorfismo de módulos, porque $h \circ (\varphi+\psi)=h \circ \varphi+h \circ \psi$, ya que $h$ respeta la suma, y lo mismo con los escalares. Además cumple $(h \circ k)_*=h_* \circ k_*$, porque las dos mandan $\varphi$ en $h \circ k \circ \varphi$, y $(\mathrm{id})_*=\mathrm{id}$. En el lenguaje de [[Funtores]], $\mathrm{Hom}(M,-)$ es un funtor de los $R$-módulos en los $R$-módulos.
 
 Del mismo modo, fijando el segundo módulo $N$, un homomorfismo $h: M' \to M$ produce $h^*: \mathrm{Hom}(M,N) \to \mathrm{Hom}(M',N)$, $h^*(\varphi)=\varphi \circ h$, que compone por la derecha. Ahora la flecha se da vuelta: $h$ va de $M'$ a $M$, y $h^*$ va del Hom de $M$ al Hom de $M'$. Se dice que $\mathrm{Hom}(-,N)$ es un funtor **contravariante**.
 
 ## Exactitud a la izquierda
+
+Lo ideal sería que $\mathrm{Hom}(M,-)$ llevara sucesiones exactas en sucesiones exactas. Un funtor que lleva toda sucesión exacta corta $0 \to A \to B \to C \to 0$ en una sucesión exacta corta se llama **exacto**. Veremos que $\mathrm{Hom}(M,-)$ cumple solo una parte: la sucesión que produce es exacta en los tres primeros lugares, pero la última flecha puede no ser sobreyectiva. Un funtor así se llama **exacto a la izquierda**, porque se conserva el lado izquierdo de la sucesión, el $0 \to$. Cuando se conserva el lado derecho, el $\to 0$, se dice **exacto a la derecha**.
 
 >[!general] Hom(M,-) es exacto a la izquierda
 >>[!teorema] Teorema
@@ -80,7 +82,9 @@ porque componer con la multiplicación por $2$ multiplica $\varphi(1)$ por $2$. 
 >[!ejercicio] Ejercicio
 > Calcula $\mathrm{Hom}(\mathbb{Z}_4,\mathbb{Z}_6)$.
 >>[!demostracion]- Solución
->> Corresponde a los $x \in \mathbb{Z}_6$ con $4x=0$. Probando, $4·0=0$, $4·3=12=0$, y para los demás $4x \in \{4,2,4,2\}$, que no es $0$. Luego $\mathrm{Hom}(\mathbb{Z}_4,\mathbb{Z}_6) \cong \{0,3\} \cong \mathbb{Z}_2$. En general, $\mathrm{Hom}(\mathbb{Z}_m,\mathbb{Z}_n) \cong \mathbb{Z}_{\mathrm{mcd}(m,n)}$.
+>> Corresponde a los $x \in \mathbb{Z}_6$ con $4x=0$. Probando, $4·0=0$, $4·3=12=0$, y para los demás $4x \in \{4,2,4,2\}$, que no es $0$. Luego $\mathrm{Hom}(\mathbb{Z}_4,\mathbb{Z}_6) \cong \{0,3\} \cong \mathbb{Z}_2$.
+>>
+>> En general, $\mathrm{Hom}(\mathbb{Z}_m,\mathbb{Z}_n) \cong \mathbb{Z}_{d}$ con $d=\mathrm{mcd}(m,n)$. En efecto, $mx \equiv 0 \pmod n$ significa que $n$ divide a $mx$, y dividiendo por $d$, que $\frac{n}{d}$ divide a $\frac{m}{d}x$. Como $\frac{n}{d}$ y $\frac{m}{d}$ son coprimos, eso pasa si y solo si $\frac{n}{d}$ divide a $x$. Los múltiplos de $\frac{n}{d}$ en $\mathbb{Z}_n$ son $0,\frac{n}{d},2\frac{n}{d},\dots,(d-1)\frac{n}{d}$, que forman un grupo cíclico de orden $d$. Con $m=4$ y $n=6$ queda $d=2$ y los múltiplos de $3$, como arriba.
 
 >[!ejercicio] Ejercicio
 > Demuestra que si $0 \to A \xrightarrow{f} B \xrightarrow{g} C \to 0$ se parte, entonces $0 \to \mathrm{Hom}(M,A) \to \mathrm{Hom}(M,B) \to \mathrm{Hom}(M,C) \to 0$ es exacta corta.

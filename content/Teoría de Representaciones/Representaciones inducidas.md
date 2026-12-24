@@ -33,6 +33,8 @@ El índice $j$ es el de la clase lateral que contiene a $gg_i$, y $h=g_j^{-1}gg_
 >>
 >> Para la segunda, cada $x \in G$ se escribe como $x=g_ih'$ con $h' \in H$. Entonces $x^{-1}gx=h'^{-1}(g_i^{-1}gg_i)h'$, que está en $H$ si y solo si $g_i^{-1}gg_i$ lo está, y en ese caso $\psi(x^{-1}gx)=\psi(g_i^{-1}gg_i)$, porque un carácter es constante en las clases de conjugación de $H$. Así, cada $i$ aparece $|H|$ veces en la suma sobre $x$.
 
+La construcción usa representantes $g_1,\dots,g_k$ elegidos de alguna manera, y otra elección da matrices distintas. Pero la segunda fórmula no menciona a los $g_i$, así que el carácter es el mismo, y por las **multiplicidades** de [[Relaciones de ortogonalidad]], dos representaciones con el mismo carácter son equivalentes. Por eso se habla de **la** representación inducida.
+
 ## La reciprocidad de Frobenius
 
 >[!general] Reciprocidad de Frobenius
@@ -63,7 +65,19 @@ Sea $G=S_3$ y $H=A_3=\{e,c,c^2\}$, con $c=(1\,2\,3)$, que es cíclico de orden $
 - En una transposición $t$, ningún conjugado de $t$ está en $A_3$, así que vale $0$.
 - En $c$, los dos conjugados son $c$ y $(1\,2)c(1\,2)=c^2$, así que vale $\omega+\omega^2=-1$.
 
-Es el carácter $(2,0,-1)$ del triángulo, de la tabla de $S_3$ en [[Tablas de caracteres]]. Así, la representación irreducible de grado $2$ de $S_3$ se obtiene induciendo un carácter de grado $1$ del subgrupo de rotaciones. Por la reciprocidad de Frobenius, esto también dice que la restricción del triángulo a $A_3$ contiene a $\psi$ una vez, y lo mismo para su conjugado $\overline{\psi}$.
+Es el carácter $(2,0,-1)$ del triángulo, de la tabla de $S_3$ en [[Tablas de caracteres]].
+
+También se pueden escribir las matrices. Sea $t=(1\,2)$, con $g_1=e$ y $g_2=t$, y sea $w=1 \in W=\mathbb{C}$, de modo que la base de $V$ está formada por $e\,w$ y $t\,w$, el vector $w$ en cada una de las dos copias. Como $tct=c^{-1}=c^2$, se tiene $ct=t(tct)=tc^2$. Con la regla de la definición:
+- $c·(e\,w)$: $ce=e\,c$, así que $c$ manda la primera copia en sí misma, multiplicando por $\psi(c)=\omega$.
+- $c·(t\,w)$: $ct=t\,c^2$, así que $c$ manda la segunda copia en sí misma, multiplicando por $\psi(c^2)=\omega^2$.
+- $t·(e\,w)$: $te=t\,e$, así que $t$ manda la primera copia en la segunda, multiplicando por $\psi(e)=1$.
+- $t·(t\,w)$: $tt=e\,e$, así que $t$ manda la segunda copia en la primera, multiplicando por $1$.
+
+Así,
+$$
+c \mapsto \begin{pmatrix} \omega & 0 \\ 0 & \omega^2 \end{pmatrix}, \qquad t \mapsto \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix},
+$$
+con trazas $\omega+\omega^2=-1$ y $0$, como dice la fórmula. Son las matrices de $\rho_1$ en [[Representaciones de los grupos diedrales]], con $n=3$: el triángulo escrito en una base en la que la rotación es diagonal. Así, la representación irreducible de grado $2$ de $S_3$ se obtiene induciendo un carácter de grado $1$ del subgrupo de rotaciones. Por la reciprocidad de Frobenius, esto también dice que la restricción del triángulo a $A_3$ contiene a $\psi$ una vez, y lo mismo para su conjugado $\overline{\psi}$.
 
 ## Ejercicios
 

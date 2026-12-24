@@ -47,6 +47,8 @@ El segundo hecho sí se demuestra en dos líneas.
 
 ## Cada clase tiene un ideal pequeño
 
+La idea es la siguiente. Dentro de una clase podemos cambiar un ideal $I$ por $\frac{\alpha}{\beta}I$, siempre que el resultado siga dentro de $\mathcal{O}$, y por el teorema anterior la norma se multiplica por $\frac{|N(\alpha)|}{|N(\beta)|}$. Para achicarla conviene que $\alpha$ tenga norma pequeña y $\beta$ norma grande. Tomaremos $\beta=N(I)$, un entero cuya norma como elemento es $N(I)^2$, y $\alpha$ en $\bar{I}$: por $\bar{I}I=\langle N(I) \rangle$, eso garantiza que dividir $\alpha I$ por $N(I)$ no se sale de $\mathcal{O}$. Si además $|N(\alpha)| \leq M·N(I)$, que es lo que da el teorema del palomar, la nueva norma es $N(I)·\frac{|N(\alpha)|}{N(I)^2} \leq M$, sin importar qué tan grande era $I$.
+
 >[!general] Cota para las clases
 >>[!teorema] Teorema
 >> Toda clase de ideales contiene un ideal $J$ con $N(J) \leq M$.

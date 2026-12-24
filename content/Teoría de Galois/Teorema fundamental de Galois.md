@@ -27,7 +27,7 @@ La idea se entiende con una pregunta: ¿cuántas simetrías de $L$ dejan fijo a 
 >>
 >> _Grados._ Como $L/F$ es de Galois, $[L:F]=|\mathrm{Gal}(L/F)|$. Por la **ley de la torre** y el **teorema de Lagrange**, $[F:K]=\frac{[L:K]}{[L:F]}=\frac{|G|}{|\mathrm{Gal}(L/F)|}=[G:\mathrm{Gal}(L/F)]$.
 >>
->> _Normalidad._ Sea $H=\mathrm{Gal}(L/F)$. Para $\sigma \in G$, el cuerpo $\sigma(F)$ es intermedio y $\mathrm{Gal}(L/\sigma(F))=\sigma H\sigma^{-1}$: si $\tau \in H$ y $a \in F$, entonces $\sigma\tau\sigma^{-1}(\sigma(a))=\sigma(\tau(a))=\sigma(a)$, así que $\sigma H\sigma^{-1} \subseteq \mathrm{Gal}(L/\sigma(F))$, y ambos tienen $[L:F]=[L:\sigma(F)]$ elementos. Por la biyección, $\sigma(F)=F$ si y solo si $\sigma H\sigma^{-1}=H$.
+>> _Normalidad._ Sea $H=\mathrm{Gal}(L/F)$. Para $\sigma \in G$, el cuerpo $\sigma(F)$ es intermedio y $\mathrm{Gal}(L/\sigma(F))=\sigma H\sigma^{-1}$: si $\tau \in H$ y $a \in F$, entonces $\sigma\tau\sigma^{-1}(\sigma(a))=\sigma(\tau(a))=\sigma(a)$, así que $\sigma H\sigma^{-1} \subseteq \mathrm{Gal}(L/\sigma(F))$. Los dos tienen la misma cantidad de elementos. Por un lado, $|\sigma H\sigma^{-1}|=|H|=[L:F]$. Por otro, $|\mathrm{Gal}(L/\sigma(F))|=[L:\sigma(F)]$, porque $L/\sigma(F)$ es de Galois, y $[L:\sigma(F)]=[L:F]$: si $v_1,\dots,v_r$ es una base de $L$ sobre $F$, entonces $\sigma(v_1),\dots,\sigma(v_r)$ es una base de $\sigma(L)=L$ sobre $\sigma(F)$, porque $\sigma$ es biyectivo y $\sigma\left(\sum a_iv_i\right)=\sum \sigma(a_i)\sigma(v_i)$. Luego $\sigma H\sigma^{-1}=\mathrm{Gal}(L/\sigma(F))$. Por la biyección, $\sigma(F)=F$ si y solo si $\sigma H\sigma^{-1}=H$.
 >>
 >> Ahora, todo $K$-homomorfismo $\varphi: F \to \mathbb{C}$ es la restricción de algún $\sigma \in G$: por la **cantidad de homomorfismos**, $\varphi$ se extiende a $L$, y esa extensión es un $K$-homomorfismo de $L$, que tiene imagen $L$ porque $L/K$ es de Galois, así que está en $G$. Por la **caracterización de las extensiones de Galois**, $F/K$ es de Galois si y solo si todo $\varphi$ tiene imagen $F$, si y solo si $\sigma(F)=F$ para todo $\sigma \in G$, si y solo si $\sigma H\sigma^{-1}=H$ para todo $\sigma$, es decir, si y solo si $H$ es normal, por el **criterio de normalidad** de [[Subgrupos normales y grupos cociente]].
 >>
@@ -53,6 +53,19 @@ Cada elemento distinto de la identidad tiene orden $2$, así que $G$ es el grupo
 *La correspondencia de Galois para $\mathbb{Q}(\sqrt{2},\sqrt{3})$, con los cuerpos a la izquierda y los subgrupos a la derecha: cada cuerpo está en la misma posición que su subgrupo. El diagrama de subgrupos está dado vuelta, con $\{\mathrm{id}\}$ arriba, porque la correspondencia invierte las inclusiones: el cuerpo más grande corresponde al subgrupo más pequeño.*
 
 Como $G$ es abeliano, todos sus subgrupos son normales, y por el teorema, los tres cuerpos intermedios de grado $2$ son de Galois sobre $\mathbb{Q}$, cosa que también sale de que toda extensión de grado $2$ lo es.
+
+## Cómo se calcula un cuerpo fijo
+
+En el ejemplo, los cuerpos fijos se leyeron de la tabla, y en general se hace igual. Para encontrar $L^H$ basta encontrar un elemento $a \in L$ que todos los elementos de $H$ dejen fijo y que tenga el grado correcto:
+
+>[!general] Reconocer un cuerpo fijo
+>>[!teorema] Teorema
+>> Sean $L/K$ de Galois con grupo $G$, $H \leq G$, y $a \in L$ fijo por todo elemento de $H$. Si $[K(a):K]=[G:H]$, entonces $L^H=K(a)$.
+>
+>>[!demostracion] Demostración
+>> Como $a \in L^H$ y $L^H$ es un cuerpo que contiene a $K$, se tiene $K(a) \subseteq L^H$. Por la parte de grados del teorema, con $F=L^H$ y $\mathrm{Gal}(L/L^H)=H$, se tiene $[L^H:K]=[G:H]=[K(a):K]$. Por la **ley de la torre**, $[L^H:K(a)]=1$, y por **grado uno**, de [[Extensiones y grado]], $L^H=K(a)$.
+
+Por ejemplo, $\sqrt{6}$ queda fijo por $\sigma\tau$, porque $\sigma\tau(\sqrt{6})=\sigma\tau(\sqrt{2})\,\sigma\tau(\sqrt{3})=(-\sqrt{2})(-\sqrt{3})=\sqrt{6}$, y $[\mathbb{Q}(\sqrt{6}):\mathbb{Q}]=2=[G:\langle\sigma\tau\rangle]$, así que $L^{\langle\sigma\tau\rangle}=\mathbb{Q}(\sqrt{6})$. La única dificultad es adivinar un buen $a$. Una receta que suele funcionar es sumar las imágenes de un elemento por los elementos de $H$: si $b \in L$, entonces $a=\sum_{\rho \in H}\rho(b)$ queda fijo por $H$, porque aplicar un $\rho' \in H$ solo cambia el orden de los sumandos. Con $H=\langle\sigma\tau\rangle$ y $b=\sqrt{2}+\sqrt{6}$, por ejemplo, sale $a=(\sqrt{2}+\sqrt{6})+(-\sqrt{2}+\sqrt{6})=2\sqrt{6}$.
 
 ## Ejercicios
 

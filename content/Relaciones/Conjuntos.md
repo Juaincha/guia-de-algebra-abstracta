@@ -69,6 +69,13 @@ En un par ordenado sí importa el orden: $(1,2) \neq (2,1)$. Si $A$ tiene $m$ el
 
 Por ejemplo, $\mathcal{P}(\{a,b\})=\{\emptyset,\{a\},\{b\},\{a,b\}\}$.
 
+Aquí conviene no confundir $\in$ con $\subseteq$. El símbolo $\in$ relaciona un elemento con un conjunto, y $\subseteq$ relaciona dos conjuntos. Con $X=\{a,b\}$:
+
+- $a \in X$, pero $a \not\subseteq X$, porque $a$ no es un conjunto de elementos de $X$.
+- $\{a\} \subseteq X$, pero $\{a\} \notin X$, porque los elementos de $X$ son $a$ y $b$, no $\{a\}$.
+- $\{a\} \in \mathcal{P}(X)$, porque los elementos de $\mathcal{P}(X)$ son justamente los subconjuntos de $X$. En general, $A \in \mathcal{P}(X)$ es otra forma de escribir $A \subseteq X$.
+- $\emptyset \subseteq X$, como vimos, pero $\emptyset \notin X$. Y $\emptyset$ no es lo mismo que $\{\emptyset\}$: el primero no tiene elementos, y el segundo tiene uno, que es el vacío. Una caja vacía no es lo mismo que una caja que contiene una caja vacía.
+
 >[!general] Cantidad de subconjuntos
 >>[!teorema] Teorema
 >> Si $X$ tiene $n$ elementos, $\mathcal{P}(X)$ tiene $2^n$ elementos.

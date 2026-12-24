@@ -23,6 +23,12 @@ No se pide que $G_{i-1}$ sea normal en todo $G$, solo en el siguiente de la cade
 - $S_3$ es resoluble, con $\{e\} \trianglelefteq A_3 \trianglelefteq S_3$: $A_3$ es normal por tener índice $2$, $A_3 \cong \mathbb{Z}_3$ es abeliano y $S_3/A_3 \cong \mathbb{Z}_2$ es abeliano.
 - $S_4$ es resoluble, con $\{e\} \trianglelefteq V \trianglelefteq A_4 \trianglelefteq S_4$, donde $V=\{e,(1\,2)(3\,4),(1\,3)(2\,4),(1\,4)(2\,3)\}$ es el grupo de Klein. $V$ es abeliano y es normal en $A_4$, porque conjugar un producto de dos transposiciones disjuntas da otro producto así, por **conjugar un ciclo es renombrar sus elementos** de [[Grupos simples]]. El cociente $A_4/V$ tiene orden $3$, así que es cíclico, y $S_4/A_4$ tiene orden $2$.
 
+![[grupos-resoluble-s4.svg|Una columna con S4 arriba, luego A4, V y la identidad abajo, con sus órdenes 24, 12, 4 y 1 a la izquierda; junto a cada tramo, en una caja de color, el cociente: S4 sobre A4 isomorfo a Z2, A4 sobre V isomorfo a Z3, y V isomorfo a Z2 por Z2|440]]
+
+*La cadena de $S_4$. Cada tramo es un paso abeliano: el cociente de cada grupo por el siguiente, en las cajas turquesa, naranja y verde, es $\mathbb{Z}_2$, $\mathbb{Z}_3$ o $\mathbb{Z}_2 \times \mathbb{Z}_2$. Los órdenes, a la izquierda, se dividen en cada paso por el orden del cociente.*
+
+La cadena se puede alargar: $\{e\} \trianglelefteq \langle(1\,2)(3\,4)\rangle \trianglelefteq V \trianglelefteq A_4 \trianglelefteq S_4$ también cumple la definición, porque $V$ es abeliano y todos sus subgrupos son normales en él. Pero $\langle(1\,2)(3\,4)\rangle$ no es normal en $S_4$: conjugando $(1\,2)(3\,4)$ por $(1\,3)$ se obtiene $(3\,2)(1\,4)$, que no está en ese subgrupo. Por eso la definición solo pide normalidad en el paso siguiente.
+
 ## Subgrupos y cocientes
 
 >[!general] Los subgrupos de un resoluble son resolubles
@@ -37,7 +43,7 @@ No se pide que $G_{i-1}$ sea normal en todo $G$, solo en el siguiente de la cade
 >> Si $G$ es resoluble y $N \trianglelefteq G$, entonces $G/N$ es resoluble. Más en general, la imagen de un grupo resoluble por un homomorfismo es resoluble.
 >
 >>[!demostracion] Demostración
->> Sea $\varphi: G \to Q$ un homomorfismo sobreyectivo, y sea $Q_i=\varphi(G_i)$. Si $\varphi(g) \in Q_i$ y $\varphi(x) \in Q_{i-1}$ con $g \in G_i$ y $x \in G_{i-1}$, entonces $\varphi(g)\varphi(x)\varphi(g)^{-1}=\varphi(gxg^{-1}) \in Q_{i-1}$, así que $Q_{i-1} \trianglelefteq Q_i$. La función $G_i/G_{i-1} \to Q_i/Q_{i-1}$, $gG_{i-1} \mapsto \varphi(g)Q_{i-1}$, está bien definida, es un homomorfismo y es sobreyectiva, así que $Q_i/Q_{i-1}$ es una imagen de un grupo abeliano, y es abeliano. Con $\varphi$ la proyección $G \to G/N$ se obtiene el caso del cociente.
+>> Sea $\varphi: G \to Q$ un homomorfismo sobreyectivo, y sea $Q_i=\varphi(G_i)$. Si $\varphi(g) \in Q_i$ y $\varphi(x) \in Q_{i-1}$ con $g \in G_i$ y $x \in G_{i-1}$, entonces $\varphi(g)\varphi(x)\varphi(g)^{-1}=\varphi(gxg^{-1}) \in Q_{i-1}$, así que $Q_{i-1} \trianglelefteq Q_i$. La función $G_i/G_{i-1} \to Q_i/Q_{i-1}$, $gG_{i-1} \mapsto \varphi(g)Q_{i-1}$, está bien definida, porque si $gG_{i-1}=g'G_{i-1}$, entonces $g^{-1}g' \in G_{i-1}$ y $\varphi(g)^{-1}\varphi(g')=\varphi(g^{-1}g') \in Q_{i-1}$. Es un homomorfismo porque $\varphi$ lo es, y es sobreyectiva porque $Q_i=\varphi(G_i)$, así que $Q_i/Q_{i-1}$ es una imagen de un grupo abeliano, y es abeliano. Con $\varphi$ la proyección $G \to G/N$ se obtiene el caso del cociente.
 
 >[!general] Resoluble por partes
 >>[!teorema] Teorema

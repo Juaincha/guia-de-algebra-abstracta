@@ -56,7 +56,7 @@ El paso que usa el $1$ es esencial: si se pidiera que $U$ no contenga a un eleme
 
 ## Todo espacio vectorial tiene una base
 
-En [[Espacios vectoriales sobre un cuerpo]] vimos que de un generador finito se obtiene una base. Pero un espacio como $\mathbb{R}$ sobre $\mathbb{Q}$ no tiene ningún generador finito, y ni siquiera uno numerable: las combinaciones lineales con coeficientes racionales de una cantidad numerable de vectores forman un conjunto numerable, y $\mathbb{R}$ no es numerable, como vimos en [[Números trascendentes]]. El lema de Zorn da una base de todas formas.
+En [[Espacios vectoriales sobre un cuerpo]] vimos que de un generador finito se obtiene una base. Pero un espacio como $\mathbb{R}$ sobre $\mathbb{Q}$ no tiene ningún generador finito, y ni siquiera uno numerable: las combinaciones lineales con coeficientes racionales de una cantidad numerable de vectores forman un conjunto numerable, y $\mathbb{R}$ no es numerable, como vimos en [[Conjuntos numerables]]. El lema de Zorn da una base de todas formas.
 
 >[!general] Existencia de bases
 >>[!teorema] Teorema

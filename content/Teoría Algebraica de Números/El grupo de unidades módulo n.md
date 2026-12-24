@@ -48,7 +48,7 @@ Aplicando el lema varias veces a $x=1+p$, con $a=1$ y $j=1$, queda $(1+p)^{p^i} 
 >> Si $p$ es un primo impar y $k \geq 1$, el grupo $\mathbb{Z}_{p^k}^\times$ es cíclico.
 >
 >>[!demostracion] Demostración
->> Para $k=1$ es **existencia de raíces primitivas**. Sea $k \geq 2$, y sea $g$ una raíz primitiva módulo $p$. Si $g^m \equiv 1 \pmod{p^k}$, también $g^m \equiv 1 \pmod p$, así que $p-1$ divide a $m$. Luego el orden $m$ de $g$ módulo $p^k$ es múltiplo de $p-1$, y $h=g^{m/(p-1)}$ tiene orden $p-1$ módulo $p^k$.
+>> Para $k=1$ es **existencia de raíces primitivas**. Sea $k \geq 2$, y sea $g$ una raíz primitiva módulo $p$. Si $g^m \equiv 1 \pmod{p^k}$, también $g^m \equiv 1 \pmod p$, así que $p-1$ divide a $m$. Luego el orden $m$ de $g$ módulo $p^k$ es múltiplo de $p-1$, y $h=g^{m/(p-1)}$ tiene orden $p-1$ módulo $p^k$: en general, si $g$ tiene orden $m$ y $e$ divide a $m$, entonces $g^{m/e}$ tiene orden $e$, porque $(g^{m/e})^j=1$ si y solo si $m$ divide a $\frac{mj}{e}$, es decir, si y solo si $e$ divide a $j$.
 >>
 >> Así, en $\mathbb{Z}_{p^k}^\times$, $h$ tiene orden $p-1$ y $u=1+p$ tiene orden $p^{k-1}$, que son coprimos. Veamos que $hu$ tiene orden $(p-1)p^{k-1}$. Si $(hu)^n=1$, entonces $h^n=u^{-n}$ está en $\langle h \rangle \cap \langle u \rangle$, que es trivial, porque por el teorema de Lagrange su orden divide a $p-1$ y a $p^{k-1}$. Luego $h^n=1$ y $u^n=1$, así que $p-1$ y $p^{k-1}$ dividen a $n$, y su producto también. Como $(p-1)p^{k-1}=\varphi(p^k)$ es el orden del grupo, $hu$ lo genera.
 
@@ -86,9 +86,9 @@ Para $p=2$ el lema falla, porque $2$ no divide a $\binom{2}{2}=1$, y el resultad
 >>[!demostracion] Demostración
 >> Para esos $n$ es cíclico: $1$, $2$ y $4$ se ven directo, $p^k$ es el teorema anterior, y $\mathbb{Z}_{2p^k}^\times \cong \mathbb{Z}_2^\times \times \mathbb{Z}_{p^k}^\times \cong \mathbb{Z}_{p^k}^\times$, porque $\mathbb{Z}_2^\times$ es trivial.
 >>
->> Para los demás, por **unidades y teorema chino del resto**, $\mathbb{Z}_n^\times$ es un producto con dos factores de orden par, o contiene $\mathbb{Z}_{2^k}^\times$ con $k \geq 3$. En el primer caso, que pasa si $n$ tiene dos primos impares distintos, o si $4 \mid n$ y $n$ tiene un primo impar, cada factor tiene un elemento de orden $2$, por el teorema de Cauchy, y eso da al menos tres elementos de orden $2$ en el producto, que no puede ser cíclico. En el segundo caso, $\mathbb{Z}_{2^k}^\times$ ya tiene tres elementos de orden $2$.
+>> Para los demás, por **unidades y teorema chino del resto**, $\mathbb{Z}_n^\times$ es un producto con dos factores de orden par, o contiene $\mathbb{Z}_{2^k}^\times$ con $k \geq 3$. En el primer caso, que pasa si $n$ tiene dos primos impares distintos, o si $4 \mid n$ y $n$ tiene un primo impar, cada factor tiene un elemento de orden $2$, por el teorema de Cauchy. Si $a$ y $b$ son esos elementos, $(a,1)$, $(1,b)$ y $(a,b)$ son tres elementos distintos de orden $2$ en el producto, y un grupo cíclico tiene a lo más uno, porque en $\mathbb{Z}_m$ los elementos con $2x=0$ son solo $0$ y, si $m$ es par, $\frac{m}{2}$. En el segundo caso, $\mathbb{Z}_{2^k}^\times$ ya tiene tres elementos de orden $2$.
 
-Por ejemplo, módulo $15$ no hay raíces primitivas: $\mathbb{Z}_{15}^\times \cong \mathbb{Z}_3^\times \times \mathbb{Z}_5^\times \cong \mathbb{Z}_2 \times \mathbb{Z}_4$, y todo elemento cumple $a^4 \equiv 1$, aunque el grupo tiene $8$ elementos.
+Por ejemplo, módulo $15$ no hay raíces primitivas: $\mathbb{Z}_{15}^\times \cong \mathbb{Z}_3^\times \times \mathbb{Z}_5^\times \cong \mathbb{Z}_2 \times \mathbb{Z}_4$, y todo elemento cumple $a^4 \equiv 1$, aunque el grupo tiene $8$ elementos. Se puede ver a mano: los elementos de $\mathbb{Z}_{15}^\times$ son $1,2,4,7,8,11,13,14$, y los de orden $2$ son $4$, $11$ y $14$, porque $16$, $121$ y $196$ son $\equiv 1 \pmod{15}$. Son tres, así que el grupo no es cíclico.
 
 ## Ejercicios
 

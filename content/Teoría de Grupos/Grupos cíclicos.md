@@ -39,6 +39,8 @@ Por lo tanto, ningún grupo que no sea abeliano puede ser cíclico. Por ejemplo,
 
 ## Subgrupos de un grupo cíclico
 
+La idea de este resultado se ve en $\mathbb{Z}$. Tomemos un subgrupo, como $H=\{\dots,-12,-6,0,6,12,\dots\}$, y miremos su menor elemento positivo, que es $6$. Todo elemento de $H$ tiene que ser múltiplo de $6$: si hubiera uno que no lo es, digamos $t$, el resto $r$ de dividir $t$ por $6$ cumpliría $0<r<6$, y como $r=t-6q$ es una resta de elementos de $H$, también estaría en $H$. Eso contradice que $6$ sea el menor positivo. La demostración general es la misma, cambiando "múltiplos de $m$" por "potencias de $a^m$".
+
 >[!general] Los subgrupos de un cíclico son cíclicos
 >>[!teorema] Teorema
 >> Sea $G=\langle a \rangle$ y sea $H \leq G$. Luego $H$ es cíclico.

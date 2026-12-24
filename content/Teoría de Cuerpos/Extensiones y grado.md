@@ -21,7 +21,7 @@ Como vimos en [[Espacios vectoriales sobre un cuerpo]], si $L/K$ es una extensi�
 - $[\mathbb{C}:\mathbb{R}]=2$, porque $1,i$ es una base de $\mathbb{C}$ sobre $\mathbb{R}$.
 - $[\mathbb{Q}(\sqrt{2}):\mathbb{Q}]=2$, porque $1,\sqrt{2}$ es una base: generan por la definición de $\mathbb{Q}(\sqrt{2})$, y son independientes por el primer ejercicio de [[Espacios vectoriales sobre un cuerpo]].
 - $[K:K]=1$, con base $1$.
-- $[\mathbb{R}:\mathbb{Q}]$ es infinito. Si fuera $n$, todo número real tendría $n$ coordenadas racionales, así que $\mathbb{R}$ estaría en biyección con $\mathbb{Q}^n$. Pero $\mathbb{Q}^n$ es **numerable**, es decir, sus elementos se pueden poner en una lista infinita, mientras que $\mathbb{R}$ no se puede listar así, por el argumento diagonal de Cantor. Este ejemplo muestra que hay extensiones de grado infinito; en el resto de la sección nos concentramos en las finitas.
+- $[\mathbb{R}:\mathbb{Q}]$ es infinito. Si fuera $n$, todo número real tendría $n$ coordenadas racionales, así que $\mathbb{R}$ estaría en biyección con $\mathbb{Q}^n$. Pero $\mathbb{Q}^n$ es **numerable**, es decir, sus elementos se pueden poner en una lista infinita, mientras que $\mathbb{R}$ no se puede listar así, por el argumento diagonal de Cantor, que vemos en [[Conjuntos numerables]] y en [[Números trascendentes]]. Este ejemplo muestra que hay extensiones de grado infinito; en el resto de la sección nos concentramos en las finitas.
 
 >[!general] Grado uno
 >>[!teorema] Teorema
@@ -54,6 +54,14 @@ Por la **intersección de subcuerpos**, de [[Subcuerpos y homomorfismos de cuerp
 - $\mathbb{Q}(\sqrt{2})$, definido así dentro de $\mathbb{R}$, coincide con el conjunto $\{a+b\sqrt{2} \mid a,b \in \mathbb{Q}\}$ de [[Subcuerpos y homomorfismos de cuerpos]]: ese conjunto es un subcuerpo que contiene a $\mathbb{Q}$ y a $\sqrt{2}$, y todo subcuerpo que los contenga contiene a todos los $a+b\sqrt{2}$.
 - $\mathbb{R}(i)=\mathbb{C}$, porque todo subcuerpo de $\mathbb{C}$ que contiene a $\mathbb{R}$ y a $i$ contiene a todos los $a+bi$.
 - $\mathbb{Q}(\sqrt[3]{2}) \subseteq \mathbb{R}$ contiene a $\sqrt[3]{2}$ y a $\sqrt[3]{4}=(\sqrt[3]{2})^2$. En [[Elementos algebraicos y polinomio mínimo]] veremos que es exactamente $\{a+b\sqrt[3]{2}+c\sqrt[3]{4} \mid a,b,c \in \mathbb{Q}\}$, de grado $3$ sobre $\mathbb{Q}$.
+
+La definición de $K(\alpha)$ como "el más pequeño" no dice cómo son sus elementos, y a primera vista podrían ser expresiones muy complicadas, con fracciones dentro de fracciones. En $\mathbb{Q}(\sqrt{2})$ todas se simplifican a la forma $a+b\sqrt{2}$, multiplicando por el conjugado. Por ejemplo,
+
+$$
+\frac{1+\sqrt{2}}{3-\sqrt{2}}=\frac{(1+\sqrt{2})(3+\sqrt{2})}{(3-\sqrt{2})(3+\sqrt{2})}=\frac{5+4\sqrt{2}}{7}=\frac{5}{7}+\frac{4}{7}\sqrt{2}.
+$$
+
+Esto funciona porque $\sqrt{2}$ cumple $(\sqrt{2})^2=2$, una ecuación con coeficientes racionales que permite bajar cualquier potencia de $\sqrt{2}$. Para un número como $\pi$, que no cumple ninguna ecuación así, en $\mathbb{Q}(\pi)$ hay elementos como $\frac{\pi^2+1}{\pi-3}$ que no se reducen a un polinomio en $\pi$. La diferencia entre estos dos casos es el tema de [[Elementos algebraicos y polinomio mínimo]].
 
 ## Ejercicios
 

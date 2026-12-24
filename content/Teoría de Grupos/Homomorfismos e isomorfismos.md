@@ -111,6 +111,20 @@ La misma demostración funciona para cualquier grupo cíclico, y nos dice que so
 
 En otras palabras, para conocer un grupo cíclico basta saber cuántos elementos tiene. Todo lo que demostramos en [[Grupos cíclicos]] para $\mathbb{Z}_n$ vale, a través del isomorfismo, para cualquier grupo cíclico de $n$ elementos.
 
+## Homomorfismos que salen de un grupo cíclico
+
+Para definir un homomorfismo desde un grupo cíclico no hay que decir a dónde va cada elemento: basta decir a dónde va el generador, porque todo lo demás son potencias suyas, y por las **propiedades de los homomorfismos**, las potencias van a las potencias. La única condición es que la imagen del generador respete la relación que el generador cumple. En $\mathbb{Z}_n$, esa relación es que sumar $[1]$ consigo mismo $n$ veces da $[0]$.
+
+>[!general] Homomorfismos desde $\mathbb{Z}_n$
+>>[!teorema] Teorema
+>> Sea $x \in G'$. Existe un homomorfismo $\varphi: \mathbb{Z}_n \to G'$ con $\varphi([1])=x$ si y solo si $x^n=e'$. En ese caso es único, y está dado por $\varphi([k])=x^k$.
+>
+>>[!demostracion] Demostración
+>> - _Sentido $\Rightarrow$_: Sea $\varphi$ un homomorfismo con $\varphi([1])=x$. Por los **múltiplos de $[1]$** de [[Grupo aditivo de enteros mod n]], $[k]=k[1]$ para todo $k \in \mathbb{N}$, y por las **propiedades de los homomorfismos**, escritas en notación aditiva a la izquierda, $\varphi([k])=\varphi(k[1])=\varphi([1])^k=x^k$. Además, $\varphi([0])=e'=x^0$. Luego $\varphi$ está obligado a ser $\varphi([k])=x^k$, así que es único. En particular, $e'=\varphi([0])=\varphi([n])=x^n$.
+>> - _Sentido $\Leftarrow$_: Supongamos que $x^n=e'$, y definamos $\varphi([k])=x^k$. Está **bien definida**: si $[k]=[k']$, entonces $k'=k+tn$ para algún $t \in \mathbb{Z}$, y por **suma** y **producto de exponentes**, $x^{k'}=x^k*(x^n)^t=x^k*e'=x^k$. Es un **homomorfismo**: $\varphi([a]+[b])=\varphi([a+b])=x^{a+b}=x^a*x^b=\varphi([a])*\varphi([b])$. Y cumple $\varphi([1])=x$.
+
+Por ejemplo, busquemos los homomorfismos de $\mathbb{Z}_6$ en $\mathbb{Z}_4$. En notación aditiva, la condición es $6x=[0]$ en $\mathbb{Z}_4$. Probando los cuatro elementos: $6[0]=[0]$, $6[1]=[6]=[2]$, $6[2]=[12]=[0]$ y $6[3]=[18]=[2]$. Luego solo sirven $x=[0]$ y $x=[2]$, y hay exactamente dos homomorfismos: el trivial y $\varphi([k])=[2k]$. Ninguno de los dos es sobreyectivo, algo que en [[Primer teorema de isomorfía]] veremos de otra forma.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

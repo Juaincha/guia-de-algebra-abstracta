@@ -47,6 +47,8 @@ Para un ideal $I$ y un módulo $M$, sea $IM$ el submódulo formado por las sumas
 
 La hipótesis de finitud es necesaria: $\mathbb{Q}$ es un $\mathbb{Z}_{(p)}$-módulo con $p\mathbb{Q}=\mathbb{Q}$, porque todo racional es $p$ por otro racional, y sin embargo $\mathbb{Q} \neq 0$.
 
+También importa que el anillo sea local. En $\mathbb{Z}$, que no lo es, sea $M=\mathbb{Z}_3$ y sea $I=\langle 2 \rangle$, un ideal maximal. Entonces $IM=M$, porque $2·2=4 \equiv 1$ en $\mathbb{Z}_3$, así que todo elemento $m$ es $2·(2m)$, y sin embargo $M \neq 0$. La demostración falla porque $1-a_n$ no tiene por qué ser una unidad: aquí $m=1$ cumple $1=2·2·1$, y despejar daría $(1-4)·1=0$, pero $1-4=-3$ no es invertible en $\mathbb{Z}$. En un anillo local, todo lo que no está en $\mathfrak{m}$ es invertible, y ese despeje siempre se puede hacer.
+
 ## Generadores mínimos
 
 La consecuencia más usada del lema compara un módulo con un espacio vectorial. Como $\mathfrak{m}$ anula a $M/\mathfrak{m}M$, este cociente es un espacio vectorial sobre el cuerpo residual $k=R/\mathfrak{m}$.
@@ -58,7 +60,7 @@ La consecuencia más usada del lema compara un módulo con un espacio vectorial.
 >>[!demostracion] Demostración
 >> Sea $N=\langle x_1,\dots,x_k \rangle$. La hipótesis dice que $M=N+\mathfrak{m}M$. Entonces el cociente $M/N$, que es finitamente generado, cumple $\mathfrak{m}(M/N)=M/N$: todo $m+N$ es $\sum a_iy_i+N$ con $a_i \in \mathfrak{m}$. Por el lema de Nakayama, $M/N=0$, es decir, $M=N$. Para la última frase: un conjunto de generadores de $M$ da uno de $M/\mathfrak{m}M$, así que tiene al menos $\dim_k$ elementos; y una base de $M/\mathfrak{m}M$ levantada a $M$ da, por lo anterior, un conjunto de generadores con exactamente $\dim_k$ elementos.
 
-Por ejemplo, el ideal $\langle 6,10 \rangle$ de $\mathbb{Z}_{(2)}$, visto como módulo, cumple $\mathfrak{m}M=\langle 12,20 \rangle$ y $M/\mathfrak{m}M$ es un espacio de dimensión $1$ sobre $\mathbb{Z}_2$, así que $M$ está generado por un solo elemento. En efecto, $6=2·3$ y $3$ es unidad, así que $M=\langle 2 \rangle$.
+Por ejemplo, sea $M$ el ideal $\langle 6,10 \rangle$ de $\mathbb{Z}_{(2)}$, visto como módulo, con $\mathfrak{m}=\langle 2 \rangle$ y $k=\mathbb{Z}_{(2)}/\langle 2 \rangle \cong \mathbb{Z}_2$. Entonces $\mathfrak{m}M=\langle 12,20 \rangle$. En $M/\mathfrak{m}M$, la clase de $10$ es un múltiplo de la de $6$: como $\frac{5}{3} \in \mathbb{Z}_{(2)}$, se tiene $10=\frac{5}{3}·6$. Así, $M/\mathfrak{m}M$ está generado por la clase de $6$, que no es $0$, porque $6 \notin \langle 12,20 \rangle=\langle 4 \rangle$: $\frac{6}{4}=\frac{3}{2}$ no está en $\mathbb{Z}_{(2)}$. Luego $\dim_k M/\mathfrak{m}M=1$, y el teorema dice que $M$ está generado por un solo elemento, el $6$, aunque se haya dado con dos. En efecto, $10=\frac{5}{3}·6$ ya está en $\langle 6 \rangle$, y como $3$ es unidad, $M=\langle 6 \rangle=\langle 2 \rangle$.
 
 ## Ejercicios
 

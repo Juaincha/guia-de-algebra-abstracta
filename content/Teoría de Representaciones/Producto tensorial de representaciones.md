@@ -77,6 +77,8 @@ El caso más simple es cuando $\sigma=\lambda$ tiene grado $1$. Entonces $\rho \
 
 Así, las representaciones de grado $1$ se pueden usar para mover las irreducibles de un lugar a otro. A veces el resultado es nuevo, y a veces es la misma: en $S_3$, la de grado $2$ por la del signo tiene carácter $2·1$, $0·(-1)$, $-1·1$, que es otra vez el de grado $2$.
 
+Que sean equivalentes no quiere decir que las matrices sean iguales. Con las matrices del triángulo de [[Definición de representación]], la representación $\rho \otimes \mathrm{sgn}$ manda $r$ en $\rho(r)$, porque $r$ es par, y $s$ en $-\rho(s)=\begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}$, que no es $\rho(s)$. La matriz $P$ que las traduce es la rotación en $90^\circ$, $P=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$: conmuta con $\rho(r)$, porque dos rotaciones del plano conmutan, y $P\rho(s)P^{-1}=-\rho(s)$, porque girar en $90^\circ$ cambia el eje horizontal de la reflexión por el vertical. Así, $P\rho(g)P^{-1}=\mathrm{sgn}(g)\rho(g)$ para $g=r$ y $g=s$, y por lo tanto para todo $g$, porque $r$ y $s$ generan $D_3$.
+
 ## Descomponer un producto
 
 **En $S_3$.** Sea $\chi_3$ el carácter de grado $2$, que vale $2$, $0$ y $-1$ en la identidad, las transposiciones y los $3$-ciclos. Entonces $\chi_3^2$ vale $4$, $0$ y $1$, y

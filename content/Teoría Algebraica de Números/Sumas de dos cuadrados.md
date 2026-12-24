@@ -20,6 +20,14 @@ n \text{ es suma de dos cuadrados} \iff n=N(\alpha) \text{ para algún } \alpha 
 $$
 Escribir $n=a^2+b^2$ es lo mismo que encontrar $\alpha=a+bi$ con norma $n$.
 
+Así, la multiplicatividad de la norma dice que **el producto de dos sumas de dos cuadrados es una suma de dos cuadrados**. Escrita en coordenadas, con $(a+bi)(c+di)=(ac-bd)+(ad+bc)i$, es la identidad
+
+$$
+(a^2+b^2)(c^2+d^2)=(ac-bd)^2+(ad+bc)^2,
+$$
+
+que se puede comprobar expandiendo, pero que con $\mathbb{Z}[i]$ no hay que adivinar. Por ejemplo, $5=1^2+2^2$ y $13=2^2+3^2$, y la identidad da $65=(2-6)^2+(3+4)^2=4^2+7^2$. Usando $c-di$ en lugar de $c+di$, que también tiene norma $13$, se obtiene otra: $65=(2+6)^2+(4-3)^2=8^2+1^2$. Esta es la razón de fondo por la que un número con varios factores primos tiene varias representaciones, como veremos al contarlas.
+
 ## Cuáles son sumas de dos cuadrados
 
 >[!general] Los números que son suma de dos cuadrados

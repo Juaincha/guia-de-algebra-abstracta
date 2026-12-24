@@ -23,7 +23,7 @@ La unicidad depende exactamente de que los irreducibles sean primos.
 >>[!demostracion] Demostración
 >> Por inducción sobre $n$. Sea $n=1$. Si fuera $m \geq 2$, tendríamos $p_1=q_1·(q_2 \cdots q_m)$ con $p_1$ irreducible, así que $q_1$ o $q_2 \cdots q_m$ sería una unidad. Pero ninguno lo es, porque un producto de no unidades en un dominio no es una unidad: si $q_1·c=u$ con $u$ unidad, entonces $q_1·(cu^{-1})=1$ y $q_1$ sería una unidad. Luego $m=1$ y $p_1=q_1$.
 >>
->> Sea $n \geq 2$ y supongamos que el teorema vale para productos de $n-1$ irreducibles. Como $p_n$ es irreducible, es primo, y divide a $q_1 \cdots q_m$. Aplicando la definición de primo varias veces, $p_n$ divide a algún $q_j$. Reordenando, supongamos que $p_n \mid q_m$, es decir, $q_m=p_n·u$. Como $q_m$ es irreducible y $p_n$ no es unidad, $u$ es una unidad, así que $p_n \approx q_m$. Luego
+>> Sea $n \geq 2$ y supongamos que el teorema vale para productos de $n-1$ irreducibles. Como $p_n$ es irreducible, es primo, y divide a $q_1 \cdots q_m$. Como $q_1 \cdots q_m=q_1·(q_2 \cdots q_m)$, por ser $p_n$ primo, divide a $q_1$ o a $q_2 \cdots q_m$. En el segundo caso, se repite el argumento con $q_2·(q_3 \cdots q_m)$, y así sucesivamente: después de a lo más $m-1$ pasos, $p_n$ divide a algún $q_j$. Reordenando, supongamos que $p_n \mid q_m$, es decir, $q_m=p_n·u$. Como $q_m$ es irreducible y $p_n$ no es unidad, $u$ es una unidad, así que $p_n \approx q_m$. Luego
 >>
 >> $$
 >> p_1 \cdots p_{n-1}·p_n=q_1 \cdots q_{m-1}·u·p_n,

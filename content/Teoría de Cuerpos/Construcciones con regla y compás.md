@@ -12,7 +12,14 @@ Empezamos con dos puntos del plano, $(0,0)$ y $(1,0)$, y vamos construyendo punt
 
 Un punto nuevo queda **construido** si es la intersección de dos rectas, de una recta y una circunferencia, o de dos circunferencias, trazadas así. Un número real $a$ es **construible** si el punto $(a,0)$ se puede construir en una cantidad finita de pasos.
 
-Con estas reglas se hacen las construcciones de la geometría escolar: trazar la perpendicular a una recta por un punto, la paralela a una recta por un punto, y copiar un segmento sobre una recta. Las usaremos sin repetirlas. En particular, si $a$ y $b$ son construibles, también lo es el punto $(a,b)$, levantando perpendiculares.
+Con estas reglas se hacen las construcciones de la geometría escolar, que usaremos varias veces. Recordemos cómo se hacen, para ver que solo usan las dos reglas:
+
+- **Copiar un segmento.** Para llevar el largo $|PQ|$ a una recta que pasa por un punto construido $A$, se traza la circunferencia de centro $A$ y radio $|PQ|$, que la regla del compás permite directamente, y se corta con la recta. Se obtienen dos puntos, uno a cada lado de $A$.
+- **La mediatriz.** Dados dos puntos construidos $P \neq Q$, las circunferencias de centro $P$ y radio $|PQ|$ y de centro $Q$ y radio $|PQ|$ se cortan en dos puntos. La recta que los une es la mediatriz de $PQ$: los puntos que están a la misma distancia de $P$ y de $Q$, perpendicular a $PQ$ por su punto medio.
+- **La perpendicular por un punto.** Sean $\ell$ una recta trazada y $P$ un punto construido. Se toma un punto construido $A \in \ell$, distinto de $P$, y la circunferencia de centro $P$ y radio $|PA|$, que corta a $\ell$ en $A$ y en otro punto $A'$. Como $P$ está a la misma distancia de $A$ y de $A'$, la mediatriz de $AA'$ pasa por $P$, y es la perpendicular a $\ell$ por $P$. Si la circunferencia toca a $\ell$ solo en $A$, la recta $PA$ ya es perpendicular a $\ell$.
+- **La paralela por un punto.** Se traza la perpendicular $m$ a $\ell$ por $P$, y después la perpendicular a $m$ por $P$.
+
+En particular, si $a$ y $b$ son construibles, también lo es el punto $(a,b)$: el eje vertical es la perpendicular al eje horizontal por $(0,0)$, copiando $|b|$ sobre él se obtiene $(0,b)$, y las perpendiculares a los ejes por $(a,0)$ y por $(0,b)$ se cortan en $(a,b)$. Recíprocamente, si el punto $(a,b)$ es construible, la perpendicular al eje horizontal por él lo corta en $(a,0)$, así que $a$ es construible, y del mismo modo $b$.
 
 ## Lo que se puede construir
 
@@ -27,6 +34,10 @@ Con estas reglas se hacen las construcciones de la geometría escolar: trazar la
 >> - _Raíz cuadrada._ Sea $a>0$. Sobre el eje horizontal, marquemos $(-1,0)$ y $(a,0)$, y tracemos la circunferencia que tiene ese segmento como diámetro, cuyo centro $\left(\frac{a-1}{2},0\right)$ es construible. La perpendicular al eje por $(0,0)$ la corta en un punto $(0,h)$. El triángulo con vértices $(-1,0)$, $(a,0)$ y $(0,h)$ está inscrito en una semicircunferencia, así que es rectángulo en $(0,h)$, y su altura cumple $h^2=1·a$. Luego $h=\sqrt{a}$, y copiando ese segmento sobre el eje horizontal, $\sqrt{a}$ es construible.
 >>
 >> Por el **criterio del subcuerpo**, los construibles forman un subcuerpo de $\mathbb{R}$, cerrado bajo raíces cuadradas de números positivos.
+
+![[cuerpos-division-con-paralelas.svg|Dos rectas paralelas que bajan de izquierda a derecha: la azul une b en el eje vertical con 1 en el eje horizontal, y la naranja une a en el eje vertical con a partido por b en el eje horizontal; los dos triángulos que forman con los ejes están sombreados|340]]
+
+*La división con paralelas. El triángulo azul, de catetos $1$ y $b$, y el naranjo, de catetos $\frac{a}{b}$ y $a$, son semejantes porque sus hipotenusas son paralelas, así que sus catetos son proporcionales: $\frac{a/b}{1}=\frac{a}{b}$. Es el teorema de Tales.*
 
 ![[cuerpos-raiz-con-compas.svg|Una semicircunferencia sobre el segmento que va de menos 1 a a en el eje horizontal; la perpendicular en el origen la corta a altura raíz de a, formando un triángulo rectángulo inscrito|460]]
 
@@ -51,6 +62,10 @@ El recíproco también es cierto: las raíces cuadradas son lo único que se agr
 >> - _Dos circunferencias._ Restando sus ecuaciones desaparecen $x^2+y^2$, y queda la ecuación de una recta, lo que nos lleva al caso anterior.
 >>
 >> Luego $F_k=F_{k-1}$ o $F_k=F_{k-1}(\sqrt{d})$, y en el segundo caso, $\sqrt{d}$ es raíz de $x^2-d$, así que su grado es $1$ o $2$. En todo caso, $[F_k:F_{k-1}] \in \{1,2\}$, y por la **ley de la torre**, $[F_N:\mathbb{Q}]$ es una potencia de $2$. Como $\alpha \in F_N$, por **el grado de un elemento divide al de la extensión**, de [[Ley de la torre]], $[\mathbb{Q}(\alpha):\mathbb{Q}]$ divide a una potencia de $2$, así que es una potencia de $2$.
+
+Para ver el teorema funcionando, tomemos $\alpha=\sqrt{3+\sqrt{2}}$, que es construible porque se obtiene con dos raíces cuadradas. La cadena de cuerpos es $\mathbb{Q} \subseteq \mathbb{Q}(\sqrt{2}) \subseteq \mathbb{Q}(\sqrt{2},\alpha)$, y cada paso agrega la raíz cuadrada de un elemento del anterior, así que tiene grado $1$ o $2$. Luego el último cuerpo tiene grado $1$, $2$ o $4$ sobre $\mathbb{Q}$, y el grado de $\alpha$ divide a ese número. De hecho, $\alpha^2=3+\sqrt{2}$ da $(\alpha^2-3)^2=2$, así que $\alpha$ es raíz de $x^4-6x^2+7$, un polinomio de grado $4$, de acuerdo con lo anterior.
+
+El recíproco del teorema no es cierto: que el grado sea una potencia de $2$ no basta para ser construible. Por ejemplo, $x^4-4x+2$ es irreducible por el **criterio de Eisenstein** con $p=2$, de [[Polinomios irreducibles]], y tiene una raíz real entre $0$ y $1$, porque vale $2$ en $0$ y $-1$ en $1$; esa raíz tiene grado $4$, pero no es construible. Demostrarlo requiere saber si se puede llegar a ella con pasos de grado $2$, y eso lo decide la [[Teoría de Galois/index|Teoría de Galois]], como en [[Polígonos regulares construibles]]. Para demostrar que algo **no** se puede construir, en cambio, el teorema basta, como vemos a continuación.
 
 ## Duplicar el cubo
 

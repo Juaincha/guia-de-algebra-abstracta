@@ -77,11 +77,11 @@ Con $n=4$ queda una sola de grado $2$, $\rho_1$, con carácter $2$, $-2$, $0$, $
 
 ## La tabla de D_5
 
-$D_5$ tiene cuatro clases de conjugación: $\{e\}$, $\{r,r^4\}$, $\{r^2,r^3\}$ y las cinco reflexiones. Por el teorema, sus irreducibles son las dos de grado $1$ y $\rho_1$ y $\rho_2$. Los valores del coseno son
+$D_5$ tiene cuatro clases de conjugación: $\{e\}$, $\{r,r^4\}$, $\{r^2,r^3\}$ y las cinco reflexiones. Para verlo, basta conjugar por los generadores. Conjugar por $s$ manda $r^j$ en $s·r^j·s=r^{-j}$, así que $r^j$ y $r^{-j}$ son conjugados, y conjugar por $r$ los deja fijos, porque las rotaciones conmutan entre sí. Para las reflexiones, $r·(s·r^j)·r^{-1}=s·r^{-1}·r^j·r^{-1}=s·r^{j-2}$, usando $r·s=s·r^{-1}$. Como $5$ es impar, restando $2$ repetidas veces se pasa por todos los restos módulo $5$, así que las cinco reflexiones son conjugadas. Por el teorema, sus irreducibles son las dos de grado $1$ y $\rho_1$ y $\rho_2$. Los valores del coseno son
 $$
 2\cos\frac{2\pi}{5}=\frac{\sqrt{5}-1}{2}=\varphi-1, \qquad 2\cos\frac{4\pi}{5}=-\frac{\sqrt{5}+1}{2}=-\varphi,
 $$
-donde $\varphi=\frac{1+\sqrt{5}}{2}$ es la razón áurea, y como $\chi_2(r)=2\cos\frac{4\pi}{5}$ y $\chi_2(r^2)=2\cos\frac{8\pi}{5}=2\cos\frac{2\pi}{5}$, la tabla es:
+donde $\varphi=\frac{1+\sqrt{5}}{2}$ es la razón áurea. Se obtienen sin trigonometría, como en [[La tabla de caracteres de A5]]: con $\zeta=e^{2\pi i/5}$, los números $\zeta+\zeta^4$ y $\zeta^2+\zeta^3$ suman $-1$ y su producto es $-1$, así que son las raíces de $x^2+x-1$. Como $\chi_2(r)=2\cos\frac{4\pi}{5}$ y $\chi_2(r^2)=2\cos\frac{8\pi}{5}=2\cos\frac{2\pi}{5}$, la tabla es:
 
 | tamaño | $1$ | $2$ | $2$ | $5$ |
 |---|---|---|---|---|

@@ -14,6 +14,8 @@ Si $\tau: K \to \mathbb{C}$ es un homomorfismo y $f=\sum c_ix^i \in K[x]$, escri
 
 Por ejemplo, si $K=\mathbb{Q}(\sqrt{2})$, $\tau$ es la conjugación $a+b\sqrt{2} \mapsto a-b\sqrt{2}$ y $f=x^2-\sqrt{2}$, entonces $f^\tau=x^2+\sqrt{2}$. Las raíces de $f$ son $\pm\sqrt[4]{2}$ y las de $f^\tau$ son $\pm i\sqrt[4]{2}$: al cambiar los coeficientes, las raíces también cambian, y una extensión de $\tau$ tiene que mandar las primeras en las segundas.
 
+¿Por qué extender un $\tau$ cualquiera, y no solo la identidad de $K$? Porque la cuenta se hace por pisos. Para contar los homomorfismos de $\mathbb{Q}(\sqrt{2},\sqrt{3})$ en $\mathbb{C}$, primero se elige a dónde va $\sqrt{2}$, lo que da dos homomorfismos de $\mathbb{Q}(\sqrt{2})$ en $\mathbb{C}$: la identidad y la conjugación. Después hay que extender **cada uno** de ellos al piso de arriba. La conjugación ya no deja fijo al cuerpo de abajo, $\mathbb{Q}(\sqrt{2})$, así que hace falta un teorema que sepa extender homomorfismos que mueven el cuerpo de abajo. Ese es el papel de $\tau$.
+
 ## El caso de un solo elemento
 
 >[!general] Extensiones a K(α)
@@ -26,6 +28,8 @@ Por ejemplo, si $K=\mathbb{Q}(\sqrt{2})$, $\tau$ es la conjugación $a+b\sqrt{2}
 >> Recíprocamente, sea $\beta$ una raíz de $m^\tau$, y definamos $\varphi\left(\sum_{i<n} c_i\alpha^i\right)=\sum_{i<n} \tau(c_i)\beta^i$. Está bien definida porque $1,\alpha,\dots,\alpha^{n-1}$ es una base, y respeta sumas y el $1$. Para los productos, si $f,g \in K[x]$ tienen grado menor que $n$, por la **división con resto**, $fg=qm+r$ con $\deg r<n$, así que $f(\alpha)g(\alpha)=r(\alpha)$. Aplicando $\tau$ a los coeficientes, $f^\tau g^\tau=q^\tau m^\tau+r^\tau$, y evaluando en $\beta$, $f^\tau(\beta)g^\tau(\beta)=r^\tau(\beta)$, porque $m^\tau(\beta)=0$. Es decir, $\varphi(f(\alpha))\varphi(g(\alpha))=\varphi(r(\alpha))=\varphi(f(\alpha)g(\alpha))$.
 >>
 >> Falta contar las raíces de $m^\tau$. Como $\tau: K \to \tau(K)$ es un isomorfismo que respeta productos de polinomios, $m^\tau$ es irreducible en $\tau(K)[x]$, porque una factorización de $m^\tau$ daría, aplicando $\tau^{-1}$, una de $m$. Por **los irreducibles no tienen raíces repetidas**, de [[Cuerpo de descomposición]], $m^\tau$ tiene $n$ raíces distintas. Por lo tanto hay exactamente $n$ extensiones.
+
+Volviendo al ejemplo de $K=\mathbb{Q}(\sqrt{2})$ con $\tau$ la conjugación: $\alpha=\sqrt[4]{2}$ tiene polinomio mínimo $m=x^2-\sqrt{2}$ sobre $K$, y $m^\tau=x^2+\sqrt{2}$ tiene las raíces $\pm i\sqrt[4]{2}$. Por el teorema, la conjugación se extiende de exactamente dos maneras a $K(\sqrt[4]{2})=\mathbb{Q}(\sqrt[4]{2})$: mandando $\sqrt[4]{2}$ en $i\sqrt[4]{2}$ o en $-i\sqrt[4]{2}$. Ninguna de las dos puede dejar $\sqrt[4]{2}$ en su lugar, y es razonable: si $\varphi(\sqrt[4]{2})=\sqrt[4]{2}$, entonces $\varphi(\sqrt{2})=\varphi(\sqrt[4]{2})^2=\sqrt{2}$, y $\varphi$ no extendería a la conjugación.
 
 ## El caso general
 

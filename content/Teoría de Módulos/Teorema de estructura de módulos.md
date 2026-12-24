@@ -58,6 +58,22 @@ Sea $M=\mathbb{Z}^2/N$ con $N=\langle (2,-1),(1,2) \rangle$. La matriz con esas 
 
 *Los puntos de $N$, en naranjo, forman una red de cuadrados inclinados de área $5$. Cada cuadrado contiene un representante de cada una de las $5$ clases de $\mathbb{Z}^2/N$, que en la figura tienen colores distintos.*
 
+## Un ejemplo con parte libre
+
+Cuando hay menos relaciones que generadores, aparece una parte libre. Sea $M=\mathbb{Z}^3/N$ con $N=\langle (2,0,0),(0,4,6) \rangle$. La matriz con esas columnas es de $3 \times 2$:
+
+$$
+\begin{pmatrix} 2 & 0 \\ 0 & 4 \\ 0 & 6 \end{pmatrix} \to \begin{pmatrix} 2 & 0 \\ 0 & 4 \\ 0 & 2 \end{pmatrix} \to \begin{pmatrix} 2 & 0 \\ 0 & 0 \\ 0 & 2 \end{pmatrix} \to \begin{pmatrix} 2 & 0 \\ 0 & 2 \\ 0 & 0 \end{pmatrix},
+$$
+
+restando la fila $2$ a la fila $3$, después $2$ veces la fila $3$ a la fila $2$, e intercambiando las filas $2$ y $3$. Aquí $n=3$ y hay $s=2$ factores invariantes, ambos iguales a $2$, así que el rango es $r=3-2=1$ y
+
+$$
+M \cong \mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}.
+$$
+
+Se puede confirmar mirando las coordenadas por separado. La primera relación solo toca la primera coordenada, que queda módulo $2$ y da un $\mathbb{Z}_2$. Las otras dos coordenadas forman $\mathbb{Z}^2/\langle (4,6) \rangle$, y como $(4,6)=2·(2,3)$ con $(2,3)$ parte de una base de $\mathbb{Z}^2$, por ejemplo junto con $(1,1)$, ese cociente es $\mathbb{Z}_2 \oplus \mathbb{Z}$. En palabras: una relación entre dos generadores "gasta" una dimensión y deja la otra libre, y como la relación es $2$ veces algo, además deja un elemento de orden $2$, la clase de $(0,2,3)$.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

@@ -31,6 +31,8 @@ Por ejemplo, ¿es $7$ un cuadrado módulo $11$? Como $7$ y $11$ son ambos $\equi
 >> $$
 >> Como $h!$ no es múltiplo de $p$, se puede cancelar: $a^h \equiv (-1)^\mu$. Por el criterio de Euler, $\left(\frac{a}{p}\right)=(-1)^\mu$.
 
+Un ejemplo antes de seguir: para $\left(\frac{5}{11}\right)$, con $h=5$, los números son $5,10,15,20,25$, con restos $5,10,4,9,3$ módulo $11$. Los mayores que $5{,}5$ son $10$ y $9$, así que $\mu=2$ y $\left(\frac{5}{11}\right)=1$. En efecto, $4^2=16 \equiv 5 \pmod{11}$. La idea de la demostración es que los $h$ restos, después de cambiar los grandes por $p-r_j$, son una reordenación de $1,\dots,h$, y cada cambio aporta un signo.
+
 **La regla para el 2.** Con $a=2$, los números son $2,4,\dots,p-1$, que ya son sus propios restos, y $\mu$ cuenta los que son mayores que $\frac{p}{2}$. Revisando los cuatro casos de $p$ módulo $8$ se obtiene:
 
 >[!general] El símbolo de 2
@@ -71,7 +73,7 @@ La idea de Eisenstein es contar $\mu$ de otra forma, como cantidad de puntos con
 Consideremos los puntos $(x,y)$ con coordenadas enteras, $1 \leq x \leq \frac{p-1}{2}$ y $1 \leq y \leq \frac{q-1}{2}$. Hay $\frac{p-1}{2}·\frac{q-1}{2}$ de ellos, y ninguno está sobre la recta $y=\frac{q}{p}x$, porque $py=qx$ con $p \nmid x$ es imposible.
 
 - Para cada $x=j$, los puntos debajo de la recta son los $y$ con $1 \leq y<\frac{jq}{p}$, que son $\left\lfloor \frac{jq}{p} \right\rfloor$, y $\frac{jq}{p}<\frac{q}{2}$, así que todos caben en el rectángulo. En total hay $\sum_j \lfloor jq/p \rfloor$ puntos debajo, que por el lema de Eisenstein tiene la paridad del $\mu$ de $\left(\frac{q}{p}\right)$.
-- Del mismo modo, cambiando los papeles de los ejes, los puntos encima de la recta son $\sum_k \lfloor kp/q \rfloor$, con la paridad del $\mu$ de $\left(\frac{p}{q}\right)$.
+- Del mismo modo, cambiando los papeles de los ejes: para cada altura $y=k$, los puntos encima de la recta son los $x$ con $1 \leq x<\frac{kp}{q}$, que son $\left\lfloor \frac{kp}{q} \right\rfloor$, y $\frac{kp}{q}<\frac{p}{2}$ porque $k \leq \frac{q-1}{2}$. En total hay $\sum_k \lfloor kp/q \rfloor$ puntos encima, con la paridad del $\mu$ de $\left(\frac{p}{q}\right)$, por el lema de Eisenstein con los papeles de $p$ y $q$ cambiados.
 
 Sumando, $\mu_q+\mu_p \equiv \frac{p-1}{2}·\frac{q-1}{2} \pmod 2$, y por el lema de Gauss,
 $$
@@ -85,6 +87,14 @@ $$
 \left(\frac{37}{103}\right)=\left(\frac{103}{37}\right)=\left(\frac{29}{37}\right)=\left(\frac{37}{29}\right)=\left(\frac{8}{29}\right)=\left(\frac{2}{29}\right)^3.
 $$
 Como $29 \equiv 5 \pmod 8$, $\left(\frac{2}{29}\right)=-1$, y el resultado es $-1$: $37$ no es un cuadrado módulo $103$. Cada paso usa la reciprocidad o reduce el número de arriba módulo el de abajo, y el último usa la multiplicatividad y la regla para el $2$.
+
+Hay que tener un cuidado: la ley de reciprocidad habla de dos **primos**, así que antes de invertir un símbolo, el número de arriba se factoriza. Por ejemplo, para saber si $15$ es un cuadrado módulo $17$, como $17 \equiv 1 \pmod 4$,
+
+$$
+\left(\frac{15}{17}\right)=\left(\frac{3}{17}\right)\left(\frac{5}{17}\right)=\left(\frac{17}{3}\right)\left(\frac{17}{5}\right)=\left(\frac{2}{3}\right)\left(\frac{2}{5}\right)=(-1)(-1)=1,
+$$
+
+y en efecto $7^2=49 \equiv 15 \pmod{17}$. En el cálculo de $37$ y $103$, en cambio, cada número de arriba que se invirtió, $37$ y $29$, era primo.
 
 ## Ejercicios
 

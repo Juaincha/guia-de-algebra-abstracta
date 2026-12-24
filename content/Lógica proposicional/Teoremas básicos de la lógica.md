@@ -7,6 +7,18 @@ En la [[Introducción a la lógica proposicional]] elegimos diez axiomas y defin
 
 Antes de empezar, notemos una simetría de los axiomas: si en cualquiera de ellos se intercambian $\land$ con $\lor$ y $\mathrm{V}$ con $\mathrm{F}$, se obtiene el otro axioma del mismo par. Por ejemplo, $A \lor \mathrm{F} \equiv A$ se convierte en $A \land \mathrm{V} \equiv A$. Luego, si un teorema se demuestra con una cadena de axiomas, haciendo el mismo intercambio en cada paso se obtiene una demostración de su **dual**. Por eso los teoremas vienen de a pares, y muchas veces basta demostrar uno.
 
+## Paréntesis en cadenas largas
+
+Por la asociatividad, $(A \lor B) \lor C$ y $A \lor (B \lor C)$ son equivalentes, así que da lo mismo dónde van los paréntesis y escribimos simplemente $A \lor B \lor C$. Lo mismo vale con más términos: aplicando la asociatividad varias veces, cualquier forma de poner paréntesis en $A \lor B \lor C \lor D$ lleva a cualquier otra. Por ejemplo,
+
+$$
+((A \lor B) \lor C) \lor D \equiv (A \lor B) \lor (C \lor D) \equiv A \lor (B \lor (C \lor D)),
+$$
+
+usando la asociatividad en cada paso, con $A \lor B$ como un solo bloque en el primero y con $C \lor D$ como un solo bloque en el segundo. Además, por la conmutatividad, dos términos vecinos se pueden intercambiar, y haciendo varios intercambios se puede reordenar los términos como se quiera, igual que se reordenan los sumandos de $a+b+c+d$. Lo mismo vale para $\land$.
+
+Desde ahora, en una disyunción o una conjunción larga omitimos los paréntesis y reordenamos los términos sin mencionar cada vez la asociatividad y la conmutatividad. Por ejemplo, $\neg A \lor \neg B \lor A \equiv (A \lor \neg A) \lor \neg B$ es solo un reordenamiento.
+
 ## Primeras propiedades
 
 >[!general] Idempotencia
@@ -172,6 +184,8 @@ Por este teorema, en una demostración se puede probar $A \Leftrightarrow B$ pro
 >>
 >> Como $\neg A \lor B$ es por definición $A \Rightarrow B$, por la transitividad de $\equiv$ se obtienen las dos equivalencias.
 
+En palabras: $A$ implica $B$ exactamente cuando agregarle $B$ a $A$ no cambia nada, porque cada vez que $A$ es verdadera, $B$ ya lo es. Por ejemplo, con $A$: "$n$ es múltiplo de $4$" y $B$: "$n$ es par", decir "$n$ es múltiplo de $4$ y es par" es lo mismo que decir "$n$ es múltiplo de $4$". La versión con conjuntos es más fácil de imaginar: $X \subseteq Y$ exactamente cuando $X \cap Y=X$, como se ve en [[Álgebra de Boole]].
+
 >[!general] Eliminación y adición
 >>[!teorema] Teorema
 >> $(A \land B) \Rightarrow A$ y $A \Rightarrow (A \lor B)$ son tautologías.
@@ -192,10 +206,16 @@ Por este teorema, en una demostración se puede probar $A \Leftrightarrow B$ pro
 >> $((A \Rightarrow B) \land (B \Rightarrow C)) \Rightarrow (A \Rightarrow C)$ es una tautología.
 >
 >>[!demostracion] Demostración
->> Por la definición de $\Rightarrow$, **De Morgan** y la **doble negación**:
+>> Por la definición de $\Rightarrow$, la proposición es
 >>
 >> $$
->> ((\neg A \lor B) \land (\neg B \lor C)) \Rightarrow (\neg A \lor C) \equiv (A \land \neg B) \lor (B \land \neg C) \lor \neg A \lor C.
+>> \neg\big((\neg A \lor B) \land (\neg B \lor C)\big) \lor (\neg A \lor C).
+>> $$
+>>
+>> Por **De Morgan**, la negación de la conjunción es $\neg(\neg A \lor B) \lor \neg(\neg B \lor C)$, y otra vez por **De Morgan** y la **doble negación**, $\neg(\neg A \lor B) \equiv A \land \neg B$ y $\neg(\neg B \lor C) \equiv B \land \neg C$. Luego la proposición es equivalente a
+>>
+>> $$
+>> (A \land \neg B) \lor (B \land \neg C) \lor \neg A \lor C.
 >> $$
 >>
 >> Por la distributividad, el complemento y el neutro, $(A \land \neg B) \lor \neg A \equiv (A \lor \neg A) \land (\neg B \lor \neg A) \equiv \neg A \lor \neg B$, y del mismo modo $(B \land \neg C) \lor C \equiv B \lor C$. Luego la proposición es equivalente a $\neg A \lor \neg B \lor B \lor C$, que por el complemento y la **dominación** es $\mathrm{V}$.

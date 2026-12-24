@@ -43,7 +43,7 @@ En ese ejemplo, $1$ es mínimo, porque divide a todos, y por lo tanto es el úni
 >>[!demostracion] Demostración
 >> Sea $a_0=a$. Si $a_0$ es maximal, terminamos. Si no, hay un $a_1$ con $a_0 \prec a_1$. Si $a_1$ es maximal, terminamos, y si no, hay un $a_2$ con $a_1 \prec a_2$, y así seguimos.
 >>
->> Por la transitividad, $a_i \prec a_j$ para todo $i<j$. En particular, los $a_i$ son todos distintos: si $a_i=a_j$ con $i<j$, tendríamos $a_i \prec a_j$ y $a_j \preceq a_i$, y por la antisimetría $a_i=a_j$, contra $a_i \neq a_j$. Como $A$ tiene una cantidad finita de elementos, el proceso tiene que terminar en algún $a_k$ maximal, y $a \preceq a_k$.
+>> Como $\prec$ es transitiva, por **orden parcial y orden estricto** de [[Relaciones de orden]], de $a_0 \prec a_1 \prec a_2 \prec \cdots$ se obtiene $a_i \prec a_j$ para todo $i<j$. En particular, los $a_i$ son todos distintos: si $a_i=a_j$ con $i<j$, tendríamos $a_i \prec a_j=a_i$, es decir, $a_i \prec a_i$, lo que contradice la irreflexividad de $\prec$. Si $A$ tiene $n$ elementos, entre $a_0,a_1,\dots,a_n$ habría $n+1$ elementos distintos de $A$, lo que es imposible. Luego el proceso termina antes, en algún $a_k$ maximal con $k<n$, y $a=a_0 \preceq a_k$.
 
 En $\mathbb{N}$ el mismo proceso no termina nunca: $0 < 1 < 2 < \cdots$ sube para siempre. Cuando el conjunto es infinito, encontrar un maximal necesita otra herramienta, que es el [[Lema de Zorn]].
 

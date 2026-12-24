@@ -58,6 +58,16 @@ Esto explica, por ejemplo, la regla de los nueves: como $10-1=9 \in 9\mathbb{Z}$
 - **Los cocientes triviales.** $R/R$ tiene un solo elemento, así que es el anillo cero, y $R/\{0\}$ tiene una clase por cada elemento, así que es una copia de $R$.
 - **Polinomios.** En $\mathbb{R}[x]$, el ideal $\langle x^2+1 \rangle$ da un cociente en el que $x^2+1$ es cero, es decir, en el que la clase de $x$ cumple $x^2=-1$. Este cociente es una copia de $\mathbb{C}$, como veremos en [[Anillos de polinomios]].
 
+## Cómo se calcula en un cociente
+
+En la práctica, para operar en $R/I$ se eligen representantes, se opera con ellos en $R$, y al final se cambia el resultado por un representante más simple de la misma clase, sumándole o restándole elementos de $I$. El teorema de que **la multiplicación del cociente está bien definida** garantiza que el resultado no depende de los representantes elegidos.
+
+Veámoslo en $\mathbb{R}[x]/\langle x^2+1 \rangle$, escribiendo $\overline{f}$ para la clase de $f$. Como $x^2+1$ está en el ideal, $\overline{x^2}=\overline{x^2-(x^2+1)}=\overline{-1}$: en el cociente, $x^2$ se puede reemplazar por $-1$. Por ejemplo,
+$$
+\overline{2+3x}·\overline{1-x}=\overline{2+x-3x^2}=\overline{2+x-3x^2+3(x^2+1)}=\overline{5+x}.
+$$
+Si en vez de $2+3x$ usamos otro representante de la misma clase, como $2+3x+x(x^2+1)=x^3+4x+2$, el producto en $\mathbb{R}[x]$ es otro polinomio, $(x^3+4x+2)(1-x)=-x^4+x^3-4x^2+2x+2$. Pero al reemplazar $x^2$ por $-1$, y por lo tanto $x^3=x·x^2$ por $-x$ y $x^4=(x^2)^2$ por $1$, queda $-1-x+4+2x+2=5+x$, la misma clase. Notemos además que la cuenta es la de los números complejos: $(2+3i)(1-i)=2+i-3i^2=5+i$.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

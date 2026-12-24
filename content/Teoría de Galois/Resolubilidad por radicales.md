@@ -35,6 +35,18 @@ La idea de la demostración es simple: cada radical agregado es un paso abeliano
 1. **Faltan raíces de la unidad.** El paso $\mathbb{Q} \subseteq \mathbb{Q}(\sqrt[3]{2})$ no es de Galois, porque le faltan las raíces $\sqrt[3]{2}\,\omega$ y $\sqrt[3]{2}\,\omega^2$. Se arregla agregando primero las raíces de la unidad que se van a necesitar: así cada radical posterior es un paso del segundo tipo.
 2. **La torre no es de Galois sobre $K$.** El teorema fundamental pide trabajar dentro de una extensión de Galois de $K$. Se arregla agregando, junto con cada radical $a_i$, todas sus imágenes $\sigma(a_i)$ por los automorfismos, que también son radicales.
 
+Recordemos, de [[Grupos resolubles]], que un grupo $G$ es **resoluble** si tiene una cadena de subgrupos $\{e\}=G_t \trianglelefteq \cdots \trianglelefteq G_1 \trianglelefteq G_0=G$, cada uno normal en el anterior, con todos los cocientes $G_k/G_{k+1}$ abelianos. (Aquí numeramos la cadena desde arriba, porque así calza con una torre de cuerpos que crece.)
+
+Antes de la demostración, veamos el caso de $x^3-2$, donde no aparece ninguno de los dos obstáculos si se agregan los radicales en el orden correcto. La torre
+$$
+\mathbb{Q} \subseteq \mathbb{Q}(\omega) \subseteq \mathbb{Q}(\omega,\sqrt[3]{2})=L
+$$
+agrega primero la raíz de la unidad $\omega$, con $\omega^3=1$, y después $\sqrt[3]{2}$, con $(\sqrt[3]{2})^3=2$. Por el [[Teorema fundamental de Galois]], a esa torre le corresponde la cadena de subgrupos
+$$
+S_3=\mathrm{Gal}(L/\mathbb{Q}) \ \trianglerighteq\ \mathrm{Gal}(L/\mathbb{Q}(\omega))=A_3 \ \trianglerighteq\ \mathrm{Gal}(L/L)=\{\mathrm{id}\},
+$$
+como vimos en [[El grupo de Galois de x³-2]], y los cocientes son $S_3/A_3 \cong \mathbb{Z}_2 \cong \mathrm{Gal}(\mathbb{Q}(\omega)/\mathbb{Q})$ y $A_3 \cong \mathbb{Z}_3 \cong \mathrm{Gal}(L/\mathbb{Q}(\omega))$, los dos abelianos. Cada piso de la torre de radicales se convirtió en un piso abeliano de la cadena de subgrupos. La demostración hace exactamente esto en general, después de arreglar los dos obstáculos.
+
 >[!general] Teorema de Galois sobre la resolubilidad
 >>[!teorema] Teorema
 >> Si $f \in K[x]$ es resoluble por radicales, entonces el grupo de Galois de $f$ sobre $K$ es resoluble.
@@ -79,7 +91,7 @@ Sea $f=x^5-6x+3 \in \mathbb{Q}[x]$.
 >> Un subgrupo $G \leq S_5$ que contiene un ciclo de largo $5$ y una transposición es todo $S_5$.
 >
 >>[!demostracion] Demostración
->> Sea $(a\ b)$ la transposición y $c$ el $5$-ciclo. Alguna potencia $d=c^k$ manda $a$ en $b$, y como $5$ es primo, $d$ también es un $5$-ciclo. Renombrando los números, podemos suponer que $a=1$, $b=2$ y $d=(1\,2\,3\,4\,5)$. Por **conjugar un ciclo es renombrar sus elementos**, de [[Grupos simples]], $d^k(1\,2)d^{-k}=(k+1\ \ k+2)$, así que $G$ contiene a $(1\,2)$, $(2\,3)$, $(3\,4)$ y $(4\,5)$. Conjugando, $(j\ \ j+1)(i\ \ j)(j\ \ j+1)=(i\ \ j+1)$, así que, por inducción, $G$ contiene a todas las transposiciones $(i\ j)$. Como todo ciclo es producto de transposiciones, por [[Signo de una permutación y grupo alternante]], y toda permutación es producto de ciclos, por [[Grupo simétrico]], $G=S_5$.
+>> Sea $(a\ b)$ la transposición y $c$ el $5$-ciclo. Como $c$ es un ciclo de largo $5$, recorre los cinco números: $a,c(a),c^2(a),c^3(a),c^4(a)$ son todos distintos. Luego alguna potencia $d=c^k$, con $1 \leq k \leq 4$, manda $a$ en $b$, y como $5$ es primo, $d$ también es un $5$-ciclo: tiene orden $5/\mathrm{mcd}(k,5)=5$. Renombrando los números, podemos suponer que $a=1$, $b=2$ y $d=(1\,2\,3\,4\,5)$. Por **conjugar un ciclo es renombrar sus elementos**, de [[Grupos simples]], $d^k(1\,2)d^{-k}=(k+1\ \ k+2)$, así que $G$ contiene a $(1\,2)$, $(2\,3)$, $(3\,4)$ y $(4\,5)$. Conjugando, $(j\ \ j+1)(i\ \ j)(j\ \ j+1)=(i\ \ j+1)$, así que, por inducción, $G$ contiene a todas las transposiciones $(i\ j)$. Como todo ciclo es producto de transposiciones, por [[Signo de una permutación y grupo alternante]], y toda permutación es producto de ciclos, por [[Grupo simétrico]], $G=S_5$.
 
 Por lo tanto $G=S_5$, que no es resoluble, por **$S_n$ no es resoluble para $n \geq 5$**, de [[Grupos resolubles]]. Por el **teorema de Galois sobre la resolubilidad**, $x^5-6x+3$ no es resoluble por radicales: no hay ninguna fórmula con sumas, productos, divisiones y raíces que dé sus raíces a partir de números racionales. En particular, no puede existir una fórmula general para las ecuaciones de grado $5$.
 

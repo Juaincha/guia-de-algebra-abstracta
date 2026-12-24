@@ -26,7 +26,7 @@ Es decir, cada coordenada se opera con la operación de su propio grupo, sin mez
 
 ## El orden de un par
 
-Para calcular el orden de un par, usaremos el **mínimo común múltiplo**: $\mathrm{mcm}(m,n)$ es el menor natural que es múltiplo de $m$ y de $n$, y un entero es múltiplo de $m$ y de $n$ si y solo si es múltiplo de $\mathrm{mcm}(m,n)$. También aceptaremos el hecho de aritmética $\mathrm{mcm}(m,n)·\mathrm{mcd}(m,n)=mn$.
+Para calcular el orden de un par, usaremos el **mínimo común múltiplo** de [[Máximo común divisor]]: $\mathrm{mcm}(m,n)$ es el menor natural que es múltiplo de $m$ y de $n$. Necesitamos dos hechos sobre él. El primero es que un entero $k$ es múltiplo de $m$ y de $n$ si y solo si es múltiplo de $L=\mathrm{mcm}(m,n)$. Si $k$ es múltiplo de $L$, es múltiplo de $m$ y de $n$, porque $L$ lo es. Recíprocamente, si $k$ es múltiplo de $m$ y de $n$, por el algoritmo de la división, $k=qL+r$ con $0 \leq r<L$. Como $k$ y $qL$ son múltiplos de $m$ y de $n$, también lo es su resta $r$, y como $L$ es el menor natural con esa propiedad, $r$ no puede ser natural, así que $r=0$. El segundo hecho es que $\mathrm{mcm}(m,n)·\mathrm{mcd}(m,n)=mn$, que se demuestra en un ejercicio de [[Máximo común divisor]].
 
 >[!general] Orden de un par
 >>[!teorema] Teorema
@@ -57,7 +57,7 @@ Por ejemplo, $\mathbb{Z}_2 \times \mathbb{Z}_3 \cong \mathbb{Z}_6$, porque $\mat
 
 *En $\mathbb{Z}_2 \times \mathbb{Z}_3$, sumar $([1],[1])$ una y otra vez pasa por los seis elementos antes de volver a $([0],[0])$. Como $([1],[1])$ tiene orden $6$, el grupo es cíclico e isomorfo a $\mathbb{Z}_6$.*
 
-En [[Grupos abelianos finitos]] veremos que todo grupo abeliano finito es un producto de grupos cíclicos como estos. Y en [[Teorema chino del resto]] veremos que, cuando $\mathrm{mcd}(m,n)=1$, el isomorfismo $\mathbb{Z}_{mn} \cong \mathbb{Z}_m \times \mathbb{Z}_n$ respeta también la multiplicación.
+Dentro de $G \times H$ hay copias de los dos factores: $\{(g,e_H) \mid g \in G\}$, que se comporta como $G$, y $\{(e_G,h) \mid h \in H\}$, que se comporta como $H$. Un elemento de una copia conmuta con uno de la otra, y todo par se escribe de una única forma como producto de un elemento de cada una: $(g,h)=(g,e_H)(e_G,h)$. En $\mathbb{Z}_6 \cong \mathbb{Z}_2 \times \mathbb{Z}_3$, esas copias corresponden a los subgrupos $\langle [3] \rangle=\{[0],[3]\}$ y $\langle [2] \rangle=\{[0],[2],[4]\}$, y efectivamente todo elemento de $\mathbb{Z}_6$ es, de una única forma, la suma de uno de cada uno. Por ejemplo, $[1]=[3]+[4]$ y $[5]=[3]+[2]$. En [[Grupos abelianos finitos]] usamos esta idea para reconocer productos directos dentro de un grupo abeliano, y demostramos que todo grupo abeliano finito es un producto de grupos cíclicos como estos. Y en [[Teorema chino del resto]] veremos que, cuando $\mathrm{mcd}(m,n)=1$, el isomorfismo $\mathbb{Z}_{mn} \cong \mathbb{Z}_m \times \mathbb{Z}_n$ respeta también la multiplicación.
 
 ## Ejercicios
 

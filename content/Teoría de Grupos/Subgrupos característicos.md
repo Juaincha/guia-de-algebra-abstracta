@@ -93,4 +93,8 @@ Eso sugiere el arreglo: pedir que $K$ sea característico en $H$.
 >[!ejercicio] Ejercicio
 > Sea $G=\mathbb{Z}_p \times \mathbb{Z}_p$ con $p$ primo. Demuestra que ningún subgrupo de orden $p$ es característico.
 >>[!demostracion]- Solución
->> $G$ es un espacio vectorial de dimensión $2$ sobre $\mathbb{Z}_p$, y sus automorfismos incluyen las funciones lineales invertibles. Un subgrupo de orden $p$ es una recta $\langle v \rangle$. Completando $v$ a una base $\{v,w\}$, la función lineal que intercambia $v$ y $w$ es invertible y lleva $\langle v \rangle$ en $\langle w \rangle \neq \langle v \rangle$.
+>> Escribimos $G$ con suma. Un subgrupo $H$ de orden $p$ es cíclico, $H=\langle v \rangle$ con $v \neq 0$. Elegimos $w \notin H$, que existe porque $|G|=p^2>p$, y sea $K=\langle w \rangle$, también de orden $p$. Como $H \cap K$ es un subgrupo de $K$ que no contiene a $w$, no es todo $K$, y por el **teorema de Lagrange** es $\{0\}$.
+>>
+>> Veamos que todo elemento de $G$ se escribe de forma única como $iv+jw$ con $0 \leq i,j<p$. Si $iv+jw=i'v+j'w$, entonces $(i-i')v=(j'-j)w \in H \cap K=\{0\}$, así que $i=i'$ y $j=j'$, porque $v$ y $w$ tienen orden $p$. Luego hay $p^2$ elementos de esa forma, que son todos.
+>>
+>> Sea $\varphi(iv+jw)=jv+iw$, que intercambia los coeficientes. Como las sumas se hacen coeficiente a coeficiente, módulo $p$, $\varphi$ es un homomorfismo, y es biyectiva porque $\varphi \circ \varphi$ es la identidad. Pero $\varphi(v)=w \notin H$, así que $\varphi(H) \neq H$. En el lenguaje del álgebra lineal, $G$ es un plano sobre $\mathbb{Z}_p$, $H$ es una recta y $\varphi$ es una función lineal invertible que la mueve.

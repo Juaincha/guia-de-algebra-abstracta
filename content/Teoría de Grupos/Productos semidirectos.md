@@ -37,6 +37,8 @@ La fórmula dice que $G$ queda determinado por $N$, $H$ y la forma en que $H$ ac
 
 Ahora al revés: partimos de dos grupos $N$ y $H$ y de una forma de hacer actuar $H$ sobre $N$, y construimos $G$.
 
+La idea es copiar la fórmula del producto semidirecto interno. Allí, al multiplicar $n_1h_1$ por $n_2h_2$, el $h_1$ "pasa por encima" de $n_2$ y lo transforma en $h_1n_2h_1^{-1}$. Ahora no hay un grupo ambiente donde conjugar, así que esa transformación se da como dato: para cada $h \in H$, un automorfismo $\varphi_h$ de $N$ que dice qué le hace $h$ a los elementos de $N$. Para que la fórmula sea asociativa, hacer actuar $h_1$ y después $h_2$ tiene que ser lo mismo que hacer actuar $h_1h_2$, y eso es pedir que $h \mapsto \varphi_h$ sea un homomorfismo.
+
 >[!definicion] Definición
 > Sean $N$ y $H$ grupos y sea $\varphi: H \to \mathrm{Aut}(N)$ un homomorfismo, con $\varphi_h$ el automorfismo que corresponde a $h$. El **producto semidirecto** $N \rtimes_\varphi H$ es el conjunto $N \times H$ con el producto
 > $$
@@ -62,9 +64,17 @@ Si $\varphi$ es trivial, $N \rtimes_\varphi H=N \times H$. El caso interesante e
 
 ## Ejemplos
 
-**El grupo diedral.** Sea $\varphi: \mathbb{Z}_2 \to \mathrm{Aut}(\mathbb{Z}_n)$ el homomorfismo que manda $1$ en $k \mapsto -k$. Entonces $\mathbb{Z}_n \rtimes_\varphi \mathbb{Z}_2 \cong D_n$: con $r=(1,0)$ y $s=(0,1)$, se cumple $r^n=e$, $s^2=e$ y $srs^{-1}=(\varphi_1(1),0)=(-1,0)=r^{-1}$, y el grupo tiene $2n$ elementos, como en la presentación de [[Generadores y relaciones]].
+**El grupo diedral.** Sea $\varphi: \mathbb{Z}_2 \to \mathrm{Aut}(\mathbb{Z}_n)$ el homomorfismo que manda $1$ en $k \mapsto -k$. Entonces $\mathbb{Z}_n \rtimes_\varphi \mathbb{Z}_2 \cong D_n$: con $r=(1,0)$ y $s=(0,1)$, se cumple $r^n=e$, $s^2=e$ y $srs^{-1}=(\varphi_1(1),0)=(-1,0)=r^{-1}$. El grupo tiene $2n$ elementos, $r$ tiene orden $n$ y $s \notin \langle r \rangle$, así que, por **grupos con las mismas reglas** de [[Grupos de orden pequeño]], con $u=-1$ y $t=0$, es isomorfo a $D_n$.
 
-**Un grupo no abeliano de orden 21.** El grupo $\mathrm{Aut}(\mathbb{Z}_7) \cong \mathbb{Z}_7^\times$ tiene orden $6$, y el elemento $2$ tiene orden $3$, porque $2^3=8 \equiv 1 \pmod 7$. Sea $\varphi: \mathbb{Z}_3 \to \mathrm{Aut}(\mathbb{Z}_7)$ con $\varphi_1$ = multiplicar por $2$. Entonces $\mathbb{Z}_7 \rtimes_\varphi \mathbb{Z}_3$ es un grupo de orden $21$ que no es abeliano: con $a=(1,0)$ y $b=(0,1)$, se tiene $bab^{-1}=(2,0)=a^2 \neq a$. En [[Grupos de orden pq]] vemos que, salvo isomorfismo, es el único grupo no abeliano de orden $21$.
+Concretamente, como $\varphi_j$ es multiplicar por $(-1)^j$, el producto es
+
+$$
+(i,j)(k,l)=\big(i+(-1)^jk,\ j+l\big).
+$$
+
+El par $(i,j)$ es $r^is^j$, y la fórmula dice que pasar $s$ por encima de $r^k$ cambia $k$ por $-k$. Por ejemplo, en $D_3$, $(1,1)(1,0)=(1-1,\ 1)=(0,1)$, que es la cuenta $(rs)·r=r·(sr)=r·r^{-1}s=s$.
+
+**Un grupo no abeliano de orden 21.** El grupo $\mathrm{Aut}(\mathbb{Z}_7) \cong \mathbb{Z}_7^\times$ tiene orden $6$, y el elemento $2$ tiene orden $3$, porque $2^3=8 \equiv 1 \pmod 7$. Sea $\varphi: \mathbb{Z}_3 \to \mathrm{Aut}(\mathbb{Z}_7)$ con $\varphi_1$ = multiplicar por $2$. Entonces $\mathbb{Z}_7 \rtimes_\varphi \mathbb{Z}_3$ es un grupo de orden $21$ que no es abeliano: con $a=(1,0)$ y $b=(0,1)$, se tiene $bab^{-1}=(2,0)=a^2 \neq a$. Un producto cualquiera se calcula igual: por ejemplo, $(3,1)(2,2)=(3+2·2,\ 1+2)=(7,3)=(0,0)$, así que $(3,1)$ y $(2,2)$ son inversos. En [[Grupos de orden pq]] vemos que, salvo isomorfismo, es el único grupo no abeliano de orden $21$.
 
 ## Ejercicios
 

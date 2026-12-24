@@ -24,7 +24,7 @@ Así, los grupos simples abelianos ya están todos identificados. Los interesant
 
 ## Descartar órdenes con Sylow
 
-Por **un subgrupo de Sylow es normal si y solo si es el único**, si para algún primo $p$ que divide a $|G|$ se tiene $n_p=1$ y $|G|$ no es una potencia de $p$, entonces el $p$-subgrupo de Sylow es un subgrupo normal distinto de $\{e\}$ y de $G$, y $G$ no es simple. Además, por **el centro de un p-grupo no es trivial** de [[Ecuación de clases y centro de un grupo]], un $p$-grupo de orden mayor que $p$ tampoco es simple, porque su centro es un subgrupo normal propio o el grupo es abeliano y no es $\mathbb{Z}_p$.
+Por **un subgrupo de Sylow es normal si y solo si es el único**, si para algún primo $p$ que divide a $|G|$ se tiene $n_p=1$ y $|G|$ no es una potencia de $p$, entonces el $p$-subgrupo de Sylow es un subgrupo normal distinto de $\{e\}$ y de $G$, y $G$ no es simple. Además, un $p$-grupo $G$ de orden $p^n$ con $n \geq 2$ tampoco es simple. Por **el centro de un p-grupo no es trivial** de [[Ecuación de clases y centro de un grupo]], $Z(G) \neq \{e\}$, y el centro siempre es normal. Si $Z(G) \neq G$, es un subgrupo normal distinto de $\{e\}$ y de $G$. Si $Z(G)=G$, el grupo es abeliano, y por el teorema anterior solo podría ser simple si fuera $\mathbb{Z}_p$, que tiene orden $p$ y no $p^n$.
 
 >[!general] No hay grupos simples de orden pq
 >>[!teorema] Teorema
@@ -32,6 +32,10 @@ Por **un subgrupo de Sylow es normal si y solo si es el único**, si para algún
 >
 >>[!demostracion] Demostración
 >> Por el **tercer teorema de Sylow**, $n_q$ divide a $p$ y $n_q \equiv 1 \pmod q$. Los divisores de $p$ son $1$ y $p$, y como $1<p<q$, $p \not\equiv 1 \pmod q$. Luego $n_q=1$, y el $q$-subgrupo de Sylow, que tiene orden $q$, es normal. Como $1<q<p·q$, es distinto de $\{e\}$ y de $G$. Por lo tanto $G$ no es simple.
+
+Cuando la cuenta de Sylow deja más de una posibilidad, a veces se puede terminar contando elementos.
+
+**Ejemplo: orden 56.** Sea $|G|=56=2^3·7$. Por el **tercer teorema de Sylow**, $n_7$ divide a $8$ y $n_7 \equiv 1 \pmod 7$, así que $n_7 \in \{1,8\}$. Si $n_7=1$, el $7$-subgrupo de Sylow es normal y $G$ no es simple. Supongamos entonces que $n_7=8$. Dos $7$-subgrupos de Sylow distintos solo comparten el neutro, porque su intersección es un subgrupo de ambos y, por el **teorema de Lagrange**, tiene orden $1$ o $7$. Cada uno tiene $6$ elementos de orden $7$, así que $G$ tiene $8·6=48$ elementos de orden $7$, y quedan $56-48=8$ elementos de otros órdenes. Un $2$-subgrupo de Sylow tiene $8$ elementos, y ninguno tiene orden $7$, porque sus órdenes dividen a $8$. Luego cada $2$-subgrupo de Sylow está formado exactamente por esos $8$ elementos, así que hay uno solo, y es normal. En los dos casos, $G$ no es simple.
 
 En el ejercicio de [[Teoremas de Sylow]] vimos que todo grupo de orden $12$ tiene un subgrupo de Sylow normal, así que tampoco hay grupos simples de orden $12$. Con argumentos de este tipo se puede verificar que ningún grupo de orden menor que $60$ es simple, salvo los de orden primo. El primer grupo simple no abeliano tiene orden $60$.
 
@@ -50,7 +54,7 @@ Así, si $G$ es finito, el orden de un subgrupo normal es una suma de tamaños d
 
 ## Conjugar permutaciones
 
-Para contar las clases de $A_5$ necesitamos saber cómo se conjugan las permutaciones. Resulta que conjugar es renombrar.
+Para contar las clases de $A_5$ necesitamos saber cómo se conjugan las permutaciones. Como vimos en [[Clases de conjugación del grupo simétrico]], conjugar es renombrar.
 
 >[!general] Conjugar un ciclo es renombrar sus elementos
 >>[!teorema] Teorema
@@ -86,6 +90,8 @@ Apliquemos esto a cada tipo de permutación par de $S_5$:
 - Sea $\sigma=(12345)$. Su clase en $S_5$ tiene $24$ elementos, así que $|C_{S_5}(\sigma)|=\frac{120}{24}=5$. Como $\langle \sigma \rangle \subseteq C_{S_5}(\sigma)$ y tiene $5$ elementos, $C_{S_5}(\sigma)=\langle \sigma \rangle$, que solo tiene permutaciones pares. Luego $|C_{A_5}(\sigma)|=5$, y la clase de $\sigma$ en $A_5$ tiene $\frac{60}{5}=12$ elementos. Los $24$ ciclos de cinco elementos se parten en dos clases de $12$, la de $(12345)$ y la de $(12345)^2=(13524)$.
 
 Luego las clases de conjugación de $A_5$ tienen $1$, $15$, $20$, $12$ y $12$ elementos.
+
+La idea de la demostración que sigue es que un subgrupo normal no puede tomar elementos sueltos: si contiene a un elemento, contiene a toda su clase. Así, un subgrupo normal de $A_5$ se arma con clases enteras, y basta ver que ninguna combinación de clases tiene un tamaño compatible con el **teorema de Lagrange**, salvo las dos triviales.
 
 ![[simples-clases-a5.svg|Una grilla de sesenta casillas pintadas en cinco colores según las clases de conjugación de A5, con una leyenda que da un representante de cada clase, su tamaño y el giro del icosaedro que le corresponde|660]]
 

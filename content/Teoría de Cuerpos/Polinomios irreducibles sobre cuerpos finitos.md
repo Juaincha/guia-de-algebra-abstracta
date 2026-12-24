@@ -11,7 +11,13 @@ $$
 x^8-x=x\,(x+1)\,(x^3+x+1)\,(x^3+x^2+1).
 $$
 
-Los dos primeros factores tienen grado $1$, y los otros dos son irreducibles de grado $3$, por el **criterio de las raíces** de [[Polinomios sobre un cuerpo]], porque no tienen raíces en $\mathbb{Z}_2$. Y no son dos irreducibles de grado $3$ cualquiera: son **todos** los irreducibles mónicos de grado $3$ en $\mathbb{Z}_2[x]$. Los polinomios de grado $3$ sin raíz $0$ tienen término constante $1$, y sin raíz $1$ tienen un número impar de coeficientes iguales a $1$; los únicos que cumplen ambas cosas son esos dos.
+Los dos primeros factores tienen grado $1$, y los otros dos son irreducibles de grado $3$, por el **criterio de las raíces** de [[Polinomios sobre un cuerpo]], porque no tienen raíces en $\mathbb{Z}_2$. Y no son dos irreducibles de grado $3$ cualquiera: son **todos** los irreducibles mónicos de grado $3$ en $\mathbb{Z}_2[x]$. Los polinomios de grado $3$ sin raíz $0$ tienen término constante $1$, y sin raíz $1$ tienen un número impar de coeficientes iguales a $1$; los únicos que cumplen ambas cosas son esos dos. La factorización se comprueba multiplicando, con coeficientes en $\mathbb{Z}_2$, donde $1+1=0$. Primero,
+
+$$
+(x^3+x+1)(x^3+x^2+1)=x^6+x^5+x^3+x^4+x^3+x+x^3+x^2+1=x^6+x^5+x^4+x^3+x^2+x+1,
+$$
+
+porque $x^3$ aparece tres veces y $3 \equiv 1$. Después, $(x+1)(x^6+x^5+\cdots+x+1)=x^7+1$, porque al distribuir cada potencia intermedia aparece dos veces y se cancela, y finalmente $x\,(x^7+1)=x^8+x$, que en $\mathbb{Z}_2[x]$ es $x^8-x$.
 
 Algo parecido pasa con $x^{16}-x$:
 
@@ -51,6 +57,9 @@ Sea $N_d$ la cantidad de polinomios mónicos irreducibles de grado $d$ en $\math
 >> $$
 >> p^n=\sum_{d \mid n} d·N_d.
 >> $$
+>
+>>[!demostracion] Demostración
+>> Por **la factorización de x^(p^n) − x**, el polinomio $x^{p^n}-x$, de grado $p^n$, es el producto de los $N_d$ mónicos irreducibles de grado $d$, para cada divisor $d$ de $n$, cada uno una vez. Por el **grado de un producto** de [[Polinomios sobre un cuerpo]], los grados de los factores suman $p^n$, y los factores de grado $d$ aportan $d·N_d$.
 
 Con $n=1$, $N_1=p$: son los $x-c$ con $c \in \mathbb{Z}_p$. Después se despeja cada $N_n$ conociendo los anteriores. Para $p=2$:
 
@@ -80,7 +89,7 @@ Los valores para $n=3$ y $n=4$ coinciden con los ejemplos de arriba. La fórmula
 
 ## Las raíces de cada irreducible
 
-Dentro de $\mathbb{F}_{p^n}$, el teorema reparte los $p^n$ elementos según el irreducible del que son raíz, es decir, según su polinomio mínimo sobre $\mathbb{Z}_p$. Para $\mathbb{F}_{16}$, sea $\gamma$ una raíz de $x^4+x+1$. Se comprueba que las potencias de $\gamma$ recorren los $15$ elementos distintos de $0$, y la figura los agrupa por su polinomio mínimo.
+Dentro de $\mathbb{F}_{p^n}$, el teorema reparte los $p^n$ elementos según el irreducible del que son raíz, es decir, según su polinomio mínimo sobre $\mathbb{Z}_p$. Para $\mathbb{F}_{16}$, sea $\gamma$ una raíz de $x^4+x+1$. Las potencias de $\gamma$ recorren los $15$ elementos distintos de $0$. Para verlo basta saber que el orden de $\gamma$ en el grupo multiplicativo, que tiene $15$ elementos, es $15$. Por **el orden de un elemento divide al orden del grupo**, de [[Clases laterales y teorema de Lagrange]], ese orden es $1$, $3$, $5$ o $15$. Como $1,\gamma,\gamma^2,\gamma^3$ forman una base de $\mathbb{F}_{16}$ sobre $\mathbb{Z}_2$, $\gamma \neq 1$ y $\gamma^3 \neq 1$; y usando $\gamma^4=\gamma+1$, $\gamma^5=\gamma^2+\gamma \neq 1$. Luego el orden es $15$. La figura agrupa estos elementos por su polinomio mínimo.
 
 ![[cuerpos-f16-polinomios.svg|Seis cajas con los dieciséis elementos del cuerpo de dieciséis elementos: el 0 en la caja de x, el 1 en la de x más 1, gamma a la 5 y gamma a la 10 en la de x cuadrado más x más 1, y tres cajas de cuatro elementos para los tres irreducibles de grado cuatro; dentro de cada caja, flechas que elevan al cuadrado forman un ciclo|560]]
 

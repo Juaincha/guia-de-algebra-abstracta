@@ -20,6 +20,8 @@ La primera condición dice que el neutro no mueve nada, y la segunda, que mover 
 - Todo grupo actúa sobre sí mismo **por la izquierda**, con $X=G$ y $a \star x=a·x$. Las dos condiciones son $e·x=x$ y la asociatividad.
 - Todo grupo actúa sobre sí mismo **por conjugación**, con $X=G$ y $a \star x=a·x·a^{-1}$. Se cumple que $e·x·e^{-1}=x$ y que $(a·b)·x·(a·b)^{-1}=a·(b·x·b^{-1})·a^{-1}$, porque $(a·b)^{-1}=b^{-1}·a^{-1}$.
 
+No toda fórmula razonable es una acción. Si definimos $a \star x=x·a$, multiplicando por la derecha, la primera condición se cumple, pero la segunda pide que $(a·b) \star x=x·a·b$ sea igual a $a \star (b \star x)=a \star (x·b)=x·b·a$, y en un grupo que no es abeliano esto puede fallar. Por ejemplo, en $D_3$, con $a=r$, $b=s$ y $x=e$, el primer lado es $rs$ y el segundo es $sr=r^2s$. El problema es que, al multiplicar por la derecha, el último elemento en actuar queda a la derecha, al revés de lo que pide la segunda condición. Se arregla con $a \star x=x·a^{-1}$, que sí es una acción, porque $(a·b) \star x=x·(a·b)^{-1}=x·b^{-1}·a^{-1}=a \star (x·b^{-1})=a \star (b \star x)$.
+
 Una acción es lo mismo que un homomorfismo de $G$ en el grupo de permutaciones de $X$ que vimos en [[Teorema de Cayley]].
 
 >[!general] Una acción es un homomorfismo a $S_X$

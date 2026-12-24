@@ -28,7 +28,20 @@ Es decir, el límite es el cono "más grande": todos los demás conos pasan por 
 
 *La propiedad universal del pullback: para todo par $u,v$ con $f \circ u=g \circ v$ hay una única $h$ que hace conmutar el dibujo.*
 
-En $\mathbf{Set}$, el pullback es $P=\{(a,b) \in A \times B \mid f(a)=g(b)\}$, con las dos proyecciones. Por ejemplo, si $f: A \to C$ y $g$ es la inclusión de un subconjunto $B \subseteq C$, el pullback es la preimagen $f^{-1}(B)$.
+En $\mathbf{Set}$, el pullback es $P=\{(a,b) \in A \times B \mid f(a)=g(b)\}$, con las dos proyecciones. Por ejemplo, si $f: A \to C$ y $g$ es la inclusión de un subconjunto $B \subseteq C$, el pullback es la preimagen $f^{-1}(B)$: los pares son los $(a,b)$ con $f(a)=b$, y cada uno queda determinado por $a$, que solo tiene que cumplir $f(a) \in B$. Si las dos flechas son inclusiones de subconjuntos $A,B \subseteq C$, los pares son los $(a,a)$ con $a \in A \cap B$, y el pullback es la intersección. Del mismo modo, en $\mathbf{Grp}$, el pullback de las inclusiones de dos subgrupos $H,K \leq G$ es el subgrupo $H \cap K$.
+
+## Todos los límites en conjuntos
+
+Los ejemplos anteriores siguen un mismo patrón: en $\mathbf{Set}$, un límite es el conjunto de las maneras de elegir un elemento en cada objeto del diagrama, de forma compatible con las flechas.
+
+>[!general] Límites en conjuntos
+>>[!teorema] Teorema
+>> Sea un diagrama en $\mathbf{Set}$ cuyos objetos forman un conjunto, por ejemplo, con una cantidad finita de objetos. Sea $L$ el conjunto de las familias $(x_D)_D$, con un $x_D \in D$ para cada objeto $D$, tales que $d(x_D)=x_{D'}$ para cada flecha $d: D \to D'$ del diagrama, y sea $\ell_D: L \to D$ la función que toma la coordenada $D$. Entonces $(L,\ell_D)$ es un límite del diagrama.
+>
+>>[!demostracion] Demostración
+>> Es un cono, porque $d(\ell_D(x))=d(x_D)=x_{D'}=\ell_{D'}(x)$ para toda familia $x \in L$. Si $(X,x_D)$ es otro cono, sea $h(t)=(x_D(t))_D$ para $t \in X$. Esa familia está en $L$, porque $d(x_D(t))=x_{D'}(t)$ por ser un cono, y cumple $\ell_D \circ h=x_D$. Es la única, porque la condición $\ell_D \circ h=x_D$ fija cada coordenada de $h(t)$.
+
+Con dos objetos sin flechas, las familias son los pares $(a,b)$ y sale el producto cartesiano. Con el diagrama vacío hay exactamente una familia, la vacía, y sale un conjunto de un elemento. Con $f,g: A \to B$, las familias son los pares $(a,b)$ con $f(a)=b$ y $g(a)=b$, que quedan determinados por un $a$ con $f(a)=g(a)$, y sale el igualador. Con $f: A \to C$ y $g: B \to C$, son las ternas $(a,b,c)$ con $f(a)=c=g(b)$, que quedan determinadas por los pares con $f(a)=g(b)$, y sale el pullback. En grupos y en módulos, el mismo conjunto, con la operación coordenada a coordenada, es el límite.
 
 ## Colímites
 
@@ -36,7 +49,7 @@ Dando vuelta todas las flechas se obtienen los **colímites**: un **cocono** tie
 
 - **El coproducto** es el colímite de dos objetos sin flechas. En $\mathbf{Set}$ es la unión disjunta, y en los módulos es la suma directa, como en [[Productos y coproductos]].
 - **El objeto inicial** es el colímite del diagrama vacío: un objeto con una única flecha hacia cada $X$. En $\mathbf{Set}$ es el conjunto vacío, en $\mathbf{Grp}$ es el grupo trivial, y en $\mathbf{Ring}$ es $\mathbb{Z}$.
-- **El coigualador** de $f,g: A \to B$ es una flecha $q: B \to Q$ universal con $q \circ f=q \circ g$. En los módulos es el cociente $B/\mathrm{Im}(f-g)$. Con $g=0$, es el **conúcleo** $B/\mathrm{Im}\,f$ de [[Sucesiones exactas]].
+- **El coigualador** de $f,g: A \to B$ es una flecha $q: B \to Q$ universal con $q \circ f=q \circ g$. Mientras que los límites eligen elementos compatibles, los colímites **pegan**: en $\mathbf{Set}$, el coigualador es el cociente de $B$ por la relación de equivalencia más pequeña que cumple $f(a) \sim g(a)$ para todo $a \in A$. Por ejemplo, con $A=B=\mathbb{R}$, $f(t)=t$ y $g(t)=t+1$, se identifica cada $t$ con $t+1$, y por lo tanto con todos los $t+n$ con $n \in \mathbb{Z}$: el cociente es $\mathbb{R}/\mathbb{Z}$, que se puede ver como una circunferencia, el intervalo $[0,1]$ con los extremos pegados. En los módulos, el coigualador es el cociente $B/\mathrm{Im}(f-g)$. Con $g=0$, es el **conúcleo** $B/\mathrm{Im}\,f$ de [[Sucesiones exactas]].
 - **El pushout** de $f: C \to A$ y $g: C \to B$ es el colímite del diagrama con el mismo origen. En $\mathbf{Grp}$ es el **producto amalgamado**, que pega $A$ y $B$ a lo largo de $C$, y que se construye con [[Generadores y relaciones]].
 
 ## Ejercicios

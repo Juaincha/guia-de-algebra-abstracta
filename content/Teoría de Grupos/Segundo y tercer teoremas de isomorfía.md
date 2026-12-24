@@ -41,6 +41,8 @@ En general $HN$ no es un subgrupo. Por ejemplo, en $S_3$, con $H=\{\mathrm{id},(
 >>
 >> Como el núcleo de un homomorfismo es normal, $H \cap N \trianglelefteq H$. Por el **primer teorema de isomorfía**, $H/\ker \varphi \cong \mathrm{Im}\,\varphi$. Por lo tanto $H/(H \cap N) \cong HN/N$.
 
+Una forma de leer el teorema es pensar en el cociente por $N$ como en "olvidar $N$". El grupo $HN$ se obtiene agregándole a $N$ los elementos de $H$, así que $HN/N$ mide lo que $H$ aporta de nuevo cuando $N$ se olvida. Por otro lado, $H/(H \cap N)$ es lo que queda de $H$ cuando se olvida la parte de $H$ que ya estaba dentro de $N$. El teorema dice que estas dos cosas son la misma, y la demostración lo hace preciso: la función $\varphi(h)=hN$ recorre todo $HN/N$, y lo único que pierde de $H$ es $H \cap N$.
+
 Este teorema también se llama **teorema del diamante**, por la forma del dibujo de los cuatro subgrupos que aparecen en él. Si ordenamos los subgrupos de abajo hacia arriba según la inclusión, como en los retículos de [[Subgrupos]], $H \cap N$ queda abajo, $HN$ arriba, y $H$ y $N$ a los lados. El teorema dice que los dos lados paralelos del diamante marcados en naranjo dan cocientes isomorfos.
 
 ![[isomorfia-diamante.svg|Dos diamantes de subgrupos; el primero con HN arriba, H y N a los lados y la intersección abajo, y el segundo con 2Z arriba, 4Z y 6Z a los lados y 12Z abajo; en ambos, el lado de N a HN y el lado de la intersección a H están marcados en naranjo|560]]

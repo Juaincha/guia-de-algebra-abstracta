@@ -37,7 +37,25 @@ Para recuperar la factorización única, Dedekind propuso factorizar ideales en 
 >> \det A=\det\begin{pmatrix} a & db \\ b & a \end{pmatrix}=a^2-db^2=N(\alpha).
 >> $$
 
-Por ejemplo, en $\mathbb{Z}[i]$, el cociente por $\langle 1+i \rangle$ tiene $N(1+i)=2$ elementos, y en $\mathbb{Z}[\sqrt{-5}]$, el cociente por $\langle 2 \rangle$ tiene $N(2)=4$. La figura de [[Teorema de estructura de módulos]] muestra un caso más: identificando $a+bi$ con el punto $(a,b)$, los múltiplos de $2-i$ en $\mathbb{Z}[i]$ son las combinaciones enteras de $2-i$ y $i(2-i)=1+2i$, es decir, de $(2,-1)$ y $(1,2)$. Esos son los puntos naranjos de la figura, y el cociente tiene $5=N(2-i)$ clases, una por color.
+Por ejemplo, en $\mathbb{Z}[i]$, el cociente por $\langle 1+i \rangle$ tiene $N(1+i)=2$ elementos, y en $\mathbb{Z}[\sqrt{-5}]$, el cociente por $\langle 2 \rangle$ tiene $N(2)=4$. Este último se puede ver a mano: $a+b\sqrt{-5}$ y $a'+b'\sqrt{-5}$ están en la misma clase cuando su diferencia es múltiplo de $2$, es decir, cuando $a \equiv a'$ y $b \equiv b' \pmod 2$. Las cuatro clases son las de $0$, $1$, $\sqrt{-5}$ y $1+\sqrt{-5}$, según la paridad de $a$ y de $b$. La figura de [[Teorema de estructura de módulos]] muestra un caso más: identificando $a+bi$ con el punto $(a,b)$, los múltiplos de $2-i$ en $\mathbb{Z}[i]$ son las combinaciones enteras de $2-i$ y $i(2-i)=1+2i$, es decir, de $(2,-1)$ y $(1,2)$. Esos son los puntos naranjos de la figura, y el cociente tiene $5=N(2-i)$ clases, una por color.
+
+## Cómo calcular la norma de un ideal
+
+Si un ideal no es principal, su norma se calcula con la misma idea de contar puntos de una red. Supongamos que $I=\langle \alpha_1,\dots,\alpha_k \rangle$ como ideal. Sus elementos son las sumas $\sum r_j\alpha_j$ con $r_j=a_j+b_j\theta \in \mathcal{O}$, así que, **como grupo**, $I$ está generado por los $2k$ elementos $\alpha_j$ y $\theta\alpha_j$. Escribiendo cada uno en coordenadas en la base $1,\theta$, el problema es calcular el tamaño de un cociente de $\mathbb{Z}^2$, y para eso basta encontrar dos generadores del grupo y tomar el valor absoluto de su determinante, como en el repaso.
+
+**Ejemplo.** Sea $P=\langle 2,1+\sqrt{-5} \rangle$ en $\mathbb{Z}[\sqrt{-5}]$, con $\theta=\sqrt{-5}$. Los cuatro generadores como grupo son
+
+$$
+2,\qquad 2\sqrt{-5},\qquad 1+\sqrt{-5},\qquad \sqrt{-5}(1+\sqrt{-5})=-5+\sqrt{-5},
+$$
+
+con coordenadas $(2,0)$, $(0,2)$, $(1,1)$ y $(-5,1)$. Los generadores $(0,2)$ y $(-5,1)$ sobran: $(0,2)=2(1,1)-(2,0)$ y $(-5,1)=(1,1)-3(2,0)$. Luego $P=\mathbb{Z}·2+\mathbb{Z}(1+\sqrt{-5})$, y
+
+$$
+N(P)=\left|\det\begin{pmatrix} 2 & 1 \\ 0 & 1 \end{pmatrix}\right|=2.
+$$
+
+Así, $P$ deja solo dos clases: la mitad de los puntos de $\mathbb{Z}[\sqrt{-5}]$ están en $P$, como se ve en la figura de [[El número de clases es finito]]. El primer ejercicio describe exactamente cuáles.
 
 ## Ideales primos
 
@@ -48,7 +66,7 @@ Por ejemplo, en $\mathbb{Z}[i]$, el cociente por $\langle 1+i \rangle$ tiene $N(
 >>[!demostracion] Demostración
 >> Por [[Ideales primos y maximales]], $\mathcal{O}/P$ es un dominio, y es finito por los **ideales de un anillo de enteros**. Un dominio finito $D$ es un cuerpo: para $x \neq 0$, la función $y \mapsto xy$ es inyectiva, porque $xy=xy'$ implica $y=y'$, y como $D$ es finito, es sobreyectiva, así que $xy=1$ para algún $y$. Luego $P$ es maximal.
 >>
->> $P \cap \mathbb{Z}$ es un ideal primo de $\mathbb{Z}$, no nulo porque contiene a $|N(\alpha)|$ para cualquier $\alpha \in P$ distinto de $0$. Luego $P \cap \mathbb{Z}=p\mathbb{Z}$ para un primo $p$. Como $p\mathcal{O} \subseteq P$, $\mathcal{O}/P$ es un cociente de $\mathcal{O}/p\mathcal{O}$, que tiene $p^2$ elementos, y es un cuerpo que contiene a $\mathbb{Z}_p$, así que su tamaño es $p$ o $p^2$.
+>> $P \cap \mathbb{Z}$ es un ideal primo de $\mathbb{Z}$, no nulo porque contiene a $|N(\alpha)|$ para cualquier $\alpha \in P$ distinto de $0$. Luego $P \cap \mathbb{Z}=p\mathbb{Z}$ para un primo $p$. Como $p\mathcal{O} \subseteq P$, $\mathcal{O}/P$ es un cociente de $\mathcal{O}/p\mathcal{O}$, que tiene $p^2$ elementos, así que $N(P) \leq p^2$. Además, las clases de los enteros forman dentro de $\mathcal{O}/P$ una copia de $\mathbb{Z}/(P \cap \mathbb{Z})=\mathbb{Z}_p$, y el cuerpo $\mathcal{O}/P$ es un espacio vectorial sobre $\mathbb{Z}_p$. Si tiene dimensión $k$, tiene $p^k$ elementos, como en [[Cuerpos finitos]]. Con $1 \leq p^k \leq p^2$ y $k \geq 1$, queda $N(P)=p$ o $N(P)=p^2$.
 
 ## Ejercicios
 

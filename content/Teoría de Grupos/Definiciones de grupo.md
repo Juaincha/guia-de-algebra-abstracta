@@ -10,7 +10,7 @@ description: La definición de grupo con sus cuatro axiomas, la bilateralidad de
 > 3. Existe un $e \in G$ tal que, para todo $a \in G$, $e·a=a$. A $e$ se le conoce como **elemento neutro**.
 > 4. Para todo $a \in G$ existe un $b \in G$ tal que $b·a=e$, donde $e$ está dado por el axioma anterior. $b$ se denota $a^{-1}$ y se conoce como **inverso**. En [[Propiedades básicas]] demostraremos que este $b$ es único, lo que justifica darle un nombre propio.
 
-Una operación binaria es simplemente una operación que toma dos elementos y entrega un resultado. Cuando el grupo es $G$ y la operación es $·$, el grupo se denota $(G,·)$. Generalmente, cuando el grupo es abstracto, $·$ se llama multiplicación o simplemente operación. De esta definición se desprenden varias propiedades. Es muy importante considerar que si $a=b$, entonces podemos aplicar la regla de sustitución ya que son exactamente el mismo objeto, y también podemos realizar la misma operación a ambos lados.
+Una operación binaria es simplemente una operación que toma dos elementos y entrega un resultado. Dicho con más precisión, es una regla que a cada par ordenado $(a,b)$ de elementos le asigna un único resultado, que escribimos $a·b$. El orden del par importa: $a·b$ y $b·a$ son, en principio, dos resultados distintos. Cuando el grupo es $G$ y la operación es $·$, el grupo se denota $(G,·)$. Generalmente, cuando el grupo es abstracto, $·$ se llama multiplicación o simplemente operación. De esta definición se desprenden varias propiedades. Es muy importante considerar que si $a=b$, entonces podemos aplicar la regla de sustitución ya que son exactamente el mismo objeto, y también podemos realizar la misma operación a ambos lados.
 
 Antes de seguir, vale la pena notar algo extraño de esta definición: el neutro y el inverso se piden solo por la izquierda, con $e·a=a$ y $b·a=e$. En los números estamos acostumbrados a que el orden no importe, pero en las simetrías del triángulo sí importa: hacer $r$ y después $s$ no es lo mismo que hacer $s$ y después $r$. Entonces cabe la duda de si un $b$ con $b·a=e$ también cumple $a·b=e$. Los dos teoremas que siguen muestran que sí, usando solo los cuatro axiomas. La idea clave es aplicar el axioma del inverso dos veces: una vez a $a$, para obtener $b$, y otra vez a $b$, para obtener un $c$ con $c·b=e$.
 
@@ -32,7 +32,7 @@ Antes de seguir, vale la pena notar algo extraño de esta definición: el neutro
 
 En la definición de grupo presentada anteriormente, se definieron el inverso y el neutro por la izquierda. Acabamos de mostrar que con esa definición se puede demostrar la bilateralidad tanto del inverso como del neutro, y es trivial que dada la bilateralidad del inverso y del neutro se obtiene la propiedad lateral del inverso y del neutro. Luego, podemos afirmar que definir los grupos con inverso y neutro por la izquierda es **equivalente** a definir los grupos con inverso y neutro bilateral.
 
-Nos falta el caso de la derecha, que por ahora damos por supuesto. Es decir, que la axiomatización con inverso y neutro por la derecha también permite demostrar la bilateralidad. Si quieres mayor rigurosidad, ¡demuéstralo tú mismo! *Pista: el argumento es idéntico pero haciendo todo en espejo.*
+Nos falta el caso de la derecha, es decir, que la axiomatización con inverso y neutro por la derecha también permite demostrar la bilateralidad. El argumento es idéntico, pero haciendo todo en espejo: cada vez que antes multiplicábamos por la izquierda, ahora multiplicamos por la derecha. Te invito a intentarlo antes de leer la solución.
 
 >[!ejercicio] Ejercicio
 > Defínase un grupo como un conjunto $G$ junto a una operación binaria $·$ en $G$ que satisface:
@@ -42,6 +42,13 @@ Nos falta el caso de la derecha, que por ahora damos por supuesto. Es decir, que
 > 4. Para todo $a \in G$ existe un $b \in G$ tal que $a·b=e$.
 >
 > Demuestra que bajo esta definición se puede demostrar la bilateralidad del inverso y del neutro.
+>
+>>[!demostracion]- Solución
+>> Sea $e$ el neutro por la derecha del axioma 3. Sea $a \in G$, y sea $b \in G$ tal que $a·b=e$, que existe por el axioma 4. Aplicando el axioma 4 a $b$, existe un $c \in G$ tal que $b·c=e$.
+>>
+>> Primero, el inverso. Por el axioma 3, $b·e=b$, y sustituyendo $e=a·b$, obtenemos $b·(a·b)=b$. Multiplicando a ambos lados por $c$ por la derecha, $(b·(a·b))·c=b·c=e$. Por otro lado, usando la asociatividad dos veces, $(b·(a·b))·c=b·((a·b)·c)=b·(a·(b·c))$, y como $b·c=e$, esto es $b·(a·e)=b·a$. Luego $b·a=e$. Como ya sabíamos que $a·b=e$, el inverso por la derecha también lo es por la izquierda.
+>>
+>> Ahora, el neutro. Sustituyendo $e=a·b$ y usando la asociatividad, $e·a=(a·b)·a=a·(b·a)$. Por lo recién demostrado, $b·a=e$, así que $a·(b·a)=a·e=a$. Luego $e·a=a$, y junto con $a·e=a$, el neutro por la derecha también lo es por la izquierda. Como $a$ es arbitrario, se tiene la bilateralidad del inverso y del neutro.
 
 Una vez sacado esto de encima, podemos establecer que estas tres definiciones de grupo son equivalentes, donde la equivalencia con la definición por la derecha es justamente el ejercicio anterior:
 
@@ -67,6 +74,19 @@ Una vez sacado esto de encima, podemos establecer que estas tres definiciones de
 > 4. Para todo $a \in G$ existe un $b \in G$ tal que $b·a=a·b=e$.
 
 A veces puede ser útil usar ya sea la definición por la izquierda o la definición por la derecha para identificar un grupo, ya que en ocasiones puede ser más fácil identificar propiedades por un lado que por el otro.
+
+Lo que no se puede hacer es mezclar los lados, pidiendo el neutro por la izquierda y el inverso por la derecha. Veamos un ejemplo. Sea $G=\{p,q\}$ con la operación $x·y=y$, es decir, el resultado es siempre el segundo factor:
+
+$$
+\begin{array}{c|cc}
+· & p & q \\
+\hline
+p & p & q \\
+q & p & q
+\end{array}
+$$
+
+Esta operación es asociativa, porque $(x·y)·z=z$ y $x·(y·z)=y·z=z$. El elemento $p$ es neutro por la izquierda, porque $p·y=y$ para todo $y$. Y todo elemento tiene un inverso por la derecha respecto a $p$, porque $x·p=p$ para todo $x$. Sin embargo, no es un grupo: si lo fuera, tendría un neutro bilateral $e$, que cumpliría $q·e=q$. Pero $q·e=e$, así que $e=q$, y entonces $p·e=p·q=q \neq p$, por lo que $e$ no sería neutro por la derecha. Las demostraciones de bilateralidad funcionan justamente porque el neutro y el inverso están del mismo lado.
 
 ## Ejemplos de demostraciones de grupo
 

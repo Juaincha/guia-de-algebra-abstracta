@@ -29,6 +29,16 @@ Como en el caso de $\mathbb{Z}$, conviene un criterio que no pida encontrar el p
 >>
 >> _Si existe $M=Am_1+\cdots+Am_k$._ Escribamos $bm_i=\sum_j a_{ij}m_j$ con $a_{ij} \in A$, y sea $C=bI-(a_{ij})$, una matriz de $k \times k$ con entradas en $B$. La columna $v=(m_1,\dots,m_k)$ cumple $Cv=0$. La **adjunta** $\mathrm{adj}(C)$, la matriz de los cofactores traspuesta, cumple $\mathrm{adj}(C)\,C=\det(C)\,I$, con la misma demostración que sobre $\mathbb{R}$, porque solo usa sumas y productos. Multiplicando $Cv=0$ por la adjunta, $\det(C)\,m_i=0$ para todo $i$. Algún $m_i$ no es $0$, y como $B$ es un dominio, $\det(C)=0$. Desarrollando, $\det(xI-(a_{ij}))$ es un polinomio mónico de grado $k$ con coeficientes en $A$, y $b$ es raíz de él.
 
+La segunda parte no solo dice que el polinomio existe: lo fabrica. Veamos que $b=\sqrt{2}+\sqrt{3}$ es entero sobre $\mathbb{Z}$, con $B=\mathbb{C}$. Sea $M=\mathbb{Z}+\mathbb{Z}\sqrt{2}+\mathbb{Z}\sqrt{3}+\mathbb{Z}\sqrt{6}$. Multiplicar por $b$ no se sale de $M$:
+$$
+b·1=\sqrt{2}+\sqrt{3}, \qquad b·\sqrt{2}=2+\sqrt{6}, \qquad b·\sqrt{3}=3+\sqrt{6}, \qquad b·\sqrt{6}=3\sqrt{2}+2\sqrt{3}.
+$$
+Con $m_1=1$, $m_2=\sqrt{2}$, $m_3=\sqrt{3}$ y $m_4=\sqrt{6}$, la fila $i$ de la matriz $(a_{ij})$ tiene los coeficientes de $bm_i$:
+$$
+(a_{ij})=\begin{pmatrix} 0 & 1 & 1 & 0 \\ 2 & 0 & 0 & 1 \\ 3 & 0 & 0 & 1 \\ 0 & 3 & 2 & 0 \end{pmatrix}, \qquad \det\big(xI-(a_{ij})\big)=x^4-10x^2+1.
+$$
+En efecto, $b^2=5+2\sqrt{6}$ y $b^4=(5+2\sqrt{6})^2=49+20\sqrt{6}$, así que $b^4-10b^2+1=49+20\sqrt{6}-50-20\sqrt{6}+1=0$. Encontrar este polinomio a mano requiere algo de ingenio; el criterio lo entrega con un determinante.
+
 >[!general] Un anillo generado por enteros es entero
 >>[!teorema] Teorema
 >> Si $B=A+Ab_1+\cdots+Ab_k$ es finitamente generado como $A$-módulo, entonces $B$ es entero sobre $A$.

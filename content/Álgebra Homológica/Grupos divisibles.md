@@ -26,7 +26,12 @@ En $\mathbb{Q}/\mathbb{Z}$ todo elemento tiene orden finito: la clase de $\frac{
 
 En particular $\mathbb{Q}/\mathbb{Z}$ es divisible, por ser un cociente de $\mathbb{Q}$. Eso también se ve en el círculo: dividir un punto por $n$ es tomar un punto que, dando $n$ pasos de su tamaño, llega al original, y siempre hay $n$ opciones.
 
-**El grupo de Prüfer.** Sea $p$ un primo, y sea $\mathbb{Z}(p^\infty)$ el subgrupo de $\mathbb{Q}/\mathbb{Z}$ formado por las clases de las fracciones $\frac{a}{p^k}$, con $a \in \mathbb{Z}$ y $k \geq 0$. Es divisible: para dividir por un $n$ coprimo con $p$ se usa que $n$ es invertible módulo $p^k$, y para dividir por $p$ basta pasar de $\frac{a}{p^k}$ a $\frac{a}{p^{k+1}}$. Sus subgrupos son muy simples: los elementos con $p^ky=0$ forman una copia de $\mathbb{Z}_{p^k}$, y estas copias están una dentro de la otra, $\mathbb{Z}_p \subseteq \mathbb{Z}_{p^2} \subseteq \mathbb{Z}_{p^3} \subseteq \cdots$.
+**El grupo de Prüfer.** Sea $p$ un primo, y sea $\mathbb{Z}(p^\infty)$ el subgrupo de $\mathbb{Q}/\mathbb{Z}$ formado por las clases de las fracciones $\frac{a}{p^k}$, con $a \in \mathbb{Z}$ y $k \geq 0$. Es divisible, aunque no basta con que $\mathbb{Q}/\mathbb{Z}$ lo sea: hay que encontrar la "división" dentro de $\mathbb{Z}(p^\infty)$. Sea $x$ la clase de $\frac{a}{p^k}$.
+- **Dividir por $p$.** La clase de $\frac{a}{p^{k+1}}$ está en $\mathbb{Z}(p^\infty)$ y $p·\frac{a}{p^{k+1}}=\frac{a}{p^k}$.
+- **Dividir por un $m$ coprimo con $p$.** Como $\mathrm{mcd}(m,p^k)=1$, hay un entero $u$ con $mu \equiv 1 \pmod{p^k}$, digamos $mu=1+tp^k$. Sea $y$ la clase de $\frac{ua}{p^k}$. Entonces $my$ es la clase de $\frac{mua}{p^k}=\frac{a}{p^k}+ta$, y como $ta$ es entero, $my=x$.
+- **Dividir por cualquier $n$.** Se escribe $n=p^jm$ con $m$ coprimo con $p$, y se divide $j$ veces por $p$ y una vez por $m$.
+
+Por ejemplo, con $p=2$, para dividir la clase de $\frac{1}{4}$ por $3$ se toma $u=3$, porque $3·3=9 \equiv 1 \pmod 4$, y la clase de $\frac{3}{4}$ cumple $3·\frac{3}{4}=\frac{9}{4}=\frac{1}{4}+2$. Sus subgrupos son muy simples: los elementos con $p^ky=0$ forman una copia de $\mathbb{Z}_{p^k}$, y estas copias están una dentro de la otra, $\mathbb{Z}_p \subseteq \mathbb{Z}_{p^2} \subseteq \mathbb{Z}_{p^3} \subseteq \cdots$.
 
 Un teorema que no demostramos aquí dice que todo grupo divisible es una suma directa de copias de $\mathbb{Q}$ y de grupos de Prüfer $\mathbb{Z}(p^\infty)$, del mismo modo que el teorema de [[Grupos abelianos finitamente generados]] describe los grupos finitamente generados con copias de $\mathbb{Z}$ y de $\mathbb{Z}_{p^k}$.
 
@@ -39,7 +44,7 @@ Para los proyectivos, todo módulo es un cociente de un libre, que es proyectivo
 >> Todo grupo abeliano $G$ es isomorfo a un subgrupo de un grupo divisible, y por lo tanto de un grupo inyectivo.
 >
 >>[!demostracion] Demostración
->> Sea $F$ el grupo abeliano libre con una base $\{e_g\}$ indexada por los elementos de $G$. El homomorfismo $F \to G$ que manda $e_g$ en $g$ es sobreyectivo, así que $G \cong F/K$ para algún subgrupo $K$. Ahora sea $V$ el espacio vectorial sobre $\mathbb{Q}$ con base $\{e_g\}$, formado por las combinaciones finitas con coeficientes racionales. Entonces $F \subseteq V$, porque las combinaciones enteras también son racionales, y $V$ es divisible. Luego
+>> Sea $F$ el grupo abeliano libre con una base $\{e_g\}$ indexada por los elementos de $G$. El homomorfismo $F \to G$ que manda $e_g$ en $g$ es sobreyectivo, así que $G \cong F/K$ para algún subgrupo $K$. Ahora sea $V$ el espacio vectorial sobre $\mathbb{Q}$ con base $\{e_g\}$, formado por las combinaciones finitas con coeficientes racionales. Entonces $F \subseteq V$, porque las combinaciones enteras también son racionales, y $V$ es divisible, porque dividir $v$ por $n$ es multiplicarlo por el escalar $\frac{1}{n}$. Como $K \subseteq F \subseteq V$, la función $F/K \to V/K$, $x+K \mapsto x+K$, es un homomorfismo, y es inyectiva: si $x \in F$ cumple $x+K=0$ en $V/K$, entonces $x \in K$, así que $x+K=0$ en $F/K$. Luego
 >> $$
 >> G \cong F/K \subseteq V/K,
 >> $$

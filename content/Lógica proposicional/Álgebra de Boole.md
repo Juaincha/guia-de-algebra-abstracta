@@ -139,3 +139,8 @@ Así, la teoría de conjuntos y la lógica proposicional son, en el fondo, la mi
 > Usando las leyes de De Morgan y la doble negación en $\mathcal{P}(X)$, demuestra que $(A^c \cup B)^c=A \cap B^c$, e interpreta el resultado con la inclusión.
 >>[!demostracion]- Solución
 >> Por **De Morgan** y la **doble negación**, $(A^c \cup B)^c=(A^c)^c \cap B^c=A \cap B^c$. Como $A \subseteq B$ si y solo si $A^c \cup B=X$, por **formas de la inclusión**, y tomando complementos, si y solo si $A \cap B^c=\emptyset$. Es decir, $A \subseteq B$ si y solo si no hay ningún elemento de $A$ fuera de $B$, que es la traducción de $\neg(A \Rightarrow B) \equiv A \land \neg B$.
+
+>[!ejercicio] Ejercicio
+> Sea $D_{12}=\{1,2,3,4,6,12\}$, con $a \lor b=\mathrm{mcm}(a,b)$ y $a \land b=\mathrm{mcd}(a,b)$, y con $0=1$ y $1=12$ como en el ejercicio anterior. Demuestra que no existe ninguna operación $\neg$ que haga de $D_{12}$ un álgebra de Boole. ¿Qué tiene $30$ que no tenga $12$?
+>>[!demostracion]- Solución
+>> Un complemento de $2$ tendría que ser un $b \in D_{12}$ con $\mathrm{mcd}(2,b)=1$ y $\mathrm{mcm}(2,b)=12$. La primera condición obliga a que $b$ sea impar, así que $b=1$ o $b=3$. Pero $\mathrm{mcm}(2,1)=2$ y $\mathrm{mcm}(2,3)=6$, ninguno es $12$. Luego $2$ no tiene complemento, y falla el axioma de los complementos, cualquiera sea $\neg$. El problema es el factor repetido: $12=2^2·3$, y para llegar a $12$ con el mínimo común múltiplo hace falta el $4$, que comparte el factor $2$ con el $2$. En $30=2·3·5$ ningún primo se repite, y por eso cada divisor tiene complemento.
