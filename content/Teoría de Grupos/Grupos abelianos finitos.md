@@ -37,6 +37,8 @@ Así, basta entender los $p$-grupos abelianos.
 
 La idea es separar un subgrupo cíclico lo más grande posible y repetir.
 
+Que el elemento tenga orden máximo es esencial, y un ejemplo muestra por qué. En $\mathbb{Z}_4 \times \mathbb{Z}_2$, el elemento $a=([1],[0])$ tiene orden $4$, el máximo, y se separa: con $K=\langle ([0],[1]) \rangle$ se tiene $\langle a \rangle \cap K=\{e\}$ y $\langle a \rangle K$ tiene $4·2=8$ elementos, todo el grupo. En cambio, $b=([2],[0])$ tiene orden $2$ y no se puede separar. Un complemento tendría que ser un subgrupo de orden $4$ que no contenga a $b$. Pero los subgrupos de orden $4$ son $\langle ([1],[0]) \rangle$, $\langle ([1],[1]) \rangle$ y $\{e,([2],[0]),([0],[1]),([2],[1])\}$, y los tres contienen a $b$, porque $2·([1],[1])=([2],[0])$. Un elemento que es "el doble de otro" queda atrapado dentro de un cíclico más grande.
+
 >[!general] Separar un cíclico de orden máximo
 >>[!teorema] Teorema
 >> Sea $G$ un $p$-grupo abeliano y sea $a \in G$ un elemento de orden máximo $p^n$. Luego existe $K \leq G$ con $\langle a \rangle \cap K=\{e\}$ y $\langle a \rangle K=G$. En particular, $G \cong \langle a \rangle \times K$.

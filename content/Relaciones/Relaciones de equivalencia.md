@@ -27,6 +27,15 @@ Pese a que los tres primeros triángulos son diferentes, ya sea por orientación
 
 *Los enteros $x$ con $x \equiv 2 \pmod{3}$ están separados por saltos de $3$.*
 
+## Relaciones que no son de equivalencia
+
+Para entender una definición ayuda ver qué pasa cuando falla cada una de sus condiciones. En $\mathbb{Z}$:
+- **"$a \leq b$"** es reflexiva y transitiva, pero no simétrica: $1 \leq 2$ y no $2 \leq 1$. Las relaciones así son las [[Relaciones de orden]].
+- **"$|a-b| \leq 1$"**, es decir, "están a distancia a lo más $1$", es reflexiva y simétrica, pero no transitiva: $0$ está cerca de $1$ y $1$ está cerca de $2$, pero $0$ no está cerca de $2$. Las relaciones así son las [[Relaciones de tolerancia]].
+- **"$a<b$"** no es reflexiva, porque ningún número es menor que sí mismo.
+
+Las tres condiciones juntas son las que permiten agrupar los elementos en bloques que no se mezclan, como se ve en [[Particiones]].
+
 ## Demostración de los ejemplos
 
 >[!general] Igualdad $=$
