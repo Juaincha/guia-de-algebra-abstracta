@@ -5,7 +5,7 @@ El polinomio $x^3-2$ es el ejemplo más pequeño donde el grupo de Galois no es 
 
 ## El grupo
 
-Como $L$ es un cuerpo de descomposición, $L/\mathbb{Q}$ es de Galois, por la **caracterización de las extensiones de Galois** de [[Extensiones de Galois]], así que $G=\mathrm{Gal}(L/\mathbb{Q})$ tiene $6$ elementos. Cada uno queda determinado por las imágenes de $\sqrt[3]{2}$, que es una de las tres raíces $r_k$, y de $\omega$, que es $\omega$ o $\omega^2$. Hay $3·2=6$ combinaciones, así que todas son automorfismos. Dos de ellos generan el grupo:
+Como $L$ es un cuerpo de descomposición, $L/\mathbb{Q}$ es de Galois, por la **caracterización de las extensiones de Galois** de [[Extensiones de Galois]], así que $G=\mathrm{Gal}(L/\mathbb{Q})$ tiene $6$ elementos. Cada uno queda determinado por las imágenes de $\sqrt[3]{2}$, que es una de las tres raíces $r_k$, y de $\omega$, que es $\omega$ o $\omega^2$. Hay $3·2=6$ combinaciones posibles y el grupo tiene $6$ elementos, cada uno con una combinación distinta, así que cada combinación es un automorfismo. No hace falta comprobar a mano que, por ejemplo, $\sqrt[3]{2} \mapsto \sqrt[3]{2}\,\omega^2$, $\omega \mapsto \omega^2$ respeta sumas y productos: la cuenta lo garantiza. Dos de ellos generan el grupo:
 
 - $\sigma$: $\sqrt[3]{2} \mapsto \sqrt[3]{2}\,\omega$ y $\omega \mapsto \omega$.
 - $\tau$: la conjugación compleja, que deja fijo $\sqrt[3]{2}$ y manda $\omega \mapsto \overline{\omega}=\omega^2$.

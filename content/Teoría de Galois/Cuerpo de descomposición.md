@@ -37,7 +37,7 @@ $$
 [\mathbb{Q}(\sqrt[3]{2},\omega):\mathbb{Q}]=2·3=6=3!.
 $$
 
-**$x^p-1$ sobre $\mathbb{Q}$, con $p$ primo.** Sea $\zeta=e^{2\pi i/p}$. Las raíces de $x^p-1$ son $1,\zeta,\zeta^2,\dots,\zeta^{p-1}$, las **raíces $p$-ésimas de la unidad**, así que el cuerpo de descomposición es $\mathbb{Q}(\zeta)$. Como $x^p-1=(x-1)(x^{p-1}+\cdots+x+1)$ y el segundo factor es irreducible en $\mathbb{Q}[x]$, como se ve con el **criterio de Eisenstein** en un ejercicio de [[Polinomios irreducibles]] para $p=5$ (y del mismo modo para todo $p$), el grado es $[\mathbb{Q}(\zeta):\mathbb{Q}]=p-1$.
+**$x^p-1$ sobre $\mathbb{Q}$, con $p$ primo.** Sea $\zeta=e^{2\pi i/p}$. Las raíces de $x^p-1$ son $1,\zeta,\zeta^2,\dots,\zeta^{p-1}$, las **raíces $p$-ésimas de la unidad**: cada una cumple $(\zeta^k)^p=(\zeta^p)^k=1$, y son $p$ números distintos, repartidos en la circunferencia de radio $1$ a ángulos de $\frac{360°}{p}$, así que son todas las raíces. Por lo tanto el cuerpo de descomposición es $\mathbb{Q}(\zeta)$. Como $x^p-1=(x-1)(x^{p-1}+\cdots+x+1)$ y el segundo factor es irreducible en $\mathbb{Q}[x]$, como se ve con el **criterio de Eisenstein** en un ejercicio de [[Polinomios irreducibles]] para $p=5$ (y del mismo modo para todo $p$), el grado es $[\mathbb{Q}(\zeta):\mathbb{Q}]=p-1$.
 
 ## Raíces simples
 

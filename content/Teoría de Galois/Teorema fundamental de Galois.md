@@ -3,6 +3,8 @@ description: "El teorema fundamental de la teoría de Galois, que pone en corres
 ---
 Este es el teorema que da nombre a la sección. Dice que, en una extensión de Galois, los cuerpos intermedios y los subgrupos del grupo de Galois son lo mismo visto desde dos lados: cada cuerpo intermedio corresponde a un subgrupo, y al revés. Así, una pregunta sobre cuerpos, que son infinitos, se convierte en una pregunta sobre un grupo finito. Usamos los resultados de [[Extensiones de Galois]]. Como siempre, los cuerpos son subcuerpos de $\mathbb{C}$.
 
+La idea se entiende con una pregunta: ¿cuántas simetrías de $L$ dejan fijo a un cuerpo intermedio $F$? Si $F=K$, son todas, el grupo $G$ completo. Si $F=L$, solo la identidad. Entre medio, mientras más grande es $F$, más cosas hay que dejar quietas y menos simetrías sobreviven. Así, a cada cuerpo intermedio le toca un subgrupo, el de las simetrías que lo dejan fijo, y el orden se da vuelta: cuerpos grandes, grupos chicos. El teorema dice que esta asignación no pierde información.
+
 ## El enunciado
 
 >[!general] Teorema fundamental de Galois
@@ -30,6 +32,8 @@ Este es el teorema que da nombre a la sección. Dice que, en una extensión de G
 >> Ahora, todo $K$-homomorfismo $\varphi: F \to \mathbb{C}$ es la restricción de algún $\sigma \in G$: por la **cantidad de homomorfismos**, $\varphi$ se extiende a $L$, y esa extensión es un $K$-homomorfismo de $L$, que tiene imagen $L$ porque $L/K$ es de Galois, así que está en $G$. Por la **caracterización de las extensiones de Galois**, $F/K$ es de Galois si y solo si todo $\varphi$ tiene imagen $F$, si y solo si $\sigma(F)=F$ para todo $\sigma \in G$, si y solo si $\sigma H\sigma^{-1}=H$ para todo $\sigma$, es decir, si y solo si $H$ es normal, por el **criterio de normalidad** de [[Subgrupos normales y grupos cociente]].
 >>
 >> En ese caso, la restricción $\rho: G \to \mathrm{Gal}(F/K)$, $\rho(\sigma)=\sigma|_F$, está bien definida porque $\sigma(F)=F$, es un homomorfismo, es sobreyectiva por lo recién visto, y su núcleo son los $\sigma$ que dejan fijo a $F$, es decir, $H$. Por el [[Primer teorema de isomorfía]], $G/H \cong \mathrm{Gal}(F/K)$.
+
+La tercera parte es la más sorprendente, porque relaciona dos ideas que parecen no tener nada que ver: que un cuerpo intermedio sea de Galois y que un subgrupo sea normal. El puente es que $F/K$ es de Galois cuando ninguna simetría de $L$ saca a $F$ de su lugar, y mover $F$ con $\sigma$ corresponde a conjugar su subgrupo por $\sigma$. En [[El grupo de Galois de x³-2]] se ve un caso donde falla: $\mathbb{Q}(\sqrt[3]{2})$ no es de Galois, y su subgrupo no es normal en $S_3$.
 
 ## El ejemplo de Q(√2, √3)
 

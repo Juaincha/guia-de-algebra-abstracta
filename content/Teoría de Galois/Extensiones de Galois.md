@@ -40,6 +40,14 @@ Así, $\mathbb{Q}(\sqrt{2},\sqrt{3})$, $\mathbb{Q}(\sqrt[3]{2},\omega)$ y $\math
 
 $L^H$ es un subcuerpo de $L$, por el **criterio del subcuerpo**: contiene a $1$, y si $\sigma(a)=a$ y $\sigma(b)=b$, entonces $\sigma(a-b)=a-b$ y $\sigma(ab^{-1})=ab^{-1}$. Por ejemplo, el cuerpo fijo de la conjugación compleja es $\mathbb{R}$.
 
+La demostración del teorema que sigue usa un truco que conviene ver antes en un caso chico. Sea $H=\{\mathrm{id},\sigma\}$ con $\sigma$ la conjugación de $\mathbb{Q}(\sqrt{2})$, y tomemos $\gamma=1+\sqrt{2}$. Sus imágenes por $H$ son $1+\sqrt{2}$ y $1-\sqrt{2}$, y el polinomio que las tiene como raíces es
+
+$$
+\big(x-(1+\sqrt{2})\big)\big(x-(1-\sqrt{2})\big)=x^2-2x-1.
+$$
+
+Aunque los factores tienen $\sqrt{2}$, los coeficientes del producto son racionales. La razón es que $\sigma$ intercambia los dos factores, así que deja igual el producto, y sus coeficientes quedan fijos. Multiplicar $x-\tau(\gamma)$ sobre todas las imágenes de $\gamma$ siempre produce un polinomio con coeficientes en el cuerpo fijo.
+
 >[!general] Teorema de Artin
 >>[!teorema] Teorema
 >> Sea $L/\mathbb{Q}$ finita y sea $H$ un subgrupo de $\mathrm{Aut}(L)$. Luego $[L:L^H]=|H|$, y $\mathrm{Aut}(L/L^H)=H$. En particular, $L/L^H$ es de Galois con grupo $H$.

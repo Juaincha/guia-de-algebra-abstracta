@@ -53,7 +53,7 @@ La propiedad que hace funcionar toda la teoría es esta.
 
 ## Ejemplos
 
-**$\mathbb{Q}(\sqrt{2})$.** El polinomio mínimo de $\sqrt{2}$ es $x^2-2$, con raíces $\pm\sqrt{2}$, ambas en $\mathbb{Q}(\sqrt{2})$. Además de la identidad está la conjugación $\sigma(a+b\sqrt{2})=a-b\sqrt{2}$, que en [[Subcuerpos y homomorfismos de cuerpos]] vimos que es un automorfismo. Luego $\mathrm{Aut}(\mathbb{Q}(\sqrt{2})/\mathbb{Q})=\{\mathrm{id},\sigma\} \cong \mathbb{Z}_2$, y tiene tantos elementos como el grado.
+**$\mathbb{Q}(\sqrt{2})$.** El polinomio mínimo de $\sqrt{2}$ es $x^2-2$, con raíces $\pm\sqrt{2}$, ambas en $\mathbb{Q}(\sqrt{2})$. Además de la identidad está la conjugación $\sigma(a+b\sqrt{2})=a-b\sqrt{2}$, que en [[Subcuerpos y homomorfismos de cuerpos]] vimos que es un automorfismo. Por ejemplo, $(1+\sqrt{2})(3+\sqrt{2})=5+4\sqrt{2}$, y al cambiar el signo de $\sqrt{2}$ en todas partes la igualdad sigue siendo cierta: $(1-\sqrt{2})(3-\sqrt{2})=5-4\sqrt{2}$. Eso es lo que significa que $\sqrt{2}$ y $-\sqrt{2}$ sean indistinguibles desde $\mathbb{Q}$. Luego $\mathrm{Aut}(\mathbb{Q}(\sqrt{2})/\mathbb{Q})=\{\mathrm{id},\sigma\} \cong \mathbb{Z}_2$, y tiene tantos elementos como el grado.
 
 **$\mathbb{C}$ sobre $\mathbb{R}$.** Como $\mathbb{C}=\mathbb{R}(i)$, y el polinomio mínimo de $i$ es $x^2+1$, un automorfismo manda $i$ en $i$ o en $-i$. Los dos casos son la identidad y la conjugación compleja, así que $\mathrm{Aut}(\mathbb{C}/\mathbb{R}) \cong \mathbb{Z}_2$.
 

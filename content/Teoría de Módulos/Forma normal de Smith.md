@@ -3,6 +3,8 @@ description: "Las matrices con entradas en un anillo, las operaciones elementale
 ---
 Sobre un cuerpo, toda matriz se puede llevar con operaciones de filas y columnas a una matriz diagonal con unos y ceros, y la cantidad de unos es el rango. Sobre un anillo como $\mathbb{Z}$ no se puede dividir, y lo mejor que se logra es una diagonal de números que se dividen sucesivamente. Esa es la forma normal de Smith, y es el cálculo detrás del [[Teorema de estructura de módulos]]. En todo el artículo, $R$ es un **dominio euclidiano** con norma $\delta$, como en [[Dominios euclidianos]]: un dominio de integridad donde, para $a$ y $b \neq 0$, existen $q,r$ con $a=qb+r$ y $r=0$ o $\delta(r)<\delta(b)$. Los ejemplos son $\mathbb{Z}$, con $\delta(a)=|a|$, y $K[x]$, con $\delta(f)=\deg f$.
 
+¿Por qué interesa diagonalizar? Porque una matriz diagonal se lee de inmediato. Si las columnas de $\begin{pmatrix} 2 & 0 \\ 0 & 4 \end{pmatrix}$ son las relaciones de un módulo, el módulo es $\mathbb{Z}^2/\langle (2,0),(0,4) \rangle \cong \mathbb{Z}_2 \oplus \mathbb{Z}_4$, por la misma razón que en la figura de [[Submódulos y cocientes de módulos]], donde $\langle (2,0),(0,3) \rangle$ da $\mathbb{Z}_2 \oplus \mathbb{Z}_3$. Con una matriz cualquiera, como $\begin{pmatrix} 6 & 4 \\ 4 & 6 \end{pmatrix}$, no se ve qué módulo resulta; con su forma de Smith, sí. Esa conexión se desarrolla en [[Teorema de estructura de módulos]].
+
 ## Matrices sobre un anillo
 
 Una matriz $n \times m$ con entradas en $R$ se suma y se multiplica igual que sobre $\mathbb{R}$, con la fórmula $(AB)_{ij}=\sum_k A_{ik}B_{kj}$, y el producto es asociativo por la misma cuenta. Una matriz $A$ de $n \times m$ define un homomorfismo de módulos $R^m \to R^n$, $v \mapsto Av$, escribiendo los elementos de $R^m$ como columnas. Una matriz cuadrada $P$ es **invertible** si existe $P^{-1}$ con $PP^{-1}=P^{-1}P=I$; en ese caso, $v \mapsto Pv$ es un isomorfismo de $R^n$ en sí mismo.
@@ -56,6 +58,14 @@ $$
 $$
 
 donde el último paso multiplica la fila $2$ por la unidad $-1$. Los factores invariantes son $2$ y $4$.
+
+En ese ejemplo no hizo falta dividir. Veamos uno donde sí. Sea $B=\begin{pmatrix} 6 & 4 \\ 4 & 6 \end{pmatrix}$. La entrada de menor valor absoluto es $4$; intercambiando las columnas la ponemos en $(1,1)$. En la primera fila queda $6$, que no es múltiplo de $4$: como $6=1·4+2$, restamos la columna $1$ a la columna $2$, y aparece el resto $2$. Ese $2$ es más chico que $4$, así que el paso vuelve a empezar con él:
+
+$$
+\begin{pmatrix} 6 & 4 \\ 4 & 6 \end{pmatrix} \to \begin{pmatrix} 4 & 6 \\ 6 & 4 \end{pmatrix} \to \begin{pmatrix} 4 & 2 \\ 6 & -2 \end{pmatrix} \to \begin{pmatrix} 2 & 4 \\ -2 & 6 \end{pmatrix} \to \begin{pmatrix} 2 & 4 \\ 0 & 10 \end{pmatrix} \to \begin{pmatrix} 2 & 0 \\ 0 & 10 \end{pmatrix}.
+$$
+
+Los pasos son: intercambiar columnas, restar la columna $1$ a la $2$, intercambiar columnas, sumar la fila $1$ a la $2$, y restar $2$ veces la columna $1$ a la $2$. Los factores invariantes son $2$ y $10$. Es el algoritmo de Euclides, aplicado a las entradas de la matriz. Una comprobación: las operaciones elementales cambian el determinante a lo más de signo, y en efecto $\det B=36-16=20=2·10$.
 
 ## Ejercicios
 

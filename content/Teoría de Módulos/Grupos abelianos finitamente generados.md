@@ -31,7 +31,7 @@ En [[Grupos abelianos finitos]] los grupos aparecen escritos con cíclicos de or
 >>[!demostracion] Demostración
 >> Por inducción sobre $s$. Si $s=1$ no hay nada que hacer. Si $s>1$, $d=p_1^{e_1}·m$ con $\mathrm{mcd}(p_1^{e_1},m)=1$, así que $\mathbb{Z}_d \cong \mathbb{Z}_{p_1^{e_1}} \oplus \mathbb{Z}_m$ por **producto de grupos cíclicos**, y por la hipótesis de inducción, $\mathbb{Z}_m$ se descompone en los demás factores.
 
-Por ejemplo, $\mathbb{Z}_2 \oplus \mathbb{Z}_6 \cong \mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}_3$, y $\mathbb{Z}_{12} \cong \mathbb{Z}_4 \oplus \mathbb{Z}_3$. Al revés, de los divisores elementales se obtienen los factores invariantes juntando, para el último $d_k$, la mayor potencia de cada primo; para $d_{k-1}$, la siguiente; y así sucesivamente.
+Por ejemplo, $\mathbb{Z}_2 \oplus \mathbb{Z}_6 \cong \mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}_3$, y $\mathbb{Z}_{12} \cong \mathbb{Z}_4 \oplus \mathbb{Z}_3$. Al revés, de los divisores elementales se obtienen los factores invariantes juntando, para el último $d_k$, la mayor potencia de cada primo; para $d_{k-1}$, la siguiente; y así sucesivamente. Por ejemplo, con $\mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}_4 \oplus \mathbb{Z}_3 \oplus \mathbb{Z}_9$, se ordenan las potencias de cada primo de mayor a menor, $4,2,2$ y $9,3$, y se multiplican por columnas: $d_3=4·9=36$, $d_2=2·3=6$ y $d_1=2$. Queda $\mathbb{Z}_2 \oplus \mathbb{Z}_6 \oplus \mathbb{Z}_{36}$, y en efecto $2 \mid 6 \mid 36$.
 
 ## Cómo calcular
 

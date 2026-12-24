@@ -1,7 +1,7 @@
 """Figuras de la sección «Teoría de Módulos»."""
 from matplotlib.patches import Circle, Polygon, Rectangle
 
-from estilo import (AZUL, GRIS, LINEA, MORADO, NARANJA, TINTA, TURQUESA, VERDE,
+from estilo import (AZUL, GRIS, LINEA, MORADO, NARANJA, ROJO, TINTA, TURQUESA, VERDE,
                     guardar, lienzo)
 
 
@@ -47,5 +47,36 @@ def red_cociente_z5():
     guardar(fig, "modulos-red-cociente-z5.svg")
 
 
+def red_cociente_z2_z3():
+    fig, ax = lienzo(6.0, 5.4)
+    u = 0.58
+    o = (1.6, 1.45)
+
+    def p(a, b):
+        return (o[0] + u * a, o[1] + u * b)
+
+    ax.plot([p(-2.5, 0)[0], p(6.6, 0)[0]], [o[1], o[1]], color=LINEA, lw=0.9, zorder=1)
+    ax.plot([o[0], o[0]], [p(0, -2.3)[1], p(0, 6.4)[1]], color=LINEA, lw=0.9, zorder=1)
+    for i in range(-1, 3):
+        for j in range(-1, 2):
+            esq = p(2 * i, 3 * j)
+            dentro = (i, j) == (0, 0)
+            ax.add_patch(Rectangle(esq, 2 * u, 3 * u, fill=dentro, fc=NARANJA,
+                                   alpha=0.12 if dentro else 0.45, ec=NARANJA,
+                                   lw=2.0 if dentro else 0.8, zorder=2))
+    colores = [NARANJA, TURQUESA, AZUL, VERDE, MORADO, ROJO]
+    for a in range(-2, 7):
+        for b in range(-2, 7):
+            k = (a % 2) * 3 + (b % 3)
+            r = 0.12 if k == 0 else 0.095
+            ax.add_patch(Circle(p(a, b), r, fc=colores[k], ec="none", zorder=4))
+    ax.text(*p(2, -0.35), r"$(2,0)$", ha="center", va="top", fontsize=12, color=TINTA)
+    ax.text(*p(-0.2, 3.3), r"$(0,3)$", ha="right", va="bottom", fontsize=12, color=TINTA,
+            bbox=dict(boxstyle="round,pad=0.15", fc="white", ec="none"), zorder=6)
+    ax.text(*p(-0.2, -0.3), r"$0$", ha="right", va="top", fontsize=12, color=TINTA)
+    guardar(fig, "modulos-cociente-z2-z3.svg")
+
+
 if __name__ == "__main__":
     red_cociente_z5()
+    red_cociente_z2_z3()

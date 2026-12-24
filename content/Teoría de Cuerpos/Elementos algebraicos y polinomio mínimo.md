@@ -59,6 +59,8 @@ En la práctica, para encontrar el polinomio mínimo basta encontrar un polinomi
 >>
 >> Por lo tanto $1,\alpha,\dots,\alpha^{n-1}$ es una base y $[K(\alpha):K]=n$.
 
+Lo sorprendente del teorema es que en $K(\alpha)$ no hacen falta fracciones. La definición de $K(\alpha)$ permite dividir, así que uno esperaría encontrar expresiones como $\frac{1}{1+\alpha}$; pero cuando $\alpha$ es algebraico, cada una de ellas es igual a un polinomio en $\alpha$, de grado menor que $n$, como se ve en el ejemplo de abajo. Eso falla para un $\alpha$ trascendente: $\frac{1}{\pi}$ no es un polinomio en $\pi$ con coeficientes racionales.
+
 La demostración da además una receta para calcular en $K(\alpha)$: se opera con polinomios en $\alpha$ y se reduce con la regla $m(\alpha)=0$. En [[Anillos de polinomios]] y en [[Ideales primos y maximales]], esto se expresa diciendo que $K(\alpha)$ es isomorfo al cociente $K[x]/\langle m \rangle$.
 
 ## El ejemplo de Q(∛2)
