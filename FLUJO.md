@@ -74,6 +74,11 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Factorización única | ☑ | — | Todo DIP es DFU; teorema fundamental de la aritmética. |
 | Enteros de Gauss | ☑ | ☑ | Teorema de Fermat de las sumas de dos cuadrados y clasificación de los primos de Gauss. |
 | Polinomios irreducibles | ☑ | ☑ | Lema de Gauss, criterio de Eisenstein y el cuerpo de cuatro elementos. |
+| Anillos no Conmutativos (índice) | ⧗ | ⧗ | Sección nueva, en el nivel avanzado. Figura del ciclo $i \to j \to k$ (figuras/no_conmutativos.py). |
+| Anillos de matrices | ⧗ | ⧗ | Unidades matriciales, nilpotentes, inverso por un solo lado con sucesiones, centro de $M_n(K)$. |
+| Anillos con división y cuaterniones | ⧗ | ⧗ | $\mathbb{H}$ como matrices complejas, norma, $q^2=-1$ con infinitas soluciones. |
+| Ideales por un lado | ⧗ | — | Ideales por la izquierda, derecha y bilaterales; cociente; $M_n(K)$ simple. |
+| Teorema de Wedderburn | ⧗ | — | Demostración de Witt con la ecuación de clases y los polinomios ciclotómicos. |
 | Teoría de Cuerpos (índice) | ☑ | ☑ | Sección nueva (#29). Se sostiene sola: parte desde la definición de cuerpo y repite en corto, con enlaces, lo que ya está en anillos. |
 | Definición de cuerpo | ☑ | — | Axiomas, $\mathbb{Z}_p$, primeras propiedades. |
 | Subcuerpos y homomorfismos de cuerpos | ☑ | — | $\mathbb{Q}(\sqrt{2})$ y conjugación. |
