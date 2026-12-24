@@ -45,7 +45,7 @@ Si $N$ es normal, podemos operar clases laterales multiplicando sus representant
 >[!definicion] Definición
 > Sea $N \trianglelefteq G$. El **grupo cociente** $G/N$ es el conjunto de clases laterales $\{aN \mid a \in G\}$ con la operación $aN·bN \coloneqq (a·b)N$.
 
-Como en $\mathbb{Z}_n$, una clase tiene muchos nombres, así que hay que verificar que el resultado no depende del representante. Es justo aquí donde se usa que $N$ es normal.
+Como en $\mathbb{Z}_n$, una clase tiene muchos nombres, así que hay que verificar que el resultado no depende del representante. Es justo aquí donde se usa que $N$ es normal. Para ver que sin esa hipótesis la idea falla, tomemos $H=\langle s \rangle=\{e,s\}$ en $D_3$, que no es normal. Los elementos $r$ y $rs$ nombran la misma clase, $rH=\{r,rs\}$. Si multiplicamos esa clase por $rH$ usando el nombre $r$, obtenemos $(r·r)H=r^2H=\{r^2,r^2s\}$. Usando el nombre $rs$, obtenemos $(rs·r)H$, y como $sr=r^{-1}s$, se tiene $rs·r=r·r^{-1}s=s$, así que el resultado es $sH=\{e,s\}$. Dos nombres de la misma clase dan resultados distintos, así que esta "multiplicación de clases" no tiene sentido. El teorema que sigue muestra que con un subgrupo normal esto nunca pasa.
 
 >[!general] La operación del cociente está bien definida
 >>[!teorema] Teorema

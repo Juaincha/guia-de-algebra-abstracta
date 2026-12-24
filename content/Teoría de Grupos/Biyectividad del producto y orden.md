@@ -29,7 +29,7 @@ Sin inversos, la cancelación puede fallar. Por ejemplo, en $(\mathbb{Q},·)$, q
 >> 1. Sean $a,b \in G$. Primero, $a^{-1}·b \in G$ y $a·(a^{-1}·b)=e·b=b$, así que $x=a^{-1}·b$ es solución. Ahora, sean $x_1,x_2 \in G$ dos soluciones, es decir, $a·x_1=b$ y $a·x_2=b$. Luego $a·x_1=a·x_2$, y por **cancelación por la izquierda**, $x_1=x_2$. Por lo tanto la solución es única.
 >> 2. Sean $a,b \in G$. Primero, $(b·a^{-1})·a=b·e=b$, así que $x=b·a^{-1}$ es solución. Si $x_1·a=b$ y $x_2·a=b$, entonces $x_1·a=x_2·a$, y por **cancelación por la derecha**, $x_1=x_2$. Por lo tanto la solución es única.
 
-En un grupo que no es abeliano, las dos soluciones pueden ser distintas, así que importa de qué lado se multiplica. Por ejemplo, en $D_3$, con sus elementos escritos como en la tabla de la portada, $\{e,r,r^2,s,rs,r^2s\}$, la solución de $r·x=s$ es $x=r^{-1}s=r^2s$, mientras que la solución de $x·r=s$ es $x=sr^{-1}=sr^2=rs$, usando que $sr^k=r^{-k}s$, como vimos en [[Grupo diedral]].
+En un grupo que no es abeliano, las dos soluciones pueden ser distintas, así que importa de qué lado se multiplica. Por ejemplo, en $D_3$, con sus elementos $\{e,r,r^2,s,rs,r^2s\}$, la solución de $r·x=s$ es $x=r^{-1}s=r^2s$, mientras que la solución de $x·r=s$ es $x=sr^{-1}=sr^2=rs$, usando que $sr^k=r^{-k}s$, como vimos en [[Grupo diedral]].
 
 ## Biyectividad del producto
 

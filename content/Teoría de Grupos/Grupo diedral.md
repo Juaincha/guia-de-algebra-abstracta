@@ -31,7 +31,7 @@ Falta una propiedad fundamental del grupo diedral que es más fácil de explicar
 
 *Arriba se aplican $s$, $r$ y $s$, en ese orden, y abajo se aplica $r^{-1}$. Los dos caminos terminan igual, así que $srs=r^{-1}$.*
 
-Al reflejar, rotar y volver a reflejar, obtenemos lo mismo que rotar en el sentido contrario. Es decir, $srs=r^{-1}$. Con esto tenemos tres propiedades fundamentales de las rotaciones y reflexiones: $r^n=e$, $s^2=e$ y $srs=r^{-1}$, con las cuales se puede describir completamente el grupo diedral.
+Al reflejar, rotar y volver a reflejar, obtenemos lo mismo que rotar en el sentido contrario. Es decir, $srs=r^{-1}$. Con esto tenemos tres propiedades fundamentales de las rotaciones y reflexiones: $r^n=e$, $s^2=e$ y $srs=r^{-1}$, con las cuales se puede describir completamente el grupo diedral. Por ejemplo, en $D_3$, para calcular $(sr)(sr^2)$ no hace falta mover el triángulo: reagrupando, $(sr)(sr^2)=(srs)r^2=r^{-1}r^2=r$. Las tres reglas permiten reducir cualquier producto a la forma $r^k$ o $sr^k$.
 
 ## Demostración con números complejos
 

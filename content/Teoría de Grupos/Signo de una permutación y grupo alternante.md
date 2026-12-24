@@ -32,7 +32,13 @@ Las inversiones se pueden contar con un dibujo. Escribimos $1,2,\dots,n$ en una 
 
 *Las seis permutaciones de $S_3$ dibujadas como líneas. Las azules tienen una cantidad par de cruces y son pares; las naranjas tienen una cantidad impar y son impares. En $(13)$ las tres líneas pasan por el mismo punto, pero cada par de líneas se cruza una vez, así que hay tres cruces.*
 
-Para demostrar las propiedades del signo conviene escribirlo como un producto.
+Para demostrar las propiedades del signo conviene escribirlo como un producto. La idea es comparar cada diferencia $j-i$ con la diferencia $\sigma(j)-\sigma(i)$ de las imágenes. Por ejemplo, para $\sigma=(12)$ en $S_3$, que manda $1 \mapsto 2$, $2 \mapsto 1$ y $3 \mapsto 3$:
+
+$$
+\frac{\sigma(2)-\sigma(1)}{2-1}·\frac{\sigma(3)-\sigma(1)}{3-1}·\frac{\sigma(3)-\sigma(2)}{3-2}=\frac{1-2}{1}·\frac{3-2}{2}·\frac{3-1}{1}=(-1)·\frac{1}{2}·2=-1.
+$$
+
+Los numeradores son las mismas diferencias que los denominadores, $1$, $2$ y $1$, solo que en otro orden y con un signo menos por cada inversión. Por eso el producto siempre da $\pm 1$, y el signo cuenta las inversiones.
 
 >[!general] Fórmula del producto
 >>[!teorema] Teorema

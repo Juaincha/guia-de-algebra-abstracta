@@ -53,7 +53,7 @@ Por ejemplo, en $\mathbb{Z}_4$, sumar $[1]$ mueve cada clase a la siguiente, as√
 
 *Las cuatro permutaciones $L_{[0]}$, $L_{[1]}$, $L_{[2]}$ y $L_{[3]}$ de $\mathbb{Z}_4$, con su notaci√≥n de ciclos. Por el teorema de Cayley, estas cuatro permutaciones forman un grupo isomorfo a $\mathbb{Z}_4$.*
 
-En $D_3$, con los elementos $e,r,r^2,s,rs,r^2s$ de la tabla de la portada, la fila de $r$ da $L_r=(e\ r\ r^2)(s\ rs\ r^2s)$, como en la figura de [[Biyectividad del producto y orden]], y la fila de $s$ da $L_s=(e\ s)(r\ r^2s)(r^2\ rs)$.
+En $D_3$, con los elementos $e,r,r^2,s,rs,r^2s$ de la tabla de [[Tablas de Cayley]], la fila de $r$ da $L_r=(e\ r\ r^2)(s\ rs\ r^2s)$, como en la figura de [[Biyectividad del producto y orden]], y la fila de $s$ da $L_s=(e\ s)(r\ r^2s)(r^2\ rs)$.
 
 ## Consecuencia para los grupos finitos
 
