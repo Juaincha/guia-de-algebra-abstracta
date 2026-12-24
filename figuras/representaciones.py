@@ -234,6 +234,108 @@ def kronecker():
     guardar(fig, "representaciones-kronecker.svg")
 
 
+def _rot(rx, ry):
+    import numpy as np
+    Rx = np.array([[1, 0, 0], [0, math.cos(rx), -math.sin(rx)], [0, math.sin(rx), math.cos(rx)]])
+    Ry = np.array([[math.cos(ry), 0, math.sin(ry)], [0, 1, 0], [-math.sin(ry), 0, math.cos(ry)]])
+    return Rx @ Ry
+
+
+def _dibujar_poliedro(ax, V, c, esc, R, lado):
+    """Dibuja un poliedro convexo de aristas de largo `lado`, con las aristas ocultas
+    punteadas. Una arista es visible si alguna de sus dos caras mira al lector."""
+    import numpy as np
+    from itertools import combinations
+    W = [R @ v for v in V]
+    n = len(V)
+    ady = {(i, j) for i, j in combinations(range(n), 2)
+           if abs(np.linalg.norm(V[i] - V[j]) - lado) < 1e-6}
+    caras = [t for t in combinations(range(n), 3)
+             if all((min(a, b), max(a, b)) in ady for a, b in combinations(t, 2))]
+    visible = set()
+    for t in caras:
+        normal = sum(W[k] for k in t)
+        if normal[2] > 1e-9:
+            for a, b in combinations(t, 2):
+                visible.add((min(a, b), max(a, b)))
+    for i, j in ady:
+        vis = (i, j) in visible
+        ax.plot([c[0] + esc * W[i][0], c[0] + esc * W[j][0]],
+                [c[1] + esc * W[i][1], c[1] + esc * W[j][1]],
+                color=LINEA if vis else GRIS, lw=1.6 if vis else 1.0,
+                ls="-" if vis else (0, (3, 3)), zorder=2 if vis else 1)
+    return [(c[0] + esc * w[0], c[1] + esc * w[1], w[2]) for w in W]
+
+
+def _eje(ax, d, c, esc, R, color, largo):
+    import numpy as np
+    d = np.array(d, float)
+    d = d / np.linalg.norm(d) * largo
+    a, b = R @ d, R @ (-d)
+    ax.plot([c[0] + esc * a[0], c[0] + esc * b[0]], [c[1] + esc * a[1], c[1] + esc * b[1]],
+            color=color, lw=2.4, zorder=3, solid_capstyle="round")
+    return (c[0] + esc * a[0], c[1] + esc * a[1]), (c[0] + esc * b[0], c[1] + esc * b[1])
+
+
+def tetraedro():
+    import numpy as np
+    from matplotlib.patches import Circle
+    fig, ax = lienzo(8.6, 4.6)
+    V = [np.array(v, float) for v in [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]]
+    import numpy as np
+    arriba = V[3] / np.linalg.norm(V[3])
+    lado = V[0] - V[1]
+    lado = lado - np.dot(lado, arriba) * arriba
+    lado = lado / np.linalg.norm(lado)
+    fondo = np.cross(lado, arriba)
+    base = np.array([lado, arriba, fondo])
+    R = _rot(-0.38, 0.35) @ base
+    for cx, tipo in [(2.2, 3), (6.4, 2)]:
+        c, esc = (cx, 2.2), 1.0
+        P = _dibujar_poliedro(ax, V, c, esc, R, 2 * math.sqrt(2))
+        if tipo == 3:
+            a, b = _eje(ax, V[3], c, esc, R, NARANJA, 1.8)
+            ax.text(cx, 0.2, r"tercio de vuelta: $(123)$", ha="center", va="center",
+                    fontsize=13, color=NARANJA)
+        else:
+            m = (V[0] + V[1]) / 2
+            a, b = _eje(ax, m, c, esc, R, AZUL, 1.9)
+            ax.text(cx, 0.2, r"media vuelta: $(12)(34)$", ha="center", va="center",
+                    fontsize=13, color=AZUL)
+        for k, (x, y, z) in enumerate(P):
+            ax.add_patch(Circle((x, y), 0.2, fc="white", ec=TINTA,
+                                lw=1.3, zorder=4))
+            ax.text(x, y, f"${k + 1}$", ha="center", va="center", fontsize=12, color=TINTA,
+                    zorder=5)
+    guardar(fig, "representaciones-tetraedro.svg")
+
+
+def icosaedro():
+    import numpy as np
+    from itertools import product, combinations
+    fig, ax = lienzo(10.0, 4.4)
+    f = (1 + 5 ** 0.5) / 2
+    V = []
+    for s1, s2 in product([1, -1], [1, -1]):
+        V += [(0, s1, s2 * f), (s1, s2 * f, 0), (s2 * f, 0, s1)]
+    V = [np.array(v, float) for v in V]
+    ady = [(i, j) for i, j in combinations(range(12), 2)
+           if abs(np.linalg.norm(V[i] - V[j]) - 2) < 1e-6]
+    cara = next(t for t in combinations(range(12), 3)
+                if all((min(a, b), max(a, b)) in ady for a, b in combinations(t, 2)))
+    R = _rot(0.35, 0.3)
+    iv = max(range(12), key=lambda k: math.hypot(*(R @ V[k])[:2]) - 3 * abs((R @ V[k])[2]))
+    ejes = [(V[iv], NARANJA, "quinto de vuelta"),
+            (sum(V[k] for k in cara), VERDE, "tercio de vuelta"),
+            ((V[ady[0][0]] + V[ady[0][1]]), AZUL, "media vuelta")]
+    for k, (d, col, nom) in enumerate(ejes):
+        c, esc = (1.75 + 3.25 * k, 2.4), 0.85
+        _dibujar_poliedro(ax, V, c, esc, R, 2.0)
+        _eje(ax, d, c, esc, R, col, 2.35)
+        ax.text(c[0], 0.25, nom, ha="center", va="center", fontsize=13, color=col)
+    guardar(fig, "representaciones-icosaedro.svg")
+
+
 if __name__ == "__main__":
     ganchos()
     triangulo()
@@ -244,3 +346,5 @@ if __name__ == "__main__":
     ciclo_6()
     diedral_pentagono()
     kronecker()
+    tetraedro()
+    icosaedro()
