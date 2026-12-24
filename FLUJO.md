@@ -133,6 +133,7 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Clases de conjugación del grupo simétrico | ⧗ | ⧗ | Conjugar renombra; clases por tipo de ciclos; tamaños; diagramas de Young de 4. |
 | La tabla de caracteres de S4 | ⧗ | ⧗ | Las cinco irreducibles, con $S_4 \to S_3$ por las particiones en pares; tabla con colores. |
 | Diagramas de Young | ⧗ | ⧗ | Correspondencia y fórmula de los ganchos enunciadas sin demostración, comprobadas en $S_3$, $S_4$ y $S_5$. |
+| Representaciones inducidas | ⧗ | — | Construcción, fórmula del carácter, reciprocidad de Frobenius, $S_3$ desde $\mathbb{Z}_3$. |
 | Álgebra Conmutativa (índice) | ☑ | ☑ | Sección nueva (#33). Anillos conmutativos con uno; puntos en $\mathbb{C}^n$. |
 | Anillos noetherianos | ☑ | — | Cadena ascendente, elementos maximales y existencia de ideales maximales sin Zorn. |
 | Teorema de la base de Hilbert | ☑ | — | $R$ noetheriano implica $R[x]$ noetheriano. |
@@ -148,6 +149,8 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Transformaciones naturales | ☑ | ☑ | Determinante, abelianizado y doble dual. |
 | Productos y coproductos | ☑ | ☑ | Propiedad universal y unicidad; mcd y mcm; suma directa; producto libre. |
 | Objetos libres y adjunciones | ☑ | — | Módulos libres, polinomios, grupos libres; lo libre es adjunto del olvido. |
+| Lema de Yoneda | ⧗ | — | Representables (olvido de grupos y anillos, $\mathbb{Z}_n$), demostración completa, objetos con los mismos Hom. |
+| Límites y colímites | ⧗ | ⧗ | Conos, producto, terminal, igualador, núcleo, pullback (figura), y los duales. |
 | Teoría Algebraica de Números (índice) | ☑ | ☑ | Sección nueva, en el nivel avanzado. |
 | Enteros algebraicos | ☑ | — | Criterio del módulo; forman un anillo. |
 | Cuerpos cuadráticos | ☑ | ☑ | Norma, traza y anillo de enteros según $d$ módulo $4$. |

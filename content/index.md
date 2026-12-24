@@ -37,9 +37,9 @@ Temas que usan el nivel anterior como base y llevan a la matemática de investig
 - **[[Estructura de Grupos/index|Estructura de Grupos]]:** los productos semidirectos, la clasificación de los grupos de orden pq y 12, el teorema de Jordan-Hölder y los grupos nilpotentes.
 - **[[Presentaciones de Grupos/index|Presentaciones de Grupos]]:** los grupos libres, la descripción de un grupo con generadores y relaciones, y los grafos de Cayley.
 - **[[Teoría de Módulos/index|Teoría de Módulos]]:** la forma normal de Smith y el teorema de estructura, con los grupos abelianos finitamente generados y la forma de Jordan.
-- **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres, sus tablas de caracteres y las representaciones del grupo simétrico.
+- **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres, sus tablas de caracteres, las representaciones del grupo simétrico y las representaciones inducidas.
 - **[[Anillos no Conmutativos/index|Anillos no Conmutativos]]:** las matrices, los cuaterniones, los ideales por un lado y el teorema de Wedderburn sobre los anillos con división finitos.
 - **[[Álgebra Conmutativa/index|Álgebra Conmutativa]]:** los anillos noetherianos, los dos teoremas de Hilbert, que unen los ideales de polinomios con la geometría, y la localización.
-- **[[Teoría de Categorías/index|Teoría de Categorías]]:** el lenguaje común de toda la guía, con funtores, propiedades universales y adjunciones.
+- **[[Teoría de Categorías/index|Teoría de Categorías]]:** el lenguaje común de toda la guía, con funtores, propiedades universales, adjunciones, el lema de Yoneda y los límites.
 - **[[Álgebra Homológica/index|Álgebra Homológica]]:** las sucesiones exactas, cuándo se parten, los funtores Hom, los módulos proyectivos, el producto tensorial, los funtores Ext y Tor, y los módulos inyectivos.
 - **[[Teoría Algebraica de Números/index|Teoría Algebraica de Números]]:** los enteros algebraicos, los cuerpos cuadráticos y la factorización de ideales que recupera la unicidad perdida en $\mathbb{Z}[\sqrt{-5}]$.

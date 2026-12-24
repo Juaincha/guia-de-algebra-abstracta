@@ -55,7 +55,23 @@ def composicion():
     guardar(fig, "categorias-composicion.svg")
 
 
+def pullback():
+    fig, ax = lienzo(5.4, 4.6)
+    x, p, a, b, c = (0.75, 3.95), (2.0, 2.65), (4.35, 2.65), (2.0, 0.65), (4.35, 0.65)
+    for q, t in [(x, r"$X$"), (p, r"$P$"), (a, r"$A$"), (b, r"$B$"), (c, r"$C$")]:
+        nodo(ax, q, t)
+    flecha(ax, a, c, AZUL, r"$f$", (4.5, 1.65), "left", enc=0.3)
+    flecha(ax, b, c, AZUL, r"$g$", (3.2, 0.42), "center", enc=0.3)
+    flecha(ax, p, a, VERDE, r"$p_A$", (3.2, 2.9), "center", enc=0.3)
+    flecha(ax, p, b, VERDE, r"$p_B$", (1.72, 1.65), "right", enc=0.3)
+    flecha(ax, x, a, NARANJA, r"$u$", (2.8, 3.75), "center", enc=0.3)
+    flecha(ax, x, b, NARANJA, r"$v$", (0.95, 2.1), "right", enc=0.3)
+    flecha(ax, x, p, TINTA, r"$h$", (1.55, 3.45), "left", punteada=True, enc=0.25)
+    guardar(fig, "categorias-pullback.svg")
+
+
 if __name__ == "__main__":
+    pullback()
     cuadrado_natural()
     producto()
     composicion()

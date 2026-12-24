@@ -25,3 +25,6 @@ Todos los grupos son finitos y todos los espacios vectoriales son de dimensión 
 - [[Clases de conjugación del grupo simétrico]]
 - [[La tabla de caracteres de S4]]
 - [[Diagramas de Young]]
+
+### Parte 4: Inducción
+- [[Representaciones inducidas]]
