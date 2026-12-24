@@ -112,10 +112,16 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Relaciones de ortogonalidad | ⧗ | — | Multiplicidades y criterio de irreducibilidad. |
 | La representación regular | ⧗ | — | $\sum d_i^2=\lvert G \rvert$. |
 | Tablas de caracteres | ⧗ | ⧗ | Irreducibles = clases; tablas de $\mathbb{Z}_3$, $S_3$, $D_4$ y $Q_8$. |
+| Álgebra Conmutativa (índice) | ⧗ | ⧗ | Sección nueva. Anillos conmutativos con uno; puntos en $\mathbb{C}^n$. |
+| Anillos noetherianos | ⧗ | — | Cadena ascendente, elementos maximales y existencia de ideales maximales sin Zorn. |
+| Teorema de la base de Hilbert | ⧗ | — | $R$ noetheriano implica $R[x]$ noetheriano. |
+| Conjuntos algebraicos | ⧗ | ⧗ | $V$, $I$ y radicales. |
+| Teorema de los ceros de Hilbert | ⧗ | — | Forma débil por el argumento de dimensión numerable; forma fuerte con la variable extra. |
+| Componentes irreducibles | ⧗ | — | Irreducibles y primos; descomposición finita y única. |
 
 ## Próximos pasos
 
-La sección Teoría de Galois está publicada (#30) y las de Teoría de Módulos y Teoría de Representaciones están en pull requests abiertos (la segunda sobre la primera). Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
+La sección Teoría de Galois está publicada (#30) y las de Teoría de Módulos, Teoría de Representaciones y Álgebra Conmutativa están en pull requests abiertos, cada uno sobre el anterior. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
