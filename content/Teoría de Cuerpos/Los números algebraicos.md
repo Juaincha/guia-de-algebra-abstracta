@@ -46,7 +46,7 @@ Un número que es raíz de un polinomio cuyos coeficientes son algebraicos, como
 >>[!demostracion] Demostración
 >> Sea $F=K(c_0,\dots,c_n)$. Agregando los coeficientes de a uno, y usando cada vez el argumento de **sumas y productos de algebraicos**, $[F:K]$ es finito. Como $\gamma$ es raíz de un polinomio con coeficientes en $F$, es algebraico sobre $F$, y $[F(\gamma):F]$ es finito. Por la **ley de la torre**, $[F(\gamma):K]$ es finito, y por **las extensiones finitas son algebraicas**, $\gamma$ es algebraico sobre $K$.
 
-Con esto, $\overline{\mathbb{Q}}$ tiene una propiedad que $\mathbb{Q}$ y $\mathbb{R}$ no tienen: todo polinomio con coeficientes en $\overline{\mathbb{Q}}$ tiene todas sus raíces en $\overline{\mathbb{Q}}$. En efecto, por el **teorema fundamental del álgebra** de [[Automorfismos de cuerpos]], sus raíces están en $\mathbb{C}$, y por el teorema son algebraicas. Un cuerpo con esta propiedad se llama **algebraicamente cerrado**: $\mathbb{C}$ lo es, y $\overline{\mathbb{Q}}$ es el más pequeño que contiene a $\mathbb{Q}$.
+Con esto, $\overline{\mathbb{Q}}$ tiene una propiedad que $\mathbb{Q}$ y $\mathbb{R}$ no tienen: todo polinomio con coeficientes en $\overline{\mathbb{Q}}$ tiene todas sus raíces en $\overline{\mathbb{Q}}$. En efecto, por el [[Teorema fundamental del álgebra]], sus raíces están en $\mathbb{C}$, y por el teorema son algebraicas. Un cuerpo con esta propiedad se llama **algebraicamente cerrado**: $\mathbb{C}$ lo es, y $\overline{\mathbb{Q}}$ es el más pequeño que contiene a $\mathbb{Q}$.
 
 ## Ejercicios
 
