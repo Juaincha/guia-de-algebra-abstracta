@@ -33,12 +33,12 @@ def arbol():
 
 FILAS = [("V", "V"), ("V", "F"), ("F", "V"), ("F", "F")]
 CONECTIVOS = [
-    ("FFFF", r"$\mathrm{F}$"), ("FFFV", r"$\neg(A \vee B)$"), ("FFVF", r"$\neg A \wedge B$"),
+    ("FFFF", r"$\bot$"), ("FFFV", r"$\neg(A \vee B)$"), ("FFVF", r"$\neg A \wedge B$"),
     ("FFVV", r"$\neg A$"), ("FVFF", r"$A \wedge \neg B$"), ("FVFV", r"$\neg B$"),
     ("FVVF", r"$\neg(A \equiv B)$"), ("FVVV", r"$\neg(A \wedge B)$"), ("VFFF", r"$A \wedge B$"),
     ("VFFV", r"$A \equiv B$"), ("VFVF", r"$B$"), ("VFVV", r"$A \Rightarrow B$"),
     ("VVFF", r"$A$"), ("VVFV", r"$A \Leftarrow B$"), ("VVVF", r"$A \vee B$"),
-    ("VVVV", r"$\mathrm{V}$"),
+    ("VVVV", r"$\top$"),
 ]
 
 
@@ -49,17 +49,18 @@ def dieciseis():
     for j, h in enumerate(["A", "B"]):
         ax.text(0.45 + j * 0.5 + 0.2, ytop + c / 2, f"${h}$", ha="center", va="center",
                 fontsize=14, color=TINTA)
+        # Sin letras V y F: el color dice el valor, y la figura sirve igual
+        # en español y en inglés (donde se escribe T y F).
         for i, fila in enumerate(FILAS):
-            ax.text(0.45 + j * 0.5 + 0.2, ytop - (i + 0.5) * c, fila[j], ha="center",
-                    va="center", fontsize=13, color=TINTA)
+            color = VERDE if fila[j] == "V" else ROJO
+            ax.add_patch(Rectangle((0.45 + j * 0.5, ytop - (i + 1) * c), 0.4, c, fc=color,
+                                   alpha=0.35, ec="white", lw=2))
     for k, (bits, nombre) in enumerate(CONECTIVOS):
         x = x0 + k * c
         for i, b in enumerate(bits):
             color = VERDE if b == "V" else ROJO
             ax.add_patch(Rectangle((x, ytop - (i + 1) * c), c, c, fc=color, alpha=0.35,
                                    ec="white", lw=2))
-            ax.text(x + c / 2, ytop - (i + 0.5) * c, b, ha="center", va="center",
-                    fontsize=12, color=TINTA)
         ax.text(x + c / 2, ytop - 4 * c - 0.15, nombre, ha="right", va="top", rotation=60,
                 rotation_mode="anchor", fontsize=12, color=TINTA)
     ax.plot([x0 - 0.12, x0 - 0.12], [ytop - 4 * c, ytop + 0.05], color=LINEA, lw=1.4)

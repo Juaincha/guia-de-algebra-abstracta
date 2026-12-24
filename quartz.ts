@@ -12,6 +12,64 @@ const config = await loadQuartzConfig()
 const layoutBase = await loadQuartzLayout()
 
 // ════════════════════════════════════════════════════════════════════════
+//  Idioma del build
+//
+//  El sitio se construye dos veces (ver scripts/construir.sh):
+//  - en español, desde content/, en public/
+//  - en inglés, con GUIA_IDIOMA=en, desde content-en/, en public/en/
+//  Lo que cambia entre los dos está aquí arriba: idioma, URL base, título
+//  y los textos que este archivo pone en la página. Los textos del propio
+//  Quartz (búsqueda, explorador) siguen al `locale`.
+// ════════════════════════════════════════════════════════════════════════
+
+const INGLES = process.env.GUIA_IDIOMA === "en"
+
+const TEXTOS = INGLES
+  ? {
+      anterior: "Previous",
+      siguiente: "Next",
+      navegacion: "Article navigation",
+      comentarios: "Comments",
+      recomendacion: "Recommendation:",
+      verdadero: "T",
+      otroIdioma: "Español",
+      otroIdiomaEtiqueta: "Leer esta página en español",
+      otroIdiomaLang: "es",
+    }
+  : {
+      anterior: "Anterior",
+      siguiente: "Siguiente",
+      navegacion: "Navegación entre artículos",
+      comentarios: "Comentarios",
+      recomendacion: "Recomendación:",
+      verdadero: "V",
+      otroIdioma: "English",
+      otroIdiomaEtiqueta: "Read this page in English",
+      otroIdiomaLang: "en",
+    }
+
+if (INGLES) {
+  const cfg = config.configuration as unknown as Record<string, unknown>
+  cfg.locale = "en-US"
+  cfg.pageTitle = "A Guide to Abstract Algebra"
+  cfg.baseUrl = `${cfg.baseUrl}/en`
+  // El aviso de Google va solo en la raíz del sitio en español.
+}
+
+// Pares de páginas español ↔ inglés, de traduccion/paginas.tsv. El slug de
+// una página es su ruta sin .md, con guiones por espacios y en minúsculas,
+// como el `data-slug` que Quartz pone en el <body>.
+function slugDe(ruta: string): string {
+  return ruta.replace(/\.md$/, "").replace(/ /g, "-").toLowerCase()
+}
+
+const PARES = (await fs.readFile("traduccion/paginas.tsv", "utf-8"))
+  .split("\n")
+  .filter((linea) => linea.includes("\t"))
+  .map((linea) => linea.split("\t").map(slugDe) as [string, string])
+const OTRO_IDIOMA = new Map(PARES.map(([es, en]) => (INGLES ? [en, es] : [es, en])))
+
+// ════════════════════════════════════════════════════════════════════════
 //  KaTeX autohospedado
 //
 //  El plugin `@quartz-community/latex` trae las URLs de jsDelivr a fuego en
@@ -296,7 +354,8 @@ config.plugins.transformers.push({
 // ════════════════════════════════════════════════════════════════════════
 //  Casillas V y F de las tablas de verdad
 //
-//  En una tabla, cada casilla cuyo texto sea exactamente "V" o "F" recibe
+//  En una tabla, cada casilla cuyo texto sea exactamente "V" o "F" ("T" o
+//  "F" en la versión en inglés) recibe
 //  la clase `valor-v` o `valor-f`, y custom.scss la pinta de verde o de
 //  rojo, con los mismos colores que la figura de los dieciséis conectivos
 //  (VERDE y ROJO de figuras/estilo.py). Los encabezados (<th>) no se
@@ -311,10 +370,10 @@ function colorearValoresDeVerdad(nodo: NodoHast): void {
     if (hijo.type !== "element") continue
     if (hijo.tagName === "td") {
       const texto = textoPlano(hijo).trim()
-      if (texto === "V" || texto === "F") {
+      if (texto === TEXTOS.verdadero || texto === "F") {
         const props = (hijo.properties ??= {})
         const cls = props.className
-        const clase = texto === "V" ? "valor-v" : "valor-f"
+        const clase = texto === TEXTOS.verdadero ? "valor-v" : "valor-f"
         props.className = Array.isArray(cls) ? [...cls, clase] : [clase]
       }
       continue
@@ -345,7 +404,7 @@ config.plugins.transformers.push({
 function marcarRecomendaciones(nodo: NodoHast): void {
   for (const hijo of nodo.children ?? []) {
     if (hijo.type !== "element") continue
-    if (hijo.tagName === "em" && textoPlano(hijo).trim().startsWith("Recomendación:")) {
+    if (hijo.tagName === "em" && textoPlano(hijo).trim().startsWith(TEXTOS.recomendacion)) {
       const props = (hijo.properties ??= {})
       const cls = props.className
       props.className = Array.isArray(cls) ? [...cls, "recomendacion"] : ["recomendacion"]
@@ -527,7 +586,7 @@ const SiguienteArticulo = (props: Record<string, unknown>) => {
     const etiqueta = h(
       "span",
       { class: "nav-articulos-etiqueta" },
-      sentido === "anterior" ? "Anterior" : "Siguiente",
+      sentido === "anterior" ? TEXTOS.anterior : TEXTOS.siguiente,
     )
     const titulo = h("span", { class: "nav-articulos-titulo" }, tituloDe(destino, destinoSlug))
     const flecha = h(
@@ -548,7 +607,7 @@ const SiguienteArticulo = (props: Record<string, unknown>) => {
 
   return h(
     "nav",
-    { class: "nav-articulos", "aria-label": "Navegación entre artículos" },
+    { class: "nav-articulos", "aria-label": TEXTOS.navegacion },
     anterior ? enlace(slugAnterior, anterior, "anterior") : null,
     siguiente ? enlace(slugSiguiente, siguiente, "siguiente") : null,
   )
@@ -584,7 +643,7 @@ function plegarComentarios(componentes: unknown[]): unknown[] {
       h(
         "details",
         { class: "comentarios" },
-        h("summary", null, "Comentarios"),
+        h("summary", null, TEXTOS.comentarios),
         h(original as never, props as never),
       )
 
@@ -826,19 +885,62 @@ if (parchados.size === 0) {
   throw new Error("quartz.ts (busqueda): no se encontro el script del componente de busqueda.")
 }
 
+// ════════════════════════════════════════════════════════════════════════
+//  Enlace al otro idioma
+//
+//  En la barra izquierda, bajo el título del sitio, cada página enlaza a su
+//  traducción ("English" en español, "Español" en inglés), según
+//  traduccion/paginas.tsv. Las páginas sin par (la de error, las de
+//  etiquetas) no lo llevan. El enlace lleva data-router-ignore para que el
+//  navegador cargue la otra versión entera: son dos sitios distintos, cada
+//  uno con su propio índice de búsqueda.
+//
+//  Los <link rel="alternate" hreflang> del <head> y el mapa del sitio los
+//  agrega scripts/enlazar_idiomas.mjs después de los dos builds.
+// ════════════════════════════════════════════════════════════════════════
+
+const CambioIdioma = (props: Record<string, unknown>) => {
+  const fileData = props.fileData as Record<string, unknown> | undefined
+  const slug = ((fileData?.slug as string | undefined) ?? "").toLowerCase()
+  const destino = OTRO_IDIOMA.get(slug)
+  if (destino === undefined) return null
+
+  const raiz = "../".repeat(slug.split("/").length - 1)
+  const ruta = destino === "index" ? "" : destino.replace(/(^|\/)index$/, "/")
+  const href = `${raiz || "./"}${INGLES ? "../" : "en/"}${ruta}`
+  return h(
+    "a",
+    {
+      class: "cambio-idioma",
+      href,
+      hreflang: TEXTOS.otroIdiomaLang,
+      lang: TEXTOS.otroIdiomaLang,
+      title: TEXTOS.otroIdiomaEtiqueta,
+      "data-router-ignore": "",
+    },
+    TEXTOS.otroIdioma,
+  )
+}
+
+function ajustarIzquierda(capa: Capa): Capa {
+  const izquierda = (capa.left ?? []) as unknown[]
+  if (izquierda.length === 0) return capa
+  return { ...capa, left: [izquierda[0], CambioIdioma, ...izquierda.slice(1)] }
+}
+
 // `loadQuartzConfig` ya construyo internamente el PageTypeDispatcher con el
 // layout tal cual viene del YAML. En Quartz v5 el `export const layout` de este
 // archivo NO se usa (es herencia de v4), asi que para inyectar un componente
 // propio hay que reemplazar ese emitter por uno con el layout modificado.
 const layoutConSiguiente = {
-  defaults: ajustarAfterBody(layoutBase.defaults as Capa, true),
+  defaults: ajustarIzquierda(ajustarAfterBody(layoutBase.defaults as Capa, true)),
   byPageType: Object.fromEntries(
     Object.entries(layoutBase.byPageType).map(([tipo, capa]) => [
       tipo,
       // Los comentarios se pliegan en TODOS los tipos de pagina: las de
       // seccion y las de etiqueta tambien los llevan. El boton en cambio
       // solo tiene sentido en articulos.
-      ajustarAfterBody(capa as Capa, tipo === "content"),
+      ajustarIzquierda(ajustarAfterBody(capa as Capa, tipo === "content")),
     ]),
   ),
 }
@@ -861,15 +963,16 @@ config.plugins.emitters.push(PageTypes.PageTypeDispatcher(layoutConSiguiente as 
 
 const VERIFICACION_GOOGLE = "google20ef52b731812a8b.html"
 
-config.plugins.emitters.push({
-  name: "VerificacionGoogle",
-  async emit(ctx: BuildCtx) {
-    const destino = path.join(ctx.argv.output, VERIFICACION_GOOGLE)
-    await fs.writeFile(destino, `google-site-verification: ${VERIFICACION_GOOGLE}`)
-    return [destino as FilePath]
-  },
-  async *partialEmit() {},
-} as never)
+if (!INGLES)
+  config.plugins.emitters.push({
+    name: "VerificacionGoogle",
+    async emit(ctx: BuildCtx) {
+      const destino = path.join(ctx.argv.output, VERIFICACION_GOOGLE)
+      await fs.writeFile(destino, `google-site-verification: ${VERIFICACION_GOOGLE}`)
+      return [destino as FilePath]
+    },
+    async *partialEmit() {},
+  } as never)
 
 export default config
 

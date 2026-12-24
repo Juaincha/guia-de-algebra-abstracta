@@ -4,6 +4,8 @@ Busca enlaces [[...]] a páginas que no existen, imágenes ![[...]] que faltan,
 llamadas (callouts) con tipos desconocidos, signos $ sin cerrar en cada línea
 y páginas sin descripción. Termina con código 1 si encuentra errores.
 Uso: python3 scripts/verificar_contenido.py [carpeta]
+Las figuras se buscan en la carpeta y también en content/, porque la versión
+en inglés (content-en/) usa las mismas figuras que la versión en español.
 """
 import os
 import re
@@ -27,6 +29,10 @@ for raiz, dirs, nombres in os.walk(CARPETA):
             md.append(ruta)
             paginas.add(n[:-3])
             paginas.add(rel[:-3].replace(os.sep, "/"))
+
+# Las figuras viven en content/ y las comparten los dos idiomas.
+if os.path.abspath(CARPETA) != os.path.abspath("content") and os.path.isdir("content"):
+    archivos |= {n for n in os.listdir("content") if n.endswith(".svg")}
 
 errores, avisos = [], []
 for ruta in sorted(md):

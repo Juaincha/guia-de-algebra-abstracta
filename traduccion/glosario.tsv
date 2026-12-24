@@ -1,0 +1,546 @@
+Congruencia y resto	Congruence and remainder
+Las congruencias se suman y se multiplican	Congruences can be added and multiplied
+Inversos módulo n	Inverses modulo n
+Soluciones de ax ≡ b	Solutions of ax ≡ b
+Teorema chino del resto para dos módulos	Chinese Remainder Theorem for two moduli
+Reglas de la divisibilidad	Rules of divisibility
+Principio del buen orden	Well-Ordering Principle
+Teorema de la división con resto	Division Algorithm
+Restar múltiplos no cambia el mcd	Subtracting multiples does not change the gcd
+Identidad de Bézout	Bézout's Identity
+Lema de Euclides	Euclid's Lemma
+Todo entero mayor que 1 tiene un divisor primo	Every integer greater than 1 has a prime divisor
+Teorema de Euclides	Euclid's Theorem
+Lema de Euclides para primos	Euclid's Lemma for primes
+Teorema fundamental de la aritmética	Fundamental Theorem of Arithmetic
+Negación de los cuantificadores	Negation of quantifiers
+Axiomas de la lógica proposicional	Axioms of propositional logic
+Forma normal disyuntiva	Disjunctive normal form
+Dos conectivos bastan	Two connectives suffice
+NAND basta	NAND suffices
+Demostración por casos	Proof by cases
+Principio de inducción	Principle of Induction
+Idempotencia	Idempotence
+Complemento de las constantes	Complement of the constants
+Dominación	Domination
+Absorción	Absorption
+Unicidad del complemento	Uniqueness of the complement
+Doble negación	Double negation
+Leyes de De Morgan	De Morgan's Laws
+Contrarrecíproca	Contrapositive
+La equivalencia es la doble implicación	Equivalence is double implication
+Negación de una equivalencia	Negation of an equivalence
+Monotonía	Monotonicity
+Eliminación y adición	Simplification and addition
+Transitividad de la implicación	Transitivity of implication
+Distributividad generalizada	Generalized distributivity
+Los teoremas de la lógica valen en toda álgebra de Boole	The theorems of logic hold in every Boolean algebra
+Las operaciones están bien definidas	The operations are well defined
+Álgebra de las proposiciones	Algebra of propositions
+Álgebra de los subconjuntos	Algebra of subsets
+Formas de la inclusión	Forms of inclusion
+N × N es numerable	N × N is countable
+Uniones numerables	Countable unions
+Q es numerable	Q is countable
+R no es numerable	R is uncountable
+Doble inclusión	Double inclusion
+Leyes de De Morgan para conjuntos	De Morgan's Laws for sets
+Cantidad de subconjuntos	Number of subsets
+El máximo es único	The maximum is unique
+Los órdenes finitos tienen maximales	Finite orders have maximal elements
+Funciones entre conjuntos finitos del mismo tamaño	Functions between finite sets of the same size
+Composición de inyectivas y sobreyectivas	Composition of injective and surjective functions
+Inversa y biyectividad	Inverse and bijectivity
+Lema de Zorn	Zorn's Lemma
+Existencia de ideales maximales	Existence of maximal ideals
+Existencia de bases	Existence of bases
+Relación de equivalencia	Equivalence relation
+Igualdad $=$	Equality $=$
+Semejanza de triángulos $\sim$	Similarity of triangles $\sim$
+Congruencia módulo $n$ $\equiv \pmod{n}$	Congruence modulo $n$ $\equiv \pmod{n}$
+Menor o igual $\leq$	Less than or equal $\leq$
+Mayor o igual $\geq$	Greater than or equal $\geq$
+Subconjunto $\subseteq$	Subset $\subseteq$
+Divide a $\mid$	Divides $\mid$
+Orden parcial y orden estricto	Partial order and strict order
+Menor o igual es total	Less than or equal is total
+Todo elemento está en algún bloque	Every element is in some block
+Tolerancias que son equivalencias	Tolerances that are equivalences
+La clausura transitiva es una equivalencia	The transitive closure is an equivalence
+Enteros y norma	Integers and the norm
+Anillo de enteros de un cuerpo cuadrático	Ring of integers of a quadratic field
+Unidades y teorema chino del resto	Units and the Chinese Remainder Theorem
+Subir un exponente	Raising an exponent
+Raíces primitivas módulo una potencia de primo impar	Primitive roots modulo a power of an odd prime
+Las unidades módulo una potencia de 2	The units modulo a power of 2
+Existencia de raíces primitivas módulo n	Existence of primitive roots modulo n
+Todo ideal tiene un elemento de norma pequeña	Every ideal has an element of small norm
+Un ideal por su conjugado	An ideal times its conjugate
+Norma de un múltiplo de un ideal	Norm of a multiple of an ideal
+Cota para las clases	Bound for the classes
+El número de clases es finito	The class number is finite
+Los enteros algebraicos racionales son enteros	Rational algebraic integers are integers
+Criterio del módulo	Module criterion
+Los enteros algebraicos forman un anillo	The algebraic integers form a ring
+Los productos de P, Q y Q'	The products of P, Q and Q'
+Ideales de un anillo de enteros	Ideals of a ring of integers
+Norma de un ideal principal	Norm of a principal ideal
+Los primos son maximales	Primes are maximal
+Aproximación de Dirichlet	Dirichlet's Approximation Theorem
+La ecuación de Pell tiene solución	Pell's equation has a solution
+Las soluciones son potencias de la fundamental	The solutions are powers of the fundamental one
+Reducir módulo p	Reducing modulo p
+Factorización de un primo	Factorization of a prime
+Existencia de raíces primitivas	Existence of primitive roots
+Criterio de las raíces primitivas	Primitive root criterion
+Ecuaciones de potencias módulo p	Power equations modulo p
+Ley de reciprocidad cuadrática	Law of Quadratic Reciprocity
+Lema de Gauss	Gauss's Lemma
+El símbolo de 2	The symbol of 2
+Lema de Eisenstein	Eisenstein's Lemma
+La mitad son residuos	Half are residues
+Criterio de Euler	Euler's Criterion
+El símbolo de -1	The symbol of -1
+Los números que son suma de dos cuadrados	The numbers that are sums of two squares
+Cantidad de representaciones	Number of representations
+Identidad de Euler	Euler's Four-Square Identity
+Un múltiplo de p que es suma de cuatro cuadrados	A multiple of p that is a sum of four squares
+Todo primo es suma de cuatro cuadrados	Every prime is a sum of four squares
+Teorema de los cuatro cuadrados	Four-Square Theorem
+Unidades de los cuerpos cuadráticos imaginarios	Units of imaginary quadratic fields
+Existencia de la factorización	Existence of the factorization
+La multiplicación del cociente está bien definida	The multiplication of the quotient is well defined
+El cociente es un anillo	The quotient is a ring
+Los cuaterniones son un anillo con división	The quaternions are a division ring
+Las raíces cuadradas de -1	The square roots of -1
+Regla de las unidades matriciales	Rule for matrix units
+El centro de M_n(K)	The center of M_n(K)
+Grado de un producto	Degree of a product
+División con resto	Division with remainder
+Teorema del factor	Factor Theorem
+Cantidad de raíces	Number of roots
+Los ideales de K[x] son principales	The ideals of K[x] are principal
+C como cociente de R[x]	C as a quotient of R[x]
+El cuerpo de fracciones	The field of fractions
+Propiedad universal del cuerpo de fracciones	Universal property of the field of fractions
+Multiplicar por cero	Multiplying by zero
+Reglas de los signos	Rules of signs
+El anillo cero	The zero ring
+Las unidades forman un grupo	The units form a group
+Caracterización de los asociados	Characterization of associates
+Todo primo es irreducible	Every prime is irreducible
+Todo dominio euclidiano es un DIP	Every Euclidean domain is a PID
+Identidad de Bézout en un DIP	Bézout's Identity in a PID
+En un DIP, todo irreducible genera un ideal maximal	In a PID, every irreducible generates a maximal ideal
+En un DIP, irreducible y primo son lo mismo	In a PID, irreducible and prime are the same
+Cancelación en un dominio	Cancellation in a domain
+Todo cuerpo es un dominio	Every field is a domain
+Todo dominio finito es un cuerpo	Every finite domain is a field
+Z_n es cuerpo si y solo si n es primo	Z_n is a field if and only if n is prime
+Z[i] es euclidiano	Z[i] is Euclidean
+El ideal no cambia al dividir	The ideal does not change when dividing
+Unidades de Z[i]	Units of Z[i]
+Norma prima	Prime norm
+Primos congruentes con 3 módulo 4	Primes congruent to 3 modulo 4
+Una raíz de menos uno	A square root of minus one
+Teorema de Fermat sobre sumas de dos cuadrados	Fermat's Theorem on Sums of Two Squares
+Clasificación de los primos de Gauss	Classification of the Gaussian primes
+Unicidad de la factorización	Uniqueness of the factorization
+Cadenas de ideales en un DIP	Chains of ideals in a PID
+Existencia de la factorización en un DIP	Existence of the factorization in a PID
+Todo DIP es un DFU	Every PID is a UFD
+El núcleo es un ideal	The kernel is an ideal
+Primer teorema de isomorfía para anillos	First Isomorphism Theorem for rings
+El cociente por un ideal bilateral	The quotient by a two-sided ideal
+Anillos con división e ideales por la izquierda	Division rings and left ideals
+Las matrices forman un anillo simple	Matrices form a simple ring
+Ideales primos y dominios	Prime ideals and domains
+Ideales maximales y cuerpos	Maximal ideals and fields
+Todo ideal maximal es primo	Every maximal ideal is prime
+Ideales primos y maximales de Z	Prime and maximal ideals of Z
+Criterio de las raíces	Root criterion
+El producto de primitivos es primitivo	The product of primitive polynomials is primitive
+Criterio de Eisenstein	Eisenstein's Criterion
+Fórmulas de Vieta	Vieta's Formulas
+Teorema fundamental de los polinomios simétricos	Fundamental Theorem of Symmetric Polynomials
+Unidades de las series formales	Units of formal power series
+Forma de una serie	Form of a series
+Ideales de las series sobre un cuerpo	Ideals of power series over a field
+Criterio del subanillo	Subring test
+Un ideal que contiene una unidad es todo el anillo	An ideal that contains a unit is the whole ring
+Los ideales de un cuerpo	The ideals of a field
+Los ideales de Z	The ideals of Z
+Teorema chino del resto	Chinese Remainder Theorem
+Solución explícita	Explicit solution
+Unidades de Z_mn	Units of Z_mn
+Propiedades de los polinomios ciclotómicos	Properties of cyclotomic polynomials
+Una divisibilidad entre enteros	A divisibility between integers
+El tamaño de los subanillos con división	The size of division subrings
+Una divisibilidad entre potencias	A divisibility between powers
+Teorema de Wedderburn	Wedderburn's Theorem
+El inverso es único	The inverse is unique
+Criterio de equivalencia	Equivalence criterion
+Los funtores conservan los isomorfismos	Functors preserve isomorphisms
+Lema de Yoneda	Yoneda Lemma
+Objetos con los mismos Hom	Objects with the same Hom
+Los adjuntos por la derecha preservan límites	Right adjoints preserve limits
+Los adjuntos por la izquierda preservan colímites	Left adjoints preserve colimits
+Monos y epis en conjuntos	Monos and epis in sets
+Monos y epis en módulos	Monos and epis in modules
+La inclusión de Z en Q es un epimorfismo	The inclusion of Z into Q is an epimorphism
+Mono y epi que se parte es isomorfismo	A split epi that is mono is an isomorphism
+Unicidad del objeto inicial	Uniqueness of the initial object
+El producto como objeto terminal	The product as a terminal object
+Lo libre es adjunto del olvido	Free is left adjoint to forgetful
+Unicidad del producto	Uniqueness of the product
+El doble dual es natural	The double dual is natural
+La característica es cero o un primo	The characteristic is zero or a prime
+Múltiplos en característica p	Multiples in characteristic p
+El cuerpo primo en característica p	The prime field in characteristic p
+El cuerpo primo en característica cero	The prime field in characteristic zero
+Los cuerpos finitos tienen característica prima	Finite fields have prime characteristic
+Homomorfismo de Frobenius	Frobenius homomorphism
+Los construibles forman un cuerpo	The constructible numbers form a field
+El grado de un construible	The degree of a constructible number
+Es imposible duplicar el cubo	Doubling the cube is impossible
+Es imposible trisecar el ángulo de 60 grados	Trisecting the 60-degree angle is impossible
+Todo cuerpo finito tiene p^n elementos	Every finite field has p^n elements
+Cuerpo de un polinomio irreducible	Field of an irreducible polynomial
+El grupo multiplicativo de un cuerpo finito es cíclico	The multiplicative group of a finite field is cyclic
+Z_p es un cuerpo	Z_p is a field
+No hay divisores de cero	There are no zero divisors
+Ecuaciones lineales	Linear equations
+Las extensiones finitas son algebraicas	Finite extensions are algebraic
+Polinomio mínimo	Minimal polynomial
+Base de K(α)	Basis of K(α)
+Coordenadas en una base	Coordinates in a basis
+Lema del intercambio	Exchange Lemma
+Invariancia de la dimensión	Invariance of dimension
+De un generador se obtiene una base	From a spanning list we get a basis
+Un cuerpo donde un polinomio se factoriza	A field where a polynomial splits
+Las raíces de x^q − x forman un subcuerpo	The roots of x^q − x form a subfield
+x^q − x no tiene raíces repetidas	x^q − x has no repeated roots
+Existencia de los cuerpos finitos	Existence of finite fields
+Unicidad de los cuerpos finitos	Uniqueness of finite fields
+Grado uno	Degree one
+Tamaño de una extensión finita	Size of a finite extension
+Ley de la torre	Tower Law
+El grado de un elemento divide al de la extensión	The degree of an element divides that of the extension
+Sumas y productos de algebraicos	Sums and products of algebraic numbers
+Algebraico sobre algebraicos es algebraico	Algebraic over algebraic is algebraic
+Los números algebraicos son numerables	The algebraic numbers are countable
+Los reales no son numerables	The reals are uncountable
+Teorema de Liouville	Liouville's Theorem
+El número de Liouville es trascendente	Liouville's number is transcendental
+Raíces conjugadas	Conjugate roots
+Irreducibles reales	Real irreducibles
+Factorización real	Real factorization
+Grado impar	Odd degree
+La factorización de x^(p^n) − x	The factorization of x^(p^n) − x
+Conteo de irreducibles	Counting irreducibles
+Hay irreducibles de todo grado	There are irreducibles of every degree
+La combinación que da uno	The combination that gives one
+Criterio del subcuerpo	Subfield test
+Q(√2) es un cuerpo	Q(√2) is a field
+Intersección de subcuerpos	Intersection of subfields
+Los homomorfismos de cuerpos son inyectivos	Field homomorphisms are injective
+Teorema fundamental del álgebra	Fundamental Theorem of Algebra
+Un polinomio crece	A polynomial grows
+El módulo de un polinomio tiene mínimo	The modulus of a polynomial has a minimum
+Lema de d'Alembert	d'Alembert's Lemma
+Demostración del teorema fundamental	Proof of the Fundamental Theorem
+Los automorfismos forman un grupo	The automorphisms form a group
+Un automorfismo manda raíces en raíces	An automorphism sends roots to roots
+Automorfismos de K(α)	Automorphisms of K(α)
+El cuerpo de descomposición es una extensión finita	The splitting field is a finite extension
+Los irreducibles no tienen raíces repetidas	Irreducibles have no repeated roots
+El grupo de Galois de un cuerpo finito	The Galois group of a finite field
+Subcuerpos de un cuerpo finito	Subfields of a finite field
+El discriminante está en K	The discriminant lies in K
+El grupo multiplica δ por el signo	The group multiplies δ by the sign
+El discriminante y el grupo alternante	The discriminant and the alternating group
+Discriminante de la cúbica	Discriminant of the cubic
+El ciclotómico de un primo es irreducible	The cyclotomic polynomial of a prime is irreducible
+El grupo de Galois ciclotómico	The cyclotomic Galois group
+Caracterización de las extensiones de Galois	Characterization of Galois extensions
+Galois sobre un cuerpo intermedio	Galois over an intermediate field
+Teorema de Artin	Artin's Theorem
+El cuerpo fijo del grupo de Galois	The fixed field of the Galois group
+Extensiones a K(α)	Extensions to K(α)
+Cantidad de homomorfismos	Number of homomorphisms
+El grupo de automorfismos está acotado por el grado	The automorphism group is bounded by the degree
+Teorema de Gauss y Wantzel	Gauss-Wantzel Theorem
+Los polígonos construibles	The constructible polygons
+Agregar raíces de la unidad	Adjoining roots of unity
+Agregar una raíz cuando ya están las de la unidad	Adjoining a root when the roots of unity are already there
+Teorema de Galois sobre la resolubilidad	Galois's Theorem on Solvability
+Un 5-ciclo y una transposición generan S_5	A 5-cycle and a transposition generate S_5
+Teorema del elemento primitivo	Primitive Element Theorem
+Teorema fundamental de Galois	Fundamental Theorem of Galois Theory
+Una acción es un homomorfismo a $S_X$	An action is a homomorphism to $S_X$
+Las órbitas forman una partición	The orbits form a partition
+El estabilizador es un subgrupo	The stabilizer is a subgroup
+Teorema órbita-estabilizador	Orbit-Stabilizer Theorem
+El tamaño de una órbita divide al orden del grupo	The size of an orbit divides the order of the group
+La conjugación es un automorfismo	Conjugation is an automorphism
+Automorfismos internos y centro	Inner automorphisms and the center
+Los automorfismos internos forman un subgrupo normal	The inner automorphisms form a normal subgroup
+Los automorfismos del grupo de Klein	The automorphisms of the Klein group
+Leyes de cancelación	Cancellation laws
+Solución única de ecuaciones	Unique solution of equations
+Biyectividad del producto	Bijectivity of the product
+Orden finito en grupos finitos	Finite order in finite groups
+Potencias que dan el neutro	Powers that give the identity
+Potencias iguales	Equal powers
+Conjugación de un ciclo	Conjugate of a cycle
+Las clases de conjugación de S_n	The conjugacy classes of S_n
+Tamaño de una clase	Size of a class
+Las clases laterales son clases de equivalencia	Cosets are equivalence classes
+Todas las clases laterales tienen el mismo tamaño	All cosets have the same size
+Teorema de Lagrange	Lagrange's Theorem
+El orden de un elemento divide al orden del grupo	The order of an element divides the order of the group
+Grupos de orden primo	Groups of prime order
+Coloraciones fijas	Fixed colorings
+Cantidad de coloraciones	Number of colorings
+Bilateralidad del inverso	Two-sidedness of the inverse
+Bilateralidad del neutro	Two-sidedness of the identity
+Tamaño de una clase de conjugación	Size of a conjugacy class
+El centro son las clases de un elemento	The center is made of the one-element classes
+Ecuación de clases	Class Equation
+Puntos fijos de un p-grupo	Fixed points of a p-group
+El centro de un p-grupo no es trivial	The center of a p-group is nontrivial
+Si G/Z(G) es cíclico, G es abeliano	If G/Z(G) is cyclic, G is abelian
+Grupos de orden p²	Groups of order p²
+El menor subgrupo normal que contiene a R	The smallest normal subgroup containing R
+Teorema de von Dyck	Von Dyck's Theorem
+Grupos cíclicos	Cyclic groups
+El grupo abeliano libre de rango dos	The free abelian group of rank two
+Presentación del grupo diedral	Presentation of the dihedral group
+Las relaciones son los caminos cerrados	The relations are the closed paths
+Igualdad de clases	Equality of classes
+Los elementos de $\mathbb{Z}_n$	The elements of $\mathbb{Z}_n$
+La suma está bien definida	Addition is well defined
+Múltiplos de $[1]$	Multiples of $[1]$
+Producto directo interno	Internal direct product
+Descomposición en subgrupos de Sylow	Decomposition into Sylow subgroups
+Separar un cíclico de orden máximo	Splitting off a cyclic group of maximal order
+Los p-grupos abelianos son productos de cíclicos	Abelian p-groups are products of cyclic groups
+Teorema fundamental de los grupos abelianos finitos	Fundamental Theorem of Finite Abelian Groups
+Los grupos cíclicos son abelianos	Cyclic groups are abelian
+Grupos cíclicos finitos	Finite cyclic groups
+Los subgrupos de un cíclico son cíclicos	Subgroups of a cyclic group are cyclic
+Orden de una potencia	Order of a power
+Generadores de $\mathbb{Z}_n$	Generators of $\mathbb{Z}_n$
+Subgrupos de un cíclico finito	Subgroups of a finite cyclic group
+Grupos de orden 12	Groups of order 12
+El caso n₃=4	The case n₃=4
+Grupos con las mismas reglas	Groups with the same rules
+Grupos de orden 2p	Groups of order 2p
+Si todo elemento es su propio inverso, el grupo es abeliano	If every element is its own inverse, the group is abelian
+Grupos no abelianos de orden 8	Nonabelian groups of order 8
+Cambiar la acción por un automorfismo	Changing the action by an automorphism
+Grupos de orden pq	Groups of order pq
+El grupo libre	The free group
+Propiedad universal del grupo libre	Universal property of the free group
+Todo grupo es un cociente de un grupo libre	Every group is a quotient of a free group
+Los p-grupos son nilpotentes	p-groups are nilpotent
+Productos de nilpotentes	Products of nilpotent groups
+Todo nilpotente es resoluble	Every nilpotent group is solvable
+Los subgrupos de un resoluble son resolubles	Subgroups of a solvable group are solvable
+Los cocientes de un resoluble son resolubles	Quotients of a solvable group are solvable
+Resoluble por partes	Solvable in parts
+S_n no es resoluble para n ≥ 5	S_n is not solvable for n ≥ 5
+Grupos simples abelianos	Abelian simple groups
+No hay grupos simples de orden pq	There are no simple groups of order pq
+Un subgrupo normal es unión de clases de conjugación	A normal subgroup is a union of conjugacy classes
+Conjugar un ciclo es renombrar sus elementos	Conjugating a cycle renames its elements
+Centralizadores en A_n	Centralizers in A_n
+A₅ es simple	A₅ is simple
+Propiedades de los homomorfismos	Properties of homomorphisms
+El núcleo y la imagen son subgrupos	The kernel and the image are subgroups
+Inyectividad y núcleo	Injectivity and kernel
+Los isomorfismos conservan el orden de los elementos	Isomorphisms preserve the order of elements
+Rotaciones y enteros módulo $n$	Rotations and integers modulo $n$
+Clasificación de los grupos cíclicos	Classification of cyclic groups
+Lema de Burnside	Burnside's Lemma
+Misma imagen, misma clase	Same image, same coset
+Primer teorema de isomorfía	First Isomorphism Theorem
+Consecuencia para grupos finitos	Consequence for finite groups
+El producto directo es un grupo	The direct product is a group
+Orden de un par	Order of a pair
+Producto de grupos cíclicos	Product of cyclic groups
+Los automorfismos de Z_n	The automorphisms of Z_n
+Producto semidirecto interno	Internal semidirect product
+El producto semidirecto es un grupo	The semidirect product is a group
+Unicidad del neutro	Uniqueness of the identity
+Unicidad del inverso	Uniqueness of the inverse
+Inverso del inverso	Inverse of the inverse
+Inverso del producto	Inverse of a product
+Suma de exponentes	Sum of exponents
+Inversos con exponentes	Inverses with exponents
+Producto de exponentes	Product of exponents
+El producto con un subgrupo normal es un subgrupo	The product with a normal subgroup is a subgroup
+Segundo teorema de isomorfía	Second Isomorphism Theorem
+Tamaño del producto	Size of the product
+Tercer teorema de isomorfía	Third Isomorphism Theorem
+Existencia de series de composición	Existence of composition series
+Teorema de Jordan-Hölder	Jordan-Hölder Theorem
+Resolubles y factores de composición	Solvable groups and composition factors
+Todo ciclo es producto de transposiciones	Every cycle is a product of transpositions
+Fórmula del producto	Product formula
+El signo es un homomorfismo	The sign is a homomorphism
+Las transposiciones son impares	Transpositions are odd
+La paridad no depende de la descomposición	Parity does not depend on the decomposition
+Orden del grupo alternante	Order of the alternating group
+$A_4$ no tiene subgrupos de orden 6	$A_4$ has no subgroups of order 6
+Todo característico es normal	Every characteristic subgroup is normal
+Ejemplos de característicos	Examples of characteristic subgroups
+Característico de normal es normal	Characteristic in normal is normal
+Criterio de normalidad	Normality criterion
+Los subgrupos de índice 2 son normales	Subgroups of index 2 are normal
+La operación del cociente está bien definida	The operation of the quotient is well defined
+El cociente es un grupo	The quotient is a group
+Neutro e inversos de un subgrupo	Identity and inverses of a subgroup
+Criterio del subgrupo	Subgroup test
+Criterio en un paso	One-step test
+Criterio para subconjuntos finitos	Test for finite subsets
+El subgrupo generado	The subgroup generated
+Tamaño del subgrupo generado	Size of the subgroup generated
+Las tablas de Cayley son cuadrados latinos	Cayley tables are Latin squares
+Tamaño de X	Size of X
+Girar un collar no cambia su producto	Rotating a necklace does not change its product
+Collares fijos	Fixed necklaces
+Teorema de Cauchy	Cauchy's Theorem
+Caracterización de los p-grupos	Characterization of p-groups
+Grupo de permutaciones de un conjunto	Permutation group of a set
+Teorema de Cayley	Cayley's Theorem
+Todo grupo finito vive dentro de $S_n$	Every finite group lives inside $S_n$
+Teorema de Euler	Euler's Theorem
+Pequeño teorema de Fermat	Fermat's Little Theorem
+Subgrupos de un cociente	Subgroups of a quotient
+Conjugar un subgrupo	Conjugating a subgroup
+Primer teorema de Sylow	First Sylow Theorem
+Segundo teorema de Sylow	Second Sylow Theorem
+Un subgrupo de Sylow es normal si y solo si es el único	A Sylow subgroup is normal if and only if it is the only one
+Tercer teorema de Sylow	Third Sylow Theorem
+Subgrupos normales disjuntos conmutan	Disjoint normal subgroups commute
+Los grupos de orden 15 son cíclicos	Groups of order 15 are cyclic
+Presentación de los cuaterniones	Presentation of the quaternions
+Un grupo que parece grande y es trivial	A group that looks large and is trivial
+Cantidad de bloques de cada tamaño	Number of blocks of each size
+Presentación del módulo de un operador	Presentation of the module of an operator
+Cálculo de los factores invariantes	Computing the invariant factors
+El polinomio característico es el producto de los factores invariantes	The characteristic polynomial is the product of the invariant factors
+Teorema de Cayley-Hamilton	Cayley-Hamilton Theorem
+Criterio de semejanza	Similarity criterion
+Forma normal de Smith	Smith normal form
+Grupos abelianos finitamente generados	Finitely generated abelian groups
+De factores invariantes a divisores elementales	From invariant factors to elementary divisors
+El núcleo y la imagen son submódulos	The kernel and the image are submodules
+Primer teorema de isomorfía para módulos	First Isomorphism Theorem for modules
+Los módulos cíclicos son cocientes de R	Cyclic modules are quotients of R
+El módulo de un operador es de torsión	The module of an operator is torsion
+La matriz compañera	The companion matrix
+Forma canónica racional	Rational canonical form
+Teorema chino para polinomios	Chinese Remainder Theorem for polynomials
+Forma de Jordan	Jordan form
+Teorema de correspondencia	Correspondence Theorem
+Condición de cadena ascendente	Ascending chain condition
+Noetheriano por partes	Noetherian in parts
+Sumas directas de noetherianos	Direct sums of Noetherian modules
+Módulos finitamente generados sobre anillos noetherianos	Finitely generated modules over Noetherian rings
+Los subgrupos del grupo de Prüfer	The subgroups of the Prüfer group
+Los módulos simples	The simple modules
+Homomorfismos entre simples	Homomorphisms between simple modules
+Ley modular	Modular Law
+Caracterización de los módulos semisimples	Characterization of semisimple modules
+Submódulos y cocientes de un semisimple	Submodules and quotients of a semisimple module
+Cuándo Z_n es semisimple	When Z_n is semisimple
+Criterio del submódulo	Submodule test
+El módulo cociente	The quotient module
+Suma directa interna	Internal direct sum
+Presentación de un módulo finitamente generado	Presentation of a finitely generated module
+Invariancia del rango	Invariance of rank
+Los submódulos de R^n son finitamente generados	The submodules of R^n are finitely generated
+Teorema de estructura	Structure Theorem
+Libre más torsión	Free plus torsion
+Diagonalización de un elemento	Diagonalization of an element
+Propiedades de los caracteres	Properties of characters
+Irreducibles del grupo simétrico	Irreducibles of the symmetric group
+Fórmula de los ganchos	Hook Length Formula
+Los caracteres forman un grupo	The characters form a group
+El dual es isomorfo al grupo	The dual is isomorphic to the group
+Ortogonalidad en un grupo abeliano	Orthogonality in an abelian group
+Descomposición de la representación regular	Decomposition of the regular representation
+Clases de A4	Classes of A4
+Fórmula de inversión	Inversion Formula
+Teorema de la convolución	Convolution Theorem
+Valores propios de una circulante	Eigenvalues of a circulant
+Lema de Schur	Schur's Lemma
+Las irreducibles de un grupo abeliano tienen grado 1	The irreducibles of an abelian group have degree 1
+Irreducibles de un grupo cíclico	Irreducibles of a cyclic group
+Propiedades del producto de Kronecker	Properties of the Kronecker product
+Carácter del producto tensorial	Character of the tensor product
+Tensorizar por grado 1 conserva la irreducibilidad	Tensoring with degree 1 preserves irreducibility
+Ortogonalidad de los caracteres	Orthogonality of characters
+Multiplicidades	Multiplicities
+Las representaciones de grado 2	The representations of degree 2
+Irreducibles de D_n	Irreducibles of D_n
+Fórmula del carácter inducido	Induced Character Formula
+Reciprocidad de Frobenius	Frobenius Reciprocity
+Complemento invariante	Invariant complement
+Teorema de Maschke	Maschke's Theorem
+Irreducibles y clases de conjugación	Irreducibles and conjugacy classes
+Caracterización de los anillos locales	Characterization of local rings
+Las localizaciones en un primo son locales	Localizations at a prime are local
+Lema de Nakayama	Nakayama's Lemma
+Generadores y el cuerpo residual	Generators and the residue field
+Elementos maximales	Maximal elements
+Los cocientes de un noetheriano son noetherianos	Quotients of a Noetherian ring are Noetherian
+Los DFU son íntegramente cerrados	UFDs are integrally closed
+Entero sobre enteros es entero	Integral over integral is integral
+La clausura entera es íntegramente cerrada	The integral closure is integrally closed
+Irreducibles y primos	Irreducibles and primes
+Descomposición en irreducibles	Decomposition into irreducibles
+Propiedades de V e I	Properties of V and I
+El radical es un ideal	The radical is an ideal
+El ideal de un conjunto es radical	The ideal of a set is radical
+Criterio de los módulos	Criterion via modules
+Un anillo generado por enteros es entero	A ring generated by integral elements is integral
+La clausura entera es un anillo	The integral closure is a ring
+Ideales de la localización	Ideals of the localization
+Teorema de la base de Hilbert	Hilbert's Basis Theorem
+Los polinomios en varias variables	Polynomials in several variables
+Un cuerpo generado por una cantidad numerable de elementos	A field spanned by countably many elements
+Forma débil del teorema de los ceros	Weak Nullstellensatz
+Teorema de los ceros de Hilbert	Hilbert's Nullstellensatz
+Ideales radicales y conjuntos algebraicos	Radical ideals and algebraic sets
+Lema de la serpiente	Snake Lemma
+La conexión está bien definida	The connecting map is well defined
+Exactitud alrededor de la conexión	Exactness around the connecting map
+Lema de los cinco corto	Short Five Lemma
+Multiplicación por n en una sucesión exacta	Multiplication by n in an exact sequence
+Hom(M,-) es exacto a la izquierda	Hom(M,-) is left exact
+Hom(-,N) es exacto a la izquierda	Hom(-,N) is left exact
+Los cocientes de divisibles son divisibles	Quotients of divisible groups are divisible
+Inmersión en un grupo divisible	Embedding in a divisible group
+Sucesión exacta larga de homología	Long exact sequence in homology
+Ciclos y cocientes por bordes	Cycles and quotients by boundaries
+La sucesión larga es exacta	The long sequence is exact
+Ext⁰ es Hom	Ext⁰ is Hom
+Ext de un grupo cíclico	Ext of a cyclic group
+Si Ext¹ es cero, todo se parte	If Ext¹ vanishes, everything splits
+Tor₀ es el producto tensorial	Tor₀ is the tensor product
+Tor de un grupo cíclico	Tor of a cyclic group
+Las sucesiones que empiezan en un inyectivo se parten	Sequences that start with an injective split
+Los inyectivos sobre Z son divisibles	Injectives over Z are divisible
+Inyectivos sobre los enteros	Injectives over the integers
+Todo módulo libre es proyectivo	Every free module is projective
+Caracterización de los proyectivos	Characterization of projectives
+Propiedad universal del producto tensorial	Universal property of the tensor product
+Producto con el anillo	Product with the ring
+El producto tensorial es exacto a la derecha	The tensor product is right exact
+Existencia de resoluciones	Existence of resolutions
+Lema de partición	Splitting Lemma
+Las sucesiones que terminan en un libre se parten	Sequences that end with a free module split
+Las piezas de una sucesión exacta corta	The pieces of a short exact sequence

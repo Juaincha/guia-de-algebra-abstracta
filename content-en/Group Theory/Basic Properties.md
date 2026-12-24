@@ -1,0 +1,95 @@
+---
+description: "The basic properties of a group, proved step by step: uniqueness of the identity and of the inverse, inverse of a product, inverse of the inverse and the laws of exponents."
+---
+Now that we have proved the two-sided properties of the identity and the inverse, it is time to describe the rest of the properties. Throughout the article, $(G,·)$ is a group.
+
+## Uniqueness of the identity and of the inverse
+
+>[!general] Uniqueness of the identity
+>>[!teorema] Theorem
+>> There exists a unique $e \in G$ such that, for all $a \in G$, $e·a=a$.
+>
+>>[!demostracion] Proof
+>> Let $e_1$ be the identity given by the axiom, which by the **two-sidedness of the identity** also satisfies $a·e_1=a$ for all $a \in G$. Let $e_2 \in G$ be such that, for all $a \in G$, $e_2·a=a$. Let $a=e_1$. Then, by the property of $e_2$, $e_2·e_1=e_1$. On the other hand, since $e_1$ is also a right identity, $e_2·e_1=e_2$. By transitivity, $e_1=e_2$. Since any left identity is equal to $e_1$, there exists a unique $e \in G$ such that, for all $a \in G$, $e·a=a$.
+
+>[!general] Uniqueness of the inverse
+>>[!teorema] Theorem
+>>For every $a \in G$, there exists a unique $a^{-1} \in G$ such that $a^{-1}·a=e$.
+>
+>>[!demostracion] Proof
+>> Let $a \in G$. Let $b_1,b_2 \in G$ be such that $b_1·a=e$ and $b_2·a=e$. Since both products are equal to $e$, we get $b_1·a=b_2·a$. Multiplying both sides by $b_1$ on the right, we get $(b_1·a)·b_1=(b_2·a)·b_1$. By the **associativity** axiom, $(b_1·a)·b_1=b_1·(a·b_1)$ and $(b_2·a)·b_1=b_2·(a·b_1)$. By the **two-sidedness of the inverse**, $a·b_1=e$, $a·b_2=e$. Substituting, we get $b_1·(a·b_1)=b_1·e=b_1$ and $b_2·(a·b_1)=b_2·e=b_2$. By transitivity, $b_1=b_2$. Since any two inverses are equal, there exists a unique $a^{-1}$ such that $a^{-1}·a=e$.
+
+## Properties of the inverse
+
+From now on, we will take closure and associativity for granted, and we will not use parentheses to separate group operations. We will also take for granted that $a^{-1}$ is the inverse of $a$, and we will not cite every axiom. Now we add a couple of properties of the inverse:
+
+>[!general] Inverse of the inverse
+>>[!teorema] Theorem
+>> For all $a\in G$, $(a^{-1})^{-1}=a$.
+>
+>>[!demostracion] Proof
+>> Let $a \in G$. Consider $(a^{-1})^{-1}$. We know that $(a^{-1})^{-1}=(a^{-1})^{-1}·e$. Since $e=a^{-1}·a$, we get $(a^{-1})^{-1}·e=(a^{-1})^{-1}·a^{-1}·a$. Since $(a^{-1})^{-1}·a^{-1}=e$, we get $(a^{-1})^{-1}·a^{-1}·a=e·a=a$. By transitivity, $(a^{-1})^{-1}=a$. Since $a \in G$ is arbitrary, for all $a \in G$, $(a^{-1})^{-1}=a$.
+
+>[!general] Inverse of a product
+>>[!teorema] Theorem
+>> For all $a,b\in G$, $(a·b)^{-1}=b^{-1}·a^{-1}$.
+>
+>>[!demostracion] Proof
+>> Let $a,b \in G$. Since $(a·b)^{-1}$ is the inverse of $a·b$, we have $(a·b)^{-1}·a·b=e$. Multiplying both sides by $b^{-1}$ on the right: $(a·b)^{-1}·a·b·b^{-1}=e·b^{-1}$, so $(a·b)^{-1}·a=b^{-1}$. Multiplying both sides by $a^{-1}$ on the right: $(a·b)^{-1}·a·a^{-1}=b^{-1}·a^{-1}$, so $(a·b)^{-1}=b^{-1}·a^{-1}$. Therefore, for all $a,b \in G$, $(a·b)^{-1}=b^{-1}·a^{-1}$.
+
+![[propiedades-basicas-inverso-del-producto.svg|Three cubes in a row, with forward arrows R and U, orange return arrows U prime and R prime, and rotation icons|600]]
+
+*To undo $R$ followed by $U$, we first apply $U'$ and then $R'$; that is, we undo the last turn first.*
+
+## Powers
+
+To talk about repeated multiplication of the same element, we can define exponents as follows:
+
+>[!definicion] Definition
+> For all $a \in G$, $n \in \mathbb{N}$, we define $a^1=a$ and $a^{n+1}=a·a^n$.
+
+In this way, $a^n=a·a···a$, with $n$ factors. To prove the properties of this operation, we use the [[Proof Methods#Induction|principle of induction]].
+
+>[!general] Sum of exponents
+>>[!teorema] Theorem
+>> For all $a \in G$, $m,n \in \mathbb{N}$, $a^m·a^n=a^{m+n}$.
+>
+>>[!demostracion] Proof
+>> Let $a \in G$ and $n \in \mathbb{N}$, and for each $m \in \mathbb{N}$ consider $P(m): a^m·a^n=a^{m+n}$. $P(1): a^1·a^n=a^{1+n}$, and by definition $a^1=a$. So $P(1): a^1·a^n=a·a^n=a^{1+n}$. Since $1+n=n+1$, $a·a^n=a^{n+1}$. So by definition, $P(1)$ is true. Now, let $P(k)$ be true, with $k \in \mathbb{N}$. Then $a^k·a^n=a^{k+n}$. Multiplying both sides by $a$ on the left, we get $a·a^k·a^n=a·a^{k+n}$. By definition, $a·a^k=a^{k+1}$ and $a·a^{k+n}=a^{k+n+1}$. Since $k+n+1=k+1+n$, we get $a·a^{k+n}=a^{k+1+n}$. Substituting in the equation: $a^{k+1}·a^n=a^{k+1+n}$, which is exactly $P(k+1): a^{k+1}·a^n=a^{k+1+n}$. Therefore $P(k+1)$ is true. Since $P(1)$ is true and $P(k) \implies P(k+1)$, by induction, for all $m \in \mathbb{N}$, $a^m·a^n=a^{m+n}$. Since $a$ and $n$ are arbitrary, for all $a \in G$, $m,n \in \mathbb{N}$, $a^m·a^n=a^{m+n}$.
+
+![[propiedades-basicas-suma-de-exponentes.svg|Two number lines, on top three turquoise jumps and two blue ones from 0 to 10, and below five green jumps from 0 to 10|600]]
+
+*In $(\mathbb{Z},+)$, with $a=2$, the power $a^n$ means adding $2$ to itself $n$ times. Three jumps followed by two land at the same point as five jumps, so $a^3·a^2=a^5$.*
+
+>[!general] Inverses with exponents
+>>[!teorema] Theorem
+>> For all $a\in G$, $n \in \mathbb{N}$, ${(a^{-1})}^n={(a^n)}^{-1}$.
+>
+>>[!demostracion] Proof
+>>Let $a\in G$ and $P(n):{(a^{-1})}^n={(a^n)}^{-1}$. Then $P(1): {(a^{-1})}^1={(a^1)}^{-1}$. By definition, $a^1=a$, ${(a^{-1})}^1=a^{-1}$. So $P(1): a^{-1}=a^{-1}$. Therefore $P(1)$ is true.
+>>
+>> Let $P(k)$ be true, with $k\in \mathbb{N}$. Consider ${(a^{-1})}^{k+1}$. By definition, ${(a^{-1})}^{k+1}=a^{-1}·{(a^{-1})}^k$. Since $P(k)$ is true, ${(a^{-1})}^k={(a^k)}^{-1}$. Substituting, we get $a^{-1}·{(a^k)}^{-1}$. By the inverse of a product, $a^{-1}·{(a^k)}^{-1}={(a^k·a)}^{-1}$. By the sum of exponents, ${(a^k·a)}^{-1}={(a^{k+1})}^{-1}$. Therefore we get ${(a^{-1})}^{k+1}={(a^{k+1})}^{-1}$, so $P(k+1)$ is true. Since $P(1)$ is true and $P(k) \implies P(k+1)$, by induction, for all $n \in \mathbb{N}$, ${(a^{-1})}^n={(a^n)}^{-1}$. Since $a\in G$ is arbitrary, for all $a\in G$, $n \in \mathbb{N}$, ${(a^{-1})}^n={(a^n)}^{-1}$.
+
+## Powers with integer exponents
+
+With these two properties it is natural to extend exponents to all integers as follows:
+
+>[!definicion] Definition
+> For all $a \in G$, $n \in \mathbb{Z}$, we define $a^1=a$, $a^{n+1}=a·a^n$, and for $n>0$, $a^{-n}={(a^n)}^{-1}={(a^{-1})}^n$.
+
+![[propiedades-basicas-potencias-enteras.svg|A half-line starting at a white point at 0, with blue jumps that get longer starting from 1 and orange ones that get shorter toward 0|640]]
+
+*The powers of $a=2$ in $(\mathbb{R}^+,·)$. Each blue jump multiplies by $a$ and each orange jump multiplies by $a^{-1}=\frac{1}{2}$, so the orange jumps get closer to $0$ without ever reaching it.*
+
+In this way, with $n=-1$, we get $a^{-1+1}=a·a^{-1}$, so $a^0=e$. I also invite you to check and prove that the previous properties extend to every $n\in \mathbb{Z}$. We continue with the properties:
+
+>[!general] Product of exponents
+>> [!teorema] Theorem
+>> For all $a \in G$, $m,n \in \mathbb{Z}$, we have $(a^m)^n=a^{mn}$.
+>
+>> [!demostracion] Proof
+>> Let $a\in G$, $m \in \mathbb{Z}$. Let $P(n): (a^m)^n=a^{mn}$. $P(1): (a^m)^1=a^{m·1}$, that is, $a^m=a^m$. So $P(1)$ is true. Now, let $P(k)$ be true. Then $(a^m)^k=a^{mk}$. Multiplying both sides by $a^m$ on the left: $a^m·(a^m)^k=a^m·a^{mk}$. By the sum of exponents, extended to integer exponents: $a^m·(a^m)^k=(a^m)^1·(a^m)^k=(a^m)^{k+1}$ on the left, $a^m·a^{mk}=a^{mk+m}=a^{m(k+1)}$ on the right. So we get $(a^m)^{k+1}= a^{m(k+1)}$, that is, $P(k+1)$ is true. Since $P(1)$ is true and $P(k) \implies P(k+1)$, by induction, for all $n\in \mathbb{N}$ we have $(a^m)^n=a^{mn}$.
+>>
+>> Now let $s \in \mathbb{Z}^-$ with $s=-n$, where $n\in \mathbb{N}$. Then $(a^m)^s=(a^m)^{-n}=((a^m)^n)^{-1}$. Since we already proved $(a^m)^n=a^{mn}$, substituting: $((a^m)^n)^{-1}=(a^{mn})^{-1}=a^{-mn}$. Substituting $-n=s$: $a^{-mn}=a^{ms}$. Therefore $(a^m)^s=a^{ms}$, so the property holds for negative exponents. To include $0$, we note that $(a^m)^0=e=a^0=a^{m0}$, so $(a^m)^0=a^{m0}$, and therefore the property holds for all $n \in \mathbb{Z}$. Since $a\in G$ and $m\in \mathbb{Z}$ are arbitrary, for all $a\in G$, $m,n\in \mathbb{Z}$ we have $(a^m)^n=a^{mn}$.
+
+These basic properties are enough to work with groups. Starting with the next chapter we will look at important groups in which to apply the properties we have learned so far.
