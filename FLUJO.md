@@ -95,27 +95,33 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | El grupo de Galois de x³-2 | ☑ | ☑ | $S_3$ y sus seis cuerpos intermedios. |
 | Grupos resolubles | ☑ | — | $S_n$ no es resoluble para $n \geq 5$. |
 | Resolubilidad por radicales | ☑ | ☑ | Teorema de Galois (una dirección) y $x^5-6x+3$ con grupo $S_5$. |
-| Teoría de Módulos (índice) | ⧗ | ⧗ | Sección nueva. Se sostiene sola; todos los anillos son conmutativos. |
-| Definición de módulo | ⧗ | — | Espacios vectoriales, grupos abelianos, ideales y el $K[x]$-módulo de un operador; torsión. |
-| Submódulos y cocientes de módulos | ⧗ | — | Criterio del submódulo, generadores y $\mathbb{Q}$ no finitamente generado. |
-| Homomorfismos de módulos | ⧗ | — | Primer teorema de isomorfía y módulos cíclicos como cocientes de $R$. |
-| Sumas directas y módulos libres | ⧗ | — | Bases, presentación de un módulo y la invariancia del rango. |
-| Forma normal de Smith | ⧗ | — | Operaciones elementales y diagonal $d_1 \mid d_2 \mid \cdots$ sobre un dominio euclidiano. |
-| Teorema de estructura de módulos | ⧗ | ⧗ | $R^r \oplus R/\langle d_1 \rangle \oplus \cdots$, con la red de $\mathbb{Z}^2/N \cong \mathbb{Z}_5$. |
-| Grupos abelianos finitamente generados | ⧗ | — | Factores invariantes, divisores elementales y un cálculo con Smith. |
-| Matrices y formas canónicas | ⧗ | — | Forma canónica racional y forma de Jordan. |
-| Teoría de Representaciones (índice) | ⧗ | ⧗ | Sección nueva. Grupos finitos y espacios de dimensión finita sobre $\mathbb{C}$. |
-| Definición de representación | ⧗ | ⧗ | Trivial, signo, permutación, regular y triángulo; equivalencia y $\mathbb{C}[G]$-módulos. |
-| Subrepresentaciones y teorema de Maschke | ⧗ | — | Complemento invariante por promedio. |
-| Lema de Schur | ⧗ | — | Irreducibles de grupos abelianos y de $\mathbb{Z}_n$. |
-| Caracteres | ⧗ | — | Diagonalización con interpolación de Lagrange y los caracteres de $S_3$. |
-| Relaciones de ortogonalidad | ⧗ | — | Multiplicidades y criterio de irreducibilidad. |
-| La representación regular | ⧗ | — | $\sum d_i^2=\lvert G \rvert$. |
-| Tablas de caracteres | ⧗ | ⧗ | Irreducibles = clases; tablas de $\mathbb{Z}_3$, $S_3$, $D_4$ y $Q_8$. |
+| Teoría de Módulos (índice) | ☑ | ☑ | Sección nueva (#31). Se sostiene sola; todos los anillos son conmutativos. |
+| Definición de módulo | ☑ | — | Espacios vectoriales, grupos abelianos, ideales y el $K[x]$-módulo de un operador; torsión. |
+| Submódulos y cocientes de módulos | ☑ | — | Criterio del submódulo, generadores y $\mathbb{Q}$ no finitamente generado. |
+| Homomorfismos de módulos | ☑ | — | Primer teorema de isomorfía y módulos cíclicos como cocientes de $R$. |
+| Sumas directas y módulos libres | ☑ | — | Bases, presentación de un módulo y la invariancia del rango. |
+| Forma normal de Smith | ☑ | — | Operaciones elementales y diagonal $d_1 \mid d_2 \mid \cdots$ sobre un dominio euclidiano. |
+| Teorema de estructura de módulos | ☑ | ☑ | $R^r \oplus R/\langle d_1 \rangle \oplus \cdots$, con la red de $\mathbb{Z}^2/N \cong \mathbb{Z}_5$. |
+| Grupos abelianos finitamente generados | ☑ | — | Factores invariantes, divisores elementales y un cálculo con Smith. |
+| Matrices y formas canónicas | ☑ | — | Forma canónica racional y forma de Jordan. |
+| Teoría de Representaciones (índice) | ☑ | ☑ | Sección nueva (#32). Grupos finitos y espacios de dimensión finita sobre $\mathbb{C}$. |
+| Definición de representación | ☑ | ☑ | Trivial, signo, permutación, regular y triángulo; equivalencia y $\mathbb{C}[G]$-módulos. |
+| Subrepresentaciones y teorema de Maschke | ☑ | — | Complemento invariante por promedio. |
+| Lema de Schur | ☑ | — | Irreducibles de grupos abelianos y de $\mathbb{Z}_n$. |
+| Caracteres | ☑ | — | Diagonalización con interpolación de Lagrange y los caracteres de $S_3$. |
+| Relaciones de ortogonalidad | ☑ | — | Multiplicidades y criterio de irreducibilidad. |
+| La representación regular | ☑ | — | $\sum d_i^2=\lvert G \rvert$. |
+| Tablas de caracteres | ☑ | ☑ | Irreducibles = clases; tablas de $\mathbb{Z}_3$, $S_3$, $D_4$ y $Q_8$. |
+| Álgebra Conmutativa (índice) | ⧗ | ⧗ | Sección nueva. Anillos conmutativos con uno; puntos en $\mathbb{C}^n$. |
+| Anillos noetherianos | ⧗ | — | Cadena ascendente, elementos maximales y existencia de ideales maximales sin Zorn. |
+| Teorema de la base de Hilbert | ⧗ | — | $R$ noetheriano implica $R[x]$ noetheriano. |
+| Conjuntos algebraicos | ⧗ | ⧗ | $V$, $I$ y radicales. |
+| Teorema de los ceros de Hilbert | ⧗ | — | Forma débil por el argumento de dimensión numerable; forma fuerte con la variable extra. |
+| Componentes irreducibles | ⧗ | — | Irreducibles y primos; descomposición finita y única. |
 
 ## Próximos pasos
 
-La sección Teoría de Galois está publicada (#30) y las de Teoría de Módulos y Teoría de Representaciones están en pull requests abiertos (la segunda sobre la primera). Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
+Las secciones Teoría de Galois (#30), Teoría de Módulos (#31) y Teoría de Representaciones (#32) están publicadas, y la de Álgebra Conmutativa está en un pull request abierto. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
