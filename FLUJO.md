@@ -55,6 +55,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Segundo y tercer teoremas de isomorfía | ☑ | ☑ | Escrito (#20), con el diamante de $4\mathbb{Z}$ y $6\mathbb{Z}$. |
 | Signo de una permutación y grupo alternante | ☑ | ☑ | Escrito (#20). Demuestra que $A_4$ no tiene subgrupos de orden $6$. |
 | Acciones de grupo y teorema órbita-estabilizador | ☑ | ☑ | Escrito (#20), con las órbitas del cuadrado. |
+| Lema de Burnside | ⧗ | ⧗ | Collares de 4 cuentas a mano (figura), demostración por doble conteo, collares con 3 colores, pulseras con $D_4$. |
+| Contar coloraciones | ⧗ | ⧗ | $k^{\mathrm{cic}(g)}$ coloraciones fijas, collares de $n$ cuentas con mcd y Fermat, caras del cubo (figura de ejes), cantidad fija de cada color. |
 | Ecuación de clases y centro de un grupo | ☑ | ☑ | Escrito (#21). Incluye los puntos fijos de un $p$-grupo y los grupos de orden $p^2$. |
 | Teorema de Cauchy | ☑ | ☑ | Escrito (#21), con la demostración de los collares. |
 | Teoremas de Sylow | ☑ | ☑ | Escrito (#21), con $A_4$ y los grupos de orden $15$. |
@@ -115,8 +117,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Teorema de estructura de módulos | ☑ | ☑ | $R^r \oplus R/\langle d_1 \rangle \oplus \cdots$, con la red de $\mathbb{Z}^2/N \cong \mathbb{Z}_5$. |
 | Grupos abelianos finitamente generados | ☑ | — | Factores invariantes, divisores elementales y un cálculo con Smith. |
 | Matrices y formas canónicas | ☑ | — | Forma canónica racional y forma de Jordan. |
-| Factores invariantes de una matriz | ⧗ | — | $V_T \cong K[x]^n/\mathrm{col}(xI-A)$ con demostración, Smith de $xI-A$, $\chi_A=\prod d_i$, Cayley-Hamilton, semejanza; ejemplo de la matriz de unos. |
-| Cálculo de la forma de Jordan | ⧗ | ⧗ | Divisores elementales, $r_k-r_{k-1}$ bloques de tamaño $\ge k$ (figura de cadenas), base de Jordan de un $4\times 4$, potencias y recurrencia con raíz doble. |
+| Factores invariantes de una matriz | ☑ | — | $V_T \cong K[x]^n/\mathrm{col}(xI-A)$ con demostración, Smith de $xI-A$, $\chi_A=\prod d_i$, Cayley-Hamilton, semejanza; ejemplo de la matriz de unos. |
+| Cálculo de la forma de Jordan | ☑ | ☑ | Divisores elementales, $r_k-r_{k-1}$ bloques de tamaño $\ge k$ (figura de cadenas), base de Jordan de un $4\times 4$, potencias y recurrencia con raíz doble. |
 | Álgebra Homológica (índice) | ☑ | ☑ | Sección nueva, en el nivel avanzado. Figuras en figuras/homologica.py. |
 | Sucesiones exactas | ☑ | ☑ | Exactitud, sucesiones cortas, $\mathbb{Z}_4$ y $\mathbb{Z}_2 \times \mathbb{Z}_2$ con las mismas piezas. |
 | Sucesiones exactas que se parten | ☑ | — | Lema de partición; las que terminan en un libre se parten. |

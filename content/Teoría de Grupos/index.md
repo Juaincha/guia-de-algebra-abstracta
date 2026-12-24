@@ -37,6 +37,8 @@ Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: la
 ### Parte 6: Permutaciones y acciones
 - [[Signo de una permutación y grupo alternante]]
 - [[Acciones de grupo y teorema órbita-estabilizador]]
+- [[Lema de Burnside]]
+- [[Contar coloraciones]]
 
 ### Parte 7: Conjugación y teoremas de Sylow
 - [[Ecuación de clases y centro de un grupo]]
