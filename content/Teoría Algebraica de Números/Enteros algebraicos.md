@@ -1,0 +1,67 @@
+---
+description: "Los enteros algebraicos, que son las raíces complejas de los polinomios mónicos con coeficientes enteros, por qué los únicos racionales entre ellos son los enteros, y por qué sus sumas y productos también son enteros algebraicos."
+---
+Los enteros de Gauss $a+bi$ se parecen a los enteros, pero viven en $\mathbb{C}$. La teoría algebraica de números busca, dentro de cada cuerpo de números como $\mathbb{Q}(i)$ o $\mathbb{Q}(\sqrt{-5})$, los elementos que se comportan como enteros, para hacer aritmética con ellos: divisibilidad, primos y factorizaciones. Este artículo define esos elementos. En toda la sección, los números son complejos.
+
+## Lo que se usa
+
+Un número $\alpha \in \mathbb{C}$ es **algebraico** si es raíz de un polinomio no nulo con coeficientes en $\mathbb{Q}$, como en [[Elementos algebraicos y polinomio mínimo]]. Un polinomio es **mónico** si su coeficiente principal es $1$. Por el **criterio de las raíces**, de [[Polinomios irreducibles]], si $\frac{p}{q}$, con $\mathrm{mcd}(p,q)=1$, es raíz de $a_nx^n+\cdots+a_0 \in \mathbb{Z}[x]$, entonces $p \mid a_0$ y $q \mid a_n$.
+
+## La definición
+
+>[!definicion] Definición
+> Un número $\alpha \in \mathbb{C}$ es un **entero algebraico** si es raíz de un polinomio mónico con coeficientes enteros.
+
+**Ejemplos.**
+- Todo $n \in \mathbb{Z}$, raíz de $x-n$.
+- $i$, raíz de $x^2+1$, y $\sqrt{2}$, raíz de $x^2-2$.
+- $\sqrt{-5}$, raíz de $x^2+5$, y la raíz cúbica de la unidad $\omega=\frac{-1+\sqrt{-3}}{2}$, raíz de $x^2+x+1$.
+- $\varphi=\frac{1+\sqrt{5}}{2}$, la razón áurea, raíz de $x^2-x-1$, aunque tiene un $2$ en el denominador.
+
+>[!general] Los enteros algebraicos racionales son enteros
+>>[!teorema] Teorema
+>> Si $r \in \mathbb{Q}$ es un entero algebraico, entonces $r \in \mathbb{Z}$.
+>
+>>[!demostracion] Demostración
+>> Sea $r=\frac{p}{q}$ con $\mathrm{mcd}(p,q)=1$ y $q>0$, raíz de un polinomio mónico $x^n+\cdots+a_0 \in \mathbb{Z}[x]$. Por el **criterio de las raíces**, $q$ divide al coeficiente principal, que es $1$, así que $q=1$ y $r=p \in \mathbb{Z}$.
+
+Así, $\frac{1}{2}$ no es un entero algebraico, y la palabra "entero" es justa: dentro de $\mathbb{Q}$, los enteros algebraicos son los enteros de siempre.
+
+## Un criterio con módulos
+
+Para ver que la suma y el producto de enteros algebraicos son enteros algebraicos, conviene un criterio que no pida encontrar el polinomio. Un **$\mathbb{Z}$-submódulo** de $\mathbb{C}$ es un subgrupo de $(\mathbb{C},+)$, como en [[Definición de módulo]]; es **finitamente generado** si es de la forma $\mathbb{Z}m_1+\cdots+\mathbb{Z}m_k$.
+
+>[!general] Criterio del módulo
+>>[!teorema] Teorema
+>> Un número $\alpha$ es un entero algebraico si y solo si existe un $\mathbb{Z}$-submódulo finitamente generado $M \neq \{0\}$ de $\mathbb{C}$ con $\alpha M \subseteq M$.
+>
+>>[!demostracion] Demostración
+>> _Si $\alpha$ es raíz de $x^n+a_{n-1}x^{n-1}+\cdots+a_0$._ Sea $M=\mathbb{Z}+\mathbb{Z}\alpha+\cdots+\mathbb{Z}\alpha^{n-1}$. Multiplicar por $\alpha$ manda cada $\alpha^j$ con $j<n-1$ en $\alpha^{j+1} \in M$, y $\alpha^{n-1}$ en $\alpha^n=-a_{n-1}\alpha^{n-1}-\cdots-a_0 \in M$.
+>>
+>> _Si existe $M=\mathbb{Z}m_1+\cdots+\mathbb{Z}m_k$._ Como $\alpha m_i \in M$, se tiene $\alpha m_i=\sum_ja_{ij}m_j$ con $a_{ij} \in \mathbb{Z}$. Sea $A=(a_{ij})$ y sea $v=(m_1,\dots,m_k) \neq 0$. Entonces $(\alpha I-A)v=0$, así que la matriz $\alpha I-A$ no es invertible y $\det(\alpha I-A)=0$. Desarrollando el determinante, $\det(xI-A)$ es un polinomio mónico de grado $k$ con coeficientes enteros, y $\alpha$ es raíz de él.
+
+>[!general] Los enteros algebraicos forman un anillo
+>>[!teorema] Teorema
+>> Si $\alpha$ y $\beta$ son enteros algebraicos, también lo son $\alpha+\beta$, $\alpha-\beta$ y $\alpha\beta$.
+>
+>>[!demostracion] Demostración
+>> Sean $n$ y $m$ los grados de polinomios mónicos con coeficientes enteros de los que $\alpha$ y $\beta$ son raíces. Sea $M$ el $\mathbb{Z}$-submódulo generado por los $nm$ productos $\alpha^i\beta^j$ con $0 \leq i<n$ y $0 \leq j<m$, que contiene a $1$. Como en la primera parte del **criterio del módulo**, $\alpha·\alpha^i\beta^j$ es combinación entera de los $\alpha^{i'}\beta^j$, y lo mismo con $\beta$. Luego $\alpha M \subseteq M$ y $\beta M \subseteq M$, y por lo tanto $(\alpha \pm \beta)M \subseteq M$ y $\alpha\beta M \subseteq M$. Por el **criterio del módulo**, los tres son enteros algebraicos.
+
+Así, para cada cuerpo $K$ que es una extensión finita de $\mathbb{Q}$, el conjunto $\mathcal{O}_K$ de los enteros algebraicos que están en $K$ es un subanillo de $K$. Se llama el **anillo de enteros** de $K$, y es el protagonista de la sección. Por el primer teorema, $\mathcal{O}_{\mathbb{Q}}=\mathbb{Z}$.
+
+## Ejercicios
+
+>[!ejercicio] Ejercicio
+> Encuentra un polinomio mónico con coeficientes enteros que tenga a $\sqrt{2}+\sqrt{3}$ como raíz.
+>>[!demostracion]- Solución
+>> Sea $\alpha=\sqrt{2}+\sqrt{3}$. Entonces $\alpha^2=5+2\sqrt{6}$, así que $(\alpha^2-5)^2=24$, es decir, $\alpha^4-10\alpha^2+1=0$. El polinomio es $x^4-10x^2+1$.
+
+>[!ejercicio] Ejercicio
+> Demuestra que $\frac{1+\sqrt{3}}{2}$ no es un entero algebraico.
+>>[!demostracion]- Solución
+>> Sea $\alpha=\frac{1+\sqrt{3}}{2}$. Si fuera entero algebraico, también lo sería su conjugado $\alpha'=\frac{1-\sqrt{3}}{2}$, que es raíz del mismo polinomio, porque el automorfismo $\sqrt{3} \mapsto -\sqrt{3}$ de $\mathbb{Q}(\sqrt{3})$ fija los coeficientes enteros. Entonces $\alpha\alpha'=\frac{1-3}{4}=-\frac{1}{2}$ sería un entero algebraico racional, lo que contradice que **los enteros algebraicos racionales son enteros**.
+
+>[!ejercicio] Ejercicio
+> Demuestra que si $\alpha$ es un entero algebraico, también lo es $\sqrt{\alpha}$ (cualquiera de las dos raíces cuadradas).
+>>[!demostracion]- Solución
+>> Si $\alpha$ es raíz de un polinomio mónico $f(x) \in \mathbb{Z}[x]$, entonces $\sqrt{\alpha}$ es raíz de $f(x^2)$, que también es mónico con coeficientes enteros.
