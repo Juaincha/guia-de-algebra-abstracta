@@ -96,6 +96,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Cuerpos finitos | ☑ | ☑ | Tamaño $p^n$, $\mathbb{F}_8$, $\mathbb{F}_9$ y grupo multiplicativo cíclico. |
 | Existencia y unicidad de los cuerpos finitos | ☑ | — | Un cuerpo donde un polinomio se factoriza, raíces de $x^q-x$ forman un cuerpo y son distintas, existencia y unicidad. |
 | Polinomios irreducibles sobre cuerpos finitos | ☑ | ☑ | Factorización de $x^{p^n}-x$, conteo $\sum d N_d=p^n$, hay irreducibles de todo grado; figura de $\mathbb{F}_{16}$. |
+| Los números algebraicos | ⧗ | ⧗ | Sumas y productos con la ley de la torre, $\overline{\mathbb{Q}}$ cuerpo de grado infinito (figura), algebraico sobre algebraicos, algebraicamente cerrado. |
+| Números trascendentes | ⧗ | ⧗ | $\overline{\mathbb{Q}}$ numerable, diagonal de Cantor, teorema de Liouville, $L=\sum 10^{-k!}$ (figura). |
 | Teoría de Galois (índice) | ☑ | ☑ | Sección nueva (#30). Todos los cuerpos son subcuerpos de $\mathbb{C}$. |
 | Automorfismos de cuerpos | ☑ | — | |
 | Cuerpo de descomposición | ☑ | ☑ | Incluye que los irreducibles no tienen raíces repetidas. |
@@ -144,8 +146,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | La tabla de caracteres de S4 | ☑ | ☑ | Las cinco irreducibles, con $S_4 \to S_3$ por las particiones en pares; tabla con colores. |
 | Diagramas de Young | ☑ | ☑ | Correspondencia y fórmula de los ganchos enunciadas sin demostración, comprobadas en $S_3$, $S_4$ y $S_5$. |
 | Representaciones inducidas | ☑ | — | Construcción, fórmula del carácter, reciprocidad de Frobenius, $S_3$ desde $\mathbb{Z}_3$. |
-| El grupo dual | ⧗ | ⧗ | Tablas de $\mathbb{Z}_4$ (figura de flechas) y $\mathbb{Z}_2^2$, $\widehat G$ grupo, $\widehat G\cong G$, ortogonalidad de filas y columnas, caracteres módulo 5 y Dirichlet. |
-| La transformada de Fourier finita | ⧗ | ⧗ | Definición, inversión, convolución, polinomios mod $x^n-1$, circulantes, ciclo $C_6$ (figura), Parseval. |
+| El grupo dual | ☑ | ☑ | Tablas de $\mathbb{Z}_4$ (figura de flechas) y $\mathbb{Z}_2^2$, $\widehat G$ grupo, $\widehat G\cong G$, ortogonalidad de filas y columnas, caracteres módulo 5 y Dirichlet. |
+| La transformada de Fourier finita | ☑ | ☑ | Definición, inversión, convolución, polinomios mod $x^n-1$, circulantes, ciclo $C_6$ (figura), Parseval. |
 | Álgebra Conmutativa (índice) | ☑ | ☑ | Sección nueva (#33). Anillos conmutativos con uno; puntos en $\mathbb{C}^n$. |
 | Anillos noetherianos | ☑ | — | Cadena ascendente, elementos maximales y existencia de ideales maximales sin Zorn. |
 | Teorema de la base de Hilbert | ☑ | — | $R$ noetheriano implica $R[x]$ noetheriano. |
@@ -155,6 +157,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Cuerpo de fracciones | ☑ | — | Construcción, propiedad universal, $K(x)$, $\mathbb{Q}(i)$; falla en $\mathbb{Z}_6$. |
 | Localización | ☑ | — | $D[1/f]$, $D_P$, $\mathbb{Z}_{(p)}$; localizar conserva noetheriano. |
 | Anillos locales y lema de Nakayama | ☑ | — | Caracterización (Zorn sin demostrar para el caso general), $D_P$ local, Nakayama y generadores mínimos. |
+| Elementos enteros | ⧗ | ⧗ | Definición y ejemplos, criterio de los módulos con la adjunta, clausura entera, cúspide $K[t^2,t^3]$ (figura). |
+| Anillos íntegramente cerrados | ⧗ | ⧗ | DFU ⇒ íntegramente cerrado, $\mathbb{Z}[\sqrt{-3}]$ y $4=2·2$ (figura), entero sobre enteros, clausura entera íntegramente cerrada. |
 | Teoría de Categorías (índice) | ☑ | ☑ | Sección nueva (#34). Ejemplos tomados de las secciones anteriores. |
 | Definición de categoría | ☑ | — | Set, Grp, Ring, módulos, conjuntos ordenados y grupos como categorías; isomorfismos. |
 | Funtores | ☑ | — | Olvido, unidades, $GL_n$, abelianizado, representaciones; contravariantes: dual y Galois. |
@@ -163,6 +167,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Objetos libres y adjunciones | ☑ | — | Módulos libres, polinomios, grupos libres; lo libre es adjunto del olvido. |
 | Lema de Yoneda | ☑ | — | Representables (olvido de grupos y anillos, $\mathbb{Z}_n$), demostración completa, objetos con los mismos Hom. |
 | Límites y colímites | ☑ | ☑ | Conos, producto, terminal, igualador, núcleo, pullback (figura), y los duales. |
+| Los adjuntos preservan límites | ⧗ | ⧗ | Demostración general, olvido y productos, libre y producto libre, olvido de $\mathbf{Ab}$ sin adjunto derecho (figura). |
+| Equivalencias de categorías | ⧗ | ⧗ | $\mathbf{Vect}_{\mathrm{fd}} \simeq \mathbf{Mat}$ (figura), criterio pleno, fiel y esencialmente sobreyectivo con demostración. |
 | Teoría Algebraica de Números (índice) | ☑ | ☑ | Sección nueva, en el nivel avanzado. |
 | Enteros algebraicos | ☑ | — | Criterio del módulo; forman un anillo. |
 | Cuerpos cuadráticos | ☑ | ☑ | Norma, traza y anillo de enteros según $d$ módulo $4$. |

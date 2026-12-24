@@ -20,3 +20,7 @@ Los grupos, los anillos, los módulos y los espacios vectoriales se estudian de 
 ### Parte 3: Yoneda y límites
 - [[Lema de Yoneda]]
 - [[Límites y colímites]]
+
+### Parte 4: Adjunciones y equivalencias
+- [[Los adjuntos preservan límites]]
+- [[Equivalencias de categorías]]

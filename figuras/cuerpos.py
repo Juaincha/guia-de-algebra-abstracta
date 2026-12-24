@@ -234,6 +234,50 @@ def f16_por_polinomio():
     guardar(fig, "cuerpos-f16-polinomios.svg")
 
 
+def numeros_algebraicos():
+    fig, ax = lienzo(5.6, 5.0)
+    y = [0.75, 1.95, 3.15, 4.35]
+    nodos = {
+        "Q": (2.8, y[0], r"$\mathbb{Q}$", 0),
+        "r2": (1.6, y[1], r"$\mathbb{Q}(\sqrt{2})$", 1),
+        "i": (4.0, y[1], r"$\mathbb{Q}(i)$", 1),
+        "AR": (1.6, y[2], r"$\overline{\mathbb{Q}} \cap \mathbb{R}$", 2),
+        "A": (4.0, y[2], r"$\overline{\mathbb{Q}}$", 2),
+        "R": (1.6, y[3], r"$\mathbb{R}$", 3),
+        "C": (4.0, y[3], r"$\mathbb{C}$", 3),
+    }
+    aristas = [("Q", "r2"), ("Q", "i"), ("r2", "AR"), ("i", "A"), ("AR", "A"), ("AR", "R"),
+               ("A", "C"), ("R", "C")]
+    diagrama(ax, nodos, aristas, 1.45)
+    guardar(fig, "cuerpos-numeros-algebraicos.svg")
+
+
+def liouville():
+    from math import factorial
+    from matplotlib.patches import Rectangle
+    fig, ax = lienzo(10.4, 2.3)
+    n = 40
+    unos = {factorial(k) for k in range(1, 5)}
+    w = 0.235
+    x0, y0 = 0.5, 0.95
+    ax.text(x0 - 0.08, y0 + w / 2, r"$0{,}$", ha="right", va="center", fontsize=14, color=TINTA)
+    for i in range(1, n + 1):
+        x = x0 + (i - 1) * w
+        es = i in unos
+        ax.add_patch(Rectangle((x, y0), w, w, fc=NARANJA if es else "white", alpha=0.85 if es else 1,
+                               ec=GRIS, lw=0.8))
+        ax.text(x + w / 2, y0 + w / 2, "1" if es else "0", ha="center", va="center",
+                fontsize=10, color=TINTA)
+        if es:
+            ax.text(x + w / 2, y0 - 0.25, rf"${i}$", ha="center", va="center", fontsize=11,
+                    color=TINTA)
+    ax.text(x0 + n * w + 0.12, y0 + w / 2, r"$\ldots$", ha="left", va="center", fontsize=14,
+            color=TINTA)
+    ax.text(x0 + n * w / 2, 1.75, r"$L=10^{-1!}+10^{-2!}+10^{-3!}+10^{-4!}+\cdots$",
+            ha="center", va="center", fontsize=14, color=TINTA)
+    guardar(fig, "cuerpos-liouville.svg")
+
+
 if __name__ == "__main__":
     c_como_plano()
     torre()
@@ -241,3 +285,5 @@ if __name__ == "__main__":
     trisecar()
     f9_ciclico()
     f16_por_polinomio()
+    numeros_algebraicos()
+    liouville()
