@@ -4,7 +4,7 @@ import math
 import numpy as np
 from matplotlib.patches import Circle
 
-from estilo import AZUL, GRIS, LINEA, NARANJA, TINTA, guardar, lienzo
+from estilo import AZUL, GRIS, LINEA, NARANJA, TINTA, TURQUESA, guardar, lienzo
 from relaciones_de_orden import diagrama
 
 
@@ -150,7 +150,36 @@ def arbol_homomorfismos():
     guardar(fig, "galois-arbol-homomorfismos.svg")
 
 
+def ciclotomico_5():
+    fig, ax = lienzo(7.4, 3.9)
+    c = (2.0, 1.95)
+    R = 1.35
+    ax.plot([c[0] - R - 0.3, c[0] + R + 0.1], [c[1], c[1]], color=GRIS, lw=0.9, zorder=0)
+    ax.plot([c[0], c[0]], [c[1] - R - 0.3, c[1] + R + 0.3], color=GRIS, lw=0.9, zorder=0)
+    ax.add_patch(Circle(c, R, fc="none", ec=LINEA, lw=1.2, zorder=1))
+    colores = {0: TINTA, 1: AZUL, 4: AZUL, 2: NARANJA, 3: NARANJA}
+    for k in range(5):
+        t = 2 * math.pi * k / 5
+        p = (c[0] + R * math.cos(t), c[1] + R * math.sin(t))
+        ax.add_patch(Circle(p, 0.09, fc=colores[k], ec="none", zorder=3))
+        et = "1" if k == 0 else (r"\zeta" if k == 1 else rf"\zeta^{k}")
+        dx, dy = 0.28 * math.cos(t), 0.28 * math.sin(t)
+        ax.text(p[0] + dx, p[1] + dy, rf"${et}$", fontsize=14, color=TINTA, ha="center", va="center")
+    # cadena de cuerpos
+    xs = 5.6
+    ys = [3.15, 1.95, 0.75]
+    nombres = [r"$\mathbb{Q}(\zeta)$", r"$\mathbb{Q}(\sqrt{5})$", r"$\mathbb{Q}$"]
+    for y, n in zip(ys, nombres):
+        ax.text(xs, y, n, fontsize=16, color=TINTA, ha="center", va="center")
+    for k in range(2):
+        ax.plot([xs, xs], [ys[k] - 0.28, ys[k + 1] + 0.28], color=LINEA, lw=1.4)
+        ax.text(xs + 0.15, (ys[k] + ys[k + 1]) / 2, r"$2$", fontsize=13, color=TINTA, ha="left", va="center")
+    ax.text(xs - 0.2, (ys[0] + ys[1]) / 2, r"$\{1,4\}$", fontsize=12, color=AZUL, ha="right", va="center")
+    guardar(fig, "galois-ciclotomico-5.svg")
+
+
 if __name__ == "__main__":
+    ciclotomico_5()
     raices_x3_menos_2()
     correspondencia_klein()
     correspondencia_s3()
