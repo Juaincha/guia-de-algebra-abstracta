@@ -1,6 +1,6 @@
 ---
 title: Guía de Álgebra Abstracta
-description: Una guía de álgebra abstracta en español para matemáticos autodidactas, desde lógica y relaciones hasta teoría de grupos, de anillos, de cuerpos y de Galois.
+description: Una guía de álgebra abstracta en español para matemáticos autodidactas, desde lógica y relaciones hasta teoría de grupos, de anillos, de cuerpos, de Galois y de módulos.
 aliases:
   - Guía de Álgebra Abstracta
 ---
@@ -37,3 +37,7 @@ Los conjuntos donde se puede sumar, restar, multiplicar y dividir, estudiados de
 ### 6. [[Teoría de Galois/index|Teoría de Galois]]
 
 Las simetrías de las raíces de un polinomio. Asocia a cada polinomio un grupo, demuestra el teorema fundamental que pone en correspondencia sus subgrupos con los cuerpos intermedios, y lo usa para demostrar que no hay una fórmula con raíces para las ecuaciones de grado $5$.
+
+### 7. [[Teoría de Módulos/index|Teoría de Módulos]]
+
+Los espacios vectoriales con escalares en un anillo. Define los módulos, sus cocientes y homomorfismos, calcula con la forma normal de Smith y demuestra el teorema de estructura sobre un dominio euclidiano, que clasifica a la vez los grupos abelianos finitamente generados y las formas canónicas de las matrices, hasta la forma de Jordan.
