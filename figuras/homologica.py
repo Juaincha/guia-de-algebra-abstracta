@@ -106,7 +106,31 @@ def homologia():
     guardar(fig, "homologica-homologia.svg")
 
 
+def circulo_q_sobre_z():
+    fig, ax = lienzo(7.4, 3.9)
+    R = 1.35
+    for (cx, cy), titulo, puntos in [
+        ((1.95, 1.95), r"$\mathbb{Q}/\mathbb{Z}$", [(n, k) for n in (2, 3, 4, 6) for k in range(1, n) if math.gcd(n, k) == 1]),
+        ((5.45, 1.95), r"$\mathbb{Z}(2^\infty)$", [(2 ** j, k) for j in (1, 2, 3, 4) for k in range(1, 2 ** j, 2)]),
+    ]:
+        ax.add_patch(Circle((cx, cy), R, fc="none", ec=LINEA, lw=1.4, zorder=1))
+        ax.add_patch(Circle((cx + R, cy), 0.08, fc=TINTA, zorder=4))
+        ax.text(cx + R + 0.14, cy, r"$0$", fontsize=13, color=TINTA, ha="left", va="center")
+        colores = {2: TURQUESA, 3: NARANJA, 4: AZUL, 6: GRIS, 8: NARANJA, 16: GRIS}
+        tam = {2: 0.11, 3: 0.09, 4: 0.08, 6: 0.065, 8: 0.065, 16: 0.05}
+        for n, k in puntos:
+            t = 2 * math.pi * k / n
+            ax.add_patch(Circle((cx + R * math.cos(t), cy + R * math.sin(t)), tam[n], fc=colores[n],
+                                ec=LINEA, lw=0.6, zorder=3))
+        ax.text(cx, cy, titulo, fontsize=16, color=TINTA, ha="center", va="center")
+    ax.text(1.95 - R - 0.16, 1.95, r"$\frac{1}{2}$", fontsize=13, color=TINTA, ha="right", va="center")
+    ax.text(5.45 - R - 0.16, 1.95, r"$\frac{1}{2}$", fontsize=13, color=TINTA, ha="right", va="center")
+    ax.text(5.45, 1.95 + R + 0.14, r"$\frac{1}{4}$", fontsize=13, color=TINTA, ha="center", va="bottom")
+    guardar(fig, "homologica-q-sobre-z.svg")
+
+
 if __name__ == "__main__":
+    circulo_q_sobre_z()
     homologia()
     levantamiento()
     exactitud()
