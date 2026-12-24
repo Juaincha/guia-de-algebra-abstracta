@@ -82,7 +82,32 @@ def levantamiento():
     guardar(fig, "homologica-levantamiento.svg")
 
 
+def homologia():
+    fig, ax = lienzo(7.6, 3.8)
+    cy = 1.8
+    xa, xb, xc = 1.2, 3.8, 6.4
+    for x, w, h in [(xa, 1.3, 1.9), (xb, 2.2, 2.9), (xc, 1.3, 1.9)]:
+        ax.add_patch(Ellipse((x, cy), w, h, fc="#f4f4f4", ec=LINEA, lw=1.3, zorder=1))
+    ax.add_patch(Ellipse((xb, cy), 1.65, 2.2, fc=NARANJA, ec=NARANJA, lw=1.2, alpha=0.35, zorder=2))
+    ax.add_patch(Ellipse((xb, cy - 0.25), 0.95, 1.1, fc=TURQUESA, ec=AZUL, lw=1.3, zorder=3))
+    ax.add_patch(Circle((xc, cy), 0.07, fc=TINTA, zorder=4))
+    ax.text(xc + 0.13, cy - 0.05, r"$0$", fontsize=14, color=TINTA, ha="left", va="center")
+    ax.text(xb, cy - 0.25, r"$\mathrm{Im}\,d_{n+1}$", fontsize=12, color=TINTA, ha="center", va="center", zorder=4)
+    ax.text(xb, cy + 0.68, r"$\ker d_n$", fontsize=13, color=TINTA, ha="center", va="center", zorder=4)
+    for p, q in [((xa + 0.3, cy + 0.45), (xb - 0.3, cy + 0.05)), ((xa + 0.3, cy - 0.5), (xb - 0.3, cy - 0.6))]:
+        flecha(ax, p, q, color=AZUL, rad=-0.12 if p[1] > cy else 0.12)
+    for p in [(xb + 0.55, cy + 0.6), (xb + 0.5, cy - 0.7)]:
+        flecha(ax, p, (xc - 0.08, cy + (0.04 if p[1] > cy else -0.04)), color=NARANJA,
+               rad=-0.12 if p[1] > cy else 0.12)
+    for x, et, dy in [(xa, r"$C_{n+1}$", 1.0), (xb, r"$C_n$", 1.5), (xc, r"$C_{n-1}$", 1.0)]:
+        ax.text(x, cy + dy, et, fontsize=16, color=TINTA, ha="center", va="bottom")
+    ax.text((xa + xb) / 2 - 0.15, cy + 0.85, r"$d_{n+1}$", fontsize=15, color=AZUL, ha="center")
+    ax.text((xb + xc) / 2 + 0.3, cy + 0.95, r"$d_n$", fontsize=15, color=NARANJA, ha="center")
+    guardar(fig, "homologica-homologia.svg")
+
+
 if __name__ == "__main__":
+    homologia()
     levantamiento()
     exactitud()
     z4_y_klein()
