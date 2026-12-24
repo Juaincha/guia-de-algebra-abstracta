@@ -68,18 +68,27 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Ideales primos y maximales | ☑ | ☑ | Cocientes que son dominios o cuerpos. |
 | Anillos de polinomios | ☑ | — | División con resto, teorema del factor, cantidad de raíces y $\mathbb{C}=\mathbb{R}[x]/\langle x^2+1 \rangle$. |
 | Teorema chino del resto | ☑ | ☑ | Como isomorfismo de anillos, con sistemas de congruencias y unidades. |
-| Divisibilidad en un dominio | ⧗ | — | Asociados, irreducibles y primos, con $6$ factorizado de dos maneras en $\mathbb{Z}[\sqrt{-5}]$. |
-| Dominios euclidianos | ⧗ | ⧗ | $\mathbb{Z}$, $K[x]$ y $\mathbb{Z}[i]$, con el algoritmo de Euclides. |
-| Dominios de ideales principales | ⧗ | — | Máximo común divisor e identidad de Bézout demostrada; $\mathbb{Z}[x]$ no es DIP. |
-| Factorización única | ⧗ | — | Todo DIP es DFU; teorema fundamental de la aritmética. |
-| Enteros de Gauss | ⧗ | ⧗ | Teorema de Fermat de las sumas de dos cuadrados y clasificación de los primos de Gauss. |
-| Polinomios irreducibles | ⧗ | ⧗ | Lema de Gauss, criterio de Eisenstein y el cuerpo de cuatro elementos. |
+| Divisibilidad en un dominio | ☑ | — | Asociados, irreducibles y primos, con $6$ factorizado de dos maneras en $\mathbb{Z}[\sqrt{-5}]$. |
+| Dominios euclidianos | ☑ | ☑ | $\mathbb{Z}$, $K[x]$ y $\mathbb{Z}[i]$, con el algoritmo de Euclides. |
+| Dominios de ideales principales | ☑ | — | Máximo común divisor e identidad de Bézout demostrada; $\mathbb{Z}[x]$ no es DIP. |
+| Factorización única | ☑ | — | Todo DIP es DFU; teorema fundamental de la aritmética. |
+| Enteros de Gauss | ☑ | ☑ | Teorema de Fermat de las sumas de dos cuadrados y clasificación de los primos de Gauss. |
+| Polinomios irreducibles | ☑ | ☑ | Lema de Gauss, criterio de Eisenstein y el cuerpo de cuatro elementos. |
+| Teoría de Cuerpos (índice) | ⧗ | ⧗ | Sección nueva. Se sostiene sola: parte desde la definición de cuerpo y repite en corto, con enlaces, lo que ya está en anillos. |
+| Definición de cuerpo | ⧗ | — | Axiomas, $\mathbb{Z}_p$, primeras propiedades. |
+| Subcuerpos y homomorfismos de cuerpos | ⧗ | — | $\mathbb{Q}(\sqrt{2})$ y conjugación. |
+| Característica y cuerpo primo | ⧗ | — | Incluye el homomorfismo de Frobenius. |
+| Espacios vectoriales sobre un cuerpo | ⧗ | ⧗ | Lema del intercambio y dimensión, demostrados. |
+| Polinomios sobre un cuerpo | ⧗ | — | Resumen corto de anillos, con la combinación que da uno. |
+| Extensiones y grado | ⧗ | — | |
+| Elementos algebraicos y polinomio mínimo | ⧗ | — | Base de $K(\alpha)$ y $\mathbb{Q}(\sqrt[3]{2})$. |
+| Ley de la torre | ⧗ | ⧗ | $\mathbb{Q}(\sqrt{2},\sqrt{3})$ de grado $4$. |
+| Construcciones con regla y compás | ⧗ | ⧗ | Duplicar el cubo y trisecar $60°$, imposibles. |
+| Cuerpos finitos | ⧗ | ⧗ | Tamaño $p^n$, $\mathbb{F}_8$, $\mathbb{F}_9$ y grupo multiplicativo cíclico. |
 
 ## Próximos pasos
 
-La parte «Factorización» de Teoría de Anillos está en un pull request abierto. Idea para después, si te parece:
-
-1. **Cuerpos:** extensiones, cuerpos finitos y construcciones con regla y compás. El cuerpo de cuatro elementos de *Polinomios irreducibles* ya es una primera puerta.
+La sección Teoría de Cuerpos está en un pull request abierto. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
