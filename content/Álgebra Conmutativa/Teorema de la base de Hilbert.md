@@ -1,7 +1,7 @@
 ---
 description: "Los polinomios en varias variables y el teorema de la base de Hilbert: si R es noetheriano, R[x] también lo es, así que todo ideal de polinomios en n variables sobre un cuerpo está generado por una cantidad finita de polinomios."
 ---
-En 1890, Hilbert demostró que todo sistema de ecuaciones polinomiales, aunque tenga infinitas ecuaciones, es equivalente a un sistema finito. En el lenguaje de los ideales, eso dice que todo ideal de $K[x_1,\dots,x_n]$ está generado por una cantidad finita de polinomios. Su demostración fue famosa porque no construye los generadores: solo demuestra que existen. En todo el artículo, los anillos son conmutativos con uno, y usamos los [[Anillos noetherianos]].
+En 1890, Hilbert demostró que todo sistema de ecuaciones polinomiales, aunque tenga infinitas ecuaciones, es equivalente a un sistema finito. En el lenguaje de los ideales, eso dice que todo ideal de $K[x_1,\dots,x_n]$ está generado por una cantidad finita de polinomios. Su demostración fue famosa porque no construye los generadores: solo demuestra que existen. En todo el artículo, los anillos son conmutativos con uno.
 
 ## Polinomios en varias variables
 

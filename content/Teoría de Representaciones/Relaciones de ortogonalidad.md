@@ -1,7 +1,7 @@
 ---
 description: "La primera relación de ortogonalidad de los caracteres irreducibles, demostrada con el lema de Schur, y sus consecuencias: las multiplicidades de una descomposición se calculan con un producto interno, el carácter determina la representación, y hay un criterio de irreducibilidad."
 ---
-Este es el teorema que hace útiles a los caracteres. Dice que los caracteres de las representaciones irreducibles se comportan como vectores ortonormales, y de ahí sale una forma de calcular, sin elegir bases ni buscar subespacios, cómo se descompone cualquier representación. En todo el artículo, $G$ es un grupo finito y las representaciones son sobre $\mathbb{C}$. Usamos los [[Caracteres]] y el [[Lema de Schur]].
+Este es el teorema que hace útiles a los caracteres. Dice que los caracteres de las representaciones irreducibles se comportan como vectores ortonormales, y de ahí sale una forma de calcular, sin elegir bases ni buscar subespacios, cómo se descompone cualquier representación. En todo el artículo, $G$ es un grupo finito y las representaciones son sobre $\mathbb{C}$.
 
 ## El producto interno de funciones
 

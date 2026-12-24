@@ -1,7 +1,7 @@
 ---
 description: La definición de cuerpo con todos sus axiomas, los ejemplos Q, R, C y Z_p, por qué Z y Z_6 no son cuerpos, y las primeras propiedades, como que en un cuerpo no hay divisores de cero y toda ecuación ax=b tiene una única solución.
 ---
-En los números racionales, reales y complejos se puede sumar, restar, multiplicar y dividir por cualquier número distinto de cero, y las operaciones cumplen las reglas de siempre. Un cuerpo es cualquier conjunto con dos operaciones que se comportan así. Esta sección estudia los cuerpos desde cero: solo usa la noción de grupo de [[Teoría de Grupos/index|Teoría de Grupos]], y cuando un resultado ya apareció en [[Teoría de Anillos/index|Teoría de Anillos]], lo repetimos en corto con un enlace.
+En los números racionales, reales y complejos se puede sumar, restar, multiplicar y dividir por cualquier número distinto de cero, y las operaciones cumplen las reglas de siempre. Un cuerpo es cualquier conjunto con dos operaciones que se comportan así.
 
 ## Definición
 
@@ -13,7 +13,7 @@ En los números racionales, reales y complejos se puede sumar, restar, multiplic
 
 La segunda condición pide varias cosas a la vez: que $1 \neq 0$, porque $1$ tiene que estar en $K \setminus \{0\}$; que el producto de dos elementos distintos de $0$ sea distinto de $0$, porque la operación tiene que ser cerrada en $K \setminus \{0\}$; y que todo $a \neq 0$ tenga inverso multiplicativo. La multiplicación está definida en todo $K$, aunque solo se pida que sea un grupo fuera del $0$; más abajo vemos que multiplicar por $0$ siempre da $0$, así que la asociatividad y la conmutatividad valen también cuando algún factor es $0$. Escribimos $a-b$ para $a+(-b)$, $\frac{a}{b}$ para $a·b^{-1}$ y, muchas veces, $ab$ para $a·b$.
 
-En el lenguaje de [[Teoría de Anillos/index|Teoría de Anillos]], un cuerpo es un anillo conmutativo con $1 \neq 0$ en el que todo elemento distinto de $0$ es una unidad, como en [[Dominios de integridad y cuerpos]]. Pero para leer esta sección no hace falta conocer los anillos.
+En el lenguaje de [[Teoría de Anillos/index|Teoría de Anillos]], un cuerpo es un anillo conmutativo con $1 \neq 0$ en el que todo elemento distinto de $0$ es una unidad, como en [[Dominios de integridad y cuerpos]].
 
 ## Ejemplos
 

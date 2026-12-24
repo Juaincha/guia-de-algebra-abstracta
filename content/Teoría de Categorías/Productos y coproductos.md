@@ -1,7 +1,7 @@
 ---
 description: "El producto y el coproducto en una categoría, definidos por propiedades universales, con el producto cartesiano, el producto directo de grupos y la suma directa de módulos, y la demostración de que un objeto definido por una propiedad universal es único salvo isomorfismo."
 ---
-El producto cartesiano de conjuntos, el producto directo de grupos y la suma directa de módulos se construyen de la misma manera: con pares ordenados. La teoría de categorías explica por qué. Los tres son el **producto** en su categoría, que se define sin mirar los elementos, solo por cómo se relaciona con las demás flechas. Este tipo de definición, por una **propiedad universal**, es la herramienta central de la teoría. Usamos la [[Definición de categoría]].
+El producto cartesiano de conjuntos, el producto directo de grupos y la suma directa de módulos se construyen de la misma manera: con pares ordenados. La teoría de categorías explica por qué. Los tres son el **producto** en su categoría, que se define sin mirar los elementos, solo por cómo se relaciona con las demás flechas. Este tipo de definición, por una **propiedad universal**, es la herramienta central de la teoría.
 
 ## El producto
 

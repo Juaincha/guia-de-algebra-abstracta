@@ -1,7 +1,7 @@
 ---
 description: "Los automorfismos de un cuerpo que dejan fijo a un subcuerpo, por qué forman un grupo, por qué mandan raíces de un polinomio en raíces del mismo polinomio, y los ejemplos de Q(√2), C y Q(∛2)."
 ---
-La teoría de Galois estudia las simetrías de las raíces de un polinomio. Por ejemplo, $\sqrt{2}$ y $-\sqrt{2}$ son las dos raíces de $x^2-2$, y desde $\mathbb{Q}$ son indistinguibles: cualquier igualdad con coeficientes racionales que cumpla una la cumple la otra. Esas simetrías forman un grupo, y la idea de Galois fue que la estructura de ese grupo dice cómo se pueden resolver las ecuaciones. Esta sección se sostiene sola: lo que usa de [[Teoría de Cuerpos/index|Teoría de Cuerpos]] y de [[Teoría de Grupos/index|Teoría de Grupos]] lo repetimos en corto con enlaces.
+La teoría de Galois estudia las simetrías de las raíces de un polinomio. Por ejemplo, $\sqrt{2}$ y $-\sqrt{2}$ son las dos raíces de $x^2-2$, y desde $\mathbb{Q}$ son indistinguibles: cualquier igualdad con coeficientes racionales que cumpla una la cumple la otra. Esas simetrías forman un grupo, y la idea de Galois fue que la estructura de ese grupo dice cómo se pueden resolver las ecuaciones.
 
 ## La convención de esta sección
 

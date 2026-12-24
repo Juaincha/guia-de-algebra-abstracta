@@ -3,7 +3,7 @@ description: "La representación regular contiene a cada representación irreduc
 ---
 La representación regular parece poco interesante, porque solo permuta los elementos del grupo. Pero su carácter es tan simple que las relaciones de ortogonalidad la descomponen de inmediato, y la respuesta dice que contiene a todas las representaciones irreducibles del grupo a la vez. En todo el artículo, $G$ es un grupo finito y las representaciones son sobre $\mathbb{C}$.
 
-## Lo que se usa
+## Repaso
 
 La **representación regular** es la de $G$ actuando sobre sí mismo por la izquierda: su espacio tiene una base $\{e_x \mid x \in G\}$ y $\rho_{\mathrm{reg}}(g)e_x=e_{gx}$, como en [[Definición de representación]]. Su carácter, calculado en [[Caracteres]], es $\chi_{\mathrm{reg}}(e)=|G|$ y $\chi_{\mathrm{reg}}(g)=0$ para $g \neq e$. Por las **multiplicidades**, de [[Relaciones de ortogonalidad]], una irreducible $U$ con carácter $\psi$ aparece $\langle \chi,\psi \rangle$ veces en una representación de carácter $\chi$.
 

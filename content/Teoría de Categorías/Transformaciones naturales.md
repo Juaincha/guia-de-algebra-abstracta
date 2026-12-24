@@ -1,7 +1,7 @@
 ---
 description: "Las transformaciones naturales, que son las flechas entre funtores, con los ejemplos del determinante, de la inclusión de un espacio en su doble dual y del paso de un grupo a su abelianizado, y la diferencia entre un isomorfismo cualquiera y uno natural."
 ---
-En álgebra lineal se dice que un espacio de dimensión finita $V$ es isomorfo a su dual $V^{\ast}$ y también a su doble dual $V^{\ast\ast}$, pero que el segundo isomorfismo es "canónico" y el primero no. Las transformaciones naturales son la definición precisa de esa diferencia: un isomorfismo natural es uno que se define igual para todos los objetos y que es compatible con todas las flechas. Usamos los [[Funtores]].
+En álgebra lineal se dice que un espacio de dimensión finita $V$ es isomorfo a su dual $V^{\ast}$ y también a su doble dual $V^{\ast\ast}$, pero que el segundo isomorfismo es "canónico" y el primero no. Las transformaciones naturales son la definición precisa de esa diferencia: un isomorfismo natural es uno que se define igual para todos los objetos y que es compatible con todas las flechas.
 
 ## La definición
 

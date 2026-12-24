@@ -1,7 +1,7 @@
 ---
 description: "Los cuerpos cuadráticos Q(√d), su conjugación, la norma y la traza, y el cálculo de su anillo de enteros: Z[√d] si d ≡ 2 o 3 módulo 4, y Z[(1+√d)/2] si d ≡ 1 módulo 4."
 ---
-Los ejemplos más simples de cuerpos de números son los de grado $2$ sobre $\mathbb{Q}$. En ellos todo se puede calcular a mano, y aun así aparecen todos los fenómenos de la teoría: anillos de enteros que no son los que uno espera, unidades infinitas y factorizaciones que no son únicas. En todo el artículo usamos los [[Enteros algebraicos]].
+Los ejemplos más simples de cuerpos de números son los de grado $2$ sobre $\mathbb{Q}$. En ellos todo se puede calcular a mano, y aun así aparecen todos los fenómenos de la teoría: anillos de enteros que no son los que uno espera, unidades infinitas y factorizaciones que no son únicas.
 
 ## Los cuerpos
 

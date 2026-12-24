@@ -1,9 +1,9 @@
 ---
 description: "El teorema de los ceros de Hilbert, o Nullstellensatz: los ideales maximales de C[x_1, ..., x_n] son los de los puntos, todo sistema de ecuaciones sin solución tiene una prueba algebraica de ello, y el ideal de los polinomios que se anulan en V(J) es el radical de J."
 ---
-Un sistema de ecuaciones polinomiales con coeficientes complejos o tiene una solución, o tiene una razón algebraica para no tenerla: se puede combinar sus ecuaciones para obtener $1=0$. Ese es el teorema de los ceros de Hilbert, en alemán _Nullstellensatz_, y es la base de la correspondencia entre el álgebra y la geometría. Es una generalización a varias variables del teorema fundamental del álgebra. En todo el artículo, $A=\mathbb{C}[x_1,\dots,x_n]$, y usamos los [[Conjuntos algebraicos]].
+Un sistema de ecuaciones polinomiales con coeficientes complejos o tiene una solución, o tiene una razón algebraica para no tenerla: se puede combinar sus ecuaciones para obtener $1=0$. Ese es el teorema de los ceros de Hilbert, en alemán _Nullstellensatz_, y es la base de la correspondencia entre el álgebra y la geometría. Es una generalización a varias variables del teorema fundamental del álgebra. En todo el artículo, $A=\mathbb{C}[x_1,\dots,x_n]$.
 
-## Lo que se usa
+## Repaso
 
 - Si $L$ es un cuerpo que contiene a $\mathbb{C}$, $L$ es un espacio vectorial sobre $\mathbb{C}$, como en [[Espacios vectoriales sobre un cuerpo]]. Un elemento $t \in L$ es **algebraico** sobre $\mathbb{C}$ si es raíz de un polinomio no nulo con coeficientes en $\mathbb{C}$, y **trascendente** si no.
 - Por el **teorema fundamental del álgebra**, los polinomios irreducibles sobre $\mathbb{C}$ tienen grado $1$. Así, el polinomio mínimo de un algebraico sobre $\mathbb{C}$, de [[Elementos algebraicos y polinomio mínimo]], es $x-t$, y $t \in \mathbb{C}$.

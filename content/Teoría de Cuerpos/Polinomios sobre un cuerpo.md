@@ -1,7 +1,7 @@
 ---
 description: "Resumen autocontenido de lo que la teoría de cuerpos usa de los polinomios: grado, división con resto, raíces, polinomios irreducibles con el criterio para grados 2 y 3, y la combinación que da 1 cuando un irreducible no divide a otro polinomio."
 ---
-Este artículo reúne lo que la sección usa de los polinomios con coeficientes en un cuerpo. Casi todo aparece con más detalle en [[Anillos de polinomios]] y en [[Polinomios irreducibles]], de la sección de anillos; aquí lo repetimos en versión corta para que la sección se sostenga sola. El último resultado, la **combinación que da uno**, es el que más se usa después. En todo el artículo, $K$ es un cuerpo, como en [[Definición de cuerpo]].
+Los polinomios con coeficientes en un cuerpo se comportan como los enteros: se pueden dividir con resto, y eso dice mucho sobre sus raíces y sus factores. Hay más detalles en [[Anillos de polinomios]] y en [[Polinomios irreducibles]]. En todo el artículo, $K$ es un cuerpo, como en [[Definición de cuerpo]].
 
 ## Polinomios y grado
 

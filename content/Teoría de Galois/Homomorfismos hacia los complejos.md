@@ -1,7 +1,7 @@
 ---
 description: "Los homomorfismos de un cuerpo en C que dejan fijo a un subcuerpo, y el teorema de que hay exactamente [L:K] de ellos, con la consecuencia de que el grupo de automorfismos tiene a lo más [L:K] elementos."
 ---
-En [[Automorfismos de cuerpos]] vimos que un automorfismo de $K(\alpha)$ manda $\alpha$ en otra raíz de su polinomio mínimo, pero que esa raíz puede no estar en $K(\alpha)$, como pasa con $\mathbb{Q}(\sqrt[3]{2})$. Si dejamos que el automorfismo "salga" del cuerpo y caiga en $\mathbb{C}$, la cuenta queda exacta: hay tantas formas de hacerlo como el grado. Este es el resultado técnico central de la sección. Como siempre, los cuerpos son subcuerpos de $\mathbb{C}$.
+En [[Automorfismos de cuerpos]] vimos que un automorfismo de $K(\alpha)$ manda $\alpha$ en otra raíz de su polinomio mínimo, pero que esa raíz puede no estar en $K(\alpha)$, como pasa con $\mathbb{Q}(\sqrt[3]{2})$. Si dejamos que el automorfismo "salga" del cuerpo y caiga en $\mathbb{C}$, la cuenta queda exacta: hay tantas formas de hacerlo como el grado. Este es el resultado técnico central de la sección. Los cuerpos son subcuerpos de $\mathbb{C}$.
 
 ## Definición
 

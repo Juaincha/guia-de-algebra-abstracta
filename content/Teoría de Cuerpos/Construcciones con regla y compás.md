@@ -1,7 +1,7 @@
 ---
 description: Qué números se pueden construir con regla y compás, por qué forman un cuerpo cerrado bajo raíces cuadradas, por qué su grado sobre Q es siempre una potencia de 2, y la demostración de que es imposible duplicar el cubo y trisecar un ángulo de 60 grados.
 ---
-Los geómetras griegos se preguntaron si, usando solo una regla sin marcas y un compás, se podía construir un cubo del doble de volumen que uno dado, o dividir cualquier ángulo en tres partes iguales. Nadie lo logró en más de dos mil años, y la respuesta llegó recién en 1837, con Pierre Wantzel: es imposible. La demostración no es geométrica, sino algebraica, y usa todo lo de esta sección: el grado de [[Extensiones y grado]], el polinomio mínimo de [[Elementos algebraicos y polinomio mínimo]] y la [[Ley de la torre]].
+Los geómetras griegos se preguntaron si, usando solo una regla sin marcas y un compás, se podía construir un cubo del doble de volumen que uno dado, o dividir cualquier ángulo en tres partes iguales. Nadie lo logró en más de dos mil años, y la respuesta llegó recién en 1837, con Pierre Wantzel: es imposible. La demostración no es geométrica, sino algebraica, y usa el grado de [[Extensiones y grado]], el polinomio mínimo de [[Elementos algebraicos y polinomio mínimo]] y la [[Ley de la torre]].
 
 ## Las reglas
 

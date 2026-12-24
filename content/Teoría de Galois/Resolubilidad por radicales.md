@@ -1,7 +1,7 @@
 ---
 description: "Qué significa resolver una ecuación por radicales, el teorema de Galois de que entonces el grupo de Galois es resoluble, y la demostración de que x⁵-6x+3 no se puede resolver con raíces, porque su grupo de Galois es S_5."
 ---
-Las ecuaciones de grado $2$ se resuelven con la fórmula $\frac{-b \pm \sqrt{b^2-4ac}}{2a}$, y en el siglo XVI se encontraron fórmulas parecidas, con raíces cúbicas y cuartas, para los grados $3$ y $4$. Durante casi trescientos años se buscó una para el grado $5$, hasta que Ruffini y Abel demostraron que no existe. Galois explicó por qué: una ecuación se puede resolver con raíces si y solo si su grupo de Galois es resoluble, y el de muchas ecuaciones de grado $5$ es $S_5$, que no lo es. En este artículo demostramos la mitad del teorema de Galois que hace falta para eso. Como siempre, los cuerpos son subcuerpos de $\mathbb{C}$.
+Las ecuaciones de grado $2$ se resuelven con la fórmula $\frac{-b \pm \sqrt{b^2-4ac}}{2a}$, y en el siglo XVI se encontraron fórmulas parecidas, con raíces cúbicas y cuartas, para los grados $3$ y $4$. Durante casi trescientos años se buscó una para el grado $5$, hasta que Ruffini y Abel demostraron que no existe. Galois explicó por qué: una ecuación se puede resolver con raíces si y solo si su grupo de Galois es resoluble, y el de muchas ecuaciones de grado $5$ es $S_5$, que no lo es. En este artículo demostramos la mitad del teorema de Galois que hace falta para eso. Los cuerpos son subcuerpos de $\mathbb{C}$.
 
 ## Extensiones por radicales
 

@@ -1,7 +1,7 @@
 ---
 description: "Los funtores, que son las flechas entre categorías: mandan objetos en objetos y flechas en flechas respetando la composición, con los ejemplos del olvido, las unidades de un anillo, el abelianizado y el grupo de Galois, que invierte las flechas."
 ---
-Una categoría es un universo de objetos y flechas. Un funtor es una manera de traducir un universo a otro: manda cada objeto a un objeto y cada flecha a una flecha, sin romper las composiciones. Muchas construcciones de la guía, como el grupo de unidades de un anillo o el grupo de Galois de una extensión, resultan ser funtores, y eso explica por qué se comportan bien con los homomorfismos. Usamos la [[Definición de categoría]].
+Una categoría es un universo de objetos y flechas. Un funtor es una manera de traducir un universo a otro: manda cada objeto a un objeto y cada flecha a una flecha, sin romper las composiciones. Muchas construcciones de la guía, como el grupo de unidades de un anillo o el grupo de Galois de una extensión, resultan ser funtores, y eso explica por qué se comportan bien con los homomorfismos.
 
 ## La definición
 

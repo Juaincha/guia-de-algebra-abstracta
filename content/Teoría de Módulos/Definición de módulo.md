@@ -1,7 +1,7 @@
 ---
 description: "La definición de módulo sobre un anillo, que generaliza a los espacios vectoriales cambiando el cuerpo de escalares por un anillo, y los ejemplos principales: los espacios vectoriales, los grupos abelianos como Z-módulos, R^n, los ideales y los cocientes R/I."
 ---
-Un espacio vectorial es un grupo abeliano donde se puede multiplicar por escalares de un cuerpo. Un módulo es lo mismo, pero con los escalares en un anillo. La generalización parece pequeña, pero junta en un solo concepto a los espacios vectoriales, a los grupos abelianos y a los ideales, y permite demostrar de una vez resultados sobre todos ellos. La aplicación central de esta sección es un teorema de estructura que da, al mismo tiempo, la clasificación de los grupos abelianos finitamente generados y las formas canónicas de las matrices. Como las demás secciones, esta se sostiene sola: lo que usa de otras lo repite en corto, con enlaces.
+Un espacio vectorial es un grupo abeliano donde se puede multiplicar por escalares de un cuerpo. Un módulo es lo mismo, pero con los escalares en un anillo. La generalización parece pequeña, pero junta en un solo concepto a los espacios vectoriales, a los grupos abelianos y a los ideales, y permite demostrar de una vez resultados sobre todos ellos. La aplicación central es un teorema de estructura que da, al mismo tiempo, la clasificación de los grupos abelianos finitamente generados y las formas canónicas de las matrices.
 
 ## Anillos
 

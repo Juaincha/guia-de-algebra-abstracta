@@ -1,9 +1,9 @@
 ---
 description: "Las unidades de los anillos de enteros cuadráticos, que son finitas en los cuerpos imaginarios e infinitas en los reales, y el ejemplo de Z[√-5], donde 6 se factoriza en irreducibles de dos maneras distintas."
 ---
-En $\mathbb{Z}$, todo entero se factoriza en primos de una sola manera, salvo el orden y los signos. En los anillos de enteros de los cuerpos cuadráticos, la norma permite estudiar la factorización con números enteros, y muestra que a veces la unicidad se pierde. En todo el artículo usamos los [[Cuerpos cuadráticos]], con su anillo de enteros $\mathcal{O}$ y su norma $N(\alpha)=\alpha\bar{\alpha}$.
+En $\mathbb{Z}$, todo entero se factoriza en primos de una sola manera, salvo el orden y los signos. En los anillos de enteros de los cuerpos cuadráticos, la norma permite estudiar la factorización con números enteros, y muestra que a veces la unicidad se pierde. En todo el artículo, $\mathcal{O}$ es el anillo de enteros de un [[Cuerpos cuadráticos|cuerpo cuadrático]] y $N(\alpha)=\alpha\bar{\alpha}$ es su norma.
 
-## Lo que se usa
+## Repaso
 
 En un dominio, un elemento distinto de $0$ y no unidad es **irreducible** si no se puede escribir como producto de dos no unidades, y es **primo** si cada vez que divide a un producto divide a uno de los factores, como en [[Divisibilidad en un dominio]]. Por **todo primo es irreducible**, en un dominio los primos son irreducibles. Por un ejercicio de [[Cuerpos cuadráticos]], $\alpha \in \mathcal{O}$ es una unidad si y solo si $N(\alpha)=\pm 1$.
 

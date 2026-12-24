@@ -137,4 +137,6 @@ Las diez secciones están publicadas (las últimas, #30 a #34), y Teoría Algebr
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
+Los artículos y los índices no llevan notas sobre su propia estructura: nada de "la sección se sostiene sola", "lo repetimos en corto", "usamos tal artículo" ni encabezados como "Lo que se usa" (el repaso de definiciones previas va bajo "Repaso"). Las convenciones matemáticas, como "todos los anillos son conmutativos", sí se mantienen.
+
 Otra idea pendiente de Central: rehacer las figuras de Particiones con el tamaño de letra de las demás. El índice de cada artículo en la barra lateral ya está publicado desde el 21 de noviembre (IndiceEnExplorador en quartz.ts).

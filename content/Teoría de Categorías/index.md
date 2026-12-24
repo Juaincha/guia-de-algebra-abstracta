@@ -4,8 +4,6 @@ description: "El lenguaje común de toda la guía: categorías, funtores, transf
 ---
 Los grupos, los anillos, los módulos y los espacios vectoriales se estudian de maneras muy parecidas: se definen los homomorfismos, los isomorfismos, los productos, los cocientes y los objetos libres, y se demuestran teoremas que se parecen mucho entre sí. La teoría de categorías estudia ese parecido. En vez de mirar los elementos de un objeto, mira sus flechas hacia y desde los demás objetos, y con eso explica por qué tantas construcciones de la guía son "la misma" en contextos distintos.
 
-La sección se sostiene sola: parte desde la definición de categoría, y sus ejemplos vienen de las secciones anteriores, cada uno repetido en corto con enlaces.
-
 ![[categorias-producto.svg|Un diagrama con X arriba, P al centro y A y B abajo a los lados; flechas f de X a A y g de X a B, la flecha punteada h de X a P, y las proyecciones de P a A y a B|340]]
 
 *La propiedad universal del producto, la primera de las definiciones por propiedades universales de la sección.*

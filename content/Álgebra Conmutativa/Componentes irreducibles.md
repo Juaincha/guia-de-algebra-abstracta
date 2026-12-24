@@ -1,9 +1,9 @@
 ---
 description: "Los conjuntos algebraicos irreducibles, que son los que no se parten como unión de dos más pequeños, su correspondencia con los ideales primos, y por qué todo conjunto algebraico es una unión finita de irreducibles."
 ---
-La cruz $V(xy)$ es la unión de dos rectas, y cada recta ya no se puede partir. Así como todo entero se factoriza en primos, todo conjunto algebraico se descompone en piezas que no se pueden partir, y del lado algebraico esas piezas corresponden a los ideales primos. En todo el artículo, $A=\mathbb{C}[x_1,\dots,x_n]$, y usamos los [[Conjuntos algebraicos]] y el [[Teorema de los ceros de Hilbert]].
+La cruz $V(xy)$ es la unión de dos rectas, y cada recta ya no se puede partir. Así como todo entero se factoriza en primos, todo conjunto algebraico se descompone en piezas que no se pueden partir, y del lado algebraico esas piezas corresponden a los ideales primos. En todo el artículo, $A=\mathbb{C}[x_1,\dots,x_n]$.
 
-## Lo que se usa
+## Repaso
 
 Un ideal propio $P$ es **primo** si $fg \in P$ implica $f \in P$ o $g \in P$, como en [[Ideales primos y maximales]]. Todo ideal primo es radical: si $f^k \in P$, aplicando la definición a $f·f^{k-1}$ varias veces, $f \in P$. Para conjuntos algebraicos $X$ e $Y$, $X \subseteq Y$ si y solo si $I(Y) \subseteq I(X)$, por **ideales radicales y conjuntos algebraicos**, de [[Teorema de los ceros de Hilbert]].
 

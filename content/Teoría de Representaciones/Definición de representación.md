@@ -3,7 +3,7 @@ description: "Qué es una representación de un grupo finito: un homomorfismo de
 ---
 Un grupo abstracto se entiende mejor cuando se lo ve actuar. En [[Acciones de grupo y teorema órbita-estabilizador]] el grupo actúa sobre un conjunto; en una representación actúa sobre un espacio vectorial, mediante transformaciones lineales. Eso permite usar todo el álgebra lineal, empezando por las trazas, para estudiar el grupo. En toda la sección, $G$ es un grupo finito y los espacios vectoriales son de dimensión finita sobre $\mathbb{C}$.
 
-## Lo que se usa
+## Repaso
 
 Recordemos de [[Homomorfismos e isomorfismos]] que un **homomorfismo** de grupos es una función $\varphi: G \to H$ con $\varphi(ab)=\varphi(a)\varphi(b)$; manda el neutro en el neutro y los inversos en los inversos. Para un espacio vectorial $V$, el **grupo lineal** $GL(V)$ es el conjunto de las funciones lineales biyectivas $V \to V$ con la composición. Si $V=\mathbb{C}^n$, $GL(V)$ es el grupo $GL_n(\mathbb{C})$ de las matrices invertibles de $n \times n$.
 

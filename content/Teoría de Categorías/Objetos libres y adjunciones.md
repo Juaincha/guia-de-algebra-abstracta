@@ -1,7 +1,7 @@
 ---
 description: "Los objetos libres, definidos por la propiedad universal de extender funciones a homomorfismos, con los módulos libres, los anillos de polinomios y los grupos libres, y la adjunción entre construir lo libre y olvidar la estructura."
 ---
-Un módulo libre $R^n$ tiene una propiedad muy útil: para definir un homomorfismo desde él basta decir a dónde van los vectores de la base, y cualquier elección sirve. Los anillos de polinomios tienen la misma propiedad con las variables. Esta propiedad universal define los **objetos libres**, y escrita en el lenguaje de los funtores es el ejemplo más importante de una **adjunción**. Usamos los [[Funtores]] y las [[Transformaciones naturales]].
+Un módulo libre $R^n$ tiene una propiedad muy útil: para definir un homomorfismo desde él basta decir a dónde van los vectores de la base, y cualquier elección sirve. Los anillos de polinomios tienen la misma propiedad con las variables. Esta propiedad universal define los **objetos libres**, y escrita en el lenguaje de los funtores es el ejemplo más importante de una **adjunción**.
 
 ## La propiedad universal
 

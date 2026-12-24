@@ -1,7 +1,7 @@
 ---
 description: "El teorema del elemento primitivo, que dice que toda extensión finita de subcuerpos de C se genera con un solo elemento, con su demostración y los ejemplos Q(√2, √3) = Q(√2 + √3) y Q(∛2, ω)."
 ---
-Los cuerpos que aparecen en la teoría de Galois se suelen generar con varios elementos, como $\mathbb{Q}(\sqrt{2},\sqrt{3})$ o $\mathbb{Q}(\sqrt[3]{2},\omega)$. El teorema del elemento primitivo dice que siempre basta con uno solo, bien elegido. Es una herramienta que simplifica varias demostraciones de [[Extensiones de Galois]]. Como siempre, los cuerpos son subcuerpos de $\mathbb{C}$.
+Los cuerpos que aparecen en la teoría de Galois se suelen generar con varios elementos, como $\mathbb{Q}(\sqrt{2},\sqrt{3})$ o $\mathbb{Q}(\sqrt[3]{2},\omega)$. El teorema del elemento primitivo dice que siempre basta con uno solo, bien elegido. Es una herramienta que simplifica varias demostraciones de [[Extensiones de Galois]]. Los cuerpos son subcuerpos de $\mathbb{C}$.
 
 >[!definicion] Definición
 > Si $L=K(\gamma)$, decimos que $\gamma$ es un **elemento primitivo** de la extensión $L/K$.

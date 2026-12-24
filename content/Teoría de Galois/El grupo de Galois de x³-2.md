@@ -1,7 +1,7 @@
 ---
 description: "El ejemplo completo del polinomio x³-2: su grupo de Galois es S_3, cómo actúa sobre las tres raíces, los seis cuerpos intermedios que corresponden a sus seis subgrupos, y por qué Q(ω) es de Galois y Q(∛2) no."
 ---
-El polinomio $x^3-2$ es el ejemplo más pequeño donde el grupo de Galois no es abeliano, y en él se ven todas las partes del [[Teorema fundamental de Galois]], incluida la de normalidad. Usamos lo visto en [[Cuerpo de descomposición]]: sus raíces son $r_0=\sqrt[3]{2}$, $r_1=\sqrt[3]{2}\,\omega$ y $r_2=\sqrt[3]{2}\,\omega^2$, con $\omega=e^{2\pi i/3}$, y su cuerpo de descomposición es $L=\mathbb{Q}(\sqrt[3]{2},\omega)$, de grado $6$.
+El polinomio $x^3-2$ es el ejemplo más pequeño donde el grupo de Galois no es abeliano, y en él se ven todas las partes del [[Teorema fundamental de Galois]], incluida la de normalidad. Como vimos en [[Cuerpo de descomposición]], sus raíces son $r_0=\sqrt[3]{2}$, $r_1=\sqrt[3]{2}\,\omega$ y $r_2=\sqrt[3]{2}\,\omega^2$, con $\omega=e^{2\pi i/3}$, y su cuerpo de descomposición es $L=\mathbb{Q}(\sqrt[3]{2},\omega)$, de grado $6$.
 
 ## El grupo
 

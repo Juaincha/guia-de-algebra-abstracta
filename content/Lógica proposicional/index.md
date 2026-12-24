@@ -2,7 +2,7 @@
 title: Lógica proposicional
 description: El lenguaje, las tablas de verdad y los axiomas de la lógica proposicional, con sus teoremas básicos, los cuantificadores, los métodos de demostración y las álgebras de Boole.
 ---
-Toda demostración de esta guía combina afirmaciones con palabras como "y", "o", "no", "implica" y "para todo". La lógica proposicional estudia esas palabras con precisión: cuándo una afirmación compuesta es verdadera, cuándo dos afirmaciones dicen lo mismo y qué formas de razonar son válidas. Esta sección parte del lenguaje, llega a una axiomatización desde la que se demuestran todas las equivalencias, y termina mostrando que la teoría de conjuntos cumple exactamente las mismas leyes.
+Toda demostración de esta guía combina afirmaciones con palabras como "y", "o", "no", "implica" y "para todo". La lógica proposicional estudia esas palabras con precisión: cuándo una afirmación compuesta es verdadera, cuándo dos afirmaciones dicen lo mismo y qué formas de razonar son válidas.
 
 Si ya te manejas con demostraciones, puedes saltar directo a [[Relaciones/index|Relaciones]] y volver aquí cuando una demostración use un método que no conozcas.
 

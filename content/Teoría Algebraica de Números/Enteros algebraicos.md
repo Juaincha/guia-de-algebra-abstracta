@@ -1,9 +1,9 @@
 ---
 description: "Los enteros algebraicos, que son las raíces complejas de los polinomios mónicos con coeficientes enteros, por qué los únicos racionales entre ellos son los enteros, y por qué sus sumas y productos también son enteros algebraicos."
 ---
-Los enteros de Gauss $a+bi$ se parecen a los enteros, pero viven en $\mathbb{C}$. La teoría algebraica de números busca, dentro de cada cuerpo de números como $\mathbb{Q}(i)$ o $\mathbb{Q}(\sqrt{-5})$, los elementos que se comportan como enteros, para hacer aritmética con ellos: divisibilidad, primos y factorizaciones. Este artículo define esos elementos. En toda la sección, los números son complejos.
+Los enteros de Gauss $a+bi$ se parecen a los enteros, pero viven en $\mathbb{C}$. La teoría algebraica de números busca, dentro de cada cuerpo de números como $\mathbb{Q}(i)$ o $\mathbb{Q}(\sqrt{-5})$, los elementos que se comportan como enteros, para hacer aritmética con ellos: divisibilidad, primos y factorizaciones. En toda la sección, los números son complejos.
 
-## Lo que se usa
+## Repaso
 
 Un número $\alpha \in \mathbb{C}$ es **algebraico** si es raíz de un polinomio no nulo con coeficientes en $\mathbb{Q}$, como en [[Elementos algebraicos y polinomio mínimo]]. Un polinomio es **mónico** si su coeficiente principal es $1$. Por el **criterio de las raíces**, de [[Polinomios irreducibles]], si $\frac{p}{q}$, con $\mathrm{mcd}(p,q)=1$, es raíz de $a_nx^n+\cdots+a_0 \in \mathbb{Z}[x]$, entonces $p \mid a_0$ y $q \mid a_n$.
 

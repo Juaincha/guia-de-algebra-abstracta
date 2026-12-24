@@ -3,7 +3,7 @@ description: "El lema de Schur, que dice que los homomorfismos entre representac
 ---
 El lema de Schur es una observación corta con consecuencias largas: casi todo lo que sigue en la sección, incluidas las relaciones de ortogonalidad de los caracteres, se apoya en él. En todo el artículo, $G$ es un grupo finito y las representaciones son sobre $\mathbb{C}$, como en [[Definición de representación]].
 
-## Lo que se usa
+## Repaso
 
 Un **homomorfismo de representaciones** de $\rho: G \to GL(V)$ en $\sigma: G \to GL(W)$ es una función lineal $T: V \to W$ con $T\rho(g)=\sigma(g)T$ para todo $g$. Una representación es **irreducible** si no es $\{0\}$ y sus únicos subespacios invariantes son $\{0\}$ y ella misma, como en [[Subrepresentaciones y teorema de Maschke]]. También usamos que toda matriz cuadrada compleja tiene un valor propio: su polinomio característico $\det(xI-A)$ tiene grado $n \geq 1$, y por el **teorema fundamental del álgebra**, del que se habla en [[Cuerpo de descomposición]], tiene una raíz $\lambda$, para la cual $A-\lambda I$ no es invertible.
 

@@ -1,7 +1,7 @@
 ---
 description: "El cuerpo de descomposición de un polinomio, que se obtiene agregando todas sus raíces, su grado, los ejemplos de x²-2, x³-2 y x^p-1, y por qué un polinomio irreducible no tiene raíces repetidas."
 ---
-En [[Automorfismos de cuerpos]] vimos que $\mathbb{Q}(\sqrt[3]{2})$ no tiene automorfismos además de la identidad, porque le faltan las otras dos raíces de $x^3-2$. La solución es trabajar con el cuerpo que contiene a todas las raíces del polinomio. Como en toda la sección, los cuerpos son subcuerpos de $\mathbb{C}$.
+En [[Automorfismos de cuerpos]] vimos que $\mathbb{Q}(\sqrt[3]{2})$ no tiene automorfismos además de la identidad, porque le faltan las otras dos raíces de $x^3-2$. La solución es trabajar con el cuerpo que contiene a todas las raíces del polinomio. Los cuerpos son subcuerpos de $\mathbb{C}$.
 
 ## Definición
 
