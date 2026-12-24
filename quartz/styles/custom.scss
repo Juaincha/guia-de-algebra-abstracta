@@ -637,21 +637,23 @@ td.valor-f {
 //
 //  quartz.ts (Recomendaciones) marca la cursiva que empieza con
 //  "Recomendación:" junto al titulo de una parte o a un articulo de un
-//  indice. Se ve como una nota al margen: mas pequena, sin negrita y en
-//  gris, y los enlaces conservan su color.
+//  indice. Se ve como una nota al margen: del tamano del texto de las
+//  listas (1rem, aunque este dentro de un titulo), sin negrita, en gris
+//  y separada del titulo; los enlaces conservan su color.
 // ═══════════════════════════════════════════════════════════════════
 
 em.recomendacion {
-  font-size: 0.6em;
+  font-size: 1rem;
   font-weight: 400;
   color: var(--gray);
-  margin-left: 0.5em;
+  margin-left: 1.5em;
   white-space: normal;
 }
 
 li > em.recomendacion,
 p > em.recomendacion {
-  font-size: 0.85em;
+  font-size: inherit;
+  margin-left: 0.75em;
 }
 
 em.recomendacion a {
