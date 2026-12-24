@@ -1,6 +1,6 @@
 ---
 title: Guía de Álgebra Abstracta
-description: Una guía de álgebra abstracta en español para matemáticos autodidactas, desde lógica y relaciones hasta teoría de grupos, de anillos, de cuerpos, de Galois, de módulos, de representaciones, álgebra conmutativa y categorías.
+description: Una guía de álgebra abstracta en español para matemáticos autodidactas, ordenada en tres niveles, desde los fundamentos de lógica y relaciones hasta temas avanzados como teoría de Galois, módulos, representaciones y categorías.
 aliases:
   - Guía de Álgebra Abstracta
 ---
@@ -12,44 +12,29 @@ aliases:
 
 ## Por dónde empezar
 
-Las secciones están pensadas para leerse en orden, aunque cada artículo se sostiene por su cuenta si prefieres ir directo a un tema.
+La guía está ordenada en tres niveles. Cada nivel usa lo que viene antes, así que lo natural es leerlos en orden, aunque cada artículo se sostiene por su cuenta si prefieres ir directo a un tema.
 
-### 1. [[Lógica proposicional/index|Lógica proposicional]]
+## Fundamentos
 
-El lenguaje de las demostraciones: los conectivos y sus tablas de verdad, los axiomas de la lógica, los cuantificadores y los métodos de demostración, como la contradicción o la inducción. Termina con las álgebras de Boole, que muestran que la lógica y la teoría de conjuntos siguen las mismas leyes.
+Lo que se necesita antes de empezar con el álgebra abstracta: el lenguaje de las demostraciones y las relaciones entre conjuntos.
 
-### 2. [[Relaciones/index|Relaciones]]
+- **[[Lógica proposicional/index|Lógica proposicional]]:** los conectivos y sus tablas de verdad, los cuantificadores, los métodos de demostración y las álgebras de Boole.
+- **[[Relaciones/index|Relaciones]]:** las relaciones de equivalencia, de orden y de tolerancia, y las particiones, que reaparecen una y otra vez en el resto de la guía.
 
-Qué es una relación, cómo se representa en diagramas y qué tipos existen. Es la base sobre la que se construye casi todo lo que viene después: las relaciones de equivalencia y las particiones reaparecen una y otra vez en teoría de grupos.
+## Álgebra abstracta
 
-### 3. [[Teoría de Grupos/index|Teoría de Grupos]]
+El núcleo de un primer curso: las tres estructuras básicas y la teoría que las une.
 
-De las simetrías de un triángulo equilátero y del cubo de Rubik a la definición axiomática de grupo, junto con los primeros teoremas que se desprenden de ella, los grupos más importantes, el orden de sus elementos, sus tablas de Cayley, los subgrupos, el teorema de Lagrange, los isomorfismos, los grupos cociente, el grupo alternante, las acciones de grupo, los teoremas de Sylow y la clasificación de los grupos simples, de los abelianos finitos y de los de orden pequeño.
+- **[[Teoría de Grupos/index|Teoría de Grupos]]:** de las simetrías del triángulo y del cubo de Rubik a los subgrupos, el teorema de Lagrange, los grupos cociente, las acciones de grupo y los teoremas de Sylow.
+- **[[Teoría de Anillos/index|Teoría de Anillos]]:** los ideales, los anillos cociente, los ideales primos y maximales, los polinomios y la factorización única.
+- **[[Teoría de Cuerpos/index|Teoría de Cuerpos]]:** las extensiones y su grado, la ley de la torre, las construcciones con regla y compás y los cuerpos finitos.
+- **[[Teoría de Galois/index|Teoría de Galois]]:** el teorema fundamental, que une grupos y cuerpos, y la demostración de que no hay una fórmula con raíces para las ecuaciones de grado $5$.
 
-### 4. [[Teoría de Anillos/index|Teoría de Anillos]]
+## Álgebra abstracta avanzada
 
-Las estructuras con suma y multiplicación, como los enteros, los enteros módulo $n$ y los polinomios. Parte de la definición de anillo y de cuerpo, sigue con los ideales, los anillos cociente y los homomorfismos, distingue los ideales primos de los maximales, sigue con la división de polinomios y el teorema chino del resto, y termina con la factorización única, que explica por qué los enteros, los polinomios y los enteros de Gauss se descomponen en primos de una sola manera.
+Temas que usan el nivel anterior como base y llevan a la matemática de investigación.
 
-### 5. [[Teoría de Cuerpos/index|Teoría de Cuerpos]]
-
-Los conjuntos donde se puede sumar, restar, multiplicar y dividir, estudiados desde su definición. Mira cada cuerpo como un espacio vectorial sobre otro más pequeño, mide su grado y lo multiplica con la ley de la torre. Con eso demuestra que es imposible duplicar el cubo o trisecar un ángulo de $60°$ con regla y compás, y termina con los cuerpos finitos.
-
-### 6. [[Teoría de Galois/index|Teoría de Galois]]
-
-Las simetrías de las raíces de un polinomio. Asocia a cada polinomio un grupo, demuestra el teorema fundamental que pone en correspondencia sus subgrupos con los cuerpos intermedios, y lo usa para demostrar que no hay una fórmula con raíces para las ecuaciones de grado $5$.
-
-### 7. [[Teoría de Módulos/index|Teoría de Módulos]]
-
-Los espacios vectoriales con escalares en un anillo. Define los módulos, sus cocientes y homomorfismos, calcula con la forma normal de Smith y demuestra el teorema de estructura sobre un dominio euclidiano, que clasifica a la vez los grupos abelianos finitamente generados y las formas canónicas de las matrices, hasta la forma de Jordan.
-
-### 8. [[Teoría de Representaciones/index|Teoría de Representaciones]]
-
-Los grupos finitos escritos como grupos de matrices. Demuestra que toda representación se parte en piezas irreducibles, estudia sus caracteres con el lema de Schur y las relaciones de ortogonalidad, y arma las tablas de caracteres de $S_3$, $D_4$ y $Q_8$, que muestran que dos grupos distintos pueden tener la misma tabla.
-
-### 9. [[Álgebra Conmutativa/index|Álgebra Conmutativa]]
-
-Los polinomios en varias variables y las ecuaciones que definen. Estudia los anillos noetherianos, demuestra el teorema de la base de Hilbert y el teorema de los ceros de Hilbert, que pone en correspondencia los ideales radicales con los conjuntos de soluciones, y descompone esos conjuntos en piezas irreducibles.
-
-### 10. [[Teoría de Categorías/index|Teoría de Categorías]]
-
-El lenguaje común de toda la guía. Define las categorías, los funtores y las transformaciones naturales, y usa propiedades universales para explicar por qué los productos, las sumas directas y los objetos libres de las secciones anteriores son casos de una misma idea.
+- **[[Teoría de Módulos/index|Teoría de Módulos]]:** la forma normal de Smith y el teorema de estructura, con los grupos abelianos finitamente generados y la forma de Jordan.
+- **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres y sus tablas de caracteres.
+- **[[Álgebra Conmutativa/index|Álgebra Conmutativa]]:** los anillos noetherianos y los dos teoremas de Hilbert, que unen los ideales de polinomios con la geometría.
+- **[[Teoría de Categorías/index|Teoría de Categorías]]:** el lenguaje común de toda la guía, con funtores, propiedades universales y adjunciones.
