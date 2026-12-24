@@ -15,6 +15,7 @@ Las relaciones se pueden representar en diagramas:
 
 Si la relación es $\sim$, la flecha de $a$ hacia $b$ indica $a \sim b$. En este caso, la relación es el conjunto de pares $\{(a,a),(a,b),(a,c),(b,a),(b,d),(c,b),(d,c),(d,d)\}$, es decir, $a \sim a$, $a \sim b$, $a \sim c$, $b \sim a$, $b \sim d$, $c \sim b$, $d \sim c$ y $d \sim d$. Notemos que una relación no tiene por qué ir en ambos sentidos: en el diagrama, $b \sim d$ pero no $d \sim b$. Existen distintos tipos de relaciones, como las relaciones de equivalencia, relaciones de orden y relaciones de tolerancia.
 
+- [[Conjuntos]]
 - [[Relaciones de equivalencia]]
 - [[Particiones]]
 - [[Relaciones de orden]]

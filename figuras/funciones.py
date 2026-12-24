@@ -68,6 +68,39 @@ def diagonales():
     guardar(fig, "relaciones-diagonales.svg")
 
 
+def venn():
+    import numpy as np
+    from matplotlib.patches import Rectangle
+    fig, ax = lienzo(11.0, 3.4)
+    xs = np.linspace(0, 1, 1)
+    titulos = [r"$A \cup B$", r"$A \cap B$", r"$A \setminus B$", r"$A^c$"]
+    for k, t in enumerate(titulos):
+        x0 = 0.3 + 2.7 * k
+        caja = (x0, 0.75, 2.3, 2.3)
+        ca, cb, r = (x0 + 0.85, 1.9), (x0 + 1.45, 1.9), 0.62
+        # pintar con una grilla de puntos finos
+        gx, gy = np.meshgrid(np.linspace(caja[0], caja[0] + caja[2], 400),
+                             np.linspace(caja[1], caja[1] + caja[3], 400))
+        enA = (gx - ca[0]) ** 2 + (gy - ca[1]) ** 2 <= r * r
+        enB = (gx - cb[0]) ** 2 + (gy - cb[1]) ** 2 <= r * r
+        mask = [enA | enB, enA & enB, enA & ~enB, ~enA][k]
+        ax.imshow(np.where(mask, 1.0, np.nan), extent=(caja[0], caja[0] + caja[2], caja[1],
+                  caja[1] + caja[3]), origin="lower", cmap="Oranges", vmin=0, vmax=2.2,
+                  alpha=0.9, zorder=1, interpolation="nearest")
+        ax.add_patch(Rectangle(caja[:2], caja[2], caja[3], fc="none", ec=GRIS, lw=1.2,
+                               zorder=2))
+        for cc, et, dx in [(ca, "$A$", -0.35), (cb, "$B$", 0.35)]:
+            ax.add_patch(Circle(cc, r, fc="none", ec=TINTA, lw=1.4, zorder=3))
+            ax.text(cc[0] + dx, cc[1] + 0.85, et, ha="center", va="center", fontsize=13,
+                    color=TINTA)
+        ax.text(x0 + 0.18, 0.95, "$X$", ha="center", va="center", fontsize=12, color=GRIS)
+        ax.text(x0 + 1.15, 0.3, t, ha="center", va="center", fontsize=15, color=TINTA)
+    ax.set_xlim(0, 11.0)
+    ax.set_ylim(0, 3.4)
+    guardar(fig, "relaciones-conjuntos-venn.svg")
+
+
 if __name__ == "__main__":
     funciones()
     diagonales()
+    venn()

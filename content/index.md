@@ -19,7 +19,7 @@ La guía está ordenada en tres niveles. Cada nivel usa lo que viene antes, así
 Lo que se necesita antes de empezar con el álgebra abstracta: el lenguaje de las demostraciones y las relaciones entre conjuntos.
 
 - **[[Lógica proposicional/index|Lógica proposicional]]:** los conectivos y sus tablas de verdad, los cuantificadores, los métodos de demostración y las álgebras de Boole.
-- **[[Relaciones/index|Relaciones]]:** las relaciones de equivalencia, de orden y de tolerancia, las particiones, las funciones, los conjuntos numerables y el lema de Zorn, que reaparecen una y otra vez en el resto de la guía.
+- **[[Relaciones/index|Relaciones]]:** los conjuntos, las relaciones de equivalencia, de orden y de tolerancia, las particiones, las funciones, los conjuntos numerables y el lema de Zorn, que reaparecen una y otra vez en el resto de la guía.
 
 ## Álgebra abstracta
 
@@ -35,8 +35,8 @@ El núcleo de un primer curso: las tres estructuras básicas y la teoría que la
 Temas que usan el nivel anterior como base y llevan a la matemática de investigación.
 
 - **[[Teoría de Módulos/index|Teoría de Módulos]]:** la forma normal de Smith y el teorema de estructura, con los grupos abelianos finitamente generados, la forma de Jordan, cómo calcularla y el teorema de Cayley-Hamilton.
-- **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres, sus tablas de caracteres, las representaciones del grupo simétrico, las representaciones inducidas, los caracteres de los grupos abelianos con la transformada de Fourier finita, las representaciones de los grupos diedrales y el producto tensorial.
+- **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres, sus tablas de caracteres, las representaciones del grupo simétrico, las tablas de $A_4$ y $A_5$, las representaciones inducidas, los caracteres de los grupos abelianos con la transformada de Fourier finita, las representaciones de los grupos diedrales y el producto tensorial.
 - **[[Álgebra Conmutativa/index|Álgebra Conmutativa]]:** los anillos noetherianos, los dos teoremas de Hilbert, que unen los ideales de polinomios con la geometría, la localización y las extensiones enteras.
-- **[[Teoría de Categorías/index|Teoría de Categorías]]:** el lenguaje común de toda la guía, con funtores, propiedades universales, adjunciones, el lema de Yoneda, los límites y las equivalencias de categorías.
+- **[[Teoría de Categorías/index|Teoría de Categorías]]:** el lenguaje común de toda la guía, con funtores, propiedades universales, objetos iniciales y terminales, monomorfismos y epimorfismos, adjunciones, el lema de Yoneda, los límites y las equivalencias de categorías.
 - **[[Álgebra Homológica/index|Álgebra Homológica]]:** las sucesiones exactas, cuándo se parten, los funtores Hom, los módulos proyectivos, el producto tensorial, los funtores Ext y Tor, los módulos inyectivos y la sucesión exacta larga de homología.
 - **[[Teoría Algebraica de Números/index|Teoría Algebraica de Números]]:** los enteros algebraicos, los cuerpos cuadráticos, la factorización de ideales que recupera la unicidad perdida en $\mathbb{Z}[\sqrt{-5}]$, la reciprocidad cuadrática, la ecuación de Pell, el número de clases y las raíces primitivas.

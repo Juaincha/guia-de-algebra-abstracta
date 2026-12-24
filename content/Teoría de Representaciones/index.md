@@ -21,9 +21,11 @@ Todos los grupos son finitos y todos los espacios vectoriales son de dimensión 
 - [[La representación regular]]
 - [[Tablas de caracteres]]
 
-### Parte 3: El grupo simétrico
+### Parte 3: Grupos simétricos y alternantes
 - [[La tabla de caracteres de S4]]
 - [[Diagramas de Young]]
+- [[La tabla de caracteres de A4]]
+- [[La tabla de caracteres de A5]]
 
 ### Parte 4: Inducción
 - [[Representaciones inducidas]]
