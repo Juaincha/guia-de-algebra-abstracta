@@ -124,10 +124,16 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Transformaciones naturales | ☑ | ☑ | Determinante, abelianizado y doble dual. |
 | Productos y coproductos | ☑ | ☑ | Propiedad universal y unicidad; mcd y mcm; suma directa; producto libre. |
 | Objetos libres y adjunciones | ☑ | — | Módulos libres, polinomios, grupos libres; lo libre es adjunto del olvido. |
+| Teoría Algebraica de Números (índice) | ⧗ | ⧗ | Sección nueva, en el nivel avanzado. |
+| Enteros algebraicos | ⧗ | — | Criterio del módulo; forman un anillo. |
+| Cuerpos cuadráticos | ⧗ | ⧗ | Norma, traza y anillo de enteros según $d$ módulo $4$. |
+| Unidades y factorización | ⧗ | — | Unidades imaginarias, Pell y $6$ en $\mathbb{Z}[\sqrt{-5}]$. |
+| Ideales y norma | ⧗ | — | Índice finito, norma de un principal con la forma de Smith, primos maximales. |
+| Factorización de ideales | ⧗ | — | $\langle 6 \rangle=P^2QQ'$, Dedekind y grupo de clases (enunciados). |
 
 ## Próximos pasos
 
-Las diez secciones están publicadas (las últimas, #30 a #34). Desde el 24 de diciembre la portada agrupa las secciones en tres niveles: Fundamentos (lógica y relaciones), Álgebra abstracta (grupos, anillos, cuerpos y Galois) y Álgebra abstracta avanzada (módulos, representaciones, álgebra conmutativa, categorías y lo que venga). Cada sección nueva se agrega al nivel que le corresponde, con una línea de descripción. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
+Las diez secciones están publicadas (las últimas, #30 a #34), y Teoría Algebraica de Números está en un pull request abierto. Desde el 24 de diciembre la portada agrupa las secciones en tres niveles: Fundamentos (lógica y relaciones), Álgebra abstracta (grupos, anillos, cuerpos y Galois) y Álgebra abstracta avanzada (módulos, representaciones, álgebra conmutativa, categorías y lo que venga). Cada sección nueva se agrega al nivel que le corresponde, con una línea de descripción. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
