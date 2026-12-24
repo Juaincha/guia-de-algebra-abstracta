@@ -118,10 +118,16 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Conjuntos algebraicos | ⧗ | ⧗ | $V$, $I$ y radicales. |
 | Teorema de los ceros de Hilbert | ⧗ | — | Forma débil por el argumento de dimensión numerable; forma fuerte con la variable extra. |
 | Componentes irreducibles | ⧗ | — | Irreducibles y primos; descomposición finita y única. |
+| Teoría de Categorías (índice) | ⧗ | ⧗ | Sección nueva. Ejemplos tomados de las secciones anteriores. |
+| Definición de categoría | ⧗ | — | Set, Grp, Ring, módulos, conjuntos ordenados y grupos como categorías; isomorfismos. |
+| Funtores | ⧗ | — | Olvido, unidades, $GL_n$, abelianizado, representaciones; contravariantes: dual y Galois. |
+| Transformaciones naturales | ⧗ | ⧗ | Determinante, abelianizado y doble dual. |
+| Productos y coproductos | ⧗ | ⧗ | Propiedad universal y unicidad; mcd y mcm; suma directa; producto libre. |
+| Objetos libres y adjunciones | ⧗ | — | Módulos libres, polinomios, grupos libres; lo libre es adjunto del olvido. |
 
 ## Próximos pasos
 
-Las secciones Teoría de Galois (#30), Teoría de Módulos (#31) y Teoría de Representaciones (#32) están publicadas, y la de Álgebra Conmutativa está en un pull request abierto. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
+Las secciones Teoría de Galois (#30), Teoría de Módulos (#31) y Teoría de Representaciones (#32) están publicadas, y las de Álgebra Conmutativa y Teoría de Categorías están en pull requests abiertos, la segunda sobre la primera. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
