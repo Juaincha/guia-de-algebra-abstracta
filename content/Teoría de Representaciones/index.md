@@ -27,3 +27,7 @@ Todos los grupos son finitos y todos los espacios vectoriales son de dimensión 
 
 ### Parte 4: Inducción
 - [[Representaciones inducidas]]
+
+### Parte 5: Grupos abelianos
+- [[El grupo dual]]
+- [[La transformada de Fourier finita]]

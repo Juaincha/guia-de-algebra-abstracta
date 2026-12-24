@@ -129,9 +129,67 @@ def ganchos():
     guardar(fig, "representaciones-ganchos.svg")
 
 
+def caracteres_z4():
+    from matplotlib.patches import Circle
+    fig, ax = lienzo(5.6, 4.95)
+    x0, y0, d, r = 1.6, 4.0, 1.1, 0.4
+    for k in range(4):
+        ax.text(x0 + k * d, y0 + 0.72, rf"${k}$", ha="center", va="center", fontsize=14,
+                color=TINTA)
+    colores = [GRIS, AZUL, VERDE, NARANJA]
+    for j in range(4):
+        y = y0 - j * d
+        ax.text(x0 - 0.85, y, rf"$\chi_{j}$", ha="center", va="center", fontsize=14,
+                color=TINTA)
+        for k in range(4):
+            c = (x0 + k * d, y)
+            ax.add_patch(Circle(c, r, fc="none", ec=GRIS, lw=1.0, zorder=1))
+            ang = math.pi / 2 * ((j * k) % 4)
+            fin = (c[0] + r * math.cos(ang), c[1] + r * math.sin(ang))
+            ax.add_patch(FancyArrowPatch(c, fin, arrowstyle="-|>", mutation_scale=11,
+                                         color=colores[j], lw=1.8, shrinkA=0, shrinkB=0,
+                                         zorder=3))
+    guardar(fig, "representaciones-caracteres-z4.svg")
+
+
+def ciclo_6():
+    from matplotlib.patches import Circle
+    fig, ax = lienzo(9.6, 3.9)
+    c, R = (2.0, 1.95), 1.3
+    pos = []
+    for k in range(6):
+        t = math.pi / 2 - 2 * math.pi * k / 6
+        pos.append((c[0] + R * math.cos(t), c[1] + R * math.sin(t)))
+    for k in range(6):
+        a, b = pos[k], pos[(k + 1) % 6]
+        ax.plot([a[0], b[0]], [a[1], b[1]], color=LINEA, lw=1.6, zorder=1)
+    for k, p in enumerate(pos):
+        ax.add_patch(Circle(p, 0.25, fc="#b5f0ef", ec="none", zorder=2))
+        ax.text(*p, rf"${k}$", ha="center", va="center", fontsize=13, color=TINTA, zorder=3)
+    # recta de valores propios
+    xa, xb, y = 4.6, 9.0, 1.65
+    u = (xb - xa) / 4.6
+    def X(v):
+        return xa + (v + 2.3) * u
+    ax.plot([X(-2.3), X(2.3)], [y, y], color=LINEA, lw=1.2)
+    for v in (-2, -1, 0, 1, 2):
+        ax.plot([X(v), X(v)], [y - 0.07, y + 0.07], color=LINEA, lw=1.2)
+        ax.text(X(v), y - 0.35, rf"${v}$", ha="center", va="center", fontsize=13, color=TINTA)
+    multiplicidad = {2: 1, 1: 2, -1: 2, -2: 1}
+    for v, m in multiplicidad.items():
+        for i in range(m):
+            ax.add_patch(Circle((X(v), y + 0.3 + 0.32 * i), 0.12, fc=NARANJA, ec="none",
+                                zorder=3))
+    ax.text(X(0), 3.25, r"$2\cos\frac{2\pi j}{6}$", ha="center", va="center", fontsize=15,
+            color=TINTA)
+    guardar(fig, "representaciones-ciclo-6.svg")
+
+
 if __name__ == "__main__":
     ganchos()
     triangulo()
     tabla_s3()
     tabla_s4()
     diagramas_young()
+    caracteres_z4()
+    ciclo_6()
