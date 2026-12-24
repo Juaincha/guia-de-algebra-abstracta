@@ -3,7 +3,7 @@ description: "Los ideales del anillo de enteros de un cuerpo cuadrático: son m�
 ---
 Para recuperar la factorización única, Dedekind propuso factorizar ideales en vez de elementos. Antes de hacerlo hay que entender cómo son los ideales de un anillo de enteros, y la herramienta principal es contar: cada ideal distinto de cero deja un cociente finito, y el tamaño de ese cociente, la norma del ideal, hace el papel que la norma de los elementos hacía en [[Unidades y factorización]]. En todo el artículo, $\mathcal{O}$ es el anillo de enteros de un cuerpo cuadrático $\mathbb{Q}(\sqrt{d})$, como en [[Cuerpos cuadráticos]].
 
-## Lo que se usa
+## Repaso
 
 - $\mathcal{O}=\mathbb{Z}+\mathbb{Z}\theta$, con $\theta=\sqrt{d}$ o $\theta=\frac{1+\sqrt{d}}{2}$ según $d$ módulo $4$, por el **anillo de enteros de un cuerpo cuadrático**. Así, $1,\theta$ es una base, y $\mathcal{O} \cong \mathbb{Z}^2$ como grupo abeliano.
 - Por el ejercicio sobre submódulos de [[Teorema de estructura de módulos]], todo subgrupo de $\mathbb{Z}^2$ es un $\mathbb{Z}$-módulo libre de rango a lo más $2$.
