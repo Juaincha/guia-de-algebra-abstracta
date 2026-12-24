@@ -35,6 +35,8 @@ Este es el resultado central de la sección. Dice que, sobre un dominio euclidia
 >>
 >> _El cociente._ La función $R^n \to R/\langle d_1 \rangle \oplus \cdots \oplus R/\langle d_s \rangle \oplus R^{n-s}$, que manda $(x_1,\dots,x_n)$ en $(x_1+\langle d_1 \rangle,\dots,x_s+\langle d_s \rangle,x_{s+1},\dots,x_n)$, es un homomorfismo sobreyectivo con núcleo $\langle d_1e_1,\dots,d_se_s \rangle$. Por el **primer teorema de isomorfía para módulos**, el cociente es isomorfo a esa suma directa. Por último, si algún $d_i$ es una unidad, $R/\langle d_i \rangle=\{0\}$ y se puede quitar, y como los $d_i$ se dividen sucesivamente, los que son unidades son los primeros. Llamando $r=n-s$, queda la forma del teorema.
 
+En palabras, la demostración hace dos cambios a la vez. Las operaciones de columnas, la matriz $Q$, cambian los generadores de $N$ por otros que generan lo mismo. Las operaciones de filas, la matriz $P$, cambian la base de $R^n$. Se sigue hasta que los generadores de $N$ son múltiplos de los vectores de la base, $d_1e_1,\dots,d_se_s$, y en esa situación el cociente se lee coordenada por coordenada, como en la figura de [[Submódulos y cocientes de módulos]].
+
 Se puede demostrar que $r$ y los $d_i$, salvo unidades, quedan determinados por $M$. El número $r$ es el **rango** de $M$, y los $d_i$ son sus **factores invariantes**.
 
 ## La parte libre y la torsión

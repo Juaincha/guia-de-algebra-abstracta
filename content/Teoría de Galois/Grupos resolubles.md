@@ -3,6 +3,8 @@ description: "Los grupos resolubles, que se construyen por pasos abelianos, los 
 ---
 Para saber cuándo una ecuación se resuelve con raíces, Galois necesitó una propiedad de grupos que hoy se llama ser resoluble. La idea es que un grupo resoluble se puede armar por pasos, donde cada paso es un grupo abeliano. Este artículo es de teoría de grupos pura, y usa [[Subgrupos normales y grupos cociente]] y los teoremas de isomorfía.
 
+¿Por qué pasos abelianos? Resolver una ecuación con radicales es ir agregando raíces una a la vez: primero $\sqrt{d}$, después $\sqrt[3]{\cdots}$, y así. En [[Resolubilidad por radicales]] veremos que agregar una sola raíz $\sqrt[n]{a}$ produce una extensión cuyo grupo de Galois es abeliano, de hecho cíclico. Por el [[Teorema fundamental de Galois]], una torre de cuerpos corresponde a una cadena de subgrupos, así que una fórmula con radicales da una cadena de subgrupos con pasos abelianos. La definición que sigue captura exactamente eso.
+
 ## Definición
 
 >[!definicion] Definición

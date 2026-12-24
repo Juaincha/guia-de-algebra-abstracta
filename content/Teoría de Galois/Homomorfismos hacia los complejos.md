@@ -12,6 +12,8 @@ Un homomorfismo de cuerpos respeta sumas, productos y el $1$, y por **los homomo
 
 Si $\tau: K \to \mathbb{C}$ es un homomorfismo y $f=\sum c_ix^i \in K[x]$, escribimos $f^\tau=\sum \tau(c_i)x^i$, el polinomio con los coeficientes transformados. Como $\tau$ respeta sumas y productos, $(fg)^\tau=f^\tau g^\tau$, y si $\varphi$ extiende a $\tau$, entonces $\varphi(f(\alpha))=f^\tau(\varphi(\alpha))$, con la misma cuenta de **un automorfismo manda raíces en raíces**.
 
+Por ejemplo, si $K=\mathbb{Q}(\sqrt{2})$, $\tau$ es la conjugación $a+b\sqrt{2} \mapsto a-b\sqrt{2}$ y $f=x^2-\sqrt{2}$, entonces $f^\tau=x^2+\sqrt{2}$. Las raíces de $f$ son $\pm\sqrt[4]{2}$ y las de $f^\tau$ son $\pm i\sqrt[4]{2}$: al cambiar los coeficientes, las raíces también cambian, y una extensión de $\tau$ tiene que mandar las primeras en las segundas.
+
 ## El caso de un solo elemento
 
 >[!general] Extensiones a K(α)
@@ -42,6 +44,12 @@ Si $\tau: K \to \mathbb{C}$ es un homomorfismo y $f=\sum c_ix^i \in K[x]$, escri
 >> Cada elemento de $\mathrm{Aut}(L/K)$ es un $K$-homomorfismo de $L$ en $\mathbb{C}$, y hay exactamente $[L:K]$ de ellos.
 
 La igualdad se da justo cuando todos los $K$-homomorfismos caen dentro de $L$. Esas son las extensiones de Galois, el tema de [[Extensiones de Galois]].
+
+La demostración cuenta como un árbol: primero se elige dónde va $\alpha$, y para cada elección, de cuántas formas se sigue. Para $L=\mathbb{Q}(\sqrt[3]{2},\omega)$ sobre $\mathbb{Q}$, con $\alpha=\sqrt[3]{2}$, hay $3$ formas de elegir la imagen de $\sqrt[3]{2}$, y para cada una, $2$ de elegir la de $\omega$, que es raíz de $x^2+x+1$:
+
+![[galois-arbol-homomorfismos.svg|Un árbol que parte de Q, se divide en tres ramas según la imagen de la raíz cúbica de 2, y cada rama se divide en dos según la imagen de omega, dando seis hojas|560]]
+
+*Los $3·2=6$ homomorfismos de $\mathbb{Q}(\sqrt[3]{2},\omega)$ en $\mathbb{C}$. Cada camino desde la raíz es uno de ellos, y la cuenta es la **ley de la torre**: $[L:\mathbb{Q}]=[L:\mathbb{Q}(\sqrt[3]{2})]·[\mathbb{Q}(\sqrt[3]{2}):\mathbb{Q}]$.*
 
 ## El ejemplo de Q(∛2)
 

@@ -43,6 +43,12 @@ Sea $N$ un submódulo de $M$. Como $(M,+)$ es abeliano, $N$ es un subgrupo norma
 
 Por ejemplo, con $M=R$ y $N=I$ un ideal, se obtiene el módulo $R/I$ de [[Definición de módulo]]; con $R=\mathbb{Z}$, $M=\mathbb{Z}$ y $N=n\mathbb{Z}$, se obtiene $\mathbb{Z}_n$. Con $M=\mathbb{Z}^2$ y $N=\langle (2,0),(0,3) \rangle$, las clases están determinadas por $(a \bmod 2, b \bmod 3)$, y $\mathbb{Z}^2/N$ es, como grupo, $\mathbb{Z}_2 \times \mathbb{Z}_3$.
 
+![[modulos-cociente-z2-z3.svg|La cuadrícula de puntos enteros del plano, dividida en rectángulos de 2 por 3 cuyos vértices son los puntos de N, en naranjo; los demás puntos tienen seis colores según su clase, y el rectángulo destacado contiene un punto de cada color|420]]
+
+*Los puntos naranjos forman $N=\langle (2,0),(0,3) \rangle$. Dos puntos están en la misma clase de $\mathbb{Z}^2/N$ cuando su diferencia está en $N$, es decir, cuando tienen el mismo color. Hay seis colores, y el rectángulo destacado tiene un representante de cada uno: el cociente tiene $6$ elementos.*
+
+La figura muestra la idea de un cociente: se declaran iguales a $0$ todos los elementos de $N$, y entonces el plano infinito se enrolla en una cantidad finita de clases.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

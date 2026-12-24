@@ -43,6 +43,8 @@ El núcleo $\ker \pi$ son las **relaciones** entre los generadores: las listas $
 
 Sobre un cuerpo, todas las bases de un espacio tienen el mismo tamaño, por la **invariancia de la dimensión** de [[Espacios vectoriales sobre un cuerpo]]. Sobre un dominio euclidiano también, y la demostración reduce el problema a un cuerpo.
 
+La idea se ve bien con $R=\mathbb{Z}$. Si $\mathbb{Z}^n \cong \mathbb{Z}^m$, no podemos contar elementos, porque ambos son infinitos. Pero podemos mirar los vectores módulo $2$: en $\mathbb{Z}^n$, dos vectores son equivalentes si su diferencia tiene todas las coordenadas pares, y hay exactamente $2^n$ clases, una por cada patrón de coordenadas pares e impares. Un isomorfismo respeta esa equivalencia, así que $2^n=2^m$ y $n=m$. La demostración que sigue hace lo mismo con un irreducible $p$ cualquiera, y en lugar de contar clases mide la dimensión de un espacio vectorial sobre $R/\langle p \rangle$.
+
 >[!general] Invariancia del rango
 >>[!teorema] Teorema
 >> Sea $R$ un dominio euclidiano. Si $R^n \cong R^m$, entonces $n=m$.

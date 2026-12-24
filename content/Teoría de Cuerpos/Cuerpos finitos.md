@@ -49,6 +49,8 @@ y entonces $g^5=2g=2+2i$, $g^6=2g^2=i$, $g^7=2g^3=2+i$ y $g^8=2·2=1$. Las ocho 
 
 *Multiplicar por $1+i$ recorre los ocho elementos distintos de $0$ de $\mathbb{F}_9$ antes de volver al $1$.*
 
+La idea de la demostración se ve en un caso pequeño. Un grupo abeliano de orden $4$ es $\mathbb{Z}_4$ o $\mathbb{Z}_2 \times \mathbb{Z}_2$. En $\mathbb{Z}_2 \times \mathbb{Z}_2$ los cuatro elementos cumplen $2a=0$; escrito con producto, serían cuatro elementos con $a^2=1$. Pero en un cuerpo, $a^2=1$ significa que $a$ es raíz de $x^2-1$, que tiene a lo más dos raíces, $1$ y $-1$. Así que el grupo multiplicativo de $\mathbb{F}_5$ no puede ser $\mathbb{Z}_2 \times \mathbb{Z}_2$, y tiene que ser cíclico. La demostración general hace lo mismo con cada primo: un polinomio no tiene más raíces que su grado, y eso impide que el grupo se parta en dos copias del mismo primo.
+
 >[!general] El grupo multiplicativo de un cuerpo finito es cíclico
 >>[!teorema] Teorema
 >> Si $K$ es un cuerpo finito, el grupo $(K \setminus \{0\},·)$ es cíclico.

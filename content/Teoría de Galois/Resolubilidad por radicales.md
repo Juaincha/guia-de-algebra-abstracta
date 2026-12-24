@@ -30,6 +30,11 @@ Sea $\zeta_n=e^{2\pi i/n}$. Las raíces de $x^n-1$ son las potencias $\zeta_n^k$
 
 ## El teorema de Galois
 
+La idea de la demostración es simple: cada radical agregado es un paso abeliano, por los dos teoremas anteriores, y por el [[Teorema fundamental de Galois]] los pasos abelianos de cuerpos se convierten en pasos abelianos de grupos. Pero hay dos obstáculos, y la demostración se dedica a esquivarlos.
+
+1. **Faltan raíces de la unidad.** El paso $\mathbb{Q} \subseteq \mathbb{Q}(\sqrt[3]{2})$ no es de Galois, porque le faltan las raíces $\sqrt[3]{2}\,\omega$ y $\sqrt[3]{2}\,\omega^2$. Se arregla agregando primero las raíces de la unidad que se van a necesitar: así cada radical posterior es un paso del segundo tipo.
+2. **La torre no es de Galois sobre $K$.** El teorema fundamental pide trabajar dentro de una extensión de Galois de $K$. Se arregla agregando, junto con cada radical $a_i$, todas sus imágenes $\sigma(a_i)$ por los automorfismos, que también son radicales.
+
 >[!general] Teorema de Galois sobre la resolubilidad
 >>[!teorema] Teorema
 >> Si $f \in K[x]$ es resoluble por radicales, entonces el grupo de Galois de $f$ sobre $K$ es resoluble.

@@ -30,7 +30,13 @@ Son exactamente los axiomas de [[Espacios vectoriales sobre un cuerpo]], con $R$
 
 **Cocientes de $R$.** Si $I$ es un ideal, el grupo cociente $R/I$, formado por las clases $a+I$, es un $R$-módulo con $r(a+I)=ra+I$. Está bien definido: si $a+I=a'+I$, entonces $a-a' \in I$, y $ra-ra'=r(a-a') \in I$. Por ejemplo, $\mathbb{Z}_n=\mathbb{Z}/n\mathbb{Z}$ es un $\mathbb{Z}$-módulo, que es simplemente el grupo $\mathbb{Z}_n$.
 
-**Un espacio vectorial con un operador.** Sea $V$ un espacio vectorial sobre $K$ y sea $T: V \to V$ una función lineal. Definiendo $f·v=f(T)(v)$ para $f \in K[x]$, es decir, $(c_0+c_1x+\cdots+c_kx^k)·v=c_0v+c_1T(v)+\cdots+c_kT^k(v)$, el espacio $V$ se vuelve un $K[x]$-módulo. La variable $x$ actúa como $T$. Este ejemplo es el que conecta los módulos con las matrices, en [[Matrices y formas canónicas]].
+**Un espacio vectorial con un operador.** Sea $V$ un espacio vectorial sobre $K$ y sea $T: V \to V$ una función lineal. Definiendo $f·v=f(T)(v)$ para $f \in K[x]$, es decir, $(c_0+c_1x+\cdots+c_kx^k)·v=c_0v+c_1T(v)+\cdots+c_kT^k(v)$, el espacio $V$ se vuelve un $K[x]$-módulo. La variable $x$ actúa como $T$. Por ejemplo, con $V=\mathbb{R}^2$ y $T(a,b)=(2a,3b)$, se tiene $x·(1,1)=T(1,1)=(2,3)$ y
+
+$$
+(x^2-1)·(1,1)=T^2(1,1)-(1,1)=(4,9)-(1,1)=(3,8).
+$$
+
+Es raro a primera vista que un polinomio multiplique a un vector, pero no es más que una forma compacta de escribir combinaciones de $v$, $T(v)$, $T^2(v)$, etc. Este ejemplo es el que conecta los módulos con las matrices, en [[Matrices y formas canónicas]].
 
 ## Lo que cambia respecto de los espacios vectoriales
 

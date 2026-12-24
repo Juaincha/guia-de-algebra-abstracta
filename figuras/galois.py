@@ -124,8 +124,35 @@ def quintica():
     guardar(fig, "galois-quintica.svg")
 
 
+def arbol_homomorfismos():
+    fig, ax = lienzo(8.2, 4.8)
+    caja = dict(boxstyle="round,pad=0.35", fc="white", ec=LINEA, lw=1.1)
+    x0, x1, x2 = 0.75, 3.35, 6.55
+    raiz = (x0, 2.4)
+    ax.text(*raiz, r"$\mathbb{Q}$", ha="center", va="center", fontsize=15, color=TINTA,
+            bbox=caja)
+    imagenes = [r"$\sqrt[3]{2}$", r"$\sqrt[3]{2}\,\omega$", r"$\sqrt[3]{2}\,\omega^2$"]
+    ys1 = [3.95, 2.4, 0.85]
+    hojas = 0
+    for img, y1 in zip(imagenes, ys1):
+        ax.plot([raiz[0] + 0.3, x1 - 0.72], [raiz[1], y1], color=AZUL, lw=1.3)
+        ax.text(x1, y1, r"$\sqrt[3]{2}\mapsto$" + img, ha="center", va="center",
+                fontsize=12, color=AZUL, bbox=caja)
+        for k, w in enumerate([r"$\omega$", r"$\omega^2$"]):
+            y2 = y1 + (0.38 if k == 0 else -0.38)
+            ax.plot([x1 + 0.72, x2 - 0.55], [y1, y2], color=NARANJA, lw=1.3)
+            ax.text(x2, y2, r"$\omega\mapsto$" + w, ha="center", va="center",
+                    fontsize=12, color=NARANJA)
+            hojas += 1
+    ax.text(x1, 4.6, "3 opciones", ha="center", va="center", fontsize=11, color=GRIS)
+    ax.text(x2, 4.6, "2 opciones para cada una", ha="center", va="center", fontsize=11,
+            color=GRIS)
+    guardar(fig, "galois-arbol-homomorfismos.svg")
+
+
 if __name__ == "__main__":
     raices_x3_menos_2()
     correspondencia_klein()
     correspondencia_s3()
     quintica()
+    arbol_homomorfismos()

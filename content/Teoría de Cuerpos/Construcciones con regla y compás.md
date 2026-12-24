@@ -76,7 +76,13 @@ El ángulo de $60°$ se puede construir: las circunferencias de radio $1$ centra
 >> El número $\cos 20°$ no es construible. En particular, el ángulo de $60°$ no se puede trisecar con regla y compás.
 >
 >>[!demostracion] Demostración
->> Por la fórmula del triple de un ángulo, $\cos 3\theta=4\cos^3\theta-3\cos\theta$, que sale de escribir $\cos 3\theta=\cos(2\theta+\theta)$. Con $\theta=20°$ y $c=\cos 20°$, como $\cos 60°=\frac{1}{2}$, se tiene $4c^3-3c=\frac{1}{2}$, y con $y=2c$:
+>> Primero, la fórmula del triple de un ángulo. Con $c=\cos\theta$ y $s=\sin\theta$, por las fórmulas de la suma y del ángulo doble,
+>>
+>> $$
+>> \cos 3\theta=\cos 2\theta\cos\theta-\sin 2\theta\sin\theta=(2c^2-1)c-2s^2c=(2c^2-1)c-2(1-c^2)c=4c^3-3c.
+>> $$
+>>
+>> Con $\theta=20°$ y $c=\cos 20°$, como $\cos 60°=\frac{1}{2}$, se tiene $4c^3-3c=\frac{1}{2}$, y con $y=2c$:
 >>
 >> $$
 >> y^3-3y-1=0.
