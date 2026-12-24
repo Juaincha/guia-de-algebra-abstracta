@@ -27,8 +27,8 @@ El núcleo de un primer curso: las tres estructuras básicas y la teoría que la
 
 - **[[Teoría de Grupos/index|Teoría de Grupos]]:** de las simetrías del triángulo y del cubo de Rubik a los subgrupos, el teorema de Lagrange, los grupos cociente, las acciones de grupo, los teoremas de Sylow, los productos semidirectos, el teorema de Jordan-Hölder y las presentaciones con generadores y relaciones.
 - **[[Teoría de Anillos/index|Teoría de Anillos]]:** los ideales, los anillos cociente, los ideales primos y maximales, los polinomios, la factorización única y los anillos no conmutativos, como las matrices y los cuaterniones.
-- **[[Teoría de Cuerpos/index|Teoría de Cuerpos]]:** las extensiones y su grado, la ley de la torre, las construcciones con regla y compás y los cuerpos finitos.
-- **[[Teoría de Galois/index|Teoría de Galois]]:** el teorema fundamental, que une grupos y cuerpos, la demostración de que no hay una fórmula con raíces para las ecuaciones de grado $5$, y qué polígonos regulares se pueden construir con regla y compás.
+- **[[Teoría de Cuerpos/index|Teoría de Cuerpos]]:** las extensiones y su grado, la ley de la torre, las construcciones con regla y compás, y los cuerpos finitos: cuántos hay, cómo se construyen y sus polinomios irreducibles.
+- **[[Teoría de Galois/index|Teoría de Galois]]:** el teorema fundamental, que une grupos y cuerpos, la demostración de que no hay una fórmula con raíces para las ecuaciones de grado $5$, qué polígonos regulares se pueden construir con regla y compás, y el grupo de Galois de un cuerpo finito.
 
 ## Álgebra abstracta avanzada
 

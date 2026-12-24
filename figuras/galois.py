@@ -178,6 +178,34 @@ def ciclotomico_5():
     guardar(fig, "galois-ciclotomico-5.svg")
 
 
+def frobenius_12():
+    fig, ax = lienzo(10.2, 5.6)
+    y = [0.8, 2.0, 3.2, 4.4]
+    cx1, cx2, s = 2.7, 7.6, 1.05
+    campos = {
+        1: (cx1, y[0], r"$\mathbb{F}_{p}$", 0),
+        2: (cx1 - s, y[1], r"$\mathbb{F}_{p^2}$", 1),
+        3: (cx1 + s, y[1], r"$\mathbb{F}_{p^3}$", 1),
+        4: (cx1 - s, y[2], r"$\mathbb{F}_{p^4}$", 2),
+        6: (cx1 + s, y[2], r"$\mathbb{F}_{p^6}$", 2),
+        12: (cx1, y[3], r"$\mathbb{F}_{p^{12}}$", 3),
+    }
+    aristas = [(1, 2), (1, 3), (2, 4), (2, 6), (3, 6), (4, 12), (6, 12)]
+    diagrama(ax, campos, aristas, 1.05)
+    grupos = {
+        1: (cx2, y[0], r"$\langle F \rangle$", 0),
+        2: (cx2 - s, y[1], r"$\langle F^2 \rangle$", 1),
+        3: (cx2 + s, y[1], r"$\langle F^3 \rangle$", 1),
+        4: (cx2 - s, y[2], r"$\langle F^4 \rangle$", 2),
+        6: (cx2 + s, y[2], r"$\langle F^6 \rangle$", 2),
+        12: (cx2, y[3], r"$\{\mathrm{id}\}$", 3),
+    }
+    diagrama(ax, grupos, aristas, 1.05)
+    titulo(ax, cx1, 5.1, "cuerpos")
+    titulo(ax, cx2, 5.1, "subgrupos")
+    guardar(fig, "galois-frobenius-12.svg")
+
+
 if __name__ == "__main__":
     ciclotomico_5()
     raices_x3_menos_2()
@@ -185,3 +213,4 @@ if __name__ == "__main__":
     correspondencia_s3()
     quintica()
     arbol_homomorfismos()
+    frobenius_12()

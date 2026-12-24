@@ -22,4 +22,8 @@ Un cuerpo es un conjunto donde se puede sumar, restar, multiplicar y dividir por
 
 ### Parte 3: Aplicaciones
 - [[Construcciones con regla y compás]]
+
+### Parte 4: Cuerpos finitos
 - [[Cuerpos finitos]]
+- [[Existencia y unicidad de los cuerpos finitos]]
+- [[Polinomios irreducibles sobre cuerpos finitos]]
