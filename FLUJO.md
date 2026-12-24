@@ -85,20 +85,29 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Ley de la torre | ☑ | ☑ | $\mathbb{Q}(\sqrt{2},\sqrt{3})$ de grado $4$. |
 | Construcciones con regla y compás | ☑ | ☑ | Duplicar el cubo y trisecar $60°$, imposibles. |
 | Cuerpos finitos | ☑ | ☑ | Tamaño $p^n$, $\mathbb{F}_8$, $\mathbb{F}_9$ y grupo multiplicativo cíclico. |
-| Teoría de Galois (índice) | ⧗ | ⧗ | Sección nueva. Todos los cuerpos son subcuerpos de $\mathbb{C}$. |
-| Automorfismos de cuerpos | ⧗ | — | |
-| Cuerpo de descomposición | ⧗ | ⧗ | Incluye que los irreducibles no tienen raíces repetidas. |
-| Homomorfismos hacia los complejos | ⧗ | — | Hay exactamente $[L:K]$ homomorfismos en $\mathbb{C}$. |
-| Teorema del elemento primitivo | ⧗ | — | |
-| Extensiones de Galois | ⧗ | — | Caracterización y teorema de Artin. |
-| Teorema fundamental de Galois | ⧗ | ⧗ | Con $\mathbb{Q}(\sqrt{2},\sqrt{3})$ y el grupo de Klein. |
-| El grupo de Galois de x³-2 | ⧗ | ⧗ | $S_3$ y sus seis cuerpos intermedios. |
-| Grupos resolubles | ⧗ | — | $S_n$ no es resoluble para $n \geq 5$. |
-| Resolubilidad por radicales | ⧗ | ⧗ | Teorema de Galois (una dirección) y $x^5-6x+3$ con grupo $S_5$. |
+| Teoría de Galois (índice) | ☑ | ☑ | Sección nueva (#30). Todos los cuerpos son subcuerpos de $\mathbb{C}$. |
+| Automorfismos de cuerpos | ☑ | — | |
+| Cuerpo de descomposición | ☑ | ☑ | Incluye que los irreducibles no tienen raíces repetidas. |
+| Homomorfismos hacia los complejos | ☑ | — | Hay exactamente $[L:K]$ homomorfismos en $\mathbb{C}$. |
+| Teorema del elemento primitivo | ☑ | — | |
+| Extensiones de Galois | ☑ | — | Caracterización y teorema de Artin. |
+| Teorema fundamental de Galois | ☑ | ☑ | Con $\mathbb{Q}(\sqrt{2},\sqrt{3})$ y el grupo de Klein. |
+| El grupo de Galois de x³-2 | ☑ | ☑ | $S_3$ y sus seis cuerpos intermedios. |
+| Grupos resolubles | ☑ | — | $S_n$ no es resoluble para $n \geq 5$. |
+| Resolubilidad por radicales | ☑ | ☑ | Teorema de Galois (una dirección) y $x^5-6x+3$ con grupo $S_5$. |
+| Teoría de Módulos (índice) | ⧗ | ⧗ | Sección nueva. Se sostiene sola; todos los anillos son conmutativos. |
+| Definición de módulo | ⧗ | — | Espacios vectoriales, grupos abelianos, ideales y el $K[x]$-módulo de un operador; torsión. |
+| Submódulos y cocientes de módulos | ⧗ | — | Criterio del submódulo, generadores y $\mathbb{Q}$ no finitamente generado. |
+| Homomorfismos de módulos | ⧗ | — | Primer teorema de isomorfía y módulos cíclicos como cocientes de $R$. |
+| Sumas directas y módulos libres | ⧗ | — | Bases, presentación de un módulo y la invariancia del rango. |
+| Forma normal de Smith | ⧗ | — | Operaciones elementales y diagonal $d_1 \mid d_2 \mid \cdots$ sobre un dominio euclidiano. |
+| Teorema de estructura de módulos | ⧗ | ⧗ | $R^r \oplus R/\langle d_1 \rangle \oplus \cdots$, con la red de $\mathbb{Z}^2/N \cong \mathbb{Z}_5$. |
+| Grupos abelianos finitamente generados | ⧗ | — | Factores invariantes, divisores elementales y un cálculo con Smith. |
+| Matrices y formas canónicas | ⧗ | — | Forma canónica racional y forma de Jordan. |
 
 ## Próximos pasos
 
-La sección Teoría de Galois está en un pull request abierto. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
+La sección Teoría de Galois está publicada (#30) y la de Teoría de Módulos está en un pull request abierto. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
