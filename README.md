@@ -17,9 +17,12 @@ La guía está ordenada en tres niveles:
 - `traduccion/`: la tabla de páginas español ↔ inglés, el glosario de teoremas, las reglas de traducción y su revisión automática.
 - `figuras/`: los scripts de Python que generan las figuras, con un estilo común en `figuras/estilo.py`.
 - `scripts/`: la revisión automática del contenido (enlaces, figuras, fórmulas) y el build de los dos idiomas.
-- `FLUJO.md`: cómo llega un cambio al sitio y el estado de cada artículo.
 - `quartz.config.yaml` y `quartz.ts`: la configuración del sitio y sus ajustes propios.
 - `quartz/`: el generador del sitio.
+
+## Versión en inglés
+
+Cada artículo de `content/` tiene su par en `content-en/`, según `traduccion/paginas.tsv`. Al cambiar un artículo en español se cambia también su par en inglés, con las reglas de `traduccion/GUIA.md`. Las figuras no llevan palabras, para que sirvan en los dos idiomas: lo que haya que explicar va en el pie de imagen y en el texto alternativo.
 
 ## Construir el sitio en el computador
 

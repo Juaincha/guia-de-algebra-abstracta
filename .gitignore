@@ -17,6 +17,7 @@ quartz/cli/tui/dist/
 
 # Notas privadas que no se publican
 private/
+FLUJO.md
 
 # Configuración local de Claude Code (instrucciones y permisos de tu computador)
 .claude/
