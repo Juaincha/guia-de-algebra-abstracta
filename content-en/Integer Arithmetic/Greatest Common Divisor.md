@@ -59,6 +59,18 @@ The algorithm has a picture. For a rectangle with sides $a$ and $b$, we cut out 
 
 The last part gives another way of thinking about the greatest common divisor: not only is it the largest of the common divisors, but all the others divide it. That is the form that generalizes to other rings, in [[Euclidean Domains]].
 
+Bézout's identity answers a natural question: which numbers can be obtained by adding and subtracting copies of $a$ and $b$?
+
+>[!general] Combinations are the multiples of the gcd
+>>[!teorema] Theorem
+>> Let $a,b \in \mathbb{Z}$, not both $0$, and let $d=\gcd(a,b)$. An integer $c$ can be written as $c=ax+by$ with $x,y \in \mathbb{Z}$ if and only if $d \mid c$.
+>
+>>[!demostracion] Proof
+>> - _Direction $\Rightarrow$_: $d$ divides $a$ and $b$, so it divides $ax+by$, by the **rules of divisibility**.
+>> - _Direction $\Leftarrow$_: if $c=dk$, by **Bézout's identity** there are $x,y$ with $ax+by=d$, and multiplying by $k$, $a(xk)+b(yk)=dk=c$.
+
+For example, if only $6$-peso and $10$-peso coins existed, by paying and receiving change we could pay exactly the even amounts, because $\gcd(6,10)=2$: a payment with $x$ coins of $6$ and $y$ of $10$, counting the ones received as change with a negative sign, is $6x+10y=2(3x+5y)$, which is even, and any even amount can be reached, like $2=6·2+10·(-1)$: we pay two $6$-peso coins and receive one $10$-peso coin. By contrast, with $3$-peso and $5$-peso coins we can pay any whole amount, because they are coprime and $1=3·2+5·(-1)$. In particular, $a$ and $b$ are coprime if and only if $ax+by=1$ has a solution, which is how coprimality is used in almost every proof.
+
 **How to find $x$ and $y$.** We run the Euclidean algorithm backwards. In the example of $252$ and $198$, solving for each remainder:
 $$
 \begin{aligned}

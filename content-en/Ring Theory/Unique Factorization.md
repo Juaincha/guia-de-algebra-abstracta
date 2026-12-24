@@ -23,7 +23,7 @@ Uniqueness depends exactly on irreducibles being prime.
 >>[!demostracion] Proof
 >> By induction on $n$. Let $n=1$. If we had $m \geq 2$, we would have $p_1=q_1·(q_2 \cdots q_m)$ with $p_1$ irreducible, so $q_1$ or $q_2 \cdots q_m$ would be a unit. But neither is, because a product of non-units in a domain is not a unit: if $q_1·c=u$ with $u$ a unit, then $q_1·(cu^{-1})=1$ and $q_1$ would be a unit. So $m=1$ and $p_1=q_1$.
 >>
->> Let $n \geq 2$ and suppose the theorem holds for products of $n-1$ irreducibles. Since $p_n$ is irreducible, it is prime, and it divides $q_1 \cdots q_m$. Applying the definition of prime several times, $p_n$ divides some $q_j$. Reordering, suppose that $p_n \mid q_m$, that is, $q_m=p_n·u$. Since $q_m$ is irreducible and $p_n$ is not a unit, $u$ is a unit, so $p_n \approx q_m$. Then
+>> Let $n \geq 2$ and suppose the theorem holds for products of $n-1$ irreducibles. Since $p_n$ is irreducible, it is prime, and it divides $q_1 \cdots q_m$. Since $q_1 \cdots q_m=q_1·(q_2 \cdots q_m)$, and $p_n$ is prime, it divides $q_1$ or $q_2 \cdots q_m$. In the second case, we repeat the argument with $q_2·(q_3 \cdots q_m)$, and so on: after at most $m-1$ steps, $p_n$ divides some $q_j$. Reordering, suppose that $p_n \mid q_m$, that is, $q_m=p_n·u$. Since $q_m$ is irreducible and $p_n$ is not a unit, $u$ is a unit, so $p_n \approx q_m$. Then
 >>
 >> $$
 >> p_1 \cdots p_{n-1}·p_n=q_1 \cdots q_{m-1}·u·p_n,

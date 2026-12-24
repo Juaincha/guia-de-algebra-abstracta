@@ -19,7 +19,7 @@ Cantor's idea is that there are "more" real numbers than algebraic ones. A set i
 >> The interval $[0,1)$ is not countable.
 >
 >>[!demostracion] Proof
->> Suppose that $a_1,a_2,a_3,\dots$ is a list of all the numbers in $[0,1)$. We write each one in decimal, $a_n=0.d_{n1}d_{n2}d_{n3}\dots$, without infinite tails of nines. We build $b=0.b_1b_2b_3\dots$ with $b_n=5$ if $d_{nn} \neq 5$ and $b_n=4$ if $d_{nn}=5$. Then $b \in [0,1)$, and $b$ differs from each $a_n$ in the $n$-th decimal digit, so it is not in the list. This contradicts the list containing all the numbers.
+>> Suppose that $a_1,a_2,a_3,\dots$ is a list of all the numbers in $[0,1)$. We write each one in decimal, $a_n=0.d_{n1}d_{n2}d_{n3}\dots$, without infinite tails of nines. We build $b=0.b_1b_2b_3\dots$ with $b_n=5$ if $d_{nn} \neq 5$ and $b_n=4$ if $d_{nn}=5$. Then $b \in [0,1)$, and $b$ differs from each $a_n$ in the $n$-th decimal digit. That is enough for $b \neq a_n$, because a number in $[0,1)$ has only one decimal expansion without infinite tails of nines: two different expansions give the same number only in cases like $0.4999\ldots=0.5$, where one of them ends in nines. The expansion of $b$ only uses the digits $4$ and $5$, so it does not end in nines, and neither does that of $a_n$, by how we chose it. So $b$ is not in the list. This contradicts the list containing all the numbers.
 
 Putting the two theorems together: if all the numbers in $[0,1)$ were algebraic, they would be countable. So **transcendental real numbers exist**, and in fact they are the vast majority, in the sense that the algebraic numbers fit in a list and the reals do not. But the argument does not say which number is transcendental.
 
@@ -50,6 +50,8 @@ To build a transcendental number, Liouville used a property of algebraic numbers
 >>
 >> With $c=\min(1,\frac{1}{M})$: if $|\alpha-\frac{p}{q}| \leq 1$, we get $|\alpha-\frac{p}{q}| \geq \frac{1}{Mq^n} \geq \frac{c}{q^n}$, and if $|\alpha-\frac{p}{q}|>1$, then $|\alpha-\frac{p}{q}|>1 \geq \frac{c}{q^n}$.
 
+To understand what the theorem says, think of $\sqrt{2}$, of degree $2$. Its best approximations, such as $\frac{3}{2}$, $\frac{7}{5}$, $\frac{17}{12}$ and $\frac{41}{29}$, have errors $\left|\sqrt{2}-\frac{p}{q}\right|$ of approximately $\frac{0.34}{q^2}$, $\frac{0.36}{q^2}$, $\frac{0.35}{q^2}$ and $\frac{0.35}{q^2}$. The denominator grows and the error goes down, but always as a constant divided by $q^2$: it never drops below $\frac{c}{q^2}$ with $c=\frac{1}{4}$, as an exercise asks you to prove. The intuition behind the proof is that $f\left(\frac{p}{q}\right)$ is a fraction with denominator $q^n$ that is not $0$, so it cannot be smaller than $\frac{1}{q^n}$; and if $\frac{p}{q}$ were too close to the root $\alpha$, $f\left(\frac{p}{q}\right)$ would be too close to $f(\alpha)=0$. To construct a transcendental number, then, it is enough to have a number that can be approximated better than $\frac{c}{q^n}$, for every $n$.
+
 ## Liouville's number
 
 Liouville's number has a $1$ in the decimal positions $1!=1$, $2!=2$, $3!=6$, $4!=24$, and so on, and $0$ in all the others:
@@ -62,6 +64,8 @@ $$
 
 *The first decimal digits of $L$. The ones are at positions $1$, $2$, $6$, $24$, $120,\dots$, and the runs of zeros between them grow so fast that cutting the sum off at a one gives a fraction very close to $L$.*
 
+For example, cutting off after the second one gives $\frac{11}{100}$, with $q=100$, and the error is $L-0.11=0.000001000\ldots$, close to $10^{-6}=\frac{1}{q^3}$. Cutting off after the third one gives $\frac{110001}{10^6}$, with $q=10^6$, and the error is close to $10^{-24}=\frac{1}{q^4}$. Each cut gives an error of the order of $\frac{1}{q^{m+1}}$, with an ever larger exponent. An algebraic number of degree $n$ cannot do that beyond the exponent $n$.
+
 >[!general] Liouville's number is transcendental
 >>[!teorema] Theorem
 >> $L$ is transcendental.
@@ -73,7 +77,13 @@ $$
 >> 0<L-\frac{p_m}{q_m}=\sum_{k>m}10^{-k!}<2·10^{-(m+1)!}=\frac{2}{q_m^{m+1}},
 >> $$
 >>
->> because $10^{-(m+1)!}$ is the first term, and the following ones add up to less than it, since $(m+2)!-(m+1)! \geq 1$ and so on, as in a geometric series with ratio at most $\frac{1}{10}$.
+>> because $10^{-(m+1)!}$ is the first term and the following ones are much smaller. More precisely, the exponents $k!$ with $k>m$ are distinct integers greater than or equal to $(m+1)!$, so the sum is at most that of all the $10^{-j}$ with $j \geq (m+1)!$:
+>>
+>> $$
+>> \sum_{k>m}10^{-k!} \leq \sum_{j \geq (m+1)!}10^{-j}=10^{-(m+1)!}\left(1+\tfrac{1}{10}+\tfrac{1}{100}+\cdots\right)=\tfrac{10}{9}·10^{-(m+1)!}<2·10^{-(m+1)!}.
+>> $$
+>>
+>> Moreover, $10^{-(m+1)!}=\left(10^{m!}\right)^{-(m+1)}=q_m^{-(m+1)}$, because $(m+1)!=(m+1)·m!$.
 >>
 >> _The contradiction._ If $L$ were algebraic of degree $n$, by **Liouville's theorem** there would be a $c>0$ with $\frac{c}{q_m^n} \leq \frac{2}{q_m^{m+1}}$ for all $m$, that is, $c \leq 2\,q_m^{\,n-m-1}$. For $m>n$, the exponent is negative, and since $q_m \to \infty$, the right-hand side tends to $0$. That contradicts $c>0$.
 

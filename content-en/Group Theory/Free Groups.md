@@ -12,7 +12,7 @@ If in the free group we want $x^{-1}$ to be the inverse of $x$, then $axx^{-1}b$
 >[!definicion] Definition
 > A word is **reduced** if $x$ never appears right next to $x^{-1}$ in it, in either order. To **reduce** a word is to delete, again and again, an adjacent pair $xx^{-1}$ or $x^{-1}x$, until none remains.
 
-For example, $ab^{-1}ba \to aa$ and $abb^{-1}a^{-1} \to aa^{-1} \to e$. When a word has several pairs to delete, the order in which they are deleted could change the result, and below we prove that it doesn't. Meanwhile, we abbreviate $aa$ as $a^2$, $a^{-1}a^{-1}$ as $a^{-2}$, and so on.
+For example, $ab^{-1}ba \to aa$ and $abb^{-1}a^{-1} \to aa^{-1} \to e$. When a word has several pairs to delete, the order in which they are deleted could change the result. For example, in $abb^{-1}a^{-1}a$ we can delete $bb^{-1}$ first, which leaves $aa^{-1}a$, or $a^{-1}a$ first, which leaves $abb^{-1}$. Here both paths end at $a$, but it is not obvious that this always happens, because each deletion brings together letters that were previously separated and can create new pairs. Below we prove that the result never depends on the order. Meanwhile, we abbreviate $aa$ as $a^2$, $a^{-1}a^{-1}$ as $a^{-2}$, and so on.
 
 >[!definicion] Definition
 > Let $F(S)$ be the set of reduced words in the letters of $S$. The **product** of two reduced words $u$ and $v$ is the word obtained by writing $u$ followed by $v$ and reducing.
@@ -41,7 +41,7 @@ The identity is the empty word, and the inverse of $x_1x_2 \cdots x_n$ is the wo
 >> Every word reduces to a unique reduced word, regardless of the order in which the pairs are deleted. With the product above, $F(S)$ is a group.
 >
 >>[!demostracion] Proof
->> Let $W$ be the set of reduced words. For each symbol $x$ (of the form $s$ or $s^{-1}$) we define $L_x: W \to W$ as follows: if the word $w$ starts with the inverse of $x$, $L_x(w)$ is $w$ without that first letter; if not, $L_x(w)=xw$. In both cases the result is reduced.
+>> Let $W$ be the set of reduced words. For each symbol $x$ (of the form $s$ or $s^{-1}$) we define $L_x: W \to W$ as follows: if the word $w$ starts with the inverse of $x$, $L_x(w)$ is $w$ without that first letter; if not, $L_x(w)=xw$. In both cases the result is reduced. That is, $L_x$ is "multiply by $x$ on the left and reduce". For example, $L_b(b^{-1}a)=a$ and $L_a(a)=a^2$.
 >>
 >> First, $L_{x^{-1}}$ undoes $L_x$. If $w$ doesn't start with $x^{-1}$, then $L_x(w)=xw$, which starts with $x$, and $L_{x^{-1}}$ removes that $x$. If $w=x^{-1}w'$, then $L_x(w)=w'$, and $w'$ doesn't start with $x$ because $w$ was reduced, so $L_{x^{-1}}(w')=x^{-1}w'=w$. Hence $L_{x^{-1}} \circ L_x$ is the identity, and by symmetry so is $L_x \circ L_{x^{-1}}$.
 >>

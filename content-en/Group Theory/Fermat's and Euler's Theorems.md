@@ -32,7 +32,7 @@ By **inverses modulo $n$**, from [[Congruences]], $[a]$ has a multiplicative inv
 - If $p$ is prime, all of $1,\dots,p-1$ are coprime to $p$, so $\varphi(p)=p-1$.
 - If $p$ is prime, the numbers between $1$ and $p^k$ that are not coprime to $p^k$ are the multiples of $p$, of which there are $p^{k-1}$. So $\varphi(p^k)=p^k-p^{k-1}$. For example, $\varphi(8)=8-4=4$ and $\varphi(9)=9-3=6$.
 
-The two groups with $4$ elements in the first example are not isomorphic, as their tables show.
+The two groups with $4$ elements in the first example are not the same group with different names, as their tables show: in one, every element squared gives $[1]$, and in the other it does not. In [[Homomorphisms and Isomorphisms]] we will say that they are not isomorphic.
 
 ![[grupos-unidades-8-y-10.svg|Two four-by-four multiplication tables. The one for the units modulo 8, with 1, 3, 5 and 7, has a 1 all along the diagonal. The one for the units modulo 10, in the order 1, 3, 9 and 7, has its colors in diagonal stripes, like the table of a cyclic group|560]]
 
@@ -60,6 +60,22 @@ The two groups with $4$ elements in the first example are not isomorphic, as the
 - **A primality test.** If $n$ is prime, $2^{n-1} \equiv 1 \pmod n$. So if $2^{n-1} \not\equiv 1$, $n$ is composite, without needing to find a factor. For example, $2^{14} \equiv 4 \pmod{15}$, and $15$ is composite. The converse is false: $2^{340} \equiv 1 \pmod{341}$, but $341=11·31$.
 
 Euler's theorem is what makes the RSA encryption system work, which protects a good part of communications on the internet.
+
+## Another proof of Euler's theorem
+
+The proof with Lagrange's theorem is short, but it somewhat hides where the result comes from. There is another way to see it, which uses only the fact that multiplying by a fixed element rearranges the group. Take $n=7$ and $a=3$. If we multiply each element of $\mathbb{Z}_7^\times=\{[1],[2],\dots,[6]\}$ by $[3]$, we get $[3],[6],[2],[5],[1],[4]$: the same six elements, in a different order. This is the **bijectivity of the product** from [[Bijectivity of the Product and Order]].
+
+![[teoremas-fermat-multiplicar-por-3-mod-7.svg|Two rows with the classes from one to six in colored boxes, joined by arrows that take each class on top to its product by three below|620]]
+
+*Multiplying by $[3]$ in $\mathbb{Z}_7^\times$. Each class below receives exactly one arrow: for example, $[3]·[5]=[15]=[1]$ and $[3]·[6]=[18]=[4]$.*
+
+Since multiplication is commutative, the product of the six elements does not depend on the order in which they are multiplied, so the product of the top row is equal to that of the bottom row:
+$$
+([3]·[1])·([3]·[2])\cdots([3]·[6])=[1]·[2]\cdots[6].
+$$
+Rearranging, the left-hand side is $[3]^6·([1]·[2]\cdots[6])$. Since $[1]·[2]\cdots[6]$ is an element of the group, we can cancel it, and we get $[3]^6=[1]$, that is, $3^6 \equiv 1 \pmod 7$. Indeed, $3^6=729=104·7+1$.
+
+The same argument works for any $n$ and any $[a] \in \mathbb{Z}_n^\times$. Let $P$ be the product of the $\varphi(n)$ elements of $\mathbb{Z}_n^\times$. Multiplying each of them by $[a]$ rearranges them, so the product of the $\varphi(n)$ results is also $P$, and on the other hand it is $[a]^{\varphi(n)}·P$. Canceling $P$, we get $[a]^{\varphi(n)}=[1]$, which is **Euler's theorem**.
 
 ## How to compute φ
 

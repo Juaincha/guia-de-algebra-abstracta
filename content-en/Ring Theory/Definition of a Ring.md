@@ -16,6 +16,8 @@ A group has a single operation. But the most familiar objects in mathematics, su
 
 As with groups, we often write $ab$ instead of $a·b$, and $a-b$ instead of $a+(-b)$. Some books do not require a multiplicative identity and call what we define here a "ring with unity". In this guide every ring has a $1$.
 
+The idea behind the list of axioms is that they are exactly the rules we use, almost without noticing, when computing with integers. For example, to expand $(a+b)(c+d)$ we apply distributivity twice and get $ac+ad+bc+bd$. If a set satisfies the axioms, every computation that uses only those rules is valid in it, no matter what its elements are: numbers, residue classes, matrices or polynomials. Notice that commutativity of multiplication is not on the list. The reason is that there are very important examples where it fails, such as matrices, and we want the theory to include them.
+
 ## Examples
 
 - **The integers.** $(\mathbb{Z},+,·)$ is a commutative ring. It is the model example: almost everything studied about rings generalizes some property of $\mathbb{Z}$.
@@ -23,6 +25,7 @@ As with groups, we often write $ab$ instead of $a·b$, and $a-b$ instead of $a+(
 - **The integers modulo $n$.** In [[Additive Group of Integers mod n]] we saw that $(\mathbb{Z}_n,+)$ is an abelian group. Now we also multiply: $[a]·[b] \coloneqq [a·b]$. We have to check that the result does not depend on the chosen representatives. If $[a]=[a']$ and $[b]=[b']$, then $a'=a+kn$ and $b'=b+ln$, and $a'b'=ab+(al+kb+kln)n$, which is $ab$ plus a multiple of $n$, so $[a'b']=[ab]$. The properties of multiplication are inherited from those of $\mathbb{Z}$, and $\mathbb{Z}_n$ is a commutative ring, with multiplicative identity $[1]$.
 - **Matrices.** The set $M_2(\mathbb{R})$ of $2 \times 2$ matrices with real entries, with entrywise addition and the matrix product, is a ring whose identity is the identity matrix $I=\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$. Recall that the product is computed row by column: $\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} e & f \\ g & h \end{pmatrix}=\begin{pmatrix} ae+bg & af+bh \\ ce+dg & cf+dh \end{pmatrix}$. This ring is not commutative: for example, $\begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}\begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}=\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$, while in the other order we get $\begin{pmatrix} 0 & 0 \\ 0 & 1 \end{pmatrix}$.
 - **Polynomials.** The set $\mathbb{R}[x]$ of polynomials with real coefficients, with the usual addition and product, is a commutative ring. We study it in [[Polynomial Rings]].
+- **Functions.** The set $\mathcal{F}(\mathbb{R},\mathbb{R})$ of all functions $f: \mathbb{R} \to \mathbb{R}$, with pointwise addition and product, $(f+g)(x)=f(x)+g(x)$ and $(f·g)(x)=f(x)·g(x)$, is a commutative ring. Each axiom is checked pointwise, because it holds in $\mathbb{R}$. The zero is the constant function $0$ and the one is the constant function $1$, not the identity $x \mapsto x$. In this ring something happens that does not happen in $\mathbb{R}$: if $f(x)=0$ for $x \leq 0$ and $f(x)=x$ for $x>0$, and $g(x)=x$ for $x \leq 0$ and $g(x)=0$ for $x>0$, then neither of them is the function $0$, but $f·g=0$, because at each point one of the two factors is $0$.
 - **The zero ring.** The set $\{0\}$, with $0+0=0$ and $0·0=0$, is a ring in which $1=0$. It is the only ring with this property, as we will see shortly.
 - **Product of rings.** If $R$ and $S$ are rings, $R \times S$ with the componentwise operations, $(r,s)+(r',s')=(r+r',s+s')$ and $(r,s)·(r',s')=(rr',ss')$, is a ring with identity $(1,1)$. It is the ring version of the [[Direct Product of Groups]].
 
@@ -79,7 +82,13 @@ In a ring, not every element has a multiplicative inverse: in $\mathbb{Z}$, $2$ 
 >>[!demostracion] Proof
 >> Let $u,u' \in R^{\times}$, with inverses $v$ and $v'$. Then $(u·u')·(v'·v)=u·(u'·v')·v=u·1·v=u·v=1$, and in the same way $(v'·v)·(u·u')=1$, so $u·u' \in R^{\times}$ and we have **closure**. Multiplication is **associative** because we are in a ring. Since $1·1=1$, $1 \in R^{\times}$ is the **identity**. Finally, if $u \in R^{\times}$ with inverse $v$, the same equality $u·v=v·u=1$ says that $v \in R^{\times}$ with inverse $u$, so we have **inverses**. Therefore $R^{\times}$ is a group.
 
-For example, $\mathbb{Z}^{\times}=\{1,-1\}$, which is isomorphic to $\mathbb{Z}_2$, and $\mathbb{R}^{\times}=\mathbb{R} \setminus \{0\}$. In $\mathbb{Z}_n$, the units are the classes $[a]$ with $\gcd(a,n)=1$, as shown in an exercise of [[Integral Domains and Fields]].
+Be careful with the name: a **unit** is any element with a multiplicative inverse, not just the $1$. The $1$ is a unit, but in general there are many more. Some books call the $1$ the "unity"; in this guide we always call it the multiplicative identity, or simply one.
+
+For example, $\mathbb{Z}^{\times}=\{1,-1\}$, which is isomorphic to $\mathbb{Z}_2$, and $\mathbb{R}^{\times}=\mathbb{R} \setminus \{0\}$. In $\mathbb{Z}_4$, the table in the figure shows that $[1]·[1]=[1]$ and $[3]·[3]=[9]=[1]$, while $[1]$ does not appear in the rows of $[0]$ and $[2]$, so $\mathbb{Z}_4^{\times}=\{[1],[3]\}$. In general, in $\mathbb{Z}_n$ the units are the classes $[a]$ with $\gcd(a,n)=1$, as shown in an exercise of [[Integral Domains and Fields]]. In $M_2(\mathbb{R})$, a matrix $A=\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ with $ad-bc \neq 0$ is a unit, because
+$$
+\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}=\begin{pmatrix} ad-bc & 0 \\ 0 & ad-bc \end{pmatrix},
+$$
+and the same in the other order, so it is enough to divide the second matrix by $ad-bc$ to get the inverse. On the other hand, $\begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$ is not a unit: multiplying it by any matrix on the right, the second row of the result is $0$, so we never get $I$.
 
 ## Exercises
 

@@ -73,6 +73,8 @@ The smallest $n$ exists by the **well-ordering principle**: every nonempty subse
 - In $\mathbb{Z}_n$, in additive notation, $\mathrm{ord}([1])=n$: by what we saw in [[Additive Group of Integers mod n]], $k[1]=[k] \neq [0]$ for $1 \leq k \leq n-1$, and $n[1]=[n]=[0]$.
 - In $(\mathbb{Z},+)$, $1$ has infinite order, because $k·1=k \neq 0$ for all $k \in \mathbb{N}$. In $(\mathbb{R}\setminus\{0\},·)$, $\mathrm{ord}(-1)=2$, while $2$ has infinite order, because $2^k>1$ for all $k \in \mathbb{N}$.
 
+Knowing the orders of two elements is not enough to know the order of their product. In $D_n$, $s$ and $sr$ have order $2$, but their product is $s·sr=s^2r=r$, which has order $n$. That is, by multiplying two elements of order $2$ we can get an element of any order. Likewise, in $S_3$, $(12)$ and $(23)$ have order $2$, while $(12)(23)=(123)$ has order $3$.
+
 Elements of infinite order only appear in infinite groups:
 
 >[!general] Finite order in finite groups

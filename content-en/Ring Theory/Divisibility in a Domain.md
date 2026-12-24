@@ -61,6 +61,8 @@ $$
 
 and since it is a subring of a field, it is a domain. To study it we use the **norm** $N(a+b\sqrt{-5})=a^2+5b^2$, which is the square of the modulus $|a+b\sqrt{5}\,i|^2$. Since $|zw|^2=|z|^2|w|^2$ for complex numbers, the norm is multiplicative: $N(z·w)=N(z)·N(w)$.
 
+The norm turns questions about $\mathbb{Z}[\sqrt{-5}]$ into questions about integers, which we know how to answer. The reason is that if $z \mid w$ in $\mathbb{Z}[\sqrt{-5}]$, that is, $w=z·c$, then $N(w)=N(z)·N(c)$, so $N(z) \mid N(w)$ in $\mathbb{Z}$. Read backwards, if $N(z)$ does not divide $N(w)$, then $z$ does not divide $w$. For example, $2$ does not divide $1+\sqrt{-5}$, because $N(2)=4$ does not divide $N(1+\sqrt{-5})=1+5=6$. Careful: the converse does not hold. That $N(z)$ divides $N(w)$ does not guarantee that $z$ divides $w$; for example, $N(1+\sqrt{-5})=N(1-\sqrt{-5})=6$, and yet neither divides the other, because $\frac{1+\sqrt{-5}}{1-\sqrt{-5}}=\frac{(1+\sqrt{-5})^2}{6}=\frac{-4+2\sqrt{-5}}{6}$ does not have integer coefficients, and the quotient in the other order is its conjugate, $\frac{-4-2\sqrt{-5}}{6}$, which does not either.
+
 **The units are $\pm 1$.** If $u·v=1$, then $N(u)·N(v)=N(1)=1$, and since norms are nonnegative integers, $N(u)=1$. But $a^2+5b^2=1$ only if $b=0$ and $a=\pm 1$.
 
 **$2$, $3$ and $1 \pm \sqrt{-5}$ are irreducible.** Their norms are $4$, $9$ and $6$. If one of them were $z·w$ with neither $z$ nor $w$ a unit, then $N(z)$ would be a divisor of the norm other than $1$ and the norm itself, that is, $N(z)=2$ or $N(z)=3$. But $a^2+5b^2=2$ and $a^2+5b^2=3$ have no integer solutions: if $b \neq 0$, the sum is at least $5$, and if $b=0$, $a^2$ cannot be $2$ or $3$.
@@ -77,7 +79,7 @@ $$
 6=2·3=(1+\sqrt{-5})(1-\sqrt{-5}).
 $$
 
-These are two factorizations of $6$ into irreducibles, and they are genuinely different: since the only units are $\pm 1$, $2$ is not an associate of $1+\sqrt{-5}$ or of $1-\sqrt{-5}$. In particular, **$2$ is irreducible but not prime**: it divides the product $(1+\sqrt{-5})(1-\sqrt{-5})=6$, but it does not divide either of the factors, because $\frac{1 \pm \sqrt{-5}}{2}$ does not have integer coefficients.
+These are two factorizations of $6$ into irreducibles, and they are genuinely different: since the only units are $\pm 1$, $2$ is not an associate of $1+\sqrt{-5}$ or of $1-\sqrt{-5}$. In particular, **$2$ is irreducible but not prime**: it divides the product $(1+\sqrt{-5})(1-\sqrt{-5})=6$, but it does not divide either of the factors, because $\frac{1 \pm \sqrt{-5}}{2}$ does not have integer coefficients, or also because $N(2)=4$ does not divide $N(1 \pm \sqrt{-5})=6$.
 
 In [[Unique Factorization]] we will see that this is exactly what goes wrong: when all irreducibles are prime, factorization is unique.
 

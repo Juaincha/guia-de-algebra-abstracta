@@ -75,6 +75,14 @@ $$
 
 The last remainder other than $0$ is $18$, so $\langle 252 \rangle+\langle 198 \rangle=\langle 18 \rangle$. Going back through the divisions we get the combination: $18=54-36=54-(198-3·54)=4·54-198=4·(252-198)-198=4·252-5·198$.
 
+**Example in $\mathbb{Z}[i]$.** The algorithm works the same way with the Gaussian integers, using at each step the division from the proof of **$\mathbb{Z}[i]$ is Euclidean**: we compute $\frac{a}{b}$ in $\mathbb{C}$ and round each coordinate to the nearest integer. Let $a=4+7i$ and $b=8-i$.
+
+1. $\frac{4+7i}{8-i}=\frac{(4+7i)(8+i)}{65}=\frac{25+60i}{65} \approx 0.38+0.92i$, which rounds to $q=i$. The remainder is $4+7i-i(8-i)=4+7i-(1+8i)=3-i$, of norm $10<65$.
+2. $\frac{8-i}{3-i}=\frac{(8-i)(3+i)}{10}=\frac{25+5i}{10}=2.5+0.5i$. Here there is a tie when rounding, and either choice works; with $q=2$, the remainder is $8-i-2(3-i)=2+i$, of norm $5<10$.
+3. $\frac{3-i}{2+i}=\frac{(3-i)(2-i)}{5}=\frac{5-5i}{5}=1-i$, exactly, so the remainder is $0$.
+
+The last remainder other than $0$ is $2+i$, so $\langle 4+7i \rangle+\langle 8-i \rangle=\langle 2+i \rangle$. Going backwards: $2+i=(8-i)-2(3-i)=(8-i)-2\big((4+7i)-i(8-i)\big)=(1+2i)(8-i)-2(4+7i)$. We can check it: $(1+2i)(8-i)=10+15i$, and $10+15i-(8+14i)=2+i$.
+
 ## Exercises
 
 >[!ejercicio] Exercise

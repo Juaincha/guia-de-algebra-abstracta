@@ -78,6 +78,10 @@ This is the heart of the proof, and it is due to d'Alembert and Argand. The figu
 >> $$
 >> If moreover $t\,C<|b|$, the parenthesis is positive and $|q(w)|<1$. These three conditions on $t$ hold for every small enough $t>0$. So $z=z_0+w$ satisfies $|f(z)|=|f(z_0)|\,|q(w)|<|f(z_0)|$.
 
+The idea is that, very close to $w=0$, the polynomial $q(w)$ looks like $1+b\,w^k$: the terms of degree greater than $k$ are much smaller. For example, with $t=0.01$, we have $t^k=10^{-2k}$ and $t^{k+1}=10^{-2k-2}$, a hundred times smaller. And $1+b\,w^k$ can be made smaller than $1$ in absolute value by choosing the direction of $w$ well, because when $w$ is rotated by an angle $\varphi$, the number $w^k$ rotates by $k\varphi$, and so $b\,w^k$ can be made to point wherever we want.
+
+Let us see the proof with the polynomial in the figure, $f(x)=x^3-2x+2$ and $z_0=0$. There $q(w)=\frac{f(w)}{2}=1-w+\frac{1}{2}w^3$, so $b=-1$, $k=1$ and $h(w)=\frac{1}{2}w$. Since $b=e^{i\pi}$, we have $\theta=\pi$ and $\varphi=\frac{\pi-\pi}{1}=0$: we must move in the positive real direction. With $t=0.3$, $f(0.3)=0.027-0.6+2=1.427$, which is less than $f(0)=2$, as the figure shows.
+
 ## The proof
 
 >[!general] Proof of the Fundamental Theorem

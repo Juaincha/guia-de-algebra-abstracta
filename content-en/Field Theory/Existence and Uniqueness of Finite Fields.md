@@ -40,7 +40,13 @@ and the four roots are exactly the four elements of $\mathbb{F}_4$.
 
 ## The roots of x^q − x form a field
 
-What makes $x^q-x$ special is the **Frobenius homomorphism** from [[Characteristic and Prime Field]]: in characteristic $p$, $(a+b)^p=a^p+b^p$. Applying it $n$ times, $(a+b)^{p^n}=a^{p^n}+b^{p^n}$, that is, raising to the $q$-th power also respects sums. That is why the set of roots is closed under addition, and not only under multiplication.
+What makes $x^q-x$ special is the **Frobenius homomorphism** from [[Characteristic and Prime Field]]: in characteristic $p$, $(a+b)^p=a^p+b^p$. Applying it $n$ times, $(a+b)^{p^n}=a^{p^n}+b^{p^n}$, that is, raising to the $q$-th power also respects sums. For example, with $n=2$,
+
+$$
+(a+b)^{p^2}=\big((a+b)^p\big)^p=\big(a^p+b^p\big)^p=(a^p)^p+(b^p)^p=a^{p^2}+b^{p^2},
+$$
+
+and each additional exponent $p$ is one more application of the same theorem. That is why the set of roots is closed under addition, and not only under multiplication.
 
 >[!general] The roots of x^q − x form a subfield
 >>[!teorema] Theorem
@@ -61,7 +67,7 @@ It remains to see that $x^q-x$ has $q$ **distinct** roots: a polynomial of degre
 >> Let $L$ be a field of characteristic $p$, let $q=p^n$, and let $a \in L$. The polynomial $(x-a)^2$ does not divide $x^q-x$ in $L[x]$.
 >
 >>[!demostracion] Proof
->> Suppose that $x^q-x=(x-a)^2\,g$ with $g \in L[x]$. Evaluating at $a$, $a^q-a=0$, so $a^q=a$. Now let us change the variable: let $h(y)=g(y+a)$, which is a polynomial in $y$. Replacing $x$ by $y+a$, and using that the **Frobenius homomorphism** also holds in the ring $L[y]$, with the same proof,
+>> Suppose that $x^q-x=(x-a)^2\,g$ with $g \in L[x]$. Evaluating at $a$, $a^q-a=0$, so $a^q=a$. Now let us change the variable: let $h(y)=g(y+a)$, which is a polynomial in $y$. Replacing $x$ by $y+a$, and using that the **Frobenius homomorphism** also holds in the ring $L[y]$, with the same proof, because that proof only uses the binomial theorem, which holds in every commutative ring, and that $p·g=0$ for every $g$, which holds in $L[y]$ because the coefficients are in $L$,
 >>
 >> $$
 >> y^2\,h(y)=(y+a)^q-(y+a)=y^q+a^q-y-a=y^q-y.

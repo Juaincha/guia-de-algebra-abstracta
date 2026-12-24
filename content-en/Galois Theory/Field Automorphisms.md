@@ -44,12 +44,16 @@ The property that makes the whole theory work is this one.
 >> f(\sigma(\alpha))=\sum_i c_i\,\sigma(\alpha)^i=\sum_i \sigma(c_i)\,\sigma(\alpha^i)=\sigma\left(\sum_i c_i\alpha^i\right)=\sigma(f(\alpha))=\sigma(0)=0.
 >> $$
 
+The theorem is mostly useful for ruling out candidates. For example, there is no automorphism of $\mathbb{Q}(\sqrt{2},\sqrt{3})$ with $\sigma(\sqrt{2})=\sqrt{3}$, even though the two numbers "look alike": since $\sqrt{2}$ is a root of $x^2-2$, its image has to be one too, and $\sqrt{3}$ is not. Directly, $\sigma(\sqrt{2})^2=\sigma(\sqrt{2}^2)=\sigma(2)=2$, while $\sqrt{3}^2=3$. An automorphism can move a number, but only to another one that satisfies exactly the same equations with coefficients in $K$.
+
 >[!general] Automorphisms of K(α)
 >>[!teorema] Theorem
 >> Let $\alpha$ be algebraic over $K$ with minimal polynomial $m$. Every $\sigma \in \mathrm{Aut}(K(\alpha)/K)$ is determined by $\sigma(\alpha)$, which is a root of $m$ in $K(\alpha)$. In particular, $|\mathrm{Aut}(K(\alpha)/K)| \leq \deg m=[K(\alpha):K]$.
 >
 >>[!demostracion] Proof
->> By the **basis of $K(\alpha)$**, every element of $K(\alpha)$ is $c_0+c_1\alpha+\cdots+c_{n-1}\alpha^{n-1}$ with $c_i \in K$, and $\sigma$ sends it to $c_0+c_1\sigma(\alpha)+\cdots+c_{n-1}\sigma(\alpha)^{n-1}$. So $\sigma$ is determined by $\sigma(\alpha)$, which by the previous theorem is a root of $m$. Since $m$ has at most $n=\deg m$ roots, by the **number of roots**, there are at most $n$ automorphisms.
+>> By the **basis of $K(\alpha)$**, from [[Algebraic Elements and Minimal Polynomial]], every element of $K(\alpha)$ is $c_0+c_1\alpha+\cdots+c_{n-1}\alpha^{n-1}$ with $c_i \in K$, and $\sigma$ sends it to $c_0+c_1\sigma(\alpha)+\cdots+c_{n-1}\sigma(\alpha)^{n-1}$. So $\sigma$ is determined by $\sigma(\alpha)$, which by the previous theorem is a root of $m$. Since $m$ has at most $n=\deg m$ roots, by the **number of roots** from [[Polynomials over a Field]], there are at most $n$ automorphisms.
+
+The theorem gives a list of candidates, one for each root of $m$, but the inequality can be strict for a concrete reason: $\sigma(\alpha)$ has to be a root of $m$ that **lies in $K(\alpha)$**, because $\sigma$ goes from $K(\alpha)$ to itself. If some roots of $m$ lie outside $K(\alpha)$, those candidates are lost. The examples that follow show both cases: in the first one all the roots are in the field, and in the last one two of the three are missing.
 
 ## Examples
 

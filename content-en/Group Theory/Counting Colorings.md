@@ -7,6 +7,16 @@ In [[Burnside's Lemma]] we counted necklaces by computing, for each rotation, ho
 
 A **coloring** is a function $c: P \to \{1,\dots,k\}$, and there are $k^{|P|}$ of them. The group acts on the colorings by moving the colors along with the positions: $(g \star c)(p)=c(g^{-1} \star p)$, that is, $g \star c$ puts at $g \star p$ the color that $c$ put at $p$. Two colorings are **equivalent** if they are in the same orbit.
 
+For example, in a necklace of $4$ beads, let $r$ be the rotation that takes each position to the next one, $1 \mapsto 2 \mapsto 3 \mapsto 4 \mapsto 1$. The coloring $\mathrm{BWWW}$ has the black bead in position $1$, and $r \star \mathrm{BWWW}$ has it in position $r \star 1=2$: it is $\mathrm{WBWW}$. That is, $g \star c$ is the coloring we see after moving the object by $g$.
+
+The $g^{-1}$ in the formula is what makes this an action. Clearly $e \star c=c$, and for $g,h \in G$ and $p \in P$,
+
+$$
+(g \star (h \star c))(p)=(h \star c)(g^{-1} \star p)=c\big(h^{-1} \star (g^{-1} \star p)\big)=c\big((gh)^{-1} \star p\big)=((gh) \star c)(p),
+$$
+
+using that $(gh)^{-1}=h^{-1}g^{-1}$. If instead we defined $(g \star c)(p)=c(g \star p)$, the same computation would give $c(h \star (g \star p))=((hg) \star c)(p)$, with $g$ and $h$ in the opposite order, and in a non-abelian group, like the group of rotations of the cube, that is not an action.
+
 Each $g \in G$ is a permutation of $P$, and as in [[Symmetric Group]], it can be written as a product of disjoint cycles, counting the fixed points as cycles of length $1$. Let $\mathrm{cyc}(g)$ be the number of cycles.
 
 >[!general] Fixed colorings
@@ -66,7 +76,7 @@ With $k=2$ this gives $\frac{64+48+96+32}{24}=10$ cubes, and with $k=3$, $\frac{
 
 ## With a fixed number of each color
 
-Sometimes the question imposes conditions: how many cubes are there with $3$ red faces and $3$ blue ones? Burnside's lemma still works, with $X$ the set of the $\binom{6}{3}=20$ colorings with exactly three red faces. One of them is fixed by $g$ if it is constant on the cycles, so the red faces must be a union of cycles with $3$ faces in total.
+Sometimes the question imposes conditions: how many cubes are there with $3$ red faces and $3$ blue ones? Burnside's lemma still works, with $X$ the set of the $\binom{6}{3}=20$ colorings with exactly three red faces. The rotations act on $X$, because moving the faces doesn't change how many of them are red. One of them is fixed by $g$ if it is constant on the cycles, so the red faces must be a union of cycles with $3$ faces in total.
 - The identity fixes all $20$.
 - A $90°$ rotation has cycles of lengths $1$, $1$ and $4$, and no union of them adds up to $3$: it fixes $0$.
 - A $180°$ rotation through faces has cycles $1,1,2,2$, and the unions that add up to $3$ are one face on the axis and one pair: $2·2=4$.

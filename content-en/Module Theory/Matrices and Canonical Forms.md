@@ -20,7 +20,7 @@ $$
 V_T \cong K[x]/\langle d_1 \rangle \oplus \cdots \oplus K[x]/\langle d_k \rangle,
 $$
 
-with $d_1 \mid \cdots \mid d_k$, which we can take monic by multiplying by constants. They are the **invariant factors** of $T$. The last one, $d_k$, annihilates all the summands, and it is the **minimal polynomial** of $T$: the monic polynomial of smallest degree with $d_k(T)=0$. In [[Invariant Factors of a Matrix]] we see how to compute them from the matrix of $T$.
+with $d_1 \mid \cdots \mid d_k$, which we can take monic by multiplying by constants. They are the **invariant factors** of $T$. The last one, $d_k$, is the **minimal polynomial** of $T$: the monic polynomial of smallest degree with $d_k(T)=0$. Indeed, $d_k$ annihilates each summand $K[x]/\langle d_i \rangle$, because $d_i \mid d_k$, so $d_k·v=0$ for every $v$, that is, $d_k(T)=0$. And if $f(T)=0$, then $f$ annihilates in particular the class of $1$ in the last summand, $K[x]/\langle d_k \rangle$, that is, $f·1=f \in \langle d_k \rangle$, so $d_k \mid f$. Hence $d_k$ divides every polynomial that annihilates $T$, and it is the one of smallest degree. In [[Invariant Factors of a Matrix]] we see how to compute them from the matrix of $T$.
 
 ## The rational canonical form
 
@@ -43,7 +43,7 @@ Putting together the bases of the summands, we get:
 >>[!teorema] Theorem
 >> There is a basis of $V$ in which the matrix of $T$ is the block diagonal matrix with blocks $C(d_1),\dots,C(d_k)$, where $d_1 \mid \cdots \mid d_k$ are the invariant factors of $T$.
 
-Since the invariant factors of a module are unique, two $n \times n$ matrices $A$ and $B$ are **similar**, that is, $B=PAP^{-1}$ with $P$ invertible, if and only if they have the same invariant factors.
+Since the invariant factors of a module are unique, two $n \times n$ matrices $A$ and $B$ are **similar**, that is, $B=PAP^{-1}$ with $P$ invertible, if and only if they have the same invariant factors. The reason is that, by **homomorphisms that commute with the operator**, from [[Module Homomorphisms]], an invertible matrix $P$ with $PA=BP$ is the same as an isomorphism between the $K[x]$-module of $A$ and that of $B$, and two modules are isomorphic exactly when they have the same invariant factors.
 
 **Example.** The rotation $T(a,b)=(-b,a)$ of $\mathbb{R}^2$, whose module we saw in [[Module Homomorphisms]] to be $\mathbb{R}[x]/\langle x^2+1 \rangle$, has a single invariant factor, $x^2+1$, and its rational canonical form is $C(x^2+1)=\begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, which is its own matrix in the standard basis.
 

@@ -41,6 +41,8 @@ From now on, we will take closure and associativity for granted, and we will not
 
 *To undo $R$ followed by $U$, we first apply $U'$ and then $R'$; that is, we undo the last turn first.*
 
+The reversed order is not a detail. It is the same thing that happens when getting dressed: if you put on your socks first and then your shoes, to get undressed you take off your shoes first. In a group that is not abelian, $(a·b)^{-1}$ and $a^{-1}·b^{-1}$ can be different. In the Rubik's cube, the inverse of "$R$ and then $U$" is "$U'$ and then $R'$". If it were also "$R'$ and then $U'$", then "$U'$ and then $R'$" and "$R'$ and then $U'$" would be the same move, and taking the inverse of both, so would "$R$ and then $U$" and "$U$ and then $R$". But in [[Definitions of a Group]] we saw that these two moves leave the cube different.
+
 ## Powers
 
 To talk about repeated multiplication of the same element, we can define exponents as follows:
@@ -81,14 +83,38 @@ With these two properties it is natural to extend exponents to all integers as f
 
 *The powers of $a=2$ in $(\mathbb{R}^+,·)$. Each blue jump multiplies by $a$ and each orange jump multiplies by $a^{-1}=\frac{1}{2}$, so the orange jumps get closer to $0$ without ever reaching it.*
 
-In this way, with $n=-1$, we get $a^{-1+1}=a·a^{-1}$, so $a^0=e$. I also invite you to check and prove that the previous properties extend to every $n\in \mathbb{Z}$. We continue with the properties:
+In this way, with $n=-1$, we get $a^{-1+1}=a·a^{-1}$, so $a^0=e$. That is, $a^n$ with $n>0$ means multiplying by $a$ $n$ times, $a^{-n}$ means multiplying by $a^{-1}$ $n$ times, and $a^0$ means multiplying by nothing. For example, $a^{-3}=a^{-1}·a^{-1}·a^{-1}$, and the definition says that this coincides with $(a^3)^{-1}$, as we already proved in **inverses with exponents**.
+
+The previous properties extend to every $n \in \mathbb{Z}$. The idea is that multiplying by $a$ raises the exponent by $1$, and multiplying by $a^{-1}$ lowers it by $1$, also when the exponent is negative. For example, $a^2·a^{-3}=a·a·a^{-1}·a^{-1}·a^{-1}=a^{-1}$, because each $a$ cancels with an $a^{-1}$, and indeed $2+(-3)=-1$. We prove it in two steps.
+
+>[!general] Raising and lowering an exponent
+>>[!teorema] Theorem
+>> For all $a \in G$, $n \in \mathbb{Z}$, we have $a·a^n=a^{n+1}$ and $a^{-1}·a^n=a^{n-1}$.
+>
+>>[!demostracion] Proof
+>> Let $a \in G$ and $n \in \mathbb{Z}$. For $n \geq 1$, $a·a^n=a^{n+1}$ is the definition. For $n=0$, $a·a^0=a·e=a=a^1$. For $n<0$, let us write $n=-k$ with $k \in \mathbb{N}$. By definition, $a^{-k}=(a^{-1})^k$. If $k=1$, $a·a^{-1}=e=a^0$. If $k \geq 2$, by the definition of power, $(a^{-1})^k=a^{-1}·(a^{-1})^{k-1}$, so $a·a^{-k}=a·a^{-1}·(a^{-1})^{k-1}=(a^{-1})^{k-1}=a^{-(k-1)}=a^{n+1}$. Hence $a·a^n=a^{n+1}$ for all $n \in \mathbb{Z}$.
+>>
+>> For the second equality, let $m=n-1$. By the first one, $a·a^{m}=a^{m+1}=a^n$. Multiplying both sides by $a^{-1}$ on the left, $a^{m}=a^{-1}·a^n$, that is, $a^{-1}·a^n=a^{n-1}$.
+
+>[!general] Sum of integer exponents
+>>[!teorema] Theorem
+>> For all $a \in G$, $m,n \in \mathbb{Z}$, $a^m·a^n=a^{m+n}$.
+>
+>>[!demostracion] Proof
+>> Let $a \in G$ and $n \in \mathbb{Z}$, and let $P(m): a^m·a^n=a^{m+n}$. We will do induction upward and downward from $m=0$. First, $P(0)$ is true, because $a^0·a^n=e·a^n=a^n=a^{0+n}$.
+>>
+>> Let $P(k)$ be true, with $k \in \mathbb{Z}$. By **raising and lowering an exponent**, $a^{k+1}=a·a^k$, so $a^{k+1}·a^n=a·a^k·a^n=a·a^{k+n}=a^{k+n+1}$, where in the last step we used **raising and lowering an exponent** again. So $P(k+1)$ is true. Likewise, $a^{k-1}=a^{-1}·a^k$, so $a^{k-1}·a^n=a^{-1}·a^k·a^n=a^{-1}·a^{k+n}=a^{k+n-1}$, and $P(k-1)$ is true.
+>>
+>> Since $P(0)$ is true and each $P(k)$ implies $P(k+1)$, by induction $P(m)$ holds for all $m \geq 0$. Since moreover each $P(k)$ implies $P(k-1)$, starting from $P(0)$ and going down one at a time, $P(m)$ holds for all $m<0$. Therefore, for all $m,n \in \mathbb{Z}$, $a^m·a^n=a^{m+n}$.
+
+In the same way, **inverses with exponents** holds for every $n \in \mathbb{Z}$: for $n>0$ it is the theorem we already proved, for $n=0$ both sides are $e$, and for $n=-k$ with $k>0$, $(a^{-1})^{-k}=((a^{-1})^k)^{-1}=((a^k)^{-1})^{-1}=a^k=(a^{-k})^{-1}$, using the definition, **inverses with exponents** and **inverse of the inverse**. We continue with the properties:
 
 >[!general] Product of exponents
 >> [!teorema] Theorem
 >> For all $a \in G$, $m,n \in \mathbb{Z}$, we have $(a^m)^n=a^{mn}$.
 >
 >> [!demostracion] Proof
->> Let $a\in G$, $m \in \mathbb{Z}$. Let $P(n): (a^m)^n=a^{mn}$. $P(1): (a^m)^1=a^{m·1}$, that is, $a^m=a^m$. So $P(1)$ is true. Now, let $P(k)$ be true. Then $(a^m)^k=a^{mk}$. Multiplying both sides by $a^m$ on the left: $a^m·(a^m)^k=a^m·a^{mk}$. By the sum of exponents, extended to integer exponents: $a^m·(a^m)^k=(a^m)^1·(a^m)^k=(a^m)^{k+1}$ on the left, $a^m·a^{mk}=a^{mk+m}=a^{m(k+1)}$ on the right. So we get $(a^m)^{k+1}= a^{m(k+1)}$, that is, $P(k+1)$ is true. Since $P(1)$ is true and $P(k) \implies P(k+1)$, by induction, for all $n\in \mathbb{N}$ we have $(a^m)^n=a^{mn}$.
+>> Let $a\in G$, $m \in \mathbb{Z}$. Let $P(n): (a^m)^n=a^{mn}$. $P(1): (a^m)^1=a^{m·1}$, that is, $a^m=a^m$. So $P(1)$ is true. Now, let $P(k)$ be true. Then $(a^m)^k=a^{mk}$. Multiplying both sides by $a^m$ on the left: $a^m·(a^m)^k=a^m·a^{mk}$. By the **sum of integer exponents**: $a^m·(a^m)^k=(a^m)^1·(a^m)^k=(a^m)^{k+1}$ on the left, $a^m·a^{mk}=a^{mk+m}=a^{m(k+1)}$ on the right. So we get $(a^m)^{k+1}= a^{m(k+1)}$, that is, $P(k+1)$ is true. Since $P(1)$ is true and $P(k) \implies P(k+1)$, by induction, for all $n\in \mathbb{N}$ we have $(a^m)^n=a^{mn}$.
 >>
 >> Now let $s \in \mathbb{Z}^-$ with $s=-n$, where $n\in \mathbb{N}$. Then $(a^m)^s=(a^m)^{-n}=((a^m)^n)^{-1}$. Since we already proved $(a^m)^n=a^{mn}$, substituting: $((a^m)^n)^{-1}=(a^{mn})^{-1}=a^{-mn}$. Substituting $-n=s$: $a^{-mn}=a^{ms}$. Therefore $(a^m)^s=a^{ms}$, so the property holds for negative exponents. To include $0$, we note that $(a^m)^0=e=a^0=a^{m0}$, so $(a^m)^0=a^{m0}$, and therefore the property holds for all $n \in \mathbb{Z}$. Since $a\in G$ and $m\in \mathbb{Z}$ are arbitrary, for all $a\in G$, $m,n\in \mathbb{Z}$ we have $(a^m)^n=a^{mn}$.
 

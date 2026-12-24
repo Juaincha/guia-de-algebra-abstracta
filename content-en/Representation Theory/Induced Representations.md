@@ -33,6 +33,8 @@ The index $j$ is that of the coset containing $gg_i$, and $h=g_j^{-1}gg_i$. Thus
 >>
 >> For the second, each $x \in G$ can be written as $x=g_ih'$ with $h' \in H$. Then $x^{-1}gx=h'^{-1}(g_i^{-1}gg_i)h'$, which is in $H$ if and only if $g_i^{-1}gg_i$ is, and in that case $\psi(x^{-1}gx)=\psi(g_i^{-1}gg_i)$, because a character is constant on the conjugacy classes of $H$. Thus each $i$ appears $|H|$ times in the sum over $x$.
 
+The construction uses representatives $g_1,\dots,g_k$ chosen in some way, and another choice gives different matrices. But the second formula does not mention the $g_i$, so the character is the same, and by the **multiplicities** from [[Orthogonality Relations]], two representations with the same character are equivalent. That is why we speak of **the** induced representation.
+
 ## Frobenius Reciprocity
 
 >[!general] Frobenius Reciprocity
@@ -63,7 +65,19 @@ Let $G=S_3$ and $H=A_3=\{e,c,c^2\}$, with $c=(1\,2\,3)$, which is cyclic of orde
 - At a transposition $t$, no conjugate of $t$ lies in $A_3$, so it is $0$.
 - At $c$, the two conjugates are $c$ and $(1\,2)c(1\,2)=c^2$, so it is $\omega+\omega^2=-1$.
 
-This is the character $(2,0,-1)$ of the triangle, from the table of $S_3$ in [[Character Tables]]. Thus the irreducible representation of degree $2$ of $S_3$ is obtained by inducing a degree $1$ character of the subgroup of rotations. By Frobenius reciprocity, this also says that the restriction of the triangle representation to $A_3$ contains $\psi$ once, and the same holds for its conjugate $\overline{\psi}$.
+This is the character $(2,0,-1)$ of the triangle, from the table of $S_3$ in [[Character Tables]].
+
+We can also write down the matrices. Let $t=(1\,2)$, with $g_1=e$ and $g_2=t$, and let $w=1 \in W=\mathbb{C}$, so that the basis of $V$ consists of $e\,w$ and $t\,w$, the vector $w$ in each of the two copies. Since $tct=c^{-1}=c^2$, we have $ct=t(tct)=tc^2$. With the rule from the definition:
+- $c·(e\,w)$: $ce=e\,c$, so $c$ sends the first copy to itself, multiplying by $\psi(c)=\omega$.
+- $c·(t\,w)$: $ct=t\,c^2$, so $c$ sends the second copy to itself, multiplying by $\psi(c^2)=\omega^2$.
+- $t·(e\,w)$: $te=t\,e$, so $t$ sends the first copy to the second, multiplying by $\psi(e)=1$.
+- $t·(t\,w)$: $tt=e\,e$, so $t$ sends the second copy to the first, multiplying by $1$.
+
+Thus
+$$
+c \mapsto \begin{pmatrix} \omega & 0 \\ 0 & \omega^2 \end{pmatrix}, \qquad t \mapsto \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix},
+$$
+with traces $\omega+\omega^2=-1$ and $0$, as the formula says. These are the matrices of $\rho_1$ in [[Representations of the Dihedral Groups]], with $n=3$: the triangle written in a basis in which the rotation is diagonal. Thus the irreducible representation of degree $2$ of $S_3$ is obtained by inducing a degree $1$ character of the subgroup of rotations. By Frobenius reciprocity, this also says that the restriction of the triangle representation to $A_3$ contains $\psi$ once, and the same holds for its conjugate $\overline{\psi}$.
 
 ## Exercises
 

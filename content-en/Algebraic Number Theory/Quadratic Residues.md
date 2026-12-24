@@ -38,6 +38,8 @@ Throughout the article, $p$ is an odd prime.
 
 As a consequence, the symbol is multiplicative: $\left(\frac{ab}{p}\right)=\left(\frac{a}{p}\right)\left(\frac{b}{p}\right)$, because $(ab)^{(p-1)/2}=a^{(p-1)/2}b^{(p-1)/2}$ and two numbers equal to $\pm1$ that are congruent modulo $p>2$ are equal. In words: residue times residue is a residue, nonresidue times nonresidue is a residue, and residue times nonresidue is a nonresidue.
 
+The middle rule is the surprising one, and it can be seen well with a generator $g$: the nonresidues are the odd powers of $g$, and the sum of two odd exponents is even. For example, is $10$ a square modulo $13$? By Euler's criterion, $2^6=64 \equiv -1$ and $5^6=(5^2)^3 \equiv (-1)^3=-1$, because $5^2=25 \equiv -1$. So $2$ and $5$ are nonresidues, and their product $10$ is a residue: indeed, $6^2=36 \equiv 10 \pmod{13}$.
+
 ## When -1 is a square
 
 >[!general] The symbol of -1
@@ -47,7 +49,7 @@ As a consequence, the symbol is multiplicative: $\left(\frac{ab}{p}\right)=\left
 >>[!demostracion] Proof
 >> By Euler's criterion, $\left(\frac{-1}{p}\right) \equiv (-1)^{(p-1)/2} \pmod p$, and since both sides are $\pm 1$ and $p>2$, they are equal. The exponent $\frac{p-1}{2}$ is even if and only if $p \equiv 1 \pmod 4$.
 
-For example, modulo $13$, $5^2=25 \equiv -1$, and modulo $11$, $-1 \equiv 10$ is not among the residues in the figure. This is the arithmetic piece of Fermat's theorem: a prime $p \equiv 1 \pmod 4$ divides some $x^2+1=(x+i)(x-i)$ without dividing either factor in $\mathbb{Z}[i]$, and that is why it is not prime in $\mathbb{Z}[i]$.
+For example, modulo $13$, $5^2=25 \equiv -1$, and modulo $11$, $-1 \equiv 10$ is not among the residues in the figure. This is the arithmetic piece of Fermat's theorem. If $p \equiv 1 \pmod 4$, there is an $x$ with $x^2 \equiv -1$, that is, $p$ divides $x^2+1=(x+i)(x-i)$. But in $\mathbb{Z}[i]$, $p$ does not divide $x+i$: if $x+i=p(a+bi)$, comparing imaginary parts, $1=pb$, which is impossible. In the same way it does not divide $x-i$. So $p$ divides a product without dividing either factor, and that is why it is not prime in $\mathbb{Z}[i]$.
 
 ## Exercises
 

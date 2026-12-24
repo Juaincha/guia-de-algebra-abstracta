@@ -21,7 +21,7 @@ As we saw in [[Vector Spaces over a Field]], if $L/K$ is an extension, $L$ is a 
 - $[\mathbb{C}:\mathbb{R}]=2$, because $1,i$ is a basis of $\mathbb{C}$ over $\mathbb{R}$.
 - $[\mathbb{Q}(\sqrt{2}):\mathbb{Q}]=2$, because $1,\sqrt{2}$ is a basis: they span by the definition of $\mathbb{Q}(\sqrt{2})$, and they are independent by the first exercise of [[Vector Spaces over a Field]].
 - $[K:K]=1$, with basis $1$.
-- $[\mathbb{R}:\mathbb{Q}]$ is infinite. If it were $n$, every real number would have $n$ rational coordinates, so $\mathbb{R}$ would be in bijection with $\mathbb{Q}^n$. But $\mathbb{Q}^n$ is **countable**, that is, its elements can be put in an infinite list, while $\mathbb{R}$ cannot be listed that way, by Cantor's diagonal argument. This example shows that there are extensions of infinite degree; in the rest of the section we focus on the finite ones.
+- $[\mathbb{R}:\mathbb{Q}]$ is infinite. If it were $n$, every real number would have $n$ rational coordinates, so $\mathbb{R}$ would be in bijection with $\mathbb{Q}^n$. But $\mathbb{Q}^n$ is **countable**, that is, its elements can be put in an infinite list, while $\mathbb{R}$ cannot be listed that way, by Cantor's diagonal argument, which we see in [[Countable Sets]] and in [[Transcendental Numbers]]. This example shows that there are extensions of infinite degree; in the rest of the section we focus on the finite ones.
 
 >[!general] Degree one
 >>[!teorema] Theorem
@@ -54,6 +54,14 @@ By the **intersection of subfields**, from [[Subfields and Field Homomorphisms]]
 - $\mathbb{Q}(\sqrt{2})$, defined this way inside $\mathbb{R}$, agrees with the set $\{a+b\sqrt{2} \mid a,b \in \mathbb{Q}\}$ from [[Subfields and Field Homomorphisms]]: that set is a subfield that contains $\mathbb{Q}$ and $\sqrt{2}$, and every subfield that contains them contains all the $a+b\sqrt{2}$.
 - $\mathbb{R}(i)=\mathbb{C}$, because every subfield of $\mathbb{C}$ that contains $\mathbb{R}$ and $i$ contains all the $a+bi$.
 - $\mathbb{Q}(\sqrt[3]{2}) \subseteq \mathbb{R}$ contains $\sqrt[3]{2}$ and $\sqrt[3]{4}=(\sqrt[3]{2})^2$. In [[Algebraic Elements and Minimal Polynomial]] we will see that it is exactly $\{a+b\sqrt[3]{2}+c\sqrt[3]{4} \mid a,b,c \in \mathbb{Q}\}$, of degree $3$ over $\mathbb{Q}$.
+
+The definition of $K(\alpha)$ as "the smallest" does not say what its elements look like, and at first sight they could be very complicated expressions, with fractions inside fractions. In $\mathbb{Q}(\sqrt{2})$ they all simplify to the form $a+b\sqrt{2}$, by multiplying by the conjugate. For example,
+
+$$
+\frac{1+\sqrt{2}}{3-\sqrt{2}}=\frac{(1+\sqrt{2})(3+\sqrt{2})}{(3-\sqrt{2})(3+\sqrt{2})}=\frac{5+4\sqrt{2}}{7}=\frac{5}{7}+\frac{4}{7}\sqrt{2}.
+$$
+
+This works because $\sqrt{2}$ satisfies $(\sqrt{2})^2=2$, an equation with rational coefficients that lets us bring down any power of $\sqrt{2}$. For a number like $\pi$, which satisfies no such equation, $\mathbb{Q}(\pi)$ contains elements like $\frac{\pi^2+1}{\pi-3}$ that do not reduce to a polynomial in $\pi$. The difference between these two cases is the subject of [[Algebraic Elements and Minimal Polynomial]].
 
 ## Exercises
 

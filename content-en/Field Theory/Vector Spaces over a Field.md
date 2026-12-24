@@ -21,6 +21,8 @@ The main tool of field theory is to look at a large field as a vector space over
 
 As in a field, the axioms imply that $0v=0$ and $(-1)v=-v$: for example, $0v=(0+0)v=0v+0v$, and subtracting $0v$ gives $0v=0$.
 
+A **subspace** of $V$ is a subset $W \subseteq V$ that contains $0$ and is closed under addition and under scalar multiplication: if $u,w \in W$ and $\lambda \in K$, then $u+w \in W$ and $\lambda w \in W$. With the same operations, $W$ is a vector space over $K$, because the axioms are inherited from $V$. For example, if $K \subseteq F \subseteq L$ are fields, $F$ is a subspace of $L$ viewed as a vector space over $K$: the sum of two elements of $F$ and the product of an element of $K$ by one of $F$ stay in $F$. Thus $\mathbb{Q}(\sqrt{2})$ is a subspace of $\mathbb{R}$ over $\mathbb{Q}$.
+
 ## Linear combinations and bases
 
 >[!definicion] Definition
@@ -31,6 +33,14 @@ As in a field, the axioms imply that $0v=0$ and $(-1)v=-v$: for example, $0v=(0+
 > 4. A **basis** of $V$ is a list of linearly independent vectors that span $V$.
 
 For example, $1$ and $i$ form a basis of $\mathbb{C}$ over $\mathbb{R}$: every $z$ is $a·1+b·i$, and if $a·1+b·i=0$ with $a,b$ real, then $a=b=0$.
+
+In words, independence says that **no vector in the list is redundant**: the $v_i$ are linearly dependent if and only if one of them is a linear combination of the others. Indeed, if $\lambda_1v_1+\cdots+\lambda_nv_n=0$ with $\lambda_j \neq 0$, solving for that vector,
+
+$$
+v_j=-\lambda_j^{-1}\sum_{i \neq j}\lambda_iv_i,
+$$
+
+and conversely, if $v_j=\sum_{i \neq j}\mu_iv_i$, then $\sum_{i \neq j}\mu_iv_i-1·v_j=0$ is a combination with a coefficient $-1 \neq 0$. Here we use that $\lambda_j$ has an inverse, that is, that $K$ is a field. For example, in $\mathbb{R}$ over $\mathbb{Q}$, the numbers $1$, $\sqrt{2}$ and $\sqrt{8}$ are dependent, because $\sqrt{8}=2\sqrt{2}$, that is, $0·1+2·\sqrt{2}-1·\sqrt{8}=0$. Over $\mathbb{Q}$, the vector $\sqrt{8}$ contributes nothing that $\sqrt{2}$ did not already have.
 
 ![[cuerpos-c-como-plano.svg|The complex plane with the vectors 1 on the real axis and i on the imaginary axis drawn in blue, and the number 3 plus 2i drawn as the sum of 3 times 1 and 2 times i, in orange|420]]
 

@@ -19,6 +19,12 @@ It is the smallest field in which $f$ splits into factors of degree $1$, and it 
 >>[!demostracion] Proof
 >> Let $K_i=K(\alpha_1,\dots,\alpha_i)$, so that $K_0=K$, $K_n=L$ and $K_i=K_{i-1}(\alpha_i)$. Over $K_{i-1}$, the polynomial $f$ already has the roots $\alpha_1,\dots,\alpha_{i-1}$, so, by the **factor theorem**, $f=(x-\alpha_1)\cdots(x-\alpha_{i-1})·g_i$ with $g_i \in K_{i-1}[x]$ of degree $n-i+1$, and $\alpha_i$ is a root of $g_i$. Hence the degree of $\alpha_i$ over $K_{i-1}$ is at most $n-i+1$, and by the [[Tower Law]], $[L:K] \leq n(n-1)\cdots 1=n!$.
 
+The bound $n!$ is the worst possible situation: at each step, the new root has the largest degree it is allowed. Often the degree is much smaller, because a root that has already been added forces others. For $f=(x^2-2)(x^2-3)$, with the roots in the order $\sqrt{2},-\sqrt{2},\sqrt{3},-\sqrt{3}$, the steps of the proof have degrees
+$$
+[K_1:K_0]=2, \qquad [K_2:K_1]=1, \qquad [K_3:K_2]=2, \qquad [K_4:K_3]=1,
+$$
+because $-\sqrt{2}$ is already in $\mathbb{Q}(\sqrt{2})$ and $-\sqrt{3}$ is already in $\mathbb{Q}(\sqrt{2},\sqrt{3})$. The total degree is $4$, very far from $4!=24$. The examples that follow show the two extremes.
+
 ## Examples
 
 **$x^2-2$ over $\mathbb{Q}$.** The roots are $\pm\sqrt{2}$, and the splitting field is $\mathbb{Q}(\sqrt{2},-\sqrt{2})=\mathbb{Q}(\sqrt{2})$, of degree $2$.
@@ -37,7 +43,7 @@ $$
 [\mathbb{Q}(\sqrt[3]{2},\omega):\mathbb{Q}]=2·3=6=3!.
 $$
 
-**$x^p-1$ over $\mathbb{Q}$, with $p$ prime.** Let $\zeta=e^{2\pi i/p}$. The roots of $x^p-1$ are $1,\zeta,\zeta^2,\dots,\zeta^{p-1}$, the **$p$-th roots of unity**: each one satisfies $(\zeta^k)^p=(\zeta^p)^k=1$, and they are $p$ distinct numbers, spread around the circle of radius $1$ at angles of $\frac{360°}{p}$, so they are all the roots. Therefore the splitting field is $\mathbb{Q}(\zeta)$. Since $x^p-1=(x-1)(x^{p-1}+\cdots+x+1)$ and the second factor is irreducible in $\mathbb{Q}[x]$, as one sees with **Eisenstein's criterion** in an exercise of [[Irreducible Polynomials]] for $p=5$ (and in the same way for every $p$), the degree is $[\mathbb{Q}(\zeta):\mathbb{Q}]=p-1$.
+**$x^p-1$ over $\mathbb{Q}$, with $p$ prime.** Let $\zeta=e^{2\pi i/p}$. The roots of $x^p-1$ are $1,\zeta,\zeta^2,\dots,\zeta^{p-1}$, the **$p$-th roots of unity**: each one satisfies $(\zeta^k)^p=(\zeta^p)^k=1$, and they are $p$ distinct numbers, spread around the circle of radius $1$ at angles of $\frac{360°}{p}$, so they are all the roots. Therefore the splitting field is $\mathbb{Q}(\zeta)$. Since $x^p-1=(x-1)(x^{p-1}+\cdots+x+1)$ and the second factor is irreducible in $\mathbb{Q}[x]$, as one sees with **Eisenstein's criterion** in an exercise of [[Irreducible Polynomials]] for $p=5$, and for every $p$ in **the cyclotomic polynomial of a prime is irreducible**, from [[Cyclotomic Extensions]], the degree is $[\mathbb{Q}(\zeta):\mathbb{Q}]=p-1$.
 
 ## Simple roots
 

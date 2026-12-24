@@ -5,7 +5,13 @@ In $\mathbb{Q}$, adding $1$ to itself never gives $0$: $1+1+1+\cdots$ keeps grow
 
 ## The characteristic
 
-For $n \in \mathbb{N}$ and $a \in K$, we write $n·a=a+a+\cdots+a$, with $n$ terms, as in the additive notation of [[Additive Group of Integers mod n]], and $0·a=0$, $(-n)·a=-(n·a)$. By distributivity, $(m·1)·(n·1)=(mn)·1$ and $(n·1)·a=n·a$.
+For $n \in \mathbb{N}$ and $a \in K$, we write $n·a=a+a+\cdots+a$, with $n$ terms, as in the additive notation of [[Additive Group of Integers mod n]], and $0·a=0$, $(-n)·a=-(n·a)$. By distributivity, $(m·1)·(n·1)=(mn)·1$ and $(n·1)·a=n·a$. For example, with $m=2$ and $n=3$,
+
+$$
+(1+1)·(1+1+1)=1·(1+1+1)+1·(1+1+1)=\underbrace{1+1+1+1+1+1}_{6}=6·1,
+$$
+
+and in general, when we distribute $(1+\cdots+1)·(1+\cdots+1)$ we get $m·n$ products $1·1=1$. This also holds with $m$ or $n$ negative, using the **rules of signs** from [[Definition of a Field]].
 
 >[!definicion] Definition
 > The **characteristic** of $K$, written $\mathrm{char}(K)$, is the smallest $n \in \mathbb{N}$ such that $n·1=0$, if it exists. If $n·1 \neq 0$ for all $n \in \mathbb{N}$, we say that $K$ has characteristic $0$.
@@ -44,7 +50,13 @@ By the **intersection of subfields**, from [[Subfields and Field Homomorphisms]]
 >> If $\mathrm{char}(K)=0$, the prime field of $K$ is $\{(m·1)·(n·1)^{-1} \mid m,n \in \mathbb{Z},\ n \neq 0\}$, and it is isomorphic to $\mathbb{Q}$.
 >
 >>[!demostracion] Proof
->> Since the characteristic is $0$, $n·1 \neq 0$ for all $n \neq 0$, so it has an inverse. Let $\varphi: \mathbb{Q} \to K$, $\varphi\left(\frac{m}{n}\right)=(m·1)·(n·1)^{-1}$. It is well defined: if $\frac{m}{n}=\frac{m'}{n'}$, then $mn'=m'n$, so $(m·1)(n'·1)=(m'·1)(n·1)$, and dividing by $(n·1)(n'·1)$, the two images agree. It is a field homomorphism, because the formulas $\frac{m}{n}+\frac{m'}{n'}=\frac{mn'+m'n}{nn'}$ and $\frac{m}{n}·\frac{m'}{n'}=\frac{mm'}{nn'}$ hold just the same in $K$ for the quotients $(m·1)(n·1)^{-1}$, and $\varphi(1)=1$. By **field homomorphisms are injective**, its image is a subfield isomorphic to $\mathbb{Q}$, and since every subfield contains the elements $m·1$ and their quotients, that image is the prime field.
+>> Since the characteristic is $0$, $n·1 \neq 0$ for all $n \neq 0$, so it has an inverse. Let $\varphi: \mathbb{Q} \to K$, $\varphi\left(\frac{m}{n}\right)=(m·1)·(n·1)^{-1}$. It is well defined: if $\frac{m}{n}=\frac{m'}{n'}$, then $mn'=m'n$, so $(m·1)(n'·1)=(m'·1)(n·1)$, and dividing by $(n·1)(n'·1)$, the two images agree. It is a field homomorphism, because the formulas $\frac{m}{n}+\frac{m'}{n'}=\frac{mn'+m'n}{nn'}$ and $\frac{m}{n}·\frac{m'}{n'}=\frac{mm'}{nn'}$ hold just the same in $K$ for the quotients $(m·1)(n·1)^{-1}$. For the sum, writing $\bar{k}=k·1$ and using that $\bar{k}\,\bar{l}=\overline{kl}$ and $\bar{k}+\bar{l}=\overline{k+l}$,
+>>
+>> $$
+>> \bar{m}\,\bar{n}^{-1}+\overline{m'}\,\overline{n'}^{\,-1}=\big(\bar{m}\,\overline{n'}+\overline{m'}\,\bar{n}\big)\,(\bar{n}\,\overline{n'})^{-1}=\overline{mn'+m'n}\;\overline{nn'}^{\,-1},
+>> $$
+>>
+>> which is $\varphi\left(\frac{mn'+m'n}{nn'}\right)$, and the product is more direct: $\bar{m}\,\bar{n}^{-1}\,\overline{m'}\,\overline{n'}^{\,-1}=\overline{mm'}\;\overline{nn'}^{\,-1}$. Moreover, $\varphi(1)=1$. By **field homomorphisms are injective**, its image is a subfield isomorphic to $\mathbb{Q}$, and since every subfield contains the elements $m·1$ and their quotients, that image is the prime field.
 
 So every field contains a copy of $\mathbb{Q}$ or of some $\mathbb{Z}_p$, and the characteristic decides which of the two. For example, the prime field of $\mathbb{R}$ and of $\mathbb{Q}(\sqrt{2})$ is $\mathbb{Q}$. Since $\mathbb{Q}$ is infinite, a finite field cannot have characteristic $0$:
 
@@ -71,6 +83,10 @@ In characteristic $p$ something happens that would be a classic mistake in $\mat
 >> $$
 >>
 >> For $0<k<p$, the number $\binom{p}{k}=\frac{p!}{k!\,(p-k)!}$ is an integer and $p$ divides the numerator $p!$. The prime $p$ does not divide $k!\,(p-k)!$, because all its factors are smaller than $p$, so, by **Euclid's lemma** from [[Cyclic Groups]], $p$ divides $\binom{p}{k}$. By **multiples in characteristic p**, those terms are $0$, and only $k=0$ and $k=p$ remain: $(a+b)^p=a^p+b^p$. Moreover, $(ab)^p=a^pb^p$ and $1^p=1$, so $F$ is a field homomorphism, injective by **field homomorphisms are injective**. If $K$ is finite, an injective function from $K$ to $K$ is bijective, so $F$ is an automorphism.
+
+In $\mathbb{Z}_p$, the Frobenius homomorphism is the identity, as the first exercise asks you to prove. It becomes interesting in larger fields. In the four-element field $\{0,1,\alpha,\alpha+1\}$ from [[Irreducible Polynomials]], with the rule $\alpha^2=\alpha+1$, we have $F(\alpha)=\alpha^2=\alpha+1$ and $F(\alpha+1)=\alpha^2+1=\alpha$: the automorphism swaps $\alpha$ and $\alpha+1$ and fixes $0$ and $1$, just as complex conjugation swaps $i$ and $-i$.
+
+**Characteristic $p$ is not the same as finite.** There are infinite fields of characteristic $p$, and in them the hypothesis "if $K$ is finite" in the theorem matters. One example is the field $\mathbb{Z}_p(t)$ of fractions $\frac{f}{g}$ of polynomials with coefficients in $\mathbb{Z}_p$, with $g \neq 0$, which are added and multiplied like ordinary fractions; it is the **field of fractions** of $\mathbb{Z}_p[t]$, from [[Field of Fractions]]. It has characteristic $p$, because its $1$ is the constant polynomial $1$, and it is infinite, because it contains $1,t,t^2,\dots$ In it, $F$ is not surjective: $t$ is not a $p$-th power. If $\left(\frac{f}{g}\right)^p=t$, then $f^p=t\,g^p$, and comparing degrees, with the **degree of a product** from [[Polynomials over a Field]], $p\deg f=1+p\deg g$. The left side is a multiple of $p$ and the right side leaves remainder $1$ when divided by $p$, which is impossible.
 
 ## Exercises
 

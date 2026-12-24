@@ -46,6 +46,8 @@ Since **every field is a domain**, from [[Integral Domains and Fields]], we imme
 >>[!demostracion] Proof
 >> By **maximal ideals and fields**, $R/M$ is a field, so it is an integral domain. By **prime ideals and domains**, $M$ is prime.
 
+Before looking at the converse, here is an example of an ideal that is not prime outside the integers. In $\mathbb{R}[x]$, the ideal $\langle x^2 \rangle$ of multiples of $x^2$ is not prime: $x·x=x^2$ is in the ideal, but $x$ is not, because a multiple $q·x^2$ other than $0$ has degree at least $2$. The quotient shows the same phenomenon: the class of $x$ is not $0$, but its square is, so it is a zero divisor of $\mathbb{R}[x]/\langle x^2 \rangle$.
+
 The converse is false. In $\mathbb{Z}$, the ideal $\{0\}$ is prime, because $a·b=0$ implies $a=0$ or $b=0$, but it is not maximal, because $\{0\} \subsetneq 2\mathbb{Z} \subsetneq \mathbb{Z}$. In terms of quotients, $\mathbb{Z}/\{0\}$ is a copy of $\mathbb{Z}$, which is a domain but not a field.
 
 ## The Prime and Maximal Ideals of Z
@@ -65,7 +67,7 @@ In $\mathbb{Z}_n$, since **every finite domain is a field**, every quotient that
 
 *The maximal ideals of $\mathbb{Z}_{12}$ are the ones just below $\mathbb{Z}_{12}$: $\langle [2] \rangle$ and $\langle [3] \rangle$, in orange, one for each prime that divides $12$.*
 
-Their quotients are $\mathbb{Z}_{12}/\langle [2] \rangle \cong \mathbb{Z}_2$ and $\mathbb{Z}_{12}/\langle [3] \rangle \cong \mathbb{Z}_3$, which are fields. On the other hand, $\langle [4] \rangle$ is not prime, because $[2]·[2]=[4] \in \langle [4] \rangle$ and $[2] \notin \langle [4] \rangle$, and its quotient is $\mathbb{Z}_4$, which has the zero divisor $[2]$. In general, the maximal ideals of $\mathbb{Z}_n$ are the $\langle [p] \rangle$ with $p$ a prime that divides $n$.
+Their quotients are $\mathbb{Z}_{12}/\langle [2] \rangle \cong \mathbb{Z}_2$ and $\mathbb{Z}_{12}/\langle [3] \rangle \cong \mathbb{Z}_3$, which are fields. On the other hand, $\langle [4] \rangle$ is not prime, because $[2]·[2]=[4] \in \langle [4] \rangle$ and $[2] \notin \langle [4] \rangle$, and its quotient is $\mathbb{Z}_4$, which has the zero divisor $[2]$. In general, the maximal ideals of $\mathbb{Z}_n$ are the $\langle [p] \rangle$ with $p$ a prime that divides $n$. To see this, recall from [[Subrings and Ideals]] that every ideal of $\mathbb{Z}_n$ is $\langle [d] \rangle$ with $d$ a positive divisor of $n$. For such a $d$, the function $\psi: \mathbb{Z}_n \to \mathbb{Z}_d$, $\psi([k]_n)=[k]_d$, is well defined, because if $[k]_n=[k']_n$, then $n \mid k-k'$, and since $d \mid n$, also $d \mid k-k'$. It respects addition, multiplication and the one, because on both sides we operate with representatives, and it is surjective. Its kernel consists of the $[k]_n$ with $d \mid k$, that is, $\langle [d] \rangle$. By the **first isomorphism theorem for rings** from [[Ring Homomorphisms]], $\mathbb{Z}_n/\langle [d] \rangle \cong \mathbb{Z}_d$. This quotient is a field if and only if $d$ is prime, so, by **maximal ideals and fields**, $\langle [d] \rangle$ is maximal if and only if $d$ is a prime that divides $n$. With $d=1$ we get the ideal $\mathbb{Z}_n$, which is not proper, and with $d=n$, the ideal $\{[0]\}$, which is maximal only if $n$ is prime.
 
 ## Exercises
 

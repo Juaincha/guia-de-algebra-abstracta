@@ -48,7 +48,7 @@ Applying the lemma several times to $x=1+p$, with $a=1$ and $j=1$, we get $(1+p)
 >> If $p$ is an odd prime and $k \geq 1$, the group $\mathbb{Z}_{p^k}^\times$ is cyclic.
 >
 >>[!demostracion] Proof
->> For $k=1$ it is the **existence of primitive roots**. Let $k \geq 2$, and let $g$ be a primitive root modulo $p$. If $g^m \equiv 1 \pmod{p^k}$, then also $g^m \equiv 1 \pmod p$, so $p-1$ divides $m$. Hence the order $m$ of $g$ modulo $p^k$ is a multiple of $p-1$, and $h=g^{m/(p-1)}$ has order $p-1$ modulo $p^k$.
+>> For $k=1$ it is the **existence of primitive roots**. Let $k \geq 2$, and let $g$ be a primitive root modulo $p$. If $g^m \equiv 1 \pmod{p^k}$, then also $g^m \equiv 1 \pmod p$, so $p-1$ divides $m$. Hence the order $m$ of $g$ modulo $p^k$ is a multiple of $p-1$, and $h=g^{m/(p-1)}$ has order $p-1$ modulo $p^k$: in general, if $g$ has order $m$ and $e$ divides $m$, then $g^{m/e}$ has order $e$, because $(g^{m/e})^j=1$ if and only if $m$ divides $\frac{mj}{e}$, that is, if and only if $e$ divides $j$.
 >>
 >> So, in $\mathbb{Z}_{p^k}^\times$, $h$ has order $p-1$ and $u=1+p$ has order $p^{k-1}$, which are coprime. Let us see that $hu$ has order $(p-1)p^{k-1}$. If $(hu)^n=1$, then $h^n=u^{-n}$ lies in $\langle h \rangle \cap \langle u \rangle$, which is trivial, because by Lagrange's theorem its order divides both $p-1$ and $p^{k-1}$. Hence $h^n=1$ and $u^n=1$, so $p-1$ and $p^{k-1}$ divide $n$, and so does their product. Since $(p-1)p^{k-1}=\varphi(p^k)$ is the order of the group, $hu$ generates it.
 
@@ -86,9 +86,9 @@ For $p=2$ the lemma fails, because $2$ does not divide $\binom{2}{2}=1$, and the
 >>[!demostracion] Proof
 >> For those $n$ it is cyclic: $1$, $2$ and $4$ can be checked directly, $p^k$ is the previous theorem, and $\mathbb{Z}_{2p^k}^\times \cong \mathbb{Z}_2^\times \times \mathbb{Z}_{p^k}^\times \cong \mathbb{Z}_{p^k}^\times$, because $\mathbb{Z}_2^\times$ is trivial.
 >>
->> For the others, by **units and the Chinese Remainder Theorem**, $\mathbb{Z}_n^\times$ is a product with two factors of even order, or it contains $\mathbb{Z}_{2^k}^\times$ with $k \geq 3$. In the first case, which happens if $n$ has two distinct odd primes, or if $4 \mid n$ and $n$ has an odd prime, each factor has an element of order $2$, by Cauchy's theorem, and that gives at least three elements of order $2$ in the product, which therefore cannot be cyclic. In the second case, $\mathbb{Z}_{2^k}^\times$ already has three elements of order $2$.
+>> For the others, by **units and the Chinese Remainder Theorem**, $\mathbb{Z}_n^\times$ is a product with two factors of even order, or it contains $\mathbb{Z}_{2^k}^\times$ with $k \geq 3$. In the first case, which happens if $n$ has two distinct odd primes, or if $4 \mid n$ and $n$ has an odd prime, each factor has an element of order $2$, by Cauchy's theorem. If $a$ and $b$ are those elements, $(a,1)$, $(1,b)$ and $(a,b)$ are three distinct elements of order $2$ in the product, and a cyclic group has at most one, because in $\mathbb{Z}_m$ the elements with $2x=0$ are only $0$ and, if $m$ is even, $\frac{m}{2}$. In the second case, $\mathbb{Z}_{2^k}^\times$ already has three elements of order $2$.
 
-For example, there are no primitive roots modulo $15$: $\mathbb{Z}_{15}^\times \cong \mathbb{Z}_3^\times \times \mathbb{Z}_5^\times \cong \mathbb{Z}_2 \times \mathbb{Z}_4$, and every element satisfies $a^4 \equiv 1$, even though the group has $8$ elements.
+For example, there are no primitive roots modulo $15$: $\mathbb{Z}_{15}^\times \cong \mathbb{Z}_3^\times \times \mathbb{Z}_5^\times \cong \mathbb{Z}_2 \times \mathbb{Z}_4$, and every element satisfies $a^4 \equiv 1$, even though the group has $8$ elements. We can check this by hand: the elements of $\mathbb{Z}_{15}^\times$ are $1,2,4,7,8,11,13,14$, and those of order $2$ are $4$, $11$ and $14$, because $16$, $121$ and $196$ are $\equiv 1 \pmod{15}$. There are three, so the group is not cyclic.
 
 ## Exercises
 

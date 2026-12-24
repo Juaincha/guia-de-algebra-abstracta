@@ -77,11 +77,11 @@ With $n=4$ there is only one of degree $2$, $\rho_1$, with character $2$, $-2$, 
 
 ## The Table of D_5
 
-$D_5$ has four conjugacy classes: $\{e\}$, $\{r,r^4\}$, $\{r^2,r^3\}$ and the five reflections. By the theorem, its irreducibles are the two of degree $1$ together with $\rho_1$ and $\rho_2$. The values of the cosine are
+$D_5$ has four conjugacy classes: $\{e\}$, $\{r,r^4\}$, $\{r^2,r^3\}$ and the five reflections. To see this, it is enough to conjugate by the generators. Conjugating by $s$ sends $r^j$ to $s·r^j·s=r^{-j}$, so $r^j$ and $r^{-j}$ are conjugate, and conjugating by $r$ leaves them fixed, because rotations commute with each other. For the reflections, $r·(s·r^j)·r^{-1}=s·r^{-1}·r^j·r^{-1}=s·r^{j-2}$, using $r·s=s·r^{-1}$. Since $5$ is odd, subtracting $2$ repeatedly runs through all the remainders modulo $5$, so the five reflections are conjugate. By the theorem, its irreducibles are the two of degree $1$ together with $\rho_1$ and $\rho_2$. The values of the cosine are
 $$
 2\cos\frac{2\pi}{5}=\frac{\sqrt{5}-1}{2}=\varphi-1, \qquad 2\cos\frac{4\pi}{5}=-\frac{\sqrt{5}+1}{2}=-\varphi,
 $$
-where $\varphi=\frac{1+\sqrt{5}}{2}$ is the golden ratio, and since $\chi_2(r)=2\cos\frac{4\pi}{5}$ and $\chi_2(r^2)=2\cos\frac{8\pi}{5}=2\cos\frac{2\pi}{5}$, the table is:
+where $\varphi=\frac{1+\sqrt{5}}{2}$ is the golden ratio. They can be obtained without trigonometry, as in [[The Character Table of A5]]: with $\zeta=e^{2\pi i/5}$, the numbers $\zeta+\zeta^4$ and $\zeta^2+\zeta^3$ add up to $-1$ and their product is $-1$, so they are the roots of $x^2+x-1$. Since $\chi_2(r)=2\cos\frac{4\pi}{5}$ and $\chi_2(r^2)=2\cos\frac{8\pi}{5}=2\cos\frac{2\pi}{5}$, the table is:
 
 | size | $1$ | $2$ | $2$ | $5$ |
 |---|---|---|---|---|

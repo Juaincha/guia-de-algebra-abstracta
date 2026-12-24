@@ -12,7 +12,7 @@ Throughout the article, $K \subseteq L$ are fields, and algebraic means algebrai
 >> If $\alpha,\beta \in L$ are algebraic over $K$, then $\alpha+\beta$, $\alpha-\beta$, $\alpha\beta$ and, if $\beta \neq 0$, $\alpha/\beta$ are too.
 >
 >>[!demostracion] Proof
->> Let $m$ be the degree of $\alpha$ over $K$ and $n$ that of $\beta$. By the **basis of K(α)**, $[K(\alpha):K]=m$. Since $\beta$ is algebraic over $K$, it is also algebraic over $K(\alpha)$, with the same polynomial, and its degree over $K(\alpha)$ is at most $n$. So $[K(\alpha,\beta):K(\alpha)] \leq n$, and by the **tower law**,
+>> Let $m$ be the degree of $\alpha$ over $K$ and $n$ that of $\beta$. By the **basis of K(α)**, $[K(\alpha):K]=m$. Since $\beta$ is algebraic over $K$, it is also algebraic over $K(\alpha)$, with the same polynomial, because $K \subseteq K(\alpha)$. Its minimal polynomial over $K(\alpha)$ divides that polynomial, by the **minimal polynomial**, so its degree over $K(\alpha)$ is at most $n$. Moreover, $K(\alpha,\beta)=K(\alpha)(\beta)$, because both are the smallest subfield of $L$ containing $K$, $\alpha$ and $\beta$. By the **basis of K(α)** applied over $K(\alpha)$, $[K(\alpha,\beta):K(\alpha)] \leq n$, and by the **tower law**,
 >>
 >> $$
 >> [K(\alpha,\beta):K]=[K(\alpha,\beta):K(\alpha)]·[K(\alpha):K] \leq nm.
@@ -20,12 +20,14 @@ Throughout the article, $K \subseteq L$ are fields, and algebraic means algebrai
 >>
 >> The field $K(\alpha,\beta)$ contains $\alpha+\beta$, $\alpha-\beta$, $\alpha\beta$ and $\alpha/\beta$, and it is a finite extension of $K$. By **finite extensions are algebraic**, all its elements are algebraic.
 
-The proof also gives a bound: the degree of $\alpha+\beta$ is at most $mn$, because it divides $[K(\alpha,\beta):K]$. For $\sqrt{2}+\sqrt{3}$ the bound is $4$, and the polynomial $x^4-10x^2+1$ we found has that degree.
+The proof also gives a bound: the degree of $\alpha+\beta$ is at most $mn$, because it divides $[K(\alpha,\beta):K]$. For $\sqrt{2}+\sqrt{3}$ the bound is $4$, and the polynomial $x^4-10x^2+1$ we found has that degree. The bound is not always attained: $\sqrt{2}$ and $\sqrt{8}$ have degree $2$, and their sum $3\sqrt{2}$ also has degree $2$, not $4$, because $\sqrt{8}=2\sqrt{2}$ is already in $\mathbb{Q}(\sqrt{2})$; and $\sqrt{2}+(-\sqrt{2})=0$ has degree $1$.
+
+What makes the proof valuable is that it does not construct any polynomial. Knowing that $\sqrt{2}+\sqrt[3]{5}$ is algebraic, and of degree at most $6$, requires no computation at all: it is enough that $K(\alpha,\beta)$ is a finite-dimensional vector space, because then the powers $1,\gamma,\gamma^2,\dots$ of any of its elements $\gamma$ end up being linearly dependent, and a linear dependence among powers is a polynomial that vanishes at $\gamma$.
 
 >[!definicion] Definition
 > The set of complex numbers that are algebraic over $\mathbb{Q}$ is written $\overline{\mathbb{Q}}$, and its elements are called **algebraic numbers**.
 
-By the theorem, $\overline{\mathbb{Q}}$ is a subfield of $\mathbb{C}$, by the **subfield test** from [[Subfields and Field Homomorphisms]]. It contains all the fields we have seen in the field and Galois sections, such as $\mathbb{Q}(\sqrt{2})$, $\mathbb{Q}(i)$ and $\mathbb{Q}(\sqrt[3]{2},\omega)$, but not $\mathbb{R}$ or $\mathbb{C}$.
+By the theorem, $\overline{\mathbb{Q}}$ is a subfield of $\mathbb{C}$, by the **subfield test** from [[Subfields and Field Homomorphisms]]. It contains all the fields we have seen in the field and Galois sections, such as $\mathbb{Q}(\sqrt{2})$, $\mathbb{Q}(i)$ and $\mathbb{Q}(\sqrt[3]{2},\omega)$, but not $\mathbb{R}$ or $\mathbb{C}$, because there are real numbers that are not algebraic, as we see in [[Transcendental Numbers]].
 
 ![[cuerpos-numeros-algebraicos.svg|A diagram of fields from bottom to top: Q at the bottom; above it, Q of root 2 and Q of i; above them, the real algebraic numbers and Q bar; at the very top, R and C; lines join each field to the ones that contain it|480]]
 
@@ -44,7 +46,7 @@ A number that is a root of a polynomial whose coefficients are algebraic, such a
 >> If $\gamma$ is a root of a polynomial $c_0+c_1x+\cdots+c_nx^n$ other than $0$ whose coefficients $c_i$ are algebraic over $K$, then $\gamma$ is algebraic over $K$.
 >
 >>[!demostracion] Proof
->> Let $F=K(c_0,\dots,c_n)$. Adding the coefficients one at a time, and using each time the argument of **sums and products of algebraic numbers**, $[F:K]$ is finite. Since $\gamma$ is a root of a polynomial with coefficients in $F$, it is algebraic over $F$, and $[F(\gamma):F]$ is finite. By the **tower law**, $[F(\gamma):K]$ is finite, and by **finite extensions are algebraic**, $\gamma$ is algebraic over $K$.
+>> Let $F=K(c_0,\dots,c_n)$. Let us adjoin the coefficients one at a time: $F_0=K$ and $F_{i+1}=F_i(c_i)$, so that $F_{n+1}=F$. Each $c_i$ is algebraic over $K$, hence also over $F_i \supseteq K$, and by the **basis of K(α)**, $[F_{i+1}:F_i]$ is finite. By the **tower law**, applied step by step, $[F:K]=[F_{n+1}:F_n]\cdots[F_1:F_0]$ is finite. Since $\gamma$ is a root of a polynomial with coefficients in $F$, it is algebraic over $F$, and $[F(\gamma):F]$ is finite. By the **tower law**, $[F(\gamma):K]$ is finite, and by **finite extensions are algebraic**, $\gamma$ is algebraic over $K$.
 
 With this, $\overline{\mathbb{Q}}$ has a property that $\mathbb{Q}$ and $\mathbb{R}$ lack: every polynomial with coefficients in $\overline{\mathbb{Q}}$ has all its roots in $\overline{\mathbb{Q}}$. Indeed, by the [[Fundamental Theorem of Algebra]], its roots are in $\mathbb{C}$, and by the theorem they are algebraic. A field with this property is called **algebraically closed**: $\mathbb{C}$ is, and $\overline{\mathbb{Q}}$ is the smallest one that contains $\mathbb{Q}$.
 

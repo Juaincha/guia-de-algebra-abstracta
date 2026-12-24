@@ -111,6 +111,20 @@ The same proof works for any cyclic group, and it tells us that there is only on
 
 In other words, to know a cyclic group it is enough to know how many elements it has. Everything we proved in [[Cyclic Groups]] for $\mathbb{Z}_n$ holds, through the isomorphism, for any cyclic group with $n$ elements.
 
+## Homomorphisms out of a cyclic group
+
+To define a homomorphism from a cyclic group we don't need to say where each element goes: it is enough to say where the generator goes, because everything else is a power of it, and by the **properties of homomorphisms**, powers go to powers. The only condition is that the image of the generator respects the relation that the generator satisfies. In $\mathbb{Z}_n$, that relation is that adding $[1]$ to itself $n$ times gives $[0]$.
+
+>[!general] Homomorphisms from $\mathbb{Z}_n$
+>>[!teorema] Theorem
+>> Let $x \in G'$. There exists a homomorphism $\varphi: \mathbb{Z}_n \to G'$ with $\varphi([1])=x$ if and only if $x^n=e'$. In that case it is unique, and it is given by $\varphi([k])=x^k$.
+>
+>>[!demostracion] Proof
+>> - _Direction $\Rightarrow$_: Let $\varphi$ be a homomorphism with $\varphi([1])=x$. By the **multiples of $[1]$** from [[Additive Group of Integers mod n]], $[k]=k[1]$ for all $k \in \mathbb{N}$, and by the **properties of homomorphisms**, written in additive notation on the left, $\varphi([k])=\varphi(k[1])=\varphi([1])^k=x^k$. Moreover, $\varphi([0])=e'=x^0$. So $\varphi$ is forced to be $\varphi([k])=x^k$, and therefore it is unique. In particular, $e'=\varphi([0])=\varphi([n])=x^n$.
+>> - _Direction $\Leftarrow$_: Suppose that $x^n=e'$, and define $\varphi([k])=x^k$. It is **well defined**: if $[k]=[k']$, then $k'=k+tn$ for some $t \in \mathbb{Z}$, and by the **sum** and **product of exponents**, $x^{k'}=x^k*(x^n)^t=x^k*e'=x^k$. It is a **homomorphism**: $\varphi([a]+[b])=\varphi([a+b])=x^{a+b}=x^a*x^b=\varphi([a])*\varphi([b])$. And it satisfies $\varphi([1])=x$.
+
+For example, let's find the homomorphisms from $\mathbb{Z}_6$ to $\mathbb{Z}_4$. In additive notation, the condition is $6x=[0]$ in $\mathbb{Z}_4$. Trying the four elements: $6[0]=[0]$, $6[1]=[6]=[2]$, $6[2]=[12]=[0]$ and $6[3]=[18]=[2]$. So only $x=[0]$ and $x=[2]$ work, and there are exactly two homomorphisms: the trivial one and $\varphi([k])=[2k]$. Neither of them is surjective, something we will see in another way in [[First Isomorphism Theorem]].
+
 ## Exercises
 
 >[!ejercicio] Exercise

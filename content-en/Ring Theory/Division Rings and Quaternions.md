@@ -18,7 +18,11 @@ In [[Groups of Small Order]] we defined the quaternion group $Q_8$ with the comp
 $$
 \mathbf{1}=\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix},\quad I=\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix},\quad J=\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix},\quad K=\begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix},
 $$
-which satisfy $I^2=J^2=K^2=-\mathbf{1}$, $IJ=K$, $JK=I$, $KI=J$, and $JI=-K$, $KJ=-I$, $IK=-J$. Now we take all their combinations with real coefficients.
+which satisfy $I^2=J^2=K^2=-\mathbf{1}$, $IJ=K$, $JK=I$, $KI=J$, and $JI=-K$, $KJ=-I$, $IK=-J$. Each of these rules is a multiplication of $2 \times 2$ matrices; for example,
+$$
+IJ=\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}=\begin{pmatrix} 0 & i \\ i & 0 \end{pmatrix}=K, \qquad JI=\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}\begin{pmatrix} i & 0 \\ 0 & -i \end{pmatrix}=\begin{pmatrix} 0 & -i \\ -i & 0 \end{pmatrix}=-K.
+$$
+Now we take all their combinations with real coefficients.
 
 >[!definicion] Definition
 > The **quaternions** are the set $\mathbb{H}=\{a\mathbf{1}+bI+cJ+dK \mid a,b,c,d \in \mathbb{R}\}$, with matrix addition and multiplication.

@@ -15,11 +15,31 @@ Since the units of $K[x]$ are the constants other than $0$, a polynomial $f$ of 
 >> - _Direction $\Rightarrow$_: If $f$ has a root $c$, by the **factor theorem**, $f=(x-c)·q$, and by the **degree of a product**, $\deg q=\deg f-1 \geq 1$. So $f$ is a product of two polynomials of degree at least $1$, and it is not irreducible.
 >> - _Direction $\Leftarrow$_: If $f$ is not irreducible, $f=g·h$ with $\deg g,\deg h \geq 1$ and $\deg g+\deg h=\deg f \leq 3$. So one of the two has degree $1$, say $g=a·x+b$ with $a \neq 0$, and $c=-a^{-1}b$ is a root of $g$, and therefore of $f$.
 
-For example, $x^2-2$ is irreducible in $\mathbb{Q}[x]$ because $\sqrt{2}$ is irrational, and $x^3-2$ is irreducible in $\mathbb{Q}[x]$ because $\sqrt[3]{2}$ is irrational. The criterion fails from degree $4$ on: the polynomial $x^4+4$ has no real roots, and yet
+For example, $x^2-2$ is irreducible in $\mathbb{Q}[x]$ because $\sqrt{2}$ is irrational, and $x^3-2$ is irreducible in $\mathbb{Q}[x]$ because $\sqrt[3]{2}$ is irrational. To use the criterion in $\mathbb{Q}[x]$ we need to know when a polynomial has rational roots, and for that there is a test that only requires checking a finite list of candidates.
+
+>[!general] Rational roots
+>>[!teorema] Theorem
+>> Let $f=a_nx^n+\cdots+a_1x+a_0 \in \mathbb{Z}[x]$ with $a_n \neq 0$, and let $\frac{r}{s}$ be a rational root of $f$ written in lowest terms, that is, with $r,s \in \mathbb{Z}$, $s \geq 1$ and $\gcd(r,s)=1$. Then $r \mid a_0$ and $s \mid a_n$.
+>
+>>[!demostracion] Proof
+>> Multiplying $f\left(\frac{r}{s}\right)=0$ by $s^n$,
+>> $$
+>> a_nr^n+a_{n-1}r^{n-1}s+\cdots+a_1rs^{n-1}+a_0s^n=0.
+>> $$
+>> All the terms except the last are multiples of $r$, so $r \mid a_0s^n$. Since $\gcd(r,s)=1$, also $\gcd(r,s^n)=1$, because a prime that divides $r$ and $s^n$ divides $s$. By **Euclid's lemma** from [[Cyclic Groups]], $r \mid a_0$. Similarly, all the terms except the first are multiples of $s$, so $s \mid a_nr^n$, and since $\gcd(s,r^n)=1$, $s \mid a_n$.
+
+So the only possible rational roots are the fractions $\frac{r}{s}$ with $r$ a divisor of $a_0$ and $s$ a positive divisor of $a_n$, and there are finitely many of them. For example:
+- For $x^2-2$, the candidates are $\pm 1$ and $\pm 2$, and none satisfies $c^2=2$. This proves that $\sqrt{2}$ is irrational: if it were rational, it would be a rational root of $x^2-2$.
+- For $x^3-3x+1$, the candidates are $\pm 1$, and $f(1)=-1$, $f(-1)=3$. Since it has no rational roots and has degree $3$, it is irreducible in $\mathbb{Q}[x]$.
+- For $2x^3-x^2+4x-2$, the candidates are $\pm 1$, $\pm 2$ and $\pm \frac{1}{2}$. Trying them, $f\left(\frac{1}{2}\right)=\frac{2}{8}-\frac{1}{4}+2-2=0$, so it is not irreducible: $2x^3-x^2+4x-2=(2x-1)(x^2+2)$.
+
+The roots criterion fails from degree $4$ on: the polynomial $x^4+4$ has no real roots, and yet
 
 $$
 x^4+4=(x^2+2x+2)(x^2-2x+2).
 $$
+
+What we can say in degree $4$ is that, if $f$ has no roots, the only way to factor it is as a product of two polynomials of degree $2$, because a factor of degree $1$ would give a root. Over a finite field that leaves a finite list of cases. For example, in $\mathbb{Z}_2[x]$, the polynomials of degree $2$ are $x^2$, $x^2+1$, $x^2+x$ and $x^2+x+1$, and the first three have roots, because $0$ is a root of $x^2$ and of $x^2+x$, and $1$ is a root of $x^2+1=(x+1)^2$. So the only irreducible polynomial of degree $2$ is $x^2+x+1$, and a polynomial of degree $4$ with no roots in $\mathbb{Z}_2$ is reducible only if it is $(x^2+x+1)^2=x^4+x^2+1$. For example, $x^4+x+1$ has no roots, because it equals $1$ at $0$ and at $1$, and it is not $x^4+x^2+1$, so it is irreducible in $\mathbb{Z}_2[x]$.
 
 ## Gauss's Lemma
 

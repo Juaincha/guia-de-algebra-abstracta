@@ -58,6 +58,22 @@ Let $M=\mathbb{Z}^2/N$ with $N=\langle (2,-1),(1,2) \rangle$. The matrix with th
 
 *The points of $N$, in orange, form a lattice of tilted squares of area $5$. Each square contains one representative of each of the $5$ classes of $\mathbb{Z}^2/N$, which have different colors in the figure.*
 
+## An example with a free part
+
+When there are fewer relations than generators, a free part appears. Let $M=\mathbb{Z}^3/N$ with $N=\langle (2,0,0),(0,4,6) \rangle$. The matrix with those columns is $3 \times 2$:
+
+$$
+\begin{pmatrix} 2 & 0 \\ 0 & 4 \\ 0 & 6 \end{pmatrix} \to \begin{pmatrix} 2 & 0 \\ 0 & 4 \\ 0 & 2 \end{pmatrix} \to \begin{pmatrix} 2 & 0 \\ 0 & 0 \\ 0 & 2 \end{pmatrix} \to \begin{pmatrix} 2 & 0 \\ 0 & 2 \\ 0 & 0 \end{pmatrix},
+$$
+
+subtracting row $2$ from row $3$, then $2$ times row $3$ from row $2$, and swapping rows $2$ and $3$. Here $n=3$ and there are $s=2$ invariant factors, both equal to $2$, so the rank is $r=3-2=1$ and
+
+$$
+M \cong \mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}.
+$$
+
+This can be confirmed by looking at the coordinates separately. The first relation only touches the first coordinate, which is left modulo $2$ and gives a $\mathbb{Z}_2$. The other two coordinates form $\mathbb{Z}^2/\langle (4,6) \rangle$, and since $(4,6)=2·(2,3)$ with $(2,3)$ part of a basis of $\mathbb{Z}^2$, for example together with $(1,1)$, that quotient is $\mathbb{Z}_2 \oplus \mathbb{Z}$. In words: a relation between two generators "uses up" one dimension and leaves the other free, and since the relation is $2$ times something, it also leaves an element of order $2$, the class of $(0,2,3)$.
+
 ## Exercises
 
 >[!ejercicio] Exercise

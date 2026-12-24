@@ -56,12 +56,41 @@ The connection with the example at the end of [[Tensor Product]] is direct: when
 >[!definicion] Definition
 > A module $M$ is **flat** if $M \otimes -$ preserves injectivity: if $f: A \to B$ is injective, then $\mathrm{id} \otimes f: M \otimes A \to M \otimes B$ is also injective.
 
-For a flat module, the tensor product preserves all exact sequences, and the $\mathrm{Tor}_n(A,M)$ with $n \geq 1$ are $0$. For example:
+The definition only asks to preserve injectivity, but that is enough to preserve all exact sequences.
+
+>[!general] Flat modules preserve exactness
+>>[!teorema] Theorem
+>> If $M$ is flat and $A \xrightarrow{f} B \xrightarrow{g} C$ is exact, then $M \otimes A \xrightarrow{\mathrm{id} \otimes f} M \otimes B \xrightarrow{\mathrm{id} \otimes g} M \otimes C$ is exact. Consequently, $\mathrm{Tor}_n(A,M)=0$ for every $A$ and every $n \geq 1$.
+>
+>>[!demostracion] Proof
+>> The idea is to split the sequence into pieces where we already know what happens. Let $K=\mathrm{Im}\,f=\ker g$ and let $I=\mathrm{Im}\,g \subseteq C$. Then $f$ is the composition of $f_1: A \to K$, which is surjective, with the inclusion $K \to B$, and $g$ is the composition of $g_1: B \to I$, which is surjective, with the inclusion $j: I \to C$. Moreover, $0 \to K \to B \xrightarrow{g_1} I \to 0$ is short exact.
+>>
+>> When we tensor with $M$, and since $\mathrm{id} \otimes (h \circ k)=(\mathrm{id} \otimes h) \circ (\mathrm{id} \otimes k)$, which can be checked on pure tensors:
+>> - $\mathrm{id} \otimes f_1$ is surjective, as in the first part of the proof of **the tensor product is right exact**.
+>> - $0 \to M \otimes K \to M \otimes B \to M \otimes I \to 0$ is exact: at $M \otimes B$ and at $M \otimes I$ by **the tensor product is right exact**, and at $M \otimes K$ because $M$ is flat and $K \to B$ is injective.
+>> - $\mathrm{id} \otimes j$ is injective, because $M$ is flat.
+>>
+>> Since $\mathrm{id} \otimes f_1$ is surjective, the image of $\mathrm{id} \otimes f$ is the image of $M \otimes K \to M \otimes B$, which is the kernel of $\mathrm{id} \otimes g_1$. Since $\mathrm{id} \otimes j$ is injective, the kernel of $\mathrm{id} \otimes g=(\mathrm{id} \otimes j) \circ (\mathrm{id} \otimes g_1)$ is the same as that of $\mathrm{id} \otimes g_1$. So $\mathrm{Im}(\mathrm{id} \otimes f)=\ker(\mathrm{id} \otimes g)$.
+>>
+>> For the $\mathrm{Tor}$: the resolution $\cdots \to P_1 \to P_0 \to A \to 0$ is exact, so, using $X \otimes M \cong M \otimes X$, so is $\cdots \to P_1 \otimes M \to P_0 \otimes M \to A \otimes M \to 0$. When we delete $A \otimes M$, the exactness at each $P_n \otimes M$ with $n \geq 1$ does not change, so the homology there, $\mathrm{Tor}_n(A,M)$, is $0$.
+
+Some examples:
 - **$R$ is flat**, because $R \otimes A \cong A$, and with that identification $\mathrm{id} \otimes f$ is $f$ itself.
 - **$\mathbb{Z}_n$ is not flat** over $\mathbb{Z}$, for $n \geq 2$: the example at the end of [[Tensor Product]] shows that $\mathbb{Z}_2 \otimes -$ turns the injection $\cdot 2: \mathbb{Z} \to \mathbb{Z}$ into the map $0$.
 - **$\mathbb{Q}$ is flat** over $\mathbb{Z}$. We do not prove it, but it is consistent with $\mathrm{Tor}_1(\mathbb{Z}_n,\mathbb{Q})=0$.
 
-Every projective module is flat, but not the other way around: $\mathbb{Q}$ is flat and is not projective. To see that it is not projective, suppose that $\mathbb{Q} \oplus Q$ is free, as in the characterization in [[Projective Modules]], with basis $\{e_i\}$. Each coordinate $\pi_i$ in that basis, restricted to $\mathbb{Q}$, is a homomorphism $\mathbb{Q} \to \mathbb{Z}$. But the only homomorphism $\varphi: \mathbb{Q} \to \mathbb{Z}$ is $0$: if $\varphi(q)=k \neq 0$, let $x=\varphi\left(\frac{q}{2k}\right) \in \mathbb{Z}$. Then $2k·x=\varphi(q)=k$, so $2x=1$, which is impossible for an integer. So all the coordinates of each $(q,0)$ are $0$, hence $(q,0)=0$ for every $q \in \mathbb{Q}$, a contradiction.
+Projective modules give many more examples.
+
+>[!general] Projective modules are flat
+>>[!teorema] Theorem
+>> Every projective module is flat.
+>
+>>[!demostracion] Proof
+>> **Free modules.** Let $F$ be free with basis $\{e_i\}$, that is, a direct sum of copies of $R$, and let $f: A \to B$ be injective. By the theorem **product of a direct sum** in [[Tensor Product]] and by **product with the ring**, $F \otimes A$ is the direct sum of copies of $A$, one for each $e_i$, with $e_i \otimes a$ corresponding to $a$ in copy $i$, and the same goes for $B$. With that identification, $\mathrm{id} \otimes f$ sends $e_i \otimes a$ to $e_i \otimes f(a)$, that is, it applies $f$ in each coordinate. Since $f$ is injective, this is injective.
+>>
+>> **Projective modules.** Let $P$ be projective, and let $Q$ be such that $F=P \oplus Q$ is free, as in [[Projective Modules]]. By **product of a direct sum**, $F \otimes A \cong (P \otimes A) \oplus (Q \otimes A)$, and with that identification $\mathrm{id}_F \otimes f$ is $\mathrm{id}_P \otimes f$ in the first coordinate and $\mathrm{id}_Q \otimes f$ in the second. If $x \in P \otimes A$ satisfies $(\mathrm{id}_P \otimes f)(x)=0$, then $(x,0)$ goes to $0$ under $\mathrm{id}_F \otimes f$, which is injective because $F$ is free. So $x=0$.
+
+In particular, $\mathrm{Tor}_n(A,P)=0$ for $n \geq 1$ when $P$ is projective. The converse is false: $\mathbb{Q}$ is flat and is not projective. To see that it is not projective, suppose that $\mathbb{Q} \oplus Q$ is free, as in the characterization in [[Projective Modules]], with basis $\{e_i\}$. Each coordinate $\pi_i$ in that basis, restricted to $\mathbb{Q}$, is a homomorphism $\mathbb{Q} \to \mathbb{Z}$. But the only homomorphism $\varphi: \mathbb{Q} \to \mathbb{Z}$ is $0$: if $\varphi(q)=k \neq 0$, let $x=\varphi\left(\frac{q}{2k}\right) \in \mathbb{Z}$. Then $2k·x=\varphi(q)=k$, so $2x=1$, which is impossible for an integer. So all the coordinates of each $(q,0)$ are $0$, hence $(q,0)=0$ for every $q \in \mathbb{Q}$, a contradiction.
 
 ## Exercises
 

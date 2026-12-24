@@ -32,9 +32,11 @@ The **regular representation** is that of $G$ acting on itself from the left: it
 
 One of the $U_i$ is always the trivial representation, of degree $1$, so the sum has a term $1$.
 
+That every irreducible appears at least once can also be seen without characters. Let $U$ be irreducible and $u \in U$ with $u \neq 0$. The linear map $T$ from the regular representation to $U$ given by $T(e_x)=x·u$ is a homomorphism of representations, because $T(g·e_x)=T(e_{gx})=(gx)·u=g·T(e_x)$. Its image is the subspace spanned by the $x·u$, which is all of $U$ by an exercise in [[Subrepresentations and Maschke's Theorem]]. Its kernel is invariant, and by the **invariant complement** it has an invariant complement $W'$. On $W'$, $T$ is injective and still reaches all of $U$, so $W'$ is a copy of $U$ inside the regular representation. What characters add is the exact number of copies, $d$.
+
 ## Examples
 
-- **$S_3$.** We already know three irreducibles: the trivial one and the sign, of degree $1$, and the one of the triangle, of degree $2$, which is irreducible by an example in [[Orthogonality Relations]]. Since $1^2+1^2+2^2=6=|S_3|$, there are no more.
+- **$S_3$.** We already know three irreducibles: the trivial one and the sign, of degree $1$, and the one of the triangle, of degree $2$, which is irreducible by an example in [[Orthogonality Relations]]. Since $1^2+1^2+2^2=6=|S_3|$, there are no more. The theorem also says that the regular character is $\chi_{\mathrm{triv}}+\chi_{\mathrm{sgn}}+2\chi_3$, and this can be checked class by class: at $e$ it gives $1+1+2·2=6$, at the transpositions $1-1+2·0=0$, and at the $3$-cycles $1+1+2·(-1)=0$, which are the values of $\chi_{\mathrm{reg}}$.
 - **Abelian groups.** By [[Schur's Lemma]], all irreducibles have degree $1$, so there are exactly $|G|$ of them.
 - **Non-abelian groups of order $8$.** If $G$ is $D_4$ or $Q_8$, the degrees satisfy $\sum d_i^2=8$ with some $d_i=1$ and not all equal to $1$, because if they were all $1$, the matrices $\rho(g)$ of each irreducible would commute with each other, and since the regular representation is faithful and is equivalent to a sum of them, $G$ would be abelian. The only possibility is $1+1+1+1+4=8$: four irreducibles of degree $1$ and one of degree $2$.
 

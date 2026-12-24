@@ -39,6 +39,8 @@ The idea is to split off a cyclic subgroup as large as possible and repeat.
 
 That the element have maximal order is essential, and an example shows why. In $\mathbb{Z}_4 \times \mathbb{Z}_2$, the element $a=([1],[0])$ has order $4$, the maximum, and it splits off: with $K=\langle ([0],[1]) \rangle$ we have $\langle a \rangle \cap K=\{e\}$ and $\langle a \rangle K$ has $4·2=8$ elements, the whole group. In contrast, $b=([2],[0])$ has order $2$ and cannot be split off. A complement would have to be a subgroup of order $4$ that doesn't contain $b$. But the subgroups of order $4$ are $\langle ([1],[0]) \rangle$, $\langle ([1],[1]) \rangle$ and $\{e,([2],[0]),([0],[1]),([2],[1])\}$, and all three contain $b$, because $2·([1],[1])=([2],[0])$. An element that is "twice another one" is trapped inside a larger cyclic group.
 
+The proof of the following theorem has three steps. First it finds an element $c$ of order $p$ outside $\langle a \rangle$. Then it passes to the quotient by $H=\langle c \rangle$, which is a smaller group, and checks that there $aH$ still has maximal order, so by induction it can be split off with a complement $\overline{K}$. Finally it lifts that complement to $G$ and checks that it is still a complement of $\langle a \rangle$. That $c$ lies outside $\langle a \rangle$ is what lets us shrink the group without $a$ losing order in the quotient.
+
 >[!general] Splitting off a cyclic group of maximal order
 >>[!teorema] Theorem
 >> Let $G$ be an abelian $p$-group and let $a \in G$ be an element of maximal order $p^n$. Then there exists $K \leq G$ with $\langle a \rangle \cap K=\{e\}$ and $\langle a \rangle K=G$. In particular, $G \cong \langle a \rangle \times K$.
@@ -78,6 +80,18 @@ Putting the two steps together we get the main result.
 
 One can also prove that this decomposition is unique up to the order of the factors. For example, $\mathbb{Z}_4 \times \mathbb{Z}_2$ and $\mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2$ are not isomorphic, because the first has an element of order $4$ and the second doesn't.
 
+In practice, to see that two of these products are not isomorphic it is enough to count elements, because an isomorphism preserves the order of each element. For example, for the five abelian groups of order $16=2^4$, we count how many elements satisfy $2x=0$ and how many satisfy $4x=0$, writing the groups additively. In $\mathbb{Z}_{2^n}$, with $n \geq 1$, there are $2$ elements with $2x=0$, and there are $4$ with $4x=0$ if $n \geq 2$, or $2$ if $n=1$. In a product, $2x=0$ and $4x=0$ hold coordinate by coordinate, so the counts for each factor multiply:
+
+| Group | $2x=0$ | $4x=0$ |
+| --- | :---: | :---: |
+| $\mathbb{Z}_{16}$ | $2$ | $4$ |
+| $\mathbb{Z}_8 \times \mathbb{Z}_2$ | $4$ | $8$ |
+| $\mathbb{Z}_4 \times \mathbb{Z}_4$ | $4$ | $16$ |
+| $\mathbb{Z}_4 \times \mathbb{Z}_2 \times \mathbb{Z}_2$ | $8$ | $16$ |
+| $\mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2$ | $16$ | $16$ |
+
+No two rows are the same, so the five groups are different.
+
 ## Listing the abelian groups of an order
 
 The theorem turns a question about groups into a counting question. An abelian $p$-group of order $p^k$ is $\mathbb{Z}_{p^{n_1}} \times \cdots \times \mathbb{Z}_{p^{n_s}}$ with $n_1+\cdots+n_s=k$. Hence there are as many abelian $p$-groups of order $p^k$ as there are ways of writing $k$ as a sum of positive integers regardless of order, which are called **partitions** of $k$.
@@ -88,7 +102,14 @@ The theorem turns a question about groups into a counting question. An abelian $
 
 **Order 8.** The partitions of $3$ are $3$, $2+1$ and $1+1+1$. Hence the abelian groups of order $8$ are $\mathbb{Z}_8$, $\mathbb{Z}_4 \times \mathbb{Z}_2$ and $\mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2$.
 
-**Order 72.** Since $72=2^3·3^2$, the group is the product of an abelian group of order $8$ and one of order $9$. There are $3$ options for the first and $2$ for the second, $\mathbb{Z}_9$ and $\mathbb{Z}_3 \times \mathbb{Z}_3$, because the partitions of $2$ are $2$ and $1+1$. Hence there are $3·2=6$ abelian groups of order $72$.
+**Order 72.** Since $72=2^3·3^2$, the group is the product of an abelian group of order $8$ and one of order $9$. There are $3$ options for the first and $2$ for the second, $\mathbb{Z}_9$ and $\mathbb{Z}_3 \times \mathbb{Z}_3$, because the partitions of $2$ are $2$ and $1+1$. Hence there are $3·2=6$ abelian groups of order $72$:
+
+$$
+\begin{aligned}
+&\mathbb{Z}_8 \times \mathbb{Z}_9, && \mathbb{Z}_4 \times \mathbb{Z}_2 \times \mathbb{Z}_9, && \mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_9,\\
+&\mathbb{Z}_8 \times \mathbb{Z}_3 \times \mathbb{Z}_3, && \mathbb{Z}_4 \times \mathbb{Z}_2 \times \mathbb{Z}_3 \times \mathbb{Z}_3, && \mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_2 \times \mathbb{Z}_3 \times \mathbb{Z}_3.
+\end{aligned}
+$$
 
 **Squarefree order.** If $n=p_1 \cdots p_r$ with distinct primes, each exponent is $1$, which has only one partition. Hence the only abelian group of order $n$ is $\mathbb{Z}_{p_1} \times \cdots \times \mathbb{Z}_{p_r}$, which by the **product of cyclic groups** is $\mathbb{Z}_n$. For example, every abelian group of order $30$ is cyclic.
 

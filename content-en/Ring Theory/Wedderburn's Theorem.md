@@ -82,6 +82,10 @@ In what follows, $D$ is a finite division ring, and $Z=Z(D)$ is its center. By t
 
 The geometric idea at the end is that $\Phi_n(q)$ is the product of the distances from $q$ to several points of the unit circle, all different from $1$, and each of those distances is already greater than the distance $q-1$ from $q$ to the point $1$.
 
+![[anillos-wedderburn-distancias.svg|The circle of radius one with the six sixth roots of unity; the two primitive ones, zeta and its conjugate, in blue, joined to q equal to 2 on the real axis by blue segments; the point 1 in orange, joined to q by a shorter orange segment of length q minus 1|500]]
+
+*The case $n=6$ and $q=2$. The primitive sixth roots of unity are $\zeta=e^{\pi i/3}$ and $\overline{\zeta}$, in blue, and $\Phi_6(2)=|2-\zeta|·|2-\overline{\zeta}|=|2-\zeta|^2$. Each blue segment is longer than the orange segment, which measures $q-1=1$, so $\Phi_6(2)>1$. In numbers, $|2-\zeta|^2=\left(2-\frac{1}{2}\right)^2+\left(\frac{\sqrt{3}}{2}\right)^2=3$, which matches $\Phi_6(2)=2^2-2+1$ from the first exercise, and $3$ does not divide $q-1=1$.*
+
 Combined with [[Finite Fields]], the theorem says that the finite division rings are exactly the fields $\mathbb{F}_{p^n}$. That is why there are no "finite quaternions": if we try to copy the construction of $\mathbb{H}$ with coefficients in $\mathbb{Z}_p$, the result always has zero divisors.
 
 ## Exercises

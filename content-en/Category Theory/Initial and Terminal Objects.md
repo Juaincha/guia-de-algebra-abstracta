@@ -26,6 +26,8 @@ A **category** has objects, sets of arrows $\mathrm{Hom}(A,B)$, an associative c
 
 **In rings.** In $\mathbf{Ring}$, commutative rings with identity, $\mathbb{Z}$ is initial: a homomorphism $\varphi:\mathbb{Z} \to R$ satisfies $\varphi(1)=1$, so $\varphi(n)=1+\cdots+1$ for $n>0$ and $\varphi(-n)=-\varphi(n)$, and it is determined. The zero ring $\{0\}$, where $1=0$, is terminal. But $\{0\}$ is not initial, because a homomorphism $\{0\} \to \mathbb{Z}$ would have to send $1=0$ to $1$ and to $0$ at the same time.
 
+Being initial depends on the arrows of the category, not only on the object. The same $\mathbb{Z}$, viewed in $\mathbf{Grp}$, is not initial: a group homomorphism $\mathbb{Z} \to G$ does not have to send $1$ anywhere in particular, and there is one for each element of $G$, the one that sends $n \mapsto g^n$. In $\mathbf{Ring}$ the condition $\varphi(1)=1$ rules out every option but one.
+
 **In an ordered set.** As a category, an ordered set has an arrow $a \to b$ exactly when $a \leq b$. An initial object is an element that lies below all the others, that is, the **minimum**, and a terminal one is the **maximum**, as in [[Maximal Elements and Chains]]. For example, among the divisors of $12$ ordered by divisibility, $1$ is initial and $12$ is terminal, and in $(\mathbb{Z},\leq)$ there are none.
 
 ## Uniqueness

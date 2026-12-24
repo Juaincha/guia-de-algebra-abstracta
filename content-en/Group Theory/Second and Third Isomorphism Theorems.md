@@ -41,6 +41,8 @@ In general $HN$ is not a subgroup. For example, in $S_3$, with $H=\{\mathrm{id},
 >>
 >> Since the kernel of a homomorphism is normal, $H \cap N \trianglelefteq H$. By the **first isomorphism theorem**, $H/\ker \varphi \cong \mathrm{Im}\,\varphi$. Therefore $H/(H \cap N) \cong HN/N$.
 
+One way to read the theorem is to think of the quotient by $N$ as "forgetting $N$". The group $HN$ is obtained by adding the elements of $H$ to $N$, so $HN/N$ measures what $H$ contributes that is new once $N$ is forgotten. On the other hand, $H/(H \cap N)$ is what remains of $H$ when we forget the part of $H$ that was already inside $N$. The theorem says that these two things are the same, and the proof makes it precise: the function $\varphi(h)=hN$ covers all of $HN/N$, and the only thing it loses from $H$ is $H \cap N$.
+
 This theorem is also called the **diamond theorem**, because of the shape of the picture of the four subgroups involved. If we arrange the subgroups from bottom to top by inclusion, as in the lattices in [[Subgroups]], $H \cap N$ ends up at the bottom, $HN$ at the top, and $H$ and $N$ at the sides. The theorem says that the two parallel sides of the diamond marked in orange give isomorphic quotients.
 
 ![[isomorfia-diamante.svg|Two diamonds of subgroups; the first with HN on top, H and N at the sides and the intersection at the bottom, and the second with 2Z on top, 4Z and 6Z at the sides and 12Z at the bottom; in both, the side from N to HN and the side from the intersection to H are marked in orange|560]]

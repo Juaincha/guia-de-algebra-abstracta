@@ -68,7 +68,7 @@ If $G$ has $n$ elements, $S_G$ is "the same" group as $S_n$: we just number the 
 >>
 >> By **Cayley's theorem**, $G \cong H$ for some $H \leq S_G$. Composing with $\Phi$, $G \cong \Phi(H)$, and $\Phi(H)=\mathrm{Im}\,(\Phi \circ \lambda) \leq S_n$. Therefore $G$ is isomorphic to a subgroup of $S_n$.
 
-The theorem is important in theory, but it is not very efficient: $S_n$ has $n!$ elements, far more than $G$. For example, $\mathbb{Z}_6$ sits inside $S_6$, which has $720$ elements, although in fact it already fits inside $S_5$, which has $120$: the permutation $(12)(345)$ has order $6$ and generates a copy of $\mathbb{Z}_6$.
+The theorem is important in theory, but it is not very efficient: $S_n$ has $n!$ elements, far more than $G$. For example, $\mathbb{Z}_6$ sits inside $S_6$, which has $720$ elements, although in fact it already fits inside $S_5$, which has $120$: the permutation $\sigma=(12)(345)$ has order $6$ and generates a copy of $\mathbb{Z}_6$. Indeed, $(12)$ and $(345)$ share no elements, so they commute, and $\sigma^k=(12)^k(345)^k$. The first factor moves only $1$ and $2$, and the second only $3$, $4$ and $5$, so $\sigma^k=\mathrm{id}$ if and only if $(12)^k=\mathrm{id}$ and $(345)^k=\mathrm{id}$, that is, if $2 \mid k$ and $3 \mid k$. The smallest natural number $k$ that satisfies both is $6$.
 
 ## Exercises
 

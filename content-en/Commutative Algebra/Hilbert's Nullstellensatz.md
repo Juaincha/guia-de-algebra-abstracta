@@ -60,6 +60,12 @@ The strong form follows from the weak one by a one-line trick, due to Rabinowits
 >>
 >> Since $(yf)^k-1$ is a multiple of $yf-1$, replacing each $(yf)^k$ by $1$ changes the right-hand side by a multiple of $1-yf$. Thus, with $G_i=\sum_kg_{ik}f^{N-k} \in A$, the polynomial $f^N-\sum_iG_if_i$ lies in $A$ and is a multiple of $1-yf$. But a multiple $q·(1-yf)$ with $q \neq 0$ has degree at least $1$ in $y$, because the coefficient of the highest power of $y$ is that of $q$ times $-f$, which is not $0$. Hence $f^N-\sum_iG_if_i=0$, that is, $f^N \in J$ and $f \in \sqrt{J}$.
 
+Let us see the trick in the smallest case. Let $J=\langle x^2 \rangle \subseteq \mathbb{C}[x]$ and $f=x$, which vanishes on $V(J)=\{0\}$. In $\mathbb{C}[x,y]$, the system $x^2=0$, $1-yx=0$ has no solution, and indeed
+$$
+1=y^2·x^2+(1+yx)(1-yx),
+$$
+because $(1+yx)(1-yx)=1-y^2x^2$. Here $g_1=y^2$, so $N=2$. Multiplying by $f^2=x^2$, the first term becomes $(yx)^2·x^2$, and replacing $(yx)^2$ by $1$ leaves $x^2=1·x^2$: the conclusion $f^2 \in J$, which in this case could already be seen at a glance. The $y$ only served to write "$f \neq 0$" as an equation, and at the end it is eliminated.
+
 ## The Correspondence
 
 >[!general] Radical ideals and algebraic sets

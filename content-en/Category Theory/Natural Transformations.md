@@ -47,6 +47,12 @@ The condition says that the square
 
 On the other hand, to build an isomorphism $V \to V^{\ast}$ we have to choose a basis, like the $\lambda_i$ of the proof, and one can prove that there is no way of choosing it that is compatible with all linear maps. It cannot even be set up as a natural transformation, because the dual reverses the direction of arrows and the identity functor does not.
 
+What can be set up, and fails, is a weaker version. If $T: V \to W$ is an isomorphism, $W$ is a copy of $V$ with other names, and a rule that does not depend on choices should give in $W$ the same as in $V$, translated by $T$. For a rule that assigns to each space $V$ an isomorphism $\varphi_V: V \to V^{\ast}$, that means
+$$
+\varphi_W(T(v))\big(T(w)\big)=\varphi_V(v)(w) \qquad \text{for all } v,w \in V,
+$$
+that is, $T^{\ast} \circ \varphi_W \circ T=\varphi_V$. Let us see that no rule satisfies this, already with $K=\mathbb{R}$ and $V=W=\mathbb{R}$. A linear map $\varphi_{\mathbb{R}}: \mathbb{R} \to \mathbb{R}^{\ast}$ has the form $\varphi_{\mathbb{R}}(v)(w)=c\,vw$ for some $c \in \mathbb{R}$, with $c \neq 0$ for it to be an isomorphism. With the isomorphism $T(v)=2v$, the condition says $c\,(2v)(2w)=c\,vw$, that is, $4c=c$, and then $c=0$, a contradiction. On the other hand, for the double dual the corresponding condition holds for all linear maps, and that is what the theorem says.
+
 ## Exercises
 
 >[!ejercicio] Exercise

@@ -26,7 +26,12 @@ In $\mathbb{Q}/\mathbb{Z}$ every element has finite order: the class of $\frac{a
 
 In particular $\mathbb{Q}/\mathbb{Z}$ is divisible, since it is a quotient of $\mathbb{Q}$. This can also be seen on the circle: dividing a point by $n$ means taking a point that, after $n$ steps of its own size, lands on the original one, and there are always $n$ choices.
 
-**The Prüfer group.** Let $p$ be a prime, and let $\mathbb{Z}(p^\infty)$ be the subgroup of $\mathbb{Q}/\mathbb{Z}$ formed by the classes of the fractions $\frac{a}{p^k}$, with $a \in \mathbb{Z}$ and $k \geq 0$. It is divisible: to divide by an $n$ coprime to $p$ we use that $n$ is invertible modulo $p^k$, and to divide by $p$ it is enough to go from $\frac{a}{p^k}$ to $\frac{a}{p^{k+1}}$. Its subgroups are very simple: the elements with $p^ky=0$ form a copy of $\mathbb{Z}_{p^k}$, and these copies sit one inside the other, $\mathbb{Z}_p \subseteq \mathbb{Z}_{p^2} \subseteq \mathbb{Z}_{p^3} \subseteq \cdots$.
+**The Prüfer group.** Let $p$ be a prime, and let $\mathbb{Z}(p^\infty)$ be the subgroup of $\mathbb{Q}/\mathbb{Z}$ formed by the classes of the fractions $\frac{a}{p^k}$, with $a \in \mathbb{Z}$ and $k \geq 0$. It is divisible, although it is not enough that $\mathbb{Q}/\mathbb{Z}$ is: we have to find the "division" inside $\mathbb{Z}(p^\infty)$. Let $x$ be the class of $\frac{a}{p^k}$.
+- **Dividing by $p$.** The class of $\frac{a}{p^{k+1}}$ is in $\mathbb{Z}(p^\infty)$ and $p·\frac{a}{p^{k+1}}=\frac{a}{p^k}$.
+- **Dividing by an $m$ coprime to $p$.** Since $\gcd(m,p^k)=1$, there is an integer $u$ with $mu \equiv 1 \pmod{p^k}$, say $mu=1+tp^k$. Let $y$ be the class of $\frac{ua}{p^k}$. Then $my$ is the class of $\frac{mua}{p^k}=\frac{a}{p^k}+ta$, and since $ta$ is an integer, $my=x$.
+- **Dividing by any $n$.** Write $n=p^jm$ with $m$ coprime to $p$, and divide $j$ times by $p$ and once by $m$.
+
+For example, with $p=2$, to divide the class of $\frac{1}{4}$ by $3$ we take $u=3$, because $3·3=9 \equiv 1 \pmod 4$, and the class of $\frac{3}{4}$ satisfies $3·\frac{3}{4}=\frac{9}{4}=\frac{1}{4}+2$. Its subgroups are very simple: the elements with $p^ky=0$ form a copy of $\mathbb{Z}_{p^k}$, and these copies sit one inside the other, $\mathbb{Z}_p \subseteq \mathbb{Z}_{p^2} \subseteq \mathbb{Z}_{p^3} \subseteq \cdots$.
 
 A theorem that we do not prove here says that every divisible group is a direct sum of copies of $\mathbb{Q}$ and of Prüfer groups $\mathbb{Z}(p^\infty)$, in the same way that the theorem in [[Finitely Generated Abelian Groups]] describes the finitely generated groups with copies of $\mathbb{Z}$ and of $\mathbb{Z}_{p^k}$.
 
@@ -39,7 +44,7 @@ For projectives, every module is a quotient of a free module, which is projectiv
 >> Every abelian group $G$ is isomorphic to a subgroup of a divisible group, and therefore of an injective group.
 >
 >>[!demostracion] Proof
->> Let $F$ be the free abelian group with a basis $\{e_g\}$ indexed by the elements of $G$. The homomorphism $F \to G$ that sends $e_g$ to $g$ is surjective, so $G \cong F/K$ for some subgroup $K$. Now let $V$ be the vector space over $\mathbb{Q}$ with basis $\{e_g\}$, made up of the finite combinations with rational coefficients. Then $F \subseteq V$, because integer combinations are also rational ones, and $V$ is divisible. So
+>> Let $F$ be the free abelian group with a basis $\{e_g\}$ indexed by the elements of $G$. The homomorphism $F \to G$ that sends $e_g$ to $g$ is surjective, so $G \cong F/K$ for some subgroup $K$. Now let $V$ be the vector space over $\mathbb{Q}$ with basis $\{e_g\}$, made up of the finite combinations with rational coefficients. Then $F \subseteq V$, because integer combinations are also rational ones, and $V$ is divisible, because dividing $v$ by $n$ is multiplying it by the scalar $\frac{1}{n}$. Since $K \subseteq F \subseteq V$, the function $F/K \to V/K$, $x+K \mapsto x+K$, is a homomorphism, and it is injective: if $x \in F$ satisfies $x+K=0$ in $V/K$, then $x \in K$, so $x+K=0$ in $F/K$. So
 >> $$
 >> G \cong F/K \subseteq V/K,
 >> $$

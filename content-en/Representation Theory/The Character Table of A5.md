@@ -33,7 +33,15 @@ If we view $A_5$ as the rotation group of the icosahedron, which we use without 
 - One-third turns about axes through the centers of opposite faces, which are the $20$ of order $3$: trace $1+2\cos\frac{2\pi}{3}=0$.
 - One-fifth turns about axes through opposite vertices, which are the $24$ of order $5$. If an element $g$ rotates by $\frac{2\pi}{5}$, its square rotates by $\frac{4\pi}{5}$, so the two classes of order $5$ correspond to these two angles.
 
-We choose the identification so that $(12345)$ rotates by $\frac{2\pi}{5}$. Since $2\cos\frac{2\pi}{5}=\varphi-1$ and $2\cos\frac{4\pi}{5}=-\varphi$, the character is
+We choose the identification so that $(12345)$ rotates by $\frac{2\pi}{5}$. The two cosines that appear can be computed without trigonometry. Let $\zeta=e^{2\pi i/5}$, and let $c=\zeta+\zeta^4=2\cos\frac{2\pi}{5}$ and $c'=\zeta^2+\zeta^3=2\cos\frac{4\pi}{5}$. Since $1+\zeta+\zeta^2+\zeta^3+\zeta^4=0$, because $\zeta$ is a root of $x^5-1=(x-1)(x^4+x^3+x^2+x+1)$ and is not $1$,
+$$
+c+c'=\zeta+\zeta^2+\zeta^3+\zeta^4=-1, \qquad cc'=\zeta^3+\zeta^4+\zeta^6+\zeta^7=\zeta^3+\zeta^4+\zeta+\zeta^2=-1.
+$$
+Thus $c$ and $c'$ are the roots of $x^2+x-1$, which are $\frac{-1 \pm \sqrt{5}}{2}$. Since $\frac{2\pi}{5}<\frac{\pi}{2}$, $c>0$, so
+$$
+2\cos\frac{2\pi}{5}=\frac{\sqrt{5}-1}{2}=\varphi-1, \qquad 2\cos\frac{4\pi}{5}=-\frac{1+\sqrt{5}}{2}=-\varphi.
+$$
+With this, the character is
 $$
 \chi_3=(3,\,-1,\,0,\,\varphi,\,1-\varphi).
 $$

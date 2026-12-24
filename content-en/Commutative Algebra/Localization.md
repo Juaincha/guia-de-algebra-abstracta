@@ -25,6 +25,12 @@ D_P=\left\{\frac{a}{s} \,\middle|\, a \in D,\ s \notin P\right\}.
 $$
 With $D=\mathbb{Z}$ and $P=\langle p \rangle$, the ring $\mathbb{Z}_{\langle p \rangle}$, usually written $\mathbb{Z}_{(p)}$, consists of the rationals $\frac{a}{s}$ whose denominator is not a multiple of $p$. It should not be confused with $\mathbb{Z}_p$, the integers modulo $p$. For example, $\frac{1}{3} \in \mathbb{Z}_{(2)}$ and $\frac{1}{2} \notin \mathbb{Z}_{(2)}$.
 
+**Functions near a point.** The name is easier to understand with polynomials. Let $D=\mathbb{C}[x]$, let $a \in \mathbb{C}$ and let $P=\langle x-a \rangle$, which is prime because $\mathbb{C}[x]/\langle x-a \rangle \cong \mathbb{C}$ is a field: the isomorphism is evaluation at $a$. By the **factor theorem**, from [[Polynomial Rings]], a polynomial $g$ is in $P$ if and only if $g(a)=0$. Thus
+$$
+\mathbb{C}[x]_{\langle x-a \rangle}=\left\{\frac{f}{g} \,\middle|\, f,g \in \mathbb{C}[x],\ g(a) \neq 0\right\}
+$$
+are the rational functions that can be evaluated at $a$. For example, with $a=0$, the function $\frac{1}{x-1}$ is in the ring, even though it blows up at $x=1$, but $\frac{1}{x}$ is not. This ring does not see what happens far from $a$: the polynomials that do not vanish at $a$ have become units, and all that matters is how much a function vanishes at the point $a$.
+
 ## The Ideals of a Localization
 
 >[!general] Ideals of the localization

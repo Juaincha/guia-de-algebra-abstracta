@@ -20,6 +20,10 @@ The definition reads like this: $P$ is an object that "contains" information abo
 
 **In an ordered set.** An arrow $h: X \to P$ exists if $X \leq P$, and it is unique when it exists. So $P$ is a product of $a$ and $b$ if $P \leq a$, $P \leq b$, and every $x$ with $x \leq a$ and $x \leq b$ satisfies $x \leq P$: the product is the **infimum**. For example, in the positive integers ordered by divisibility, the product of $a$ and $b$ is $\gcd(a,b)$.
 
+**An object with arrows to $A$ and $B$ that is not the product.** In $\mathbf{Ab}$, let $p_1=p_2: \mathbb{Z}_4 \to \mathbb{Z}_2$ be reduction modulo $2$. Is $(\mathbb{Z}_4,p_1,p_2)$ a product of $\mathbb{Z}_2$ and $\mathbb{Z}_2$? Take $X=\mathbb{Z}_2$, with $f=\mathrm{id}$ and $g=0$. An $h: \mathbb{Z}_2 \to \mathbb{Z}_4$ with $p_1 \circ h=f$ and $p_2 \circ h=g$ would have to send $1$ to an element that is both $1$ and $0$ modulo $2$, which is impossible. Having arrows to $A$ and $B$ is not enough: what defines the product is that **every** pair $f,g$ goes through it, and here $p_1$ and $p_2$ are equal, so only the pairs with $f=g$ go through.
+
+**It does not always exist.** In the category of fields with field homomorphisms, $\mathbb{Q}$ and $\mathbb{Z}_2$ have no product: a product $P$ would have arrows to $\mathbb{Q}$ and to $\mathbb{Z}_2$, but a field homomorphism respects the characteristic, by [[Characteristic and Prime Field]], so no field has arrows to both. The definition says what property the product has **if it exists**; in each category it has to be constructed.
+
 ## Uniqueness
 
 >[!general] Uniqueness of the product
