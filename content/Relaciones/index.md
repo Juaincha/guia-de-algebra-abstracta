@@ -21,3 +21,5 @@ Si la relación es $\sim$, la flecha de $a$ hacia $b$ indica $a \sim b$. En este
 - [[Elementos maximales y cadenas]]
 - [[Lema de Zorn]]
 - [[Relaciones de tolerancia]]
+- [[Funciones]]
+- [[Conjuntos numerables]]
