@@ -19,7 +19,7 @@ Si la relación es $\sim$, la flecha de $a$ hacia $b$ indica $a \sim b$. En este
 - [[Particiones]]
 - [[Relaciones de orden]]
 - [[Elementos maximales y cadenas]]
-- [[Lema de Zorn]]
+- [[Lema de Zorn]] *Recomendación: volver después de [[Teoría de Anillos/index|Teoría de Anillos]] y [[Teoría de Cuerpos/index|Teoría de Cuerpos]]*
 - [[Relaciones de tolerancia]]
 - [[Funciones]]
 - [[Conjuntos numerables]]

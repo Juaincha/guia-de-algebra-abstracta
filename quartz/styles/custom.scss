@@ -631,3 +631,29 @@ td.valor-v {
 td.valor-f {
   background-color: rgba(224, 90, 90, 0.35);
 }
+
+// ═══════════════════════════════════════════════════════════════════
+//  Recomendaciones de orden
+//
+//  quartz.ts (Recomendaciones) marca la cursiva que empieza con
+//  "Recomendación:" junto al titulo de una parte o a un articulo de un
+//  indice. Se ve como una nota al margen: mas pequena, sin negrita y en
+//  gris, y los enlaces conservan su color.
+// ═══════════════════════════════════════════════════════════════════
+
+em.recomendacion {
+  font-size: 0.6em;
+  font-weight: 400;
+  color: var(--gray);
+  margin-left: 0.5em;
+  white-space: normal;
+}
+
+li > em.recomendacion,
+p > em.recomendacion {
+  font-size: 0.85em;
+}
+
+em.recomendacion a {
+  font-weight: 400;
+}
