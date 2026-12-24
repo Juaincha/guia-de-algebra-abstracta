@@ -100,6 +100,8 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | El grupo de Galois de x³-2 | ☑ | ☑ | $S_3$ y sus seis cuerpos intermedios. |
 | Grupos resolubles | ☑ | — | $S_n$ no es resoluble para $n \geq 5$. |
 | Resolubilidad por radicales | ☑ | ☑ | Teorema de Galois (una dirección) y $x^5-6x+3$ con grupo $S_5$. |
+| Extensiones ciclotómicas | ⧗ | ⧗ | $\mathrm{Gal}\cong\mathbb{Z}_n^\times$; $\Phi_p$ irreducible demostrado, $\Phi_n$ en general sin demostrar; $\mathbb{Q}(\zeta_5)$ con figura y $\mathbb{Q}(\zeta_8)$. |
+| Polígonos regulares construibles | ⧗ | — | Gauss-Wantzel completo salvo la irreducibilidad de $\Phi_n$; primos de Fermat; fórmula del 17-ágono. |
 | Teoría de Módulos (índice) | ☑ | ☑ | Sección nueva (#31). Se sostiene sola; todos los anillos son conmutativos. |
 | Definición de módulo | ☑ | — | Espacios vectoriales, grupos abelianos, ideales y el $K[x]$-módulo de un operador; torsión. |
 | Submódulos y cocientes de módulos | ☑ | — | Criterio del submódulo, generadores y $\mathbb{Q}$ no finitamente generado. |
@@ -145,6 +147,12 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Generadores y relaciones | ⧗ | — | Subgrupo normal generado, teorema de von Dyck, presentaciones de $\mathbb{Z}_n$, $\mathbb{Z}^2$ y $D_n$. |
 | Grafos de Cayley | ⧗ | ⧗ | Relaciones como caminos cerrados; figuras de $D_4$ y $\mathbb{Z}^2$. |
 | Trabajar con presentaciones | ⧗ | — | Presentación de $Q_8$, un grupo trivial disfrazado, contar homomorfismos y el problema de la palabra. |
+| Estructura de Grupos (índice) | ⧗ | ⧗ | Sección nueva, en el nivel avanzado. Figuras en figuras/estructura.py. |
+| Productos semidirectos | ⧗ | — | Interno y externo, $\mathrm{Aut}(\mathbb{Z}_n)$, $D_n$ y orden $21$. |
+| Grupos de orden pq | ⧗ | — | Clasificación completa; criterio de cambiar la acción por un automorfismo. |
+| Grupos de orden 12 | ⧗ | — | Los cinco grupos, con $n_3=4 \Rightarrow A_4$. |
+| Series de composición y teorema de Jordan-Hölder | ⧗ | ⧗ | Existencia, demostración completa, resolubles = factores $\mathbb{Z}_p$. |
+| Grupos nilpotentes | ⧗ | ⧗ | Serie central ascendente, $p$-grupos, productos, nilpotente ⇒ resoluble; caracterización por Sylow sin demostrar. |
 
 ## Próximos pasos
 

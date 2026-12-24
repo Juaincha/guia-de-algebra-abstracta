@@ -24,3 +24,7 @@ Para evitar complicaciones técnicas, todos los cuerpos son subcuerpos de $\math
 ### Parte 3: Ecuaciones
 - [[Grupos resolubles]]
 - [[Resolubilidad por radicales]]
+
+### Parte 4: Raíces de la unidad
+- [[Extensiones ciclotómicas]]
+- [[Polígonos regulares construibles]]
