@@ -16,6 +16,8 @@ Los grupos, los anillos, los módulos y los espacios vectoriales se estudian de 
 ### Parte 2: Propiedades universales
 - [[Productos y coproductos]]
 - [[Objetos libres y adjunciones]]
+- [[Objetos iniciales y terminales]]
+- [[Monomorfismos y epimorfismos]]
 
 ### Parte 3: Yoneda y límites
 - [[Lema de Yoneda]]

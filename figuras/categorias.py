@@ -119,6 +119,53 @@ def equivalencia_matrices():
     guardar(fig, "categorias-equivalencia-matrices.svg")
 
 
+def inicial_terminal():
+    import math
+    fig, ax = lienzo(9.0, 4.4)
+    for cx, centro, sale in [(2.3, "$I$", True), (6.7, "$T$", False)]:
+        cy = 2.2
+        nodo(ax, (cx, cy), centro)
+        for k, t in enumerate(["$X_1$", "$X_2$", "$X_3$", "$X_4$"]):
+            a = math.radians(45 + 90 * k)
+            p = (cx + 1.6 * math.cos(a), cy + 1.5 * math.sin(a))
+            nodo(ax, p, t)
+            a0, b0 = ((cx, cy), p) if sale else (p, (cx, cy))
+            ax.add_patch(FancyArrowPatch(a0, b0, arrowstyle="-|>", mutation_scale=15,
+                                         color=AZUL if sale else NARANJA, lw=1.7,
+                                         shrinkA=17, shrinkB=17, zorder=3))
+    ax.text(2.3, 0.15, "inicial", ha="center", va="center", fontsize=14, color=AZUL)
+    ax.text(6.7, 0.15, "terminal", ha="center", va="center", fontsize=14, color=NARANJA)
+    guardar(fig, "categorias-inicial-terminal.svg")
+
+
+def mono_epi():
+    fig, ax = lienzo(8.0, 4.2)
+    y1, y2 = 3.2, 1.0
+    # mono: X => A -> B
+    X, A, B = (1.0, y1), (3.6, y1), (6.2, y1)
+    for p, t in [(X, "$X$"), (A, "$A$"), (B, "$B$")]:
+        nodo(ax, p, t)
+    for rad, t, dy in [(0.25, "$g_1$", 0.55), (-0.25, "$g_2$", -0.55)]:
+        ax.add_patch(FancyArrowPatch(X, A, arrowstyle="-|>", mutation_scale=15, color=AZUL,
+                                     lw=1.7, shrinkA=16, shrinkB=16,
+                                     connectionstyle=f"arc3,rad={rad}", zorder=3))
+        ax.text(2.3, y1 + dy, t, ha="center", va="center", fontsize=14, color=AZUL)
+    flecha(ax, A, B, NARANJA, "$f$", (4.9, y1 + 0.3), "center", enc=0.35)
+    ax.text(7.3, y1, "mono", ha="center", va="center", fontsize=14, color=TINTA)
+    # epi: A -> B => Y
+    A2, B2, Y = (1.0, y2), (3.6, y2), (6.2, y2)
+    for p, t in [(A2, "$A$"), (B2, "$B$"), (Y, "$Y$")]:
+        nodo(ax, p, t)
+    flecha(ax, A2, B2, NARANJA, "$f$", (2.3, y2 + 0.3), "center", enc=0.35)
+    for rad, t, dy in [(0.25, "$h_1$", 0.55), (-0.25, "$h_2$", -0.55)]:
+        ax.add_patch(FancyArrowPatch(B2, Y, arrowstyle="-|>", mutation_scale=15, color=AZUL,
+                                     lw=1.7, shrinkA=16, shrinkB=16,
+                                     connectionstyle=f"arc3,rad={rad}", zorder=3))
+        ax.text(4.9, y2 + dy, t, ha="center", va="center", fontsize=14, color=AZUL)
+    ax.text(7.3, y2, "epi", ha="center", va="center", fontsize=14, color=TINTA)
+    guardar(fig, "categorias-mono-epi.svg")
+
+
 if __name__ == "__main__":
     pullback()
     cuadrado_natural()
@@ -126,3 +173,5 @@ if __name__ == "__main__":
     composicion()
     adjuntos_limites()
     equivalencia_matrices()
+    inicial_terminal()
+    mono_epi()
