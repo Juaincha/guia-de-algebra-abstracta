@@ -185,6 +185,55 @@ def ciclo_6():
     guardar(fig, "representaciones-ciclo-6.svg")
 
 
+def diedral_pentagono():
+    from matplotlib.patches import Circle
+    fig, ax = lienzo(9.0, 4.6)
+    R = 1.6
+    for cx, paso, nom in [(2.4, 1, r"$\rho_1$: un quinto de vuelta"),
+                          (6.6, 2, r"$\rho_2$: dos quintos de vuelta")]:
+        cy = 2.5
+        pts = [(cx + R * math.cos(math.radians(90 - 72 * k)),
+                cy + R * math.sin(math.radians(90 - 72 * k))) for k in range(5)]
+        ax.add_patch(Polygon(pts, closed=True, fc="#eeeeee", ec=GRIS, lw=1.2, zorder=1))
+        for k in range(5):
+            a, b = pts[(k * paso) % 5], pts[((k + 1) * paso) % 5]
+            ax.add_patch(FancyArrowPatch(a, b, arrowstyle="-|>", mutation_scale=13,
+                                         color=NARANJA, lw=1.8, shrinkA=9, shrinkB=9, zorder=2))
+        for k, (x, y) in enumerate(pts):
+            ax.add_patch(Circle((x, y), 0.2, fc="white", ec=AZUL, lw=1.6, zorder=3))
+            ax.text(x, y, f"${k}$", ha="center", va="center", fontsize=12, color=TINTA,
+                    zorder=4)
+        ax.text(cx, 0.35, nom, ha="center", va="center", fontsize=14, color=TINTA)
+    guardar(fig, "representaciones-diedral-pentagono.svg")
+
+
+def kronecker():
+    fig, ax = lienzo(9.4, 4.0)
+    cols = [[AZUL, VERDE], [NARANJA, MORADO]]
+    # A y B
+    def matriz(x0, y0, w, h, etiquetas, color):
+        ax.add_patch(Rectangle((x0, y0), w, h, fc="none", ec=color, lw=1.6))
+        for (i, j), t in etiquetas.items():
+            ax.text(x0 + (j + 0.5) * w / 2, y0 + h - (i + 0.5) * h / 2, t, ha="center",
+                    va="center", fontsize=14, color=TINTA)
+    matriz(0.5, 1.3, 1.5, 1.5, {(0, 0): "$a_{11}$", (0, 1): "$a_{12}$",
+                                (1, 0): "$a_{21}$", (1, 1): "$a_{22}$"}, LINEA)
+    ax.text(1.25, 3.05, "$A$", ha="center", va="center", fontsize=15, color=TINTA)
+    ax.text(2.35, 2.05, r"$\otimes$", ha="center", va="center", fontsize=20, color=TINTA)
+    ax.add_patch(Rectangle((2.75, 1.55), 1.0, 1.0, fc="#eeeeee", ec=LINEA, lw=1.6))
+    ax.text(3.25, 2.05, "$B$", ha="center", va="center", fontsize=16, color=TINTA)
+    ax.text(4.2, 2.05, "$=$", ha="center", va="center", fontsize=20, color=TINTA)
+    x0, y0, L = 4.7, 0.3, 3.5
+    for i in range(2):
+        for j in range(2):
+            ax.add_patch(Rectangle((x0 + j * L / 2, y0 + L / 2 - i * L / 2), L / 2, L / 2,
+                                   fc=cols[i][j], alpha=0.25, ec=cols[i][j], lw=1.8))
+            ax.text(x0 + (j + 0.5) * L / 2, y0 + L / 2 - i * L / 2 + L / 4,
+                    f"$a_{{{i + 1}{j + 1}}}B$", ha="center", va="center", fontsize=16,
+                    color=TINTA)
+    guardar(fig, "representaciones-kronecker.svg")
+
+
 if __name__ == "__main__":
     ganchos()
     triangulo()
@@ -193,3 +242,5 @@ if __name__ == "__main__":
     diagramas_young()
     caracteres_z4()
     ciclo_6()
+    diedral_pentagono()
+    kronecker()
