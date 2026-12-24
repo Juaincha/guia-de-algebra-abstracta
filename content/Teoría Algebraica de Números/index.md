@@ -27,3 +27,7 @@ Casi todos los ejemplos son cuerpos cuadráticos, donde todo se puede calcular a
 ### Parte 4: Unidades y clases
 - [[La ecuación de Pell]]
 - [[El número de clases es finito]]
+
+### Parte 5: Raíces primitivas
+- [[Raíces primitivas]]
+- [[El grupo de unidades módulo n]]

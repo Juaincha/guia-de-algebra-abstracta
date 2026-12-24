@@ -5,7 +5,7 @@ Un número es **trascendente** si no es raíz de ningún polinomio distinto de $
 
 ## Contando
 
-La idea de Cantor es que hay "más" números reales que algebraicos. Un conjunto es **numerable** si sus elementos se pueden poner en una lista $a_1,a_2,a_3,\dots$, que puede repetir elementos.
+La idea de Cantor es que hay "más" números reales que algebraicos. Un conjunto es **numerable** si sus elementos se pueden poner en una lista $a_1,a_2,a_3,\dots$, que puede repetir elementos, como en [[Conjuntos numerables]].
 
 >[!general] Los números algebraicos son numerables
 >>[!teorema] Teorema

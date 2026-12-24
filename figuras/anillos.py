@@ -157,9 +157,34 @@ def monomios_grado_3():
     guardar(fig, "anillos-monomios-grado-3.svg")
 
 
+def series_formales():
+    from matplotlib.patches import Rectangle as _R
+    from estilo import AZUL as _AZ, NARANJA as _NA, TINTA as _TI, TURQUESA as _TU, GRIS as _GR
+    fig, ax = lienzo(9.4, 3.8)
+    x0, y0, h = 0.5, 2.3, 0.9
+    anchos = [2.6, 1.8, 1.5, 1.3, 1.2]
+    textos = ["orden 0\n(unidades)", "orden 1", "orden 2", "orden 3", r"$\cdots$"]
+    cols = [_TU, _AZ, _AZ, _AZ, _AZ]
+    xs = [x0]
+    for w in anchos:
+        xs.append(xs[-1] + w)
+    for i, (w, t, c) in enumerate(zip(anchos, textos, cols)):
+        ax.add_patch(_R((xs[i], y0), w, h, fc=c, alpha=0.18 + 0.08 * min(i, 3), ec=c, lw=1.4))
+        ax.text(xs[i] + w / 2, y0 + h / 2, t, ha="center", va="center", fontsize=13,
+                color=_TI, linespacing=1.3)
+    for m in range(1, 4):
+        y = y0 - 0.45 * m
+        ax.plot([xs[m] + 0.05, xs[-1] - 0.05], [y, y], color=_NA, lw=2.2)
+        ax.plot([xs[m] + 0.05, xs[m] + 0.05], [y, y + 0.15], color=_NA, lw=2.2)
+        et = r"$\langle x \rangle$" if m == 1 else rf"$\langle x^{m} \rangle$"
+        ax.text(xs[m] - 0.15, y, et, ha="right", va="center", fontsize=14, color=_NA)
+    guardar(fig, "anillos-series-formales.svg")
+
+
 if __name__ == "__main__":
     suma_y_producto_z4()
     z5_y_z6()
     ideales_z12()
     chino()
     monomios_grado_3()
+    series_formales()

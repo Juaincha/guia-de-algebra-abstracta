@@ -171,9 +171,60 @@ def palomar_p():
     guardar(fig, "numeros-palomar-p.svg")
 
 
+def _ciclo(ax, cx, cy, R, etiquetas, texto, color=NARANJA, r_nodo=0.32):
+    n = len(etiquetas)
+    pos = []
+    for k in range(n):
+        t = math.pi / 2 - 2 * math.pi * k / n
+        pos.append((cx + R * math.cos(t), cy + R * math.sin(t)))
+    for k in range(n):
+        a, b = pos[k], pos[(k + 1) % n]
+        ax.add_patch(FancyArrowPatch(a, b, arrowstyle="-|>", mutation_scale=13, color=color,
+                                     lw=1.4, shrinkA=19, shrinkB=19,
+                                     connectionstyle="arc3,rad=-0.18", zorder=2))
+    for (x, y), et in zip(pos, etiquetas):
+        col = TURQUESA if et == "$1$" else AZUL
+        ax.add_patch(Circle((x, y), r_nodo, fc=col, alpha=0.3, ec="none", zorder=3))
+        ax.text(x, y, et, ha="center", va="center", fontsize=14, color=TINTA, zorder=4)
+    ax.text(cx, cy, texto, ha="center", va="center", fontsize=14, color=color)
+
+
+def raiz_primitiva_7():
+    fig, ax = lienzo(8.6, 4.6)
+    _ciclo(ax, 2.5, 2.35, 1.6, ["$3$", "$2$", "$6$", "$4$", "$5$", "$1$"], r"$\cdot 3$")
+    _ciclo(ax, 6.6, 2.35, 1.05, ["$2$", "$4$", "$1$"], r"$\cdot 2$", color=GRIS)
+    ax.text(2.5, 0.25, "raíz primitiva", ha="center", va="center", fontsize=13, color=TINTA)
+    ax.text(6.6, 0.25, "no es raíz primitiva", ha="center", va="center", fontsize=13,
+            color=TINTA)
+    guardar(fig, "numeros-raiz-primitiva-7.svg")
+
+
+def unidades_9_y_8():
+    fig, ax = lienzo(8.6, 4.6)
+    _ciclo(ax, 2.5, 2.35, 1.6, ["$2$", "$4$", "$8$", "$7$", "$5$", "$1$"], r"$\cdot 2$")
+    ax.text(2.5, 0.25, r"$\mathbb{Z}_9^\times$: cíclico", ha="center", va="center",
+            fontsize=13, color=TINTA)
+    c = (6.6, 2.0)
+    ax.add_patch(Circle(c, 0.32, fc=TURQUESA, alpha=0.3, ec="none", zorder=3))
+    ax.text(*c, "$1$", ha="center", va="center", fontsize=14, color=TINTA, zorder=4)
+    for k, et in enumerate(["$3$", "$5$", "$7$"]):
+        t = math.radians(150 - 60 * k)
+        q = (c[0] + 1.45 * math.cos(t), c[1] + 1.45 * math.sin(t))
+        ax.add_patch(Circle(q, 0.32, fc=AZUL, alpha=0.3, ec="none", zorder=3))
+        ax.text(*q, et, ha="center", va="center", fontsize=14, color=TINTA, zorder=4)
+        ax.add_patch(FancyArrowPatch(q, c, arrowstyle="-|>", mutation_scale=13, color=GRIS,
+                                     lw=1.4, shrinkA=19, shrinkB=19, zorder=2))
+    ax.text(c[0], c[1] - 0.75, r"$x^2$", ha="center", va="center", fontsize=14, color=GRIS)
+    ax.text(6.6, 0.25, r"$\mathbb{Z}_8^\times$: no es cíclico", ha="center", va="center",
+            fontsize=13, color=TINTA)
+    guardar(fig, "numeros-unidades-9-y-8.svg")
+
+
 if __name__ == "__main__":
     residuos_mod_11()
     red_eisenstein()
     redes_cuadraticas()
     pell_2()
     palomar_p()
+    raiz_primitiva_7()
+    unidades_9_y_8()

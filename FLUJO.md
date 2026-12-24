@@ -37,6 +37,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Elementos maximales y cadenas | ☑ | ☑ | Maximal y máximo, cotas superiores, cadenas, todo orden finito tiene maximales (figura). |
 | Lema de Zorn | ☑ | ☑ | Enunciado como axioma, receta de uso, existencia de ideales maximales (figura) y de bases. |
 | Relaciones de tolerancia | ☑ | ☑ | Escrito (#25): bloques, cuándo una tolerancia es equivalencia y clausura transitiva. |
+| Funciones | ⧗ | ⧗ | Funciones como relaciones (figura), inyectiva, sobreyectiva, biyectiva, composición, inversa. |
+| Conjuntos numerables | ⧗ | ⧗ | Equipotencia, Z, N×N por diagonales (figura), uniones numerables, Q numerable, diagonal de Cantor. |
 | Teoría de Grupos (índice) | ☑ | ☑ | Revisión de texto (#15). |
 | Introducción | ☑ | ☑ | |
 | Definiciones de grupo | ☑ | ☑ | Revisión de texto (#15). |
@@ -62,8 +64,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Ecuación de clases y centro de un grupo | ☑ | ☑ | Escrito (#21). Incluye los puntos fijos de un $p$-grupo y los grupos de orden $p^2$. |
 | Teorema de Cauchy | ☑ | ☑ | Escrito (#21), con la demostración de los collares. |
 | Teoremas de Sylow | ☑ | ☑ | Escrito (#21), con $A_4$ y los grupos de orden $15$. |
-| Automorfismos internos | ⧗ | ⧗ | Conjugación, Inn(G) ≅ G/Z(G), Inn normal en Aut, Aut del grupo de Klein (figura), S_3 y D_4. |
-| Subgrupos característicos | ⧗ | ⧗ | Característico ⇒ normal, ejemplos, normal de normal no es normal en D_4 (figura), característico de normal. |
+| Automorfismos internos | ☑ | ☑ | Conjugación, Inn(G) ≅ G/Z(G), Inn normal en Aut, Aut del grupo de Klein (figura), S_3 y D_4. |
+| Subgrupos característicos | ☑ | ☑ | Característico ⇒ normal, ejemplos, normal de normal no es normal en D_4 (figura), característico de normal. |
 | Grupos simples | ☑ | ☑ | Escrito (#23). Demuestra que $A_5$ es simple. |
 | Grupos abelianos finitos | ☑ | ☑ | Escrito (#23), con el teorema fundamental demostrado. |
 | Grupos de orden pequeño | ☑ | ☑ | Escrito (#23): lista hasta orden $10$, con $Q_8$. |
@@ -77,6 +79,7 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Anillos de polinomios | ☑ | — | División con resto, teorema del factor, cantidad de raíces y $\mathbb{C}=\mathbb{R}[x]/\langle x^2+1 \rangle$. |
 | Teorema chino del resto | ☑ | ☑ | Como isomorfismo de anillos, con sistemas de congruencias y unidades. |
 | Polinomios simétricos | ☑ | ☑ | Vieta, orden lexicográfico, teorema fundamental con algoritmo y ejemplo $x^3+y^3+z^3$, figura de los monomios de grado 3. |
+| Series de potencias formales | ⧗ | ⧗ | Unidades, serie geométrica y Fibonacci, forma x^m·u, ideales de las series sobre un cuerpo (figura). |
 | Divisibilidad en un dominio | ☑ | — | Asociados, irreducibles y primos, con $6$ factorizado de dos maneras en $\mathbb{Z}[\sqrt{-5}]$. |
 | Dominios euclidianos | ☑ | ☑ | $\mathbb{Z}$, $K[x]$ y $\mathbb{Z}[i]$, con el algoritmo de Euclides. |
 | Dominios de ideales principales | ☑ | — | Máximo común divisor e identidad de Bézout demostrada; $\mathbb{Z}[x]$ no es DIP. |
@@ -156,8 +159,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Representaciones inducidas | ☑ | — | Construcción, fórmula del carácter, reciprocidad de Frobenius, $S_3$ desde $\mathbb{Z}_3$. |
 | El grupo dual | ☑ | ☑ | Tablas de $\mathbb{Z}_4$ (figura de flechas) y $\mathbb{Z}_2^2$, $\widehat G$ grupo, $\widehat G\cong G$, ortogonalidad de filas y columnas, caracteres módulo 5 y Dirichlet. |
 | La transformada de Fourier finita | ☑ | ☑ | Definición, inversión, convolución, polinomios mod $x^n-1$, circulantes, ciclo $C_6$ (figura), Parseval. |
-| Representaciones de los grupos diedrales | ⧗ | ⧗ | Grado 1 según la paridad, ρ_k de grado 2 (figura del pentágono), todas las irreducibles, tabla de D_5 con φ. |
-| Producto tensorial de representaciones | ⧗ | ⧗ | Producto de Kronecker (figura), carácter producto, tensorizar por grado 1, S_3 y D_4. |
+| Representaciones de los grupos diedrales | ☑ | ☑ | Grado 1 según la paridad, ρ_k de grado 2 (figura del pentágono), todas las irreducibles, tabla de D_5 con φ. |
+| Producto tensorial de representaciones | ☑ | ☑ | Producto de Kronecker (figura), carácter producto, tensorizar por grado 1, S_3 y D_4. |
 | Álgebra Conmutativa (índice) | ☑ | ☑ | Sección nueva (#33). Anillos conmutativos con uno; puntos en $\mathbb{C}^n$. |
 | Anillos noetherianos | ☑ | — | Cadena ascendente, elementos maximales y existencia de ideales maximales sin Zorn. |
 | Teorema de la base de Hilbert | ☑ | — | $R$ noetheriano implica $R[x]$ noetheriano. |
@@ -190,6 +193,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Primos en anillos cuadráticos | ☑ | — | Inerte, se parte, se ramifica en $\mathbb{Z}[\sqrt d]$; $\mathbb{Z}[i]$ y $\mathbb{Z}[\sqrt{-5}]$. |
 | La ecuación de Pell | ☑ | ☑ | $d=2$ con figura de la hipérbola, aproximación de Dirichlet, existencia con el palomar, soluciones = potencias de la fundamental, tabla. |
 | El número de clases es finito | ☑ | ☑ | Elemento de norma $\le M·N(I)$ (palomar, con figura), $I\bar I=\langle N(I)\rangle$ sin demostración, cota de clases, $h=1$ para $\mathbb{Z}[\sqrt{-2}]$ y $h=2$ para $\mathbb{Z}[\sqrt{-5}]$. |
+| Raíces primitivas | ⧗ | ⧗ | Existencia y cantidad, criterio, índices, ecuaciones x^k ≡ a (figura), Diffie-Hellman. |
+| El grupo de unidades módulo n | ⧗ | ⧗ | Teorema chino, potencias de primo impar cíclicas, potencias de 2 (figura), cuándo hay raíces primitivas. |
 | Grupos libres | ☑ | ☑ | Palabras reducidas, asociatividad con la acción sobre las palabras, propiedad universal; figura del árbol de $F_2$. |
 | Generadores y relaciones | ☑ | — | Subgrupo normal generado, teorema de von Dyck, presentaciones de $\mathbb{Z}_n$, $\mathbb{Z}^2$ y $D_n$. |
 | Grafos de Cayley | ☑ | ☑ | Relaciones como caminos cerrados; figuras de $D_4$ y $\mathbb{Z}^2$. |
