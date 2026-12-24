@@ -1,7 +1,7 @@
 ---
 description: Lo mínimo de álgebra lineal que usa la teoría de cuerpos, sobre un cuerpo cualquiera, con combinaciones lineales, independencia, bases, el lema del intercambio y la demostración de que todas las bases tienen el mismo tamaño.
 ---
-La herramienta principal de la teoría de cuerpos es mirar un cuerpo grande como un espacio vectorial sobre uno más pequeño. Por ejemplo, todo número complejo se escribe como $a·1+b·i$ con $a,b \in \mathbb{R}$, igual que un vector del plano se escribe con dos coordenadas. Este artículo reúne lo que hace falta de álgebra lineal, con los escalares en un cuerpo cualquiera, para que la sección se sostenga sola. En todo el artículo, $K$ es un cuerpo, como en [[Definición de cuerpo]].
+La herramienta principal de la teoría de cuerpos es mirar un cuerpo grande como un espacio vectorial sobre uno más pequeño. Por ejemplo, todo número complejo se escribe como $a·1+b·i$ con $a,b \in \mathbb{R}$, igual que un vector del plano se escribe con dos coordenadas. En todo el artículo, $K$ es un cuerpo, como en [[Definición de cuerpo]].
 
 ## Definición
 

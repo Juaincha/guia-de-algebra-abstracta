@@ -3,7 +3,7 @@ description: "Los anillos noetherianos, en los que todo ideal está generado por
 ---
 En $\mathbb{Z}$ y en $K[x]$ todo ideal está generado por un solo elemento. En anillos más grandes, como los polinomios en dos variables, eso deja de ser cierto, pero muchas veces queda algo casi igual de útil: todo ideal está generado por una cantidad finita de elementos. Los anillos con esa propiedad se llaman noetherianos, por Emmy Noether, y son el ambiente natural del álgebra conmutativa. En toda la sección, los anillos son conmutativos y tienen uno.
 
-## Lo que se usa
+## Repaso
 
 Recordemos de [[Subanillos e ideales]] que un **ideal** de un anillo $R$ es un subgrupo $I$ de $(R,+)$ que **absorbe** los productos: si $r \in R$ y $a \in I$, entonces $ra \in I$. Es **propio** si $I \neq R$. Por [[Ideales primos y maximales]], un ideal propio $M$ es **maximal** si no hay ideales estrictamente entre $M$ y $R$, y eso pasa si y solo si $R/M$ es un cuerpo.
 

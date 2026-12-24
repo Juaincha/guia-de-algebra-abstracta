@@ -1,7 +1,7 @@
 ---
 description: "El teorema fundamental de la teoría de Galois, que pone en correspondencia los cuerpos intermedios de una extensión de Galois con los subgrupos de su grupo de Galois, con su demostración y el ejemplo de Q(√2, √3), cuyo grupo es el de Klein."
 ---
-Este es el teorema que da nombre a la sección. Dice que, en una extensión de Galois, los cuerpos intermedios y los subgrupos del grupo de Galois son lo mismo visto desde dos lados: cada cuerpo intermedio corresponde a un subgrupo, y al revés. Así, una pregunta sobre cuerpos, que son infinitos, se convierte en una pregunta sobre un grupo finito. Usamos los resultados de [[Extensiones de Galois]]. Como siempre, los cuerpos son subcuerpos de $\mathbb{C}$.
+Este es el teorema que da nombre a la sección. Dice que, en una extensión de Galois, los cuerpos intermedios y los subgrupos del grupo de Galois son lo mismo visto desde dos lados: cada cuerpo intermedio corresponde a un subgrupo, y al revés. Así, una pregunta sobre cuerpos, que son infinitos, se convierte en una pregunta sobre un grupo finito. Los cuerpos son subcuerpos de $\mathbb{C}$.
 
 La idea se entiende con una pregunta: ¿cuántas simetrías de $L$ dejan fijo a un cuerpo intermedio $F$? Si $F=K$, son todas, el grupo $G$ completo. Si $F=L$, solo la identidad. Entre medio, mientras más grande es $F$, más cosas hay que dejar quietas y menos simetrías sobreviven. Así, a cada cuerpo intermedio le toca un subgrupo, el de las simetrías que lo dejan fijo, y el orden se da vuelta: cuerpos grandes, grupos chicos. El teorema dice que esta asignación no pierde información.
 

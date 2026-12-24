@@ -3,7 +3,7 @@ description: "La cantidad de representaciones irreducibles de un grupo finito es
 ---
 Ya sabemos que los caracteres irreducibles son ortonormales y que la suma de los cuadrados de sus grados es $|G|$. Falta saber cuántos son. La respuesta es la cantidad de clases de conjugación del grupo, y con ella los caracteres se ordenan en una tabla cuadrada que resume buena parte de la estructura del grupo. En todo el artículo, $G$ es un grupo finito con clases de conjugación $C_1,\dots,C_k$, y las representaciones son sobre $\mathbb{C}$.
 
-## Lo que se usa
+## Repaso
 
 Una **función de clase** es una función $G \to \mathbb{C}$ constante en cada clase de conjugación, y los caracteres lo son, por [[Caracteres]]. Las funciones de clase forman un espacio vectorial de dimensión $k$: las funciones $f_j$ que valen $1$ en $C_j$ y $0$ fuera son una base, porque toda función de clase es $\sum_j f(C_j)f_j$, de una única manera. Por la **ortogonalidad de los caracteres**, de [[Relaciones de ortogonalidad]], los caracteres irreducibles distintos $\chi_1,\dots,\chi_r$ cumplen $\langle \chi_i,\chi_j \rangle=0$ si $i \neq j$ y $\langle \chi_i,\chi_i \rangle=1$.
 

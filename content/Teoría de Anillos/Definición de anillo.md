@@ -1,7 +1,7 @@
 ---
 description: Qué es un anillo, un conjunto con una suma y una multiplicación que se comportan como las de los enteros, con sus ejemplos principales y sus primeras propiedades, como que 0·a=0.
 ---
-Un grupo tiene una sola operación. Pero los objetos más familiares de las matemáticas, como los enteros, los reales o los polinomios, tienen dos: se pueden sumar y multiplicar, y las dos operaciones se relacionan por la distributividad. Un anillo es la estructura que captura esa situación. En esta sección usamos todo lo de [[Teoría de Grupos/index|Teoría de Grupos]], porque con la suma, un anillo es un grupo abeliano.
+Un grupo tiene una sola operación. Pero los objetos más familiares de las matemáticas, como los enteros, los reales o los polinomios, tienen dos: se pueden sumar y multiplicar, y las dos operaciones se relacionan por la distributividad. Un anillo es la estructura que captura esa situación. Con la suma, un anillo es un grupo abeliano, así que todo lo de [[Teoría de Grupos/index|Teoría de Grupos]] se aplica.
 
 ## Definición
 

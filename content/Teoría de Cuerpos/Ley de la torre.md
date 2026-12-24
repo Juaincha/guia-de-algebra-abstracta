@@ -1,7 +1,7 @@
 ---
 description: La ley de la torre, que dice que los grados de extensiones encadenadas se multiplican, con su demostración por bases, sus consecuencias sobre el grado de un elemento, y el ejemplo de Q(√2, √3), de grado 4.
 ---
-Si $K \subseteq F \subseteq L$ son cuerpos, la extensión $L/K$ se puede subir en dos pasos: primero de $K$ a $F$, y luego de $F$ a $L$. La ley de la torre dice que los grados de los pasos se multiplican, igual que el **teorema de Lagrange** de [[Clases laterales y teorema de Lagrange]] multiplica índices de subgrupos. Es la herramienta que más se usa para calcular grados y para demostrar que algo es imposible. Usamos el lenguaje de [[Extensiones y grado]].
+Si $K \subseteq F \subseteq L$ son cuerpos, la extensión $L/K$ se puede subir en dos pasos: primero de $K$ a $F$, y luego de $F$ a $L$. La ley de la torre dice que los grados de los pasos se multiplican, igual que el **teorema de Lagrange** de [[Clases laterales y teorema de Lagrange]] multiplica índices de subgrupos. Es la herramienta que más se usa para calcular grados y para demostrar que algo es imposible.
 
 ## El teorema
 

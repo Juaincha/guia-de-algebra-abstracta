@@ -1,7 +1,7 @@
 ---
 description: "Las extensiones de Galois, que tienen tantos automorfismos como su grado, su caracterización como cuerpos de descomposición, el cuerpo fijo de un grupo de automorfismos con el teorema de Artin, y el grupo de Galois como grupo de permutaciones de las raíces."
 ---
-En [[Homomorfismos hacia los complejos]] vimos que $|\mathrm{Aut}(L/K)| \leq [L:K]$. Las extensiones de Galois son las que tienen la mayor cantidad posible de simetrías, y son las que estudia el [[Teorema fundamental de Galois]]. Como siempre, los cuerpos son subcuerpos de $\mathbb{C}$, y todas las extensiones de este artículo son finitas.
+En [[Homomorfismos hacia los complejos]] vimos que $|\mathrm{Aut}(L/K)| \leq [L:K]$. Las extensiones de Galois son las que tienen la mayor cantidad posible de simetrías, y son las que estudia el [[Teorema fundamental de Galois]]. Los cuerpos son subcuerpos de $\mathbb{C}$, y todas las extensiones son finitas.
 
 ## Definición
 
