@@ -31,7 +31,7 @@ Los enteros pares no son un subanillo, pero tienen una propiedad más fuerte: cu
 >
 > Se escribe $I \trianglelefteq R$.
 
-La segunda condición se llama **absorción**: al multiplicar un elemento del ideal por cualquier elemento del anillo, el resultado se queda en el ideal. En un anillo no conmutativo se distinguen ideales por la izquierda, por la derecha y bilaterales, pero en esta sección trabajamos con anillos conmutativos.
+La segunda condición se llama **absorción**: al multiplicar un elemento del ideal por cualquier elemento del anillo, el resultado se queda en el ideal. Es más exigente que ser cerrado bajo la multiplicación: $\mathbb{Z}$ es cerrado bajo la multiplicación dentro de $\mathbb{Q}$, pero no es un ideal de $\mathbb{Q}$, porque $\frac{1}{2}·1=\frac{1}{2} \notin \mathbb{Z}$. En cambio, $2\mathbb{Z}$ sí es un ideal de $\mathbb{Z}$: un entero cualquiera por un par es par. En un anillo no conmutativo se distinguen ideales por la izquierda, por la derecha y bilaterales, pero en esta sección trabajamos con anillos conmutativos.
 
 Todo anillo conmutativo tiene al menos dos ideales: $\{0\}$, por **multiplicar por cero**, y $R$ mismo. Un ideal $I$ es **propio** si $I \neq R$.
 

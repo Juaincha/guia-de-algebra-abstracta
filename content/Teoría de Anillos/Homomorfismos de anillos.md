@@ -19,7 +19,7 @@ Por la primera condición, $\varphi$ es un homomorfismo de $(R,+)$ en $(S,+)$, a
 
 - **Reducción módulo $n$.** La función $\pi: \mathbb{Z} \to \mathbb{Z}_n$, $\pi(a)=[a]$, es un homomorfismo de anillos, porque $[a+b]=[a]+[b]$, $[a·b]=[a]·[b]$ y $\pi(1)=[1]$.
 - **La proyección al cociente.** Más en general, si $I \trianglelefteq R$, la función $\pi: R \to R/I$, $\pi(a)=a+I$, es un homomorfismo de anillos, por la definición de las operaciones de [[Anillos cociente]].
-- **Evaluar un polinomio.** Sea $c \in \mathbb{R}$. La función $\mathrm{ev}_c: \mathbb{R}[x] \to \mathbb{R}$ que manda cada polinomio $p$ a su valor $p(c)$ es un homomorfismo de anillos, porque el valor de una suma o de un producto de polinomios en $c$ es la suma o el producto de los valores, y el polinomio constante $1$ vale $1$.
+- **Evaluar un polinomio.** Sea $c \in \mathbb{R}$. La función $\mathrm{ev}_c: \mathbb{R}[x] \to \mathbb{R}$ que manda cada polinomio $p$ a su valor $p(c)$ es un homomorfismo de anillos, porque el valor de una suma o de un producto de polinomios en $c$ es la suma o el producto de los valores, y el polinomio constante $1$ vale $1$. Por ejemplo, con $p=x+1$, $q=x-1$ y $c=2$: $pq=x^2-1$ vale $3$ en $2$, que es $p(2)·q(2)=3·1$.
 - **Conjugación compleja.** La función $\mathbb{C} \to \mathbb{C}$, $z \mapsto \overline{z}$, es un isomorfismo de anillos, porque $\overline{z+w}=\overline{z}+\overline{w}$, $\overline{zw}=\overline{z}·\overline{w}$ y $\overline{1}=1$.
 
 ## El núcleo es un ideal

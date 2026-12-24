@@ -65,6 +65,12 @@ y por ser subanillo de un cuerpo, es un dominio. Para estudiarlo usamos la **nor
 
 **$2$, $3$ y $1 \pm \sqrt{-5}$ son irreducibles.** Sus normas son $4$, $9$ y $6$. Si uno de ellos fuera $z·w$ sin que $z$ ni $w$ sean unidades, entonces $N(z)$ sería un divisor de la norma distinto de $1$ y de la norma misma, es decir, $N(z)=2$ o $N(z)=3$. Pero $a^2+5b^2=2$ y $a^2+5b^2=3$ no tienen soluciones enteras: si $b \neq 0$, la suma es al menos $5$, y si $b=0$, $a^2$ no puede ser $2$ ni $3$.
 
+La figura muestra por qué. Los elementos de $\mathbb{Z}[\sqrt{-5}]$ forman una red de puntos en el plano complejo, con filas separadas por $\sqrt{5}$, y la norma de un punto es el cuadrado de su distancia al origen. Los círculos de norma $2$ y $3$, punteados, no pasan por ningún punto de la red.
+
+![[anillos-normas-z-raiz-menos-5.svg|Los puntos a más b raíz de 5 i del plano complejo forman una red de filas separadas por raíz de 5; hay círculos centrados en el origen de norma 2 y 3 punteados en rojo que no pasan por ningún punto, y círculos de norma 4, 6 y 9 que pasan por 2, por 1 más y menos raíz de menos 5, y por 3|460]]
+
+*Los círculos de norma $4$, en azul, $6$, en verde, y $9$, en naranjo, pasan por $2$, por $1 \pm \sqrt{-5}$ y por $3$. Los de norma $2$ y $3$, punteados, no pasan por ningún elemento del anillo.*
+
 Ahora bien:
 
 $$

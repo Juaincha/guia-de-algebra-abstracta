@@ -37,6 +37,49 @@ def tabla_producto(ax, x0, y0, n, celda, titulo):
     ax.plot([x0 + celda, x0 + celda], [y0, y0 - total], color=LINEA, lw=1.4)
 
 
+def tabla_operacion(ax, x0, y0, n, celda, titulo, simbolo, op, color_de):
+    ax.text(x0 + celda * (n + 1) / 2, y0 + 0.35, titulo, ha="center", va="center",
+            fontsize=15, color=TINTA)
+    ax.text(x0 + celda / 2, y0 - celda / 2, simbolo, ha="center", va="center",
+            fontsize=16, color=TINTA)
+    for k in range(n):
+        ax.text(x0 + celda * (k + 1.5), y0 - celda / 2, f"${k}$", ha="center",
+                va="center", fontsize=14, color=TINTA)
+        ax.text(x0 + celda / 2, y0 - celda * (k + 1.5), f"${k}$", ha="center",
+                va="center", fontsize=14, color=TINTA)
+    h = 0.03
+    for i in range(n):
+        for j in range(n):
+            r = op(i, j) % n
+            color, alpha = color_de(i, j, r)
+            ax.add_patch(Rectangle((x0 + celda * (j + 1) + h, y0 - celda * (i + 2) + h),
+                                   celda - 2 * h, celda - 2 * h, fc=color, alpha=alpha,
+                                   ec="none"))
+            ax.text(x0 + celda * (j + 1.5), y0 - celda * (i + 1.5), f"${r}$",
+                    ha="center", va="center", fontsize=14, color=TINTA)
+    total = celda * (n + 1)
+    ax.plot([x0, x0 + total], [y0 - celda, y0 - celda], color=LINEA, lw=1.4)
+    ax.plot([x0 + celda, x0 + celda], [y0, y0 - total], color=LINEA, lw=1.4)
+
+
+def suma_y_producto_z4():
+    fig, ax = lienzo(8.4, 4.2)
+    colores = [TURQUESA, AZUL, VERDE, NARANJA]
+    tabla_operacion(ax, 0.5, 3.4, 4, 0.6, r"suma en $\mathbb{Z}_4$", r"$+$",
+                    lambda i, j: i + j, lambda i, j, r: (colores[r], 0.3))
+
+    def color_producto(i, j, r):
+        if r == 1:
+            return AZUL, 0.4
+        if r == 0 and i and j:
+            return ROJO, 0.4
+        return GRIS, 0.15
+
+    tabla_operacion(ax, 4.9, 3.4, 4, 0.6, r"producto en $\mathbb{Z}_4$", r"$\cdot$",
+                    lambda i, j: i * j, color_producto)
+    guardar(fig, "anillos-suma-y-producto-z4.svg")
+
+
 def z5_y_z6():
     fig, ax = lienzo(9.4, 4.7)
     c = 0.52
@@ -88,6 +131,7 @@ def chino():
 
 
 if __name__ == "__main__":
+    suma_y_producto_z4()
     z5_y_z6()
     ideales_z12()
     chino()

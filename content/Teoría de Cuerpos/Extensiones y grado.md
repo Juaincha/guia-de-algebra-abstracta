@@ -21,7 +21,7 @@ Como vimos en [[Espacios vectoriales sobre un cuerpo]], si $L/K$ es una extensi�
 - $[\mathbb{C}:\mathbb{R}]=2$, porque $1,i$ es una base de $\mathbb{C}$ sobre $\mathbb{R}$.
 - $[\mathbb{Q}(\sqrt{2}):\mathbb{Q}]=2$, porque $1,\sqrt{2}$ es una base: generan por la definición de $\mathbb{Q}(\sqrt{2})$, y son independientes por el primer ejercicio de [[Espacios vectoriales sobre un cuerpo]].
 - $[K:K]=1$, con base $1$.
-- $[\mathbb{R}:\mathbb{Q}]$ es infinito. Si fuera $n$, todo número real tendría $n$ coordenadas racionales, así que $\mathbb{R}$ estaría en biyección con $\mathbb{Q}^n$, que es numerable, y $\mathbb{R}$ no lo es.
+- $[\mathbb{R}:\mathbb{Q}]$ es infinito. Si fuera $n$, todo número real tendría $n$ coordenadas racionales, así que $\mathbb{R}$ estaría en biyección con $\mathbb{Q}^n$. Pero $\mathbb{Q}^n$ es **numerable**, es decir, sus elementos se pueden poner en una lista infinita, mientras que $\mathbb{R}$ no se puede listar así, por el argumento diagonal de Cantor. Este ejemplo muestra que hay extensiones de grado infinito; en el resto de la sección nos concentramos en las finitas.
 
 >[!general] Grado uno
 >>[!teorema] Teorema

@@ -45,7 +45,7 @@ La sobreyectividad de $\varphi$ dice que, dados $b$ y $c$, existe un $x$ con $[x
 
 En el lenguaje de anillos, $e_1=[v·n]_{mn}$ y $e_2=[u·m]_{mn}$ son los elementos de $\mathbb{Z}_{mn}$ que corresponden a $(1,0)$ y $(0,1)$, y la solución es $x=b·e_1+c·e_2$.
 
-**Ejemplo.** Busquemos $x$ con $x \equiv 2 \pmod 3$ y $x \equiv 3 \pmod 5$. Como $2·3+(-1)·5=1$, tomamos $u=2$ y $v=-1$. Luego $x=3·2·3+2·(-1)·5=18-10=8$. Efectivamente, $8=2·3+2$ y $8=1·5+3$, y en la figura, $8$ está en la fila $2$ y la columna $3$. Las demás soluciones son $8+15k$.
+**Ejemplo.** Busquemos $x$ con $x \equiv 2 \pmod 3$ y $x \equiv 3 \pmod 5$. Primero hay que encontrar $u$ y $v$ con $3u+5v=1$. Con números chicos basta probar: los múltiplos de $3$ son $3,6,9,\dots$, y $6$ es uno más que $5$, así que $2·3+(-1)·5=1$, con $u=2$ y $v=-1$. Con números grandes se usa el algoritmo de Euclides, que se explica en [[Dominios euclidianos]]. Luego $x=3·2·3+2·(-1)·5=18-10=8$. Efectivamente, $8=2·3+2$ y $8=1·5+3$, y en la figura, $8$ está en la fila $2$ y la columna $3$. Las demás soluciones son $8+15k$.
 
 ## Las unidades
 

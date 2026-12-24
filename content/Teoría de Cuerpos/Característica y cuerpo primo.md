@@ -57,7 +57,7 @@ Así, todo cuerpo contiene una copia de $\mathbb{Q}$ o de algún $\mathbb{Z}_p$,
 
 ## El homomorfismo de Frobenius
 
-En característica $p$ ocurre algo que en $\mathbb{R}$ sería un error clásico: elevar a $p$ una suma es sumar las potencias.
+En característica $p$ ocurre algo que en $\mathbb{R}$ sería un error clásico: elevar a $p$ una suma es sumar las potencias. Veámoslo primero con $p=5$. Por el binomio, $(a+b)^5=a^5+5a^4b+10a^3b^2+10a^2b^3+5ab^4+b^5$, y los coeficientes del medio, $5$, $10$, $10$ y $5$, son todos múltiplos de $5$. En característica $5$ esos términos valen $0$, y queda $(a+b)^5=a^5+b^5$. El teorema dice que lo mismo pasa con cualquier primo.
 
 >[!general] Homomorfismo de Frobenius
 >>[!teorema] Teorema
