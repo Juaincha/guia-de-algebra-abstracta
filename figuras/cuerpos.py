@@ -1,9 +1,9 @@
 """Figuras de la sección «Teoría de Cuerpos»."""
 import math
 
-from matplotlib.patches import Arc, Circle, FancyArrowPatch, Polygon
+from matplotlib.patches import Arc, Circle, FancyArrowPatch, FancyBboxPatch, Polygon
 
-from estilo import (AZUL, GRIS, LINEA, NARANJA, TINTA, TURQUESA, VERDE,
+from estilo import (AZUL, GRIS, LINEA, MORADO, NARANJA, TINTA, TURQUESA, VERDE,
                     guardar, lienzo)
 from relaciones_de_orden import diagrama
 
@@ -174,9 +174,70 @@ def f9_ciclico():
     guardar(fig, "cuerpos-f9-ciclico.svg")
 
 
+def f16_por_polinomio():
+    """Los 16 elementos de F_16, agrupados por su polinomio mínimo sobre Z_2.
+
+    gamma es raíz de x^4+x+1. Las flechas son a -> a^2 (Frobenius).
+    """
+    fig, ax = lienzo(10.4, 6.4)
+
+    def caja(x0, y0, w, h, col, texto):
+        ax.add_patch(FancyBboxPatch((x0, y0), w, h, boxstyle="round,pad=0,rounding_size=0.15",
+                                    fc=col, alpha=0.12, ec=col, lw=1.2, zorder=1))
+        ax.text(x0 + w / 2, y0 - 0.28, texto, ha="center", va="center", fontsize=13,
+                color=TINTA)
+
+    def nodo(x, y, et, col):
+        ax.add_patch(Circle((x, y), 0.34, fc=col, alpha=0.3, ec="none", zorder=3))
+        ax.text(x, y, et, ha="center", va="center", fontsize=14, color=TINTA, zorder=4)
+
+    def ciclo(pos, col):
+        n = len(pos)
+        for k in range(n):
+            a, b = pos[k], pos[(k + 1) % n]
+            rad = -0.25 if n > 2 else -0.5
+            ax.add_patch(FancyArrowPatch(a, b, arrowstyle="-|>", mutation_scale=12,
+                                         color=col, lw=1.3, shrinkA=19, shrinkB=19,
+                                         connectionstyle=f"arc3,rad={rad}", zorder=2))
+
+    # fila de arriba: grados 1, 1 y 2
+    yt = 4.75
+    caja(0.55, yt - 0.7, 1.4, 1.4, TURQUESA, r"$x$")
+    nodo(1.25, yt, r"$0$", TURQUESA)
+    caja(2.45, yt - 0.7, 1.4, 1.4, TURQUESA, r"$x+1$")
+    nodo(3.15, yt, r"$1$", TURQUESA)
+    caja(4.35, yt - 0.7, 2.6, 1.4, VERDE, r"$x^2+x+1$")
+    p2 = [(4.95, yt), (6.35, yt)]
+    for (x, y), et in zip(p2, [r"$\gamma^5$", r"$\gamma^{10}$"]):
+        nodo(x, y, et, VERDE)
+    ciclo(p2, VERDE)
+
+    # fila de abajo: tres polinomios de grado 4
+    yb = 1.75
+    grupos = [
+        (0.55, AZUL, r"$x^4+x+1$", [1, 2, 4, 8]),
+        (3.85, NARANJA, r"$x^4+x^3+x^2+x+1$", [3, 6, 12, 9]),
+        (7.15, MORADO, r"$x^4+x^3+1$", [7, 14, 13, 11]),
+    ]
+    for x0, col, texto, exps in grupos:
+        caja(x0, yb - 1.1, 2.7, 2.2, col, texto)
+        cx = x0 + 1.35
+        d = 0.68
+        pos = [(cx - d, yb + 0.55), (cx + d, yb + 0.55), (cx + d, yb - 0.55),
+               (cx - d, yb - 0.55)]
+        for (x, y), e in zip(pos, exps):
+            nodo(x, y, r"$\gamma$" if e == 1 else r"$\gamma^{%d}$" % e, col)
+        ciclo(pos, col)
+
+    ax.text(8.6, 4.75, r"$a \mapsto a^2$", ha="center", va="center", fontsize=16,
+            color=GRIS)
+    guardar(fig, "cuerpos-f16-polinomios.svg")
+
+
 if __name__ == "__main__":
     c_como_plano()
     torre()
     raiz_con_compas()
     trisecar()
     f9_ciclico()
+    f16_por_polinomio()

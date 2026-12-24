@@ -60,7 +60,7 @@ La idea de la demostración se ve en un caso pequeño. Un grupo abeliano de orde
 
 Un generador de $K \setminus \{0\}$ se llama **elemento primitivo**. En $\mathbb{F}_9$, $1+i$ es primitivo, pero $i$ no lo es, porque $i^4=1$. En $\mathbb{F}_8$, como el grupo tiene orden $7$, que es primo, todo elemento distinto de $0$ y de $1$ es primitivo, por **grupos de orden primo** de [[Clases laterales y teorema de Lagrange]].
 
-Para terminar, sin demostración: para cada primo $p$ y cada $n \geq 1$ existe un cuerpo con $p^n$ elementos, y dos cuerpos con la misma cantidad de elementos son isomorfos. Por eso se habla de *el* cuerpo $\mathbb{F}_{p^n}$.
+Para cada primo $p$ y cada $n \geq 1$ existe un cuerpo con $p^n$ elementos, y dos cuerpos con la misma cantidad de elementos son isomorfos. Lo demostramos en [[Existencia y unicidad de los cuerpos finitos]]. Por eso se habla de *el* cuerpo $\mathbb{F}_{p^n}$.
 
 ## Ejercicios
 

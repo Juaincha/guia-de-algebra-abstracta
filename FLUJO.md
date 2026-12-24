@@ -76,10 +76,10 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Factorización única | ☑ | — | Todo DIP es DFU; teorema fundamental de la aritmética. |
 | Enteros de Gauss | ☑ | ☑ | Teorema de Fermat de las sumas de dos cuadrados y clasificación de los primos de Gauss. |
 | Polinomios irreducibles | ☑ | ☑ | Lema de Gauss, criterio de Eisenstein y el cuerpo de cuatro elementos. |
-| Anillos de matrices | ⧗ | ⧗ | Unidades matriciales, nilpotentes, inverso por un solo lado con sucesiones, centro de $M_n(K)$. |
-| Anillos con división y cuaterniones | ⧗ | ⧗ | $\mathbb{H}$ como matrices complejas, norma, $q^2=-1$ con infinitas soluciones. |
-| Ideales por un lado | ⧗ | — | Ideales por la izquierda, derecha y bilaterales; cociente; $M_n(K)$ simple. |
-| Teorema de Wedderburn | ⧗ | — | Demostración de Witt con la ecuación de clases y los polinomios ciclotómicos. |
+| Anillos de matrices | ☑ | ☑ | Unidades matriciales, nilpotentes, inverso por un solo lado con sucesiones, centro de $M_n(K)$. |
+| Anillos con división y cuaterniones | ☑ | ☑ | $\mathbb{H}$ como matrices complejas, norma, $q^2=-1$ con infinitas soluciones. |
+| Ideales por un lado | ☑ | — | Ideales por la izquierda, derecha y bilaterales; cociente; $M_n(K)$ simple. |
+| Teorema de Wedderburn | ☑ | — | Demostración de Witt con la ecuación de clases y los polinomios ciclotómicos. |
 | Teoría de Cuerpos (índice) | ☑ | ☑ | Sección nueva (#29). Se sostiene sola: parte desde la definición de cuerpo y repite en corto, con enlaces, lo que ya está en anillos. |
 | Definición de cuerpo | ☑ | — | Axiomas, $\mathbb{Z}_p$, primeras propiedades. |
 | Subcuerpos y homomorfismos de cuerpos | ☑ | — | $\mathbb{Q}(\sqrt{2})$ y conjugación. |
@@ -91,6 +91,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Ley de la torre | ☑ | ☑ | $\mathbb{Q}(\sqrt{2},\sqrt{3})$ de grado $4$. |
 | Construcciones con regla y compás | ☑ | ☑ | Duplicar el cubo y trisecar $60°$, imposibles. |
 | Cuerpos finitos | ☑ | ☑ | Tamaño $p^n$, $\mathbb{F}_8$, $\mathbb{F}_9$ y grupo multiplicativo cíclico. |
+| Existencia y unicidad de los cuerpos finitos | ⧗ | — | Un cuerpo donde un polinomio se factoriza, raíces de $x^q-x$ forman un cuerpo y son distintas, existencia y unicidad. |
+| Polinomios irreducibles sobre cuerpos finitos | ⧗ | ⧗ | Factorización de $x^{p^n}-x$, conteo $\sum d N_d=p^n$, hay irreducibles de todo grado; figura de $\mathbb{F}_{16}$. |
 | Teoría de Galois (índice) | ☑ | ☑ | Sección nueva (#30). Todos los cuerpos son subcuerpos de $\mathbb{C}$. |
 | Automorfismos de cuerpos | ☑ | — | |
 | Cuerpo de descomposición | ☑ | ☑ | Incluye que los irreducibles no tienen raíces repetidas. |
@@ -101,8 +103,9 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | El grupo de Galois de x³-2 | ☑ | ☑ | $S_3$ y sus seis cuerpos intermedios. |
 | Grupos resolubles | ☑ | — | $S_n$ no es resoluble para $n \geq 5$. |
 | Resolubilidad por radicales | ☑ | ☑ | Teorema de Galois (una dirección) y $x^5-6x+3$ con grupo $S_5$. |
-| Extensiones ciclotómicas | ⧗ | ⧗ | $\mathrm{Gal}\cong\mathbb{Z}_n^\times$; $\Phi_p$ irreducible demostrado, $\Phi_n$ en general sin demostrar; $\mathbb{Q}(\zeta_5)$ con figura y $\mathbb{Q}(\zeta_8)$. |
-| Polígonos regulares construibles | ⧗ | — | Gauss-Wantzel completo salvo la irreducibilidad de $\Phi_n$; primos de Fermat; fórmula del 17-ágono. |
+| Extensiones ciclotómicas | ☑ | ☑ | $\mathrm{Gal}\cong\mathbb{Z}_n^\times$; $\Phi_p$ irreducible demostrado, $\Phi_n$ en general sin demostrar; $\mathbb{Q}(\zeta_5)$ con figura y $\mathbb{Q}(\zeta_8)$. |
+| Polígonos regulares construibles | ☑ | — | Gauss-Wantzel completo salvo la irreducibilidad de $\Phi_n$; primos de Fermat; fórmula del 17-ágono. |
+| El automorfismo de Frobenius | ⧗ | ⧗ | $\mathrm{Aut}(\mathbb{F}_{p^n})\cong\mathbb{Z}_n$, subcuerpos uno por divisor, correspondencia con figura de $\mathbb{F}_{p^{12}}$. |
 | Teoría de Módulos (índice) | ☑ | ☑ | Sección nueva (#31). Se sostiene sola; todos los anillos son conmutativos. |
 | Definición de módulo | ☑ | — | Espacios vectoriales, grupos abelianos, ideales y el $K[x]$-módulo de un operador; torsión. |
 | Submódulos y cocientes de módulos | ☑ | — | Criterio del submódulo, generadores y $\mathbb{Q}$ no finitamente generado. |
@@ -112,17 +115,17 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Teorema de estructura de módulos | ☑ | ☑ | $R^r \oplus R/\langle d_1 \rangle \oplus \cdots$, con la red de $\mathbb{Z}^2/N \cong \mathbb{Z}_5$. |
 | Grupos abelianos finitamente generados | ☑ | — | Factores invariantes, divisores elementales y un cálculo con Smith. |
 | Matrices y formas canónicas | ☑ | — | Forma canónica racional y forma de Jordan. |
-| Álgebra Homológica (índice) | ⧗ | ⧗ | Sección nueva, en el nivel avanzado. Figuras en figuras/homologica.py. |
-| Sucesiones exactas | ⧗ | ⧗ | Exactitud, sucesiones cortas, $\mathbb{Z}_4$ y $\mathbb{Z}_2 \times \mathbb{Z}_2$ con las mismas piezas. |
-| Sucesiones exactas que se parten | ⧗ | — | Lema de partición; las que terminan en un libre se parten. |
-| Funtores Hom | ⧗ | — | Exactitud a la izquierda de $\mathrm{Hom}(M,-)$ y $\mathrm{Hom}(-,N)$, con contraejemplos a la derecha. |
-| Módulos proyectivos | ⧗ | ⧗ | Levantamiento, sumandos de libres, $\{0,3\}$ proyectivo no libre sobre $\mathbb{Z}_6$. |
-| Resoluciones proyectivas | ⧗ | ⧗ | Complejos, homología (con figura), resoluciones de $\mathbb{Z}_n$ y de $\mathbb{Z}_2$ sobre $\mathbb{Z}_4$. |
-| Los funtores Ext | ⧗ | — | $\mathrm{Ext}^0=\mathrm{Hom}$, $\mathrm{Ext}^1(\mathbb{Z}_n,B)=B/nB$, si $\mathrm{Ext}^1=0$ todo se parte. Independencia de la resolución sin demostrar. |
-| Producto tensorial | ⧗ | — | Construcción, propiedad universal, $\mathbb{Z}_m \otimes \mathbb{Z}_n$, exactitud a la derecha demostrada. |
-| Los funtores Tor | ⧗ | — | $\mathrm{Tor}_1(\mathbb{Z}_n,B)$ es la $n$-torsión; módulos planos; $\mathbb{Q}$ plano (sin demostrar) y no proyectivo. |
-| Módulos inyectivos | ⧗ | — | Extensión, sucesiones que empiezan en un inyectivo se parten, inyectivo ⇒ divisible; criterio de Baer sin demostrar. |
-| Grupos divisibles | ⧗ | ⧗ | $\mathbb{Q}$, $\mathbb{Q}/\mathbb{Z}$ y Prüfer (con figura), inmersión en un divisible. |
+| Álgebra Homológica (índice) | ☑ | ☑ | Sección nueva, en el nivel avanzado. Figuras en figuras/homologica.py. |
+| Sucesiones exactas | ☑ | ☑ | Exactitud, sucesiones cortas, $\mathbb{Z}_4$ y $\mathbb{Z}_2 \times \mathbb{Z}_2$ con las mismas piezas. |
+| Sucesiones exactas que se parten | ☑ | — | Lema de partición; las que terminan en un libre se parten. |
+| Funtores Hom | ☑ | — | Exactitud a la izquierda de $\mathrm{Hom}(M,-)$ y $\mathrm{Hom}(-,N)$, con contraejemplos a la derecha. |
+| Módulos proyectivos | ☑ | ☑ | Levantamiento, sumandos de libres, $\{0,3\}$ proyectivo no libre sobre $\mathbb{Z}_6$. |
+| Resoluciones proyectivas | ☑ | ☑ | Complejos, homología (con figura), resoluciones de $\mathbb{Z}_n$ y de $\mathbb{Z}_2$ sobre $\mathbb{Z}_4$. |
+| Los funtores Ext | ☑ | — | $\mathrm{Ext}^0=\mathrm{Hom}$, $\mathrm{Ext}^1(\mathbb{Z}_n,B)=B/nB$, si $\mathrm{Ext}^1=0$ todo se parte. Independencia de la resolución sin demostrar. |
+| Producto tensorial | ☑ | — | Construcción, propiedad universal, $\mathbb{Z}_m \otimes \mathbb{Z}_n$, exactitud a la derecha demostrada. |
+| Los funtores Tor | ☑ | — | $\mathrm{Tor}_1(\mathbb{Z}_n,B)$ es la $n$-torsión; módulos planos; $\mathbb{Q}$ plano (sin demostrar) y no proyectivo. |
+| Módulos inyectivos | ☑ | — | Extensión, sucesiones que empiezan en un inyectivo se parten, inyectivo ⇒ divisible; criterio de Baer sin demostrar. |
+| Grupos divisibles | ☑ | ☑ | $\mathbb{Q}$, $\mathbb{Q}/\mathbb{Z}$ y Prüfer (con figura), inmersión en un divisible. |
 | Teoría de Representaciones (índice) | ☑ | ☑ | Sección nueva (#32). Grupos finitos y espacios de dimensión finita sobre $\mathbb{C}$. |
 | Definición de representación | ☑ | ☑ | Trivial, signo, permutación, regular y triángulo; equivalencia y $\mathbb{C}[G]$-módulos. |
 | Subrepresentaciones y teorema de Maschke | ☑ | — | Complemento invariante por promedio. |
@@ -131,45 +134,45 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Relaciones de ortogonalidad | ☑ | — | Multiplicidades y criterio de irreducibilidad. |
 | La representación regular | ☑ | — | $\sum d_i^2=\lvert G \rvert$. |
 | Tablas de caracteres | ☑ | ☑ | Irreducibles = clases; tablas de $\mathbb{Z}_3$, $S_3$, $D_4$ y $Q_8$. |
-| Clases de conjugación del grupo simétrico | ⧗ | ⧗ | Conjugar renombra; clases por tipo de ciclos; tamaños; diagramas de Young de 4. |
-| La tabla de caracteres de S4 | ⧗ | ⧗ | Las cinco irreducibles, con $S_4 \to S_3$ por las particiones en pares; tabla con colores. |
-| Diagramas de Young | ⧗ | ⧗ | Correspondencia y fórmula de los ganchos enunciadas sin demostración, comprobadas en $S_3$, $S_4$ y $S_5$. |
-| Representaciones inducidas | ⧗ | — | Construcción, fórmula del carácter, reciprocidad de Frobenius, $S_3$ desde $\mathbb{Z}_3$. |
+| Clases de conjugación del grupo simétrico | ☑ | ☑ | Conjugar renombra; clases por tipo de ciclos; tamaños; diagramas de Young de 4. |
+| La tabla de caracteres de S4 | ☑ | ☑ | Las cinco irreducibles, con $S_4 \to S_3$ por las particiones en pares; tabla con colores. |
+| Diagramas de Young | ☑ | ☑ | Correspondencia y fórmula de los ganchos enunciadas sin demostración, comprobadas en $S_3$, $S_4$ y $S_5$. |
+| Representaciones inducidas | ☑ | — | Construcción, fórmula del carácter, reciprocidad de Frobenius, $S_3$ desde $\mathbb{Z}_3$. |
 | Álgebra Conmutativa (índice) | ☑ | ☑ | Sección nueva (#33). Anillos conmutativos con uno; puntos en $\mathbb{C}^n$. |
 | Anillos noetherianos | ☑ | — | Cadena ascendente, elementos maximales y existencia de ideales maximales sin Zorn. |
 | Teorema de la base de Hilbert | ☑ | — | $R$ noetheriano implica $R[x]$ noetheriano. |
 | Conjuntos algebraicos | ☑ | ☑ | $V$, $I$ y radicales. |
 | Teorema de los ceros de Hilbert | ☑ | — | Forma débil por el argumento de dimensión numerable; forma fuerte con la variable extra. |
 | Componentes irreducibles | ☑ | — | Irreducibles y primos; descomposición finita y única. |
-| Cuerpo de fracciones | ⧗ | — | Construcción, propiedad universal, $K(x)$, $\mathbb{Q}(i)$; falla en $\mathbb{Z}_6$. |
-| Localización | ⧗ | — | $D[1/f]$, $D_P$, $\mathbb{Z}_{(p)}$; localizar conserva noetheriano. |
-| Anillos locales y lema de Nakayama | ⧗ | — | Caracterización (Zorn sin demostrar para el caso general), $D_P$ local, Nakayama y generadores mínimos. |
+| Cuerpo de fracciones | ☑ | — | Construcción, propiedad universal, $K(x)$, $\mathbb{Q}(i)$; falla en $\mathbb{Z}_6$. |
+| Localización | ☑ | — | $D[1/f]$, $D_P$, $\mathbb{Z}_{(p)}$; localizar conserva noetheriano. |
+| Anillos locales y lema de Nakayama | ☑ | — | Caracterización (Zorn sin demostrar para el caso general), $D_P$ local, Nakayama y generadores mínimos. |
 | Teoría de Categorías (índice) | ☑ | ☑ | Sección nueva (#34). Ejemplos tomados de las secciones anteriores. |
 | Definición de categoría | ☑ | — | Set, Grp, Ring, módulos, conjuntos ordenados y grupos como categorías; isomorfismos. |
 | Funtores | ☑ | — | Olvido, unidades, $GL_n$, abelianizado, representaciones; contravariantes: dual y Galois. |
 | Transformaciones naturales | ☑ | ☑ | Determinante, abelianizado y doble dual. |
 | Productos y coproductos | ☑ | ☑ | Propiedad universal y unicidad; mcd y mcm; suma directa; producto libre. |
 | Objetos libres y adjunciones | ☑ | — | Módulos libres, polinomios, grupos libres; lo libre es adjunto del olvido. |
-| Lema de Yoneda | ⧗ | — | Representables (olvido de grupos y anillos, $\mathbb{Z}_n$), demostración completa, objetos con los mismos Hom. |
-| Límites y colímites | ⧗ | ⧗ | Conos, producto, terminal, igualador, núcleo, pullback (figura), y los duales. |
+| Lema de Yoneda | ☑ | — | Representables (olvido de grupos y anillos, $\mathbb{Z}_n$), demostración completa, objetos con los mismos Hom. |
+| Límites y colímites | ☑ | ☑ | Conos, producto, terminal, igualador, núcleo, pullback (figura), y los duales. |
 | Teoría Algebraica de Números (índice) | ☑ | ☑ | Sección nueva, en el nivel avanzado. |
 | Enteros algebraicos | ☑ | — | Criterio del módulo; forman un anillo. |
 | Cuerpos cuadráticos | ☑ | ☑ | Norma, traza y anillo de enteros según $d$ módulo $4$. |
 | Unidades y factorización | ☑ | — | Unidades imaginarias, Pell y $6$ en $\mathbb{Z}[\sqrt{-5}]$. |
 | Ideales y norma | ☑ | — | Índice finito, norma de un principal con la forma de Smith, primos maximales. |
 | Factorización de ideales | ☑ | — | $\langle 6 \rangle=P^2QQ'$, Dedekind y grupo de clases (enunciados). |
-| Residuos cuadráticos | ⧗ | ⧗ | Mitad son residuos, Legendre, criterio de Euler, $(-1/p)$; figura módulo 11. |
-| Reciprocidad cuadrática | ⧗ | ⧗ | Lema de Gauss, regla del 2, demostración de Eisenstein con figura de la red. |
-| Primos en anillos cuadráticos | ⧗ | — | Inerte, se parte, se ramifica en $\mathbb{Z}[\sqrt d]$; $\mathbb{Z}[i]$ y $\mathbb{Z}[\sqrt{-5}]$. |
-| Grupos libres | ⧗ | ⧗ | Palabras reducidas, asociatividad con la acción sobre las palabras, propiedad universal; figura del árbol de $F_2$. |
-| Generadores y relaciones | ⧗ | — | Subgrupo normal generado, teorema de von Dyck, presentaciones de $\mathbb{Z}_n$, $\mathbb{Z}^2$ y $D_n$. |
-| Grafos de Cayley | ⧗ | ⧗ | Relaciones como caminos cerrados; figuras de $D_4$ y $\mathbb{Z}^2$. |
-| Trabajar con presentaciones | ⧗ | — | Presentación de $Q_8$, un grupo trivial disfrazado, contar homomorfismos y el problema de la palabra. |
-| Productos semidirectos | ⧗ | — | Interno y externo, $\mathrm{Aut}(\mathbb{Z}_n)$, $D_n$ y orden $21$. |
-| Grupos de orden pq | ⧗ | — | Clasificación completa; criterio de cambiar la acción por un automorfismo. |
-| Grupos de orden 12 | ⧗ | — | Los cinco grupos, con $n_3=4 \Rightarrow A_4$. |
-| Series de composición y teorema de Jordan-Hölder | ⧗ | ⧗ | Existencia, demostración completa, resolubles = factores $\mathbb{Z}_p$. |
-| Grupos nilpotentes | ⧗ | ⧗ | Serie central ascendente, $p$-grupos, productos, nilpotente ⇒ resoluble; caracterización por Sylow sin demostrar. |
+| Residuos cuadráticos | ☑ | ☑ | Mitad son residuos, Legendre, criterio de Euler, $(-1/p)$; figura módulo 11. |
+| Reciprocidad cuadrática | ☑ | ☑ | Lema de Gauss, regla del 2, demostración de Eisenstein con figura de la red. |
+| Primos en anillos cuadráticos | ☑ | — | Inerte, se parte, se ramifica en $\mathbb{Z}[\sqrt d]$; $\mathbb{Z}[i]$ y $\mathbb{Z}[\sqrt{-5}]$. |
+| Grupos libres | ☑ | ☑ | Palabras reducidas, asociatividad con la acción sobre las palabras, propiedad universal; figura del árbol de $F_2$. |
+| Generadores y relaciones | ☑ | — | Subgrupo normal generado, teorema de von Dyck, presentaciones de $\mathbb{Z}_n$, $\mathbb{Z}^2$ y $D_n$. |
+| Grafos de Cayley | ☑ | ☑ | Relaciones como caminos cerrados; figuras de $D_4$ y $\mathbb{Z}^2$. |
+| Trabajar con presentaciones | ☑ | — | Presentación de $Q_8$, un grupo trivial disfrazado, contar homomorfismos y el problema de la palabra. |
+| Productos semidirectos | ☑ | — | Interno y externo, $\mathrm{Aut}(\mathbb{Z}_n)$, $D_n$ y orden $21$. |
+| Grupos de orden pq | ☑ | — | Clasificación completa; criterio de cambiar la acción por un automorfismo. |
+| Grupos de orden 12 | ☑ | — | Los cinco grupos, con $n_3=4 \Rightarrow A_4$. |
+| Series de composición y teorema de Jordan-Hölder | ☑ | ☑ | Existencia, demostración completa, resolubles = factores $\mathbb{Z}_p$. |
+| Grupos nilpotentes | ☑ | ☑ | Serie central ascendente, $p$-grupos, productos, nilpotente ⇒ resoluble; caracterización por Sylow sin demostrar. |
 
 ## Próximos pasos
 
