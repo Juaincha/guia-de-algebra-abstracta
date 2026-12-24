@@ -36,7 +36,7 @@ Temas que usan el nivel anterior como base y llevan a la matemática de investig
 
 - **[[Presentaciones de Grupos/index|Presentaciones de Grupos]]:** los grupos libres, la descripción de un grupo con generadores y relaciones, y los grafos de Cayley.
 - **[[Teoría de Módulos/index|Teoría de Módulos]]:** la forma normal de Smith y el teorema de estructura, con los grupos abelianos finitamente generados y la forma de Jordan.
-- **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres y sus tablas de caracteres.
+- **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres, sus tablas de caracteres y las representaciones del grupo simétrico.
 - **[[Anillos no Conmutativos/index|Anillos no Conmutativos]]:** las matrices, los cuaterniones, los ideales por un lado y el teorema de Wedderburn sobre los anillos con división finitos.
 - **[[Álgebra Conmutativa/index|Álgebra Conmutativa]]:** los anillos noetherianos y los dos teoremas de Hilbert, que unen los ideales de polinomios con la geometría.
 - **[[Teoría de Categorías/index|Teoría de Categorías]]:** el lenguaje común de toda la guía, con funtores, propiedades universales y adjunciones.
