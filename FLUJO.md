@@ -31,7 +31,7 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Métodos de demostración | ☑ | — | Nuevo, con enlaces a las demostraciones de la guía que usa cada método. |
 | Álgebra de Boole | ☑ | ☑ | Tus apuntes de Boole y conjuntos, completados con la inclusión. |
 | Relaciones (índice) | ☑ | ☑ | Revisión de texto (#15): se agrega la definición de relación binaria. |
-| Conjuntos | ⧗ | ⧗ | Pertenencia, subconjuntos, doble inclusión, operaciones (figura de Venn), De Morgan, producto cartesiano, partes. |
+| Conjuntos | ☑ | ☑ | Pertenencia, subconjuntos, doble inclusión, operaciones (figura de Venn), De Morgan, producto cartesiano, partes. |
 | Relaciones de equivalencia | ☑ | ☑ | |
 | Particiones | ☑ | ☑ | El texto de sus figuras es algo más chico que el de las demás. |
 | Relaciones de orden | ☑ | ☑ | Completado (#16, 2026-12-23), con diagramas de Hasse. |
@@ -133,6 +133,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Matrices y formas canónicas | ☑ | — | Forma canónica racional y forma de Jordan. |
 | Factores invariantes de una matriz | ☑ | — | $V_T \cong K[x]^n/\mathrm{col}(xI-A)$ con demostración, Smith de $xI-A$, $\chi_A=\prod d_i$, Cayley-Hamilton, semejanza; ejemplo de la matriz de unos. |
 | Cálculo de la forma de Jordan | ☑ | ☑ | Divisores elementales, $r_k-r_{k-1}$ bloques de tamaño $\ge k$ (figura de cadenas), base de Jordan de un $4\times 4$, potencias y recurrencia con raíz doble. |
+| Módulos noetherianos | ⧗ | ⧗ | Correspondencia, cadena ascendente, por partes, sumas, f.g. sobre noetheriano; artinianos y grupo de Prüfer (figura de cadenas). |
+| Módulos semisimples | ⧗ | ⧗ | Simples = R/m, homomorfismos entre simples, ley modular, caracterización (noetheriano), Z_n semisimple ⟺ libre de cuadrados (figura de retículos), Maschke. |
 | Álgebra Homológica (índice) | ☑ | ☑ | Sección nueva, en el nivel avanzado. Figuras en figuras/homologica.py. |
 | Sucesiones exactas | ☑ | ☑ | Exactitud, sucesiones cortas, $\mathbb{Z}_4$ y $\mathbb{Z}_2 \times \mathbb{Z}_2$ con las mismas piezas. |
 | Sucesiones exactas que se parten | ☑ | — | Lema de partición; las que terminan en un libre se parten. |
@@ -157,8 +159,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Clases de conjugación del grupo simétrico | ☑ | ☑ | Conjugar renombra; clases por tipo de ciclos; tamaños; diagramas de Young de 4. |
 | La tabla de caracteres de S4 | ☑ | ☑ | Las cinco irreducibles, con $S_4 \to S_3$ por las particiones en pares; tabla con colores. |
 | Diagramas de Young | ☑ | ☑ | Correspondencia y fórmula de los ganchos enunciadas sin demostración, comprobadas en $S_3$, $S_4$ y $S_5$. |
-| La tabla de caracteres de A4 | ⧗ | ⧗ | Clases, tres de grado 1 por A4/V, la de grado 3 (figura del tetraedro), valores no reales. |
-| La tabla de caracteres de A5 | ⧗ | ⧗ | Una sola de grado 1, grado 4 por permutación, grado 3 por el icosaedro (figura) y un automorfismo externo, grado 5 por la regular. |
+| La tabla de caracteres de A4 | ☑ | ☑ | Clases, tres de grado 1 por A4/V, la de grado 3 (figura del tetraedro), valores no reales. |
+| La tabla de caracteres de A5 | ☑ | ☑ | Una sola de grado 1, grado 4 por permutación, grado 3 por el icosaedro (figura) y un automorfismo externo, grado 5 por la regular. |
 | Representaciones inducidas | ☑ | — | Construcción, fórmula del carácter, reciprocidad de Frobenius, $S_3$ desde $\mathbb{Z}_3$. |
 | El grupo dual | ☑ | ☑ | Tablas de $\mathbb{Z}_4$ (figura de flechas) y $\mathbb{Z}_2^2$, $\widehat G$ grupo, $\widehat G\cong G$, ortogonalidad de filas y columnas, caracteres módulo 5 y Dirichlet. |
 | La transformada de Fourier finita | ☑ | ☑ | Definición, inversión, convolución, polinomios mod $x^n-1$, circulantes, ciclo $C_6$ (figura), Parseval. |
@@ -180,8 +182,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | Funtores | ☑ | — | Olvido, unidades, $GL_n$, abelianizado, representaciones; contravariantes: dual y Galois. |
 | Transformaciones naturales | ☑ | ☑ | Determinante, abelianizado y doble dual. |
 | Productos y coproductos | ☑ | ☑ | Propiedad universal y unicidad; mcd y mcm; suma directa; producto libre. |
-| Objetos iniciales y terminales | ⧗ | ⧗ | Definición (figura), ejemplos en Set, Grp, Ring y órdenes, unicidad, el producto como terminal. |
-| Monomorfismos y epimorfismos | ⧗ | ⧗ | Definición (figura), Set y módulos, Z→Q epi en Ring, monos y epis que se parten. |
+| Objetos iniciales y terminales | ☑ | ☑ | Definición (figura), ejemplos en Set, Grp, Ring y órdenes, unicidad, el producto como terminal. |
+| Monomorfismos y epimorfismos | ☑ | ☑ | Definición (figura), Set y módulos, Z→Q epi en Ring, monos y epis que se parten. |
 | Objetos libres y adjunciones | ☑ | — | Módulos libres, polinomios, grupos libres; lo libre es adjunto del olvido. |
 | Lema de Yoneda | ☑ | — | Representables (olvido de grupos y anillos, $\mathbb{Z}_n$), demostración completa, objetos con los mismos Hom. |
 | Límites y colímites | ☑ | ☑ | Conos, producto, terminal, igualador, núcleo, pullback (figura), y los duales. |
@@ -200,6 +202,8 @@ Desde el pull request 51, los artículos de Presentaciones de Grupos y Estructur
 | El número de clases es finito | ☑ | ☑ | Elemento de norma $\le M·N(I)$ (palomar, con figura), $I\bar I=\langle N(I)\rangle$ sin demostración, cota de clases, $h=1$ para $\mathbb{Z}[\sqrt{-2}]$ y $h=2$ para $\mathbb{Z}[\sqrt{-5}]$. |
 | Raíces primitivas | ☑ | ☑ | Existencia y cantidad, criterio, índices, ecuaciones x^k ≡ a (figura), Diffie-Hellman. |
 | El grupo de unidades módulo n | ☑ | ☑ | Teorema chino, potencias de primo impar cíclicas, potencias de 2 (figura), cuándo hay raíces primitivas. |
+| Sumas de dos cuadrados | ⧗ | ⧗ | Repaso de Z[i], exponentes pares de primos 3 mod 4, r₂(n)=4∏(e+1) (figura de círculos 21, 25, 65). |
+| Teorema de los cuatro cuadrados | ⧗ | ⧗ | Repaso de cuaterniones, identidad de Euler, x²+y²+1 ≡ 0 por palomar, descenso par e impar con ejemplos 7 y 17, tres cuadrados enunciado (figura de 1 a 48). |
 | Grupos libres | ☑ | ☑ | Palabras reducidas, asociatividad con la acción sobre las palabras, propiedad universal; figura del árbol de $F_2$. |
 | Generadores y relaciones | ☑ | — | Subgrupo normal generado, teorema de von Dyck, presentaciones de $\mathbb{Z}_n$, $\mathbb{Z}^2$ y $D_n$. |
 | Grafos de Cayley | ☑ | ☑ | Relaciones como caminos cerrados; figuras de $D_4$ y $\mathbb{Z}^2$. |

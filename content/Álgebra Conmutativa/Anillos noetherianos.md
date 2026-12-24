@@ -68,6 +68,8 @@ El resultado vale en todo anillo con uno, pero sin la hipótesis noetheriana la 
 >>[!demostracion] Demostración
 >> Sea $\pi: R \to R/I$, $\pi(r)=r+I$, y sea $J$ un ideal de $R/I$. Su preimagen $\pi^{-1}(J)=\{r \in R \mid r+I \in J\}$ es un ideal de $R$: si $r+I$ y $s+I$ están en $J$, también $(r-s)+I$ y $tr+I$. Como $R$ es noetheriano, $\pi^{-1}(J)=\langle a_1,\dots,a_n \rangle$. Todo elemento de $J$ es $r+I$ con $r=\sum r_ia_i$, así que es $\sum(r_i+I)(a_i+I)$. Luego $J=\langle a_1+I,\dots,a_n+I \rangle$.
 
+La misma definición tiene sentido para módulos: un módulo es noetheriano si todos sus submódulos son finitamente generados. En [[Módulos noetherianos]] vemos que, sobre un anillo noetheriano, todo módulo finitamente generado lo es.
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

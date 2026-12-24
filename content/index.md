@@ -34,7 +34,7 @@ El núcleo de un primer curso: las tres estructuras básicas y la teoría que la
 
 Temas que usan el nivel anterior como base y llevan a la matemática de investigación.
 
-- **[[Teoría de Módulos/index|Teoría de Módulos]]:** la forma normal de Smith y el teorema de estructura, con los grupos abelianos finitamente generados, la forma de Jordan, cómo calcularla y el teorema de Cayley-Hamilton.
+- **[[Teoría de Módulos/index|Teoría de Módulos]]:** la forma normal de Smith y el teorema de estructura, con los grupos abelianos finitamente generados, la forma de Jordan, cómo calcularla, el teorema de Cayley-Hamilton, y los módulos noetherianos y semisimples.
 - **[[Teoría de Representaciones/index|Teoría de Representaciones]]:** los grupos finitos como grupos de matrices, sus caracteres, sus tablas de caracteres, las representaciones del grupo simétrico, las tablas de $A_4$ y $A_5$, las representaciones inducidas, los caracteres de los grupos abelianos con la transformada de Fourier finita, las representaciones de los grupos diedrales y el producto tensorial.
 - **[[Álgebra Conmutativa/index|Álgebra Conmutativa]]:** los anillos noetherianos, los dos teoremas de Hilbert, que unen los ideales de polinomios con la geometría, la localización y las extensiones enteras.
 - **[[Teoría de Categorías/index|Teoría de Categorías]]:** el lenguaje común de toda la guía, con funtores, propiedades universales, objetos iniciales y terminales, monomorfismos y epimorfismos, adjunciones, el lema de Yoneda, los límites y las equivalencias de categorías.
