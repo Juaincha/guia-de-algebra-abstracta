@@ -1,6 +1,6 @@
 ---
 title: Teoría de Grupos
-description: De las simetrías de una figura a la definición algebraica de grupo.
+description: "De las simetrías de una figura a la definición algebraica de grupo, y de ahí a los teoremas de Sylow, la clasificación de los grupos pequeños, el teorema de Jordan-Hölder y las presentaciones con generadores y relaciones."
 ---
 Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: las transformaciones que lo dejan igual y la forma en que se componen entre sí.
 
@@ -38,8 +38,9 @@ Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: la
 - [[Signo de una permutación y grupo alternante]]
 - [[Acciones de grupo y teorema órbita-estabilizador]]
 
-### Parte 7: Teoremas de Sylow
+### Parte 7: Conjugación y teoremas de Sylow
 - [[Ecuación de clases y centro de un grupo]]
+- [[Clases de conjugación del grupo simétrico]]
 - [[Teorema de Cauchy]]
 - [[Teoremas de Sylow]]
 
@@ -47,3 +48,17 @@ Los grupos aparecen cuando uno intenta describir las simetrías de un objeto: la
 - [[Grupos simples]]
 - [[Grupos abelianos finitos]]
 - [[Grupos de orden pequeño]]
+- [[Productos semidirectos]]
+- [[Grupos de orden pq]]
+- [[Grupos de orden 12]]
+
+### Parte 9: Descomponer grupos
+- [[Grupos resolubles]]
+- [[Series de composición y teorema de Jordan-Hölder]]
+- [[Grupos nilpotentes]]
+
+### Parte 10: Presentaciones
+- [[Grupos libres]]
+- [[Generadores y relaciones]]
+- [[Grafos de Cayley]]
+- [[Trabajar con presentaciones]]

@@ -20,6 +20,5 @@ Todos los anillos son conmutativos y tienen uno.
 - [[Componentes irreducibles]]
 
 ### Parte 3: Localización
-- [[Cuerpo de fracciones]]
 - [[Localización]]
 - [[Anillos locales y lema de Nakayama]]

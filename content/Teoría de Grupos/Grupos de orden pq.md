@@ -5,7 +5,7 @@ Con los [[Teoremas de Sylow]] y los [[Productos semidirectos]] se pueden describ
 
 ## Cuándo dos productos semidirectos son iguales
 
-Distintos homomorfismos $\varphi: H \to \mathrm{Aut}(N)$ pueden dar grupos isomorfos. El criterio siguiente basta para los casos de esta sección.
+Distintos homomorfismos $\varphi: H \to \mathrm{Aut}(N)$ pueden dar grupos isomorfos. El criterio siguiente basta para los casos de este artículo y de [[Grupos de orden 12]].
 
 >[!general] Cambiar la acción por un automorfismo
 >>[!teorema] Teorema
