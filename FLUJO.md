@@ -112,12 +112,12 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Relaciones de ortogonalidad | ☑ | — | Multiplicidades y criterio de irreducibilidad. |
 | La representación regular | ☑ | — | $\sum d_i^2=\lvert G \rvert$. |
 | Tablas de caracteres | ☑ | ☑ | Irreducibles = clases; tablas de $\mathbb{Z}_3$, $S_3$, $D_4$ y $Q_8$. |
-| Álgebra Conmutativa (índice) | ⧗ | ⧗ | Sección nueva. Anillos conmutativos con uno; puntos en $\mathbb{C}^n$. |
-| Anillos noetherianos | ⧗ | — | Cadena ascendente, elementos maximales y existencia de ideales maximales sin Zorn. |
-| Teorema de la base de Hilbert | ⧗ | — | $R$ noetheriano implica $R[x]$ noetheriano. |
-| Conjuntos algebraicos | ⧗ | ⧗ | $V$, $I$ y radicales. |
-| Teorema de los ceros de Hilbert | ⧗ | — | Forma débil por el argumento de dimensión numerable; forma fuerte con la variable extra. |
-| Componentes irreducibles | ⧗ | — | Irreducibles y primos; descomposición finita y única. |
+| Álgebra Conmutativa (índice) | ☑ | ☑ | Sección nueva (#33). Anillos conmutativos con uno; puntos en $\mathbb{C}^n$. |
+| Anillos noetherianos | ☑ | — | Cadena ascendente, elementos maximales y existencia de ideales maximales sin Zorn. |
+| Teorema de la base de Hilbert | ☑ | — | $R$ noetheriano implica $R[x]$ noetheriano. |
+| Conjuntos algebraicos | ☑ | ☑ | $V$, $I$ y radicales. |
+| Teorema de los ceros de Hilbert | ☑ | — | Forma débil por el argumento de dimensión numerable; forma fuerte con la variable extra. |
+| Componentes irreducibles | ☑ | — | Irreducibles y primos; descomposición finita y única. |
 | Teoría de Categorías (índice) | ⧗ | ⧗ | Sección nueva. Ejemplos tomados de las secciones anteriores. |
 | Definición de categoría | ⧗ | — | Set, Grp, Ring, módulos, conjuntos ordenados y grupos como categorías; isomorfismos. |
 | Funtores | ⧗ | — | Olvido, unidades, $GL_n$, abelianizado, representaciones; contravariantes: dual y Galois. |
@@ -127,7 +127,7 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 
 ## Próximos pasos
 
-Las secciones Teoría de Galois (#30), Teoría de Módulos (#31) y Teoría de Representaciones (#32) están publicadas, y las de Álgebra Conmutativa y Teoría de Categorías están en pull requests abiertos, la segunda sobre la primera. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
+Las secciones Teoría de Galois (#30), Teoría de Módulos (#31), Teoría de Representaciones (#32) y Álgebra Conmutativa (#33) están publicadas, y la de Teoría de Categorías está en un pull request abierto. Desde el 24 de diciembre pediste que Claude siga avanzando sección tras sección hasta dejar cada pull request listo, sin esperar tu visto bueno al plan; la fusión sigue siendo tuya. Regla que pediste para las secciones nuevas: cada una se sostiene sola, partiendo desde las definiciones, y lo que repite de otra sección va en versión corta con enlaces.
 
 Las fechas de escritura de los artículos están ocultas desde #22.
 
