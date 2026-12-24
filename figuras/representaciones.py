@@ -3,7 +3,7 @@ import math
 
 from matplotlib.patches import FancyArrowPatch, Polygon, Rectangle
 
-from estilo import (AZUL, GRIS, LINEA, NARANJA, ROJO, TINTA, TURQUESA, VERDE,
+from estilo import (AZUL, GRIS, GRIS_SUAVE, LINEA, MORADO, NARANJA, ROJO, TINTA, TURQUESA, VERDE,
                     guardar, lienzo)
 
 
@@ -61,6 +61,77 @@ def tabla_s3():
     guardar(fig, "representaciones-tabla-s3.svg")
 
 
+def tabla_s4():
+    filas = ["trivial", "signo", "triángulo", "estándar", r"estándar $\cdot$ signo"]
+    cols = [r"$e$", r"$(1\,2)$", r"$(1\,2)(3\,4)$", r"$(1\,2\,3)$", r"$(1\,2\,3\,4)$"]
+    tamanos = [1, 6, 3, 8, 6]
+    valores = [[1, 1, 1, 1, 1], [1, -1, 1, 1, -1], [2, 0, 2, -1, 0], [3, 1, -1, 0, -1], [3, -1, -1, 0, 1]]
+    fig, ax = lienzo(8.6, 4.5)
+    x0, y0, an, al, cab = 2.75, 4.05, 1.12, 0.55, 2.45
+    for j, (col, t) in enumerate(zip(cols, tamanos)):
+        ax.text(x0 + an * (j + 0.5), y0 - al / 2, col, ha="center", va="center", fontsize=12, color=TINTA)
+        ax.text(x0 + an * (j + 0.5), y0 - al * 6.55, f"${t}$", ha="center", va="center", fontsize=12,
+                color=GRIS_SUAVE)
+    ax.text(x0 - 0.15, y0 - al * 6.55, "tamaño", ha="right", va="center", fontsize=12, color=GRIS_SUAVE)
+    for i, (f, fila) in enumerate(zip(filas, valores)):
+        y = y0 - al * (i + 1.5)
+        ax.text(x0 - 0.15, y, f, ha="right", va="center", fontsize=13, color=TINTA)
+        for j, v in enumerate(fila):
+            color = VERDE if v > 0 else (ROJO if v < 0 else GRIS)
+            ax.add_patch(Rectangle((x0 + an * j + 0.04, y0 - al * (i + 2) + 0.04),
+                                   an - 0.08, al - 0.08, fc=color,
+                                   alpha=0.18 + 0.12 * abs(v), ec="none"))
+            ax.text(x0 + an * (j + 0.5), y, f"${v}$", ha="center", va="center", fontsize=14, color=TINTA)
+    ax.plot([x0 - cab, x0 + 5 * an], [y0 - al, y0 - al], color=LINEA, lw=1.5)
+    ax.plot([x0, x0], [y0, y0 - 6 * al], color=LINEA, lw=1.5)
+    guardar(fig, "representaciones-tabla-s4.svg")
+
+
+def diagramas_young():
+    particiones = [[4], [3, 1], [2, 2], [2, 1, 1], [1, 1, 1, 1]]
+    nombres = [r"$4$", r"$3+1$", r"$2+2$", r"$2+1+1$", r"$1+1+1+1$"]
+    colores = [TURQUESA, AZUL, VERDE, NARANJA, MORADO]
+    l = 0.34
+    fig, ax = lienzo(8.4, 2.85)
+    x = 0.45
+    for part, nom, c in zip(particiones, nombres, colores):
+        top = 2.3
+        for i, fila in enumerate(part):
+            for j in range(fila):
+                ax.add_patch(Rectangle((x + j * l, top - (i + 1) * l), l, l, fc=c, alpha=0.55,
+                                       ec=LINEA, lw=1.1))
+        ancho = max(part) * l
+        ax.text(x + ancho / 2, 0.32, nom, ha="center", va="center", fontsize=13, color=TINTA)
+        x += max(ancho, 0.9) + 0.55
+    guardar(fig, "representaciones-young-4.svg")
+
+
+def ganchos():
+    part = [4, 2, 1]
+    l = 0.6
+    fig, ax = lienzo(4.0, 2.9)
+    x0, top = 0.8, 2.45
+    filas = len(part)
+
+    def gancho(i, j):
+        brazo = part[i] - j - 1
+        pierna = sum(1 for k in range(i + 1, filas) if part[k] > j)
+        return brazo + pierna + 1
+
+    for i, fila in enumerate(part):
+        for j in range(fila):
+            en_gancho = (i == 0) or (j == 0)
+            ax.add_patch(Rectangle((x0 + j * l, top - (i + 1) * l), l, l,
+                                   fc=NARANJA if (i, j) == (0, 0) else (TURQUESA if en_gancho else "white"),
+                                   alpha=0.6 if en_gancho else 1, ec=LINEA, lw=1.2))
+            ax.text(x0 + (j + 0.5) * l, top - (i + 0.5) * l, f"${gancho(i, j)}$", ha="center",
+                    va="center", fontsize=15, color=TINTA)
+    guardar(fig, "representaciones-ganchos.svg")
+
+
 if __name__ == "__main__":
+    ganchos()
     triangulo()
     tabla_s3()
+    tabla_s4()
+    diagramas_young()

@@ -130,6 +130,9 @@ Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo e
 | Relaciones de ortogonalidad | ☑ | — | Multiplicidades y criterio de irreducibilidad. |
 | La representación regular | ☑ | — | $\sum d_i^2=\lvert G \rvert$. |
 | Tablas de caracteres | ☑ | ☑ | Irreducibles = clases; tablas de $\mathbb{Z}_3$, $S_3$, $D_4$ y $Q_8$. |
+| Clases de conjugación del grupo simétrico | ⧗ | ⧗ | Conjugar renombra; clases por tipo de ciclos; tamaños; diagramas de Young de 4. |
+| La tabla de caracteres de S4 | ⧗ | ⧗ | Las cinco irreducibles, con $S_4 \to S_3$ por las particiones en pares; tabla con colores. |
+| Diagramas de Young | ⧗ | ⧗ | Correspondencia y fórmula de los ganchos enunciadas sin demostración, comprobadas en $S_3$, $S_4$ y $S_5$. |
 | Álgebra Conmutativa (índice) | ☑ | ☑ | Sección nueva (#33). Anillos conmutativos con uno; puntos en $\mathbb{C}^n$. |
 | Anillos noetherianos | ☑ | — | Cadena ascendente, elementos maximales y existencia de ideales maximales sin Zorn. |
 | Teorema de la base de Hilbert | ☑ | — | $R$ noetheriano implica $R[x]$ noetheriano. |
