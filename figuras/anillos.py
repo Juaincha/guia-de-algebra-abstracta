@@ -130,8 +130,36 @@ def chino():
     guardar(fig, "anillos-teorema-chino-15.svg")
 
 
+def monomios_grado_3():
+    import math
+    from matplotlib.patches import Circle
+    fig, ax = lienzo(5.6, 5.0)
+    L = 3.9
+    A = (0.85, 0.75)
+    B = (A[0] + L, A[1])
+    C = (A[0] + L / 2, A[1] + L * math.sqrt(3) / 2)
+
+    def punto(a, b, c):
+        # a, b, c exponentes de x, y, z; baricéntricas
+        return (a * C[0] + b * A[0] + c * B[0]) / 3, (a * C[1] + b * A[1] + c * B[1]) / 3
+
+    nombres = {0: "", 1: "", 2: "^2", 3: "^3"}
+    for a in range(4):
+        for b in range(4 - a):
+            c = 3 - a - b
+            exps = sorted((a, b, c), reverse=True)
+            col = {(3, 0, 0): TURQUESA, (2, 1, 0): NARANJA, (1, 1, 1): AZUL}[tuple(exps)]
+            partes = [v + nombres[e] for v, e in zip("xyz", (a, b, c)) if e > 0]
+            et = "$" + "".join(partes) + "$"
+            x, y = punto(a, b, c)
+            ax.add_patch(Circle((x, y), 0.36, fc=col, alpha=0.3, ec="none", zorder=2))
+            ax.text(x, y, et, ha="center", va="center", fontsize=13, color=TINTA, zorder=3)
+    guardar(fig, "anillos-monomios-grado-3.svg")
+
+
 if __name__ == "__main__":
     suma_y_producto_z4()
     z5_y_z6()
     ideales_z12()
     chino()
+    monomios_grado_3()

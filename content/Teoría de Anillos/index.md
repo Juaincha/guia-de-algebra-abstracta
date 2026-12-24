@@ -18,6 +18,7 @@ Los enteros tienen dos operaciones, la suma y la multiplicación, pero un grupo 
 ### Parte 3: Polinomios y aritmética
 - [[Anillos de polinomios]]
 - [[Teorema chino del resto]]
+- [[Polinomios simétricos]]
 
 ### Parte 4: Factorización
 - [[Divisibilidad en un dominio]]

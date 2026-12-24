@@ -22,6 +22,7 @@ Para evitar complicaciones técnicas, todos los cuerpos son subcuerpos de $\math
 - [[El grupo de Galois de x³-2]]
 
 ### Parte 3: Ecuaciones
+- [[El discriminante]]
 - [[Resolubilidad por radicales]]
 
 ### Parte 4: Raíces de la unidad

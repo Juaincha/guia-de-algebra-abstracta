@@ -206,6 +206,34 @@ def frobenius_12():
     guardar(fig, "galois-frobenius-12.svg")
 
 
+def discriminante_cubicas():
+    fig, ax = lienzo(10.0, 4.6)
+
+    def grafico(x0, f, xmin, xmax, titulo):
+        u, v = 1.05, 0.24
+        oy = 2.35
+        ox = x0 + (0 - xmin) * u
+        ax.annotate("", xy=(x0 + (xmax - xmin) * u + 0.15, oy), xytext=(x0 - 0.1, oy),
+                    arrowprops=dict(arrowstyle="-|>", color=LINEA, lw=1.0))
+        ax.annotate("", xy=(ox, oy + 2.0), xytext=(ox, oy - 1.6),
+                    arrowprops=dict(arrowstyle="-|>", color=LINEA, lw=1.0))
+        xs = np.linspace(xmin, xmax, 400)
+        ys = f(xs)
+        m = np.abs(ys) <= 6.5
+        ax.plot(x0 + (xs[m] - xmin) * u, oy + ys[m] * v, color=AZUL, lw=2.0, zorder=3)
+        raices = [r.real for r in np.roots(titulo[1]) if abs(r.imag) < 1e-9]
+        for r in raices:
+            ax.add_patch(Circle((x0 + (r - xmin) * u, oy), 0.07, fc=NARANJA, ec="none", zorder=4))
+        ax.text(x0 + (xmax - xmin) * u / 2, 0.36, titulo[0], ha="center", va="center",
+                fontsize=14, color=TINTA)
+
+    grafico(0.55, lambda t: t ** 3 - 3 * t + 1, -2.2, 2.0,
+            (r"$x^3-3x+1,\ \ \Delta=81$", [1, 0, -3, 1]))
+    grafico(5.55, lambda t: t ** 3 - 2, -1.6, 2.2,
+            (r"$x^3-2,\ \ \Delta=-108$", [1, 0, 0, -2]))
+    guardar(fig, "galois-discriminante-cubicas.svg")
+
+
 if __name__ == "__main__":
     ciclotomico_5()
     raices_x3_menos_2()
@@ -214,3 +242,4 @@ if __name__ == "__main__":
     quintica()
     arbol_homomorfismos()
     frobenius_12()
+    discriminante_cubicas()
