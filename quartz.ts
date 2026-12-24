@@ -1,5 +1,6 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import { PageTypes } from "./quartz/plugins"
+import { componentRegistry } from "./quartz/components/registry"
 import { resolveRelative, slugifyFilePath } from "@quartz-community/utils"
 import type { FilePath, FullSlug } from "@quartz-community/types"
 import type { BuildCtx } from "./quartz/util/ctx"
@@ -714,6 +715,115 @@ function ajustarAfterBody(capa: Capa, conBoton: boolean): Capa {
     ...capa,
     afterBody: conBoton ? [SiguienteArticulo, IndiceEnExplorador, ...previos] : previos,
   }
+}
+
+// ════════════════════════════════════════════════════════════════════════
+//  Busqueda: orden de los resultados
+//
+//  El plugin `@quartz-community/search` pide a FlexSearch solo 8 resultados
+//  y los muestra en el orden de FlexSearch, que no mira si la frase buscada
+//  es un titulo o un encabezado. Con "conjunto cociente" salian 38
+//  articulos con las dos palabras, y Particiones, que tiene una seccion
+//  "Conjunto cociente", quedaba fuera de los 8 primeros.
+//
+//  El plugin no tiene opciones para esto, asi que se parcha el script del
+//  navegador que trae el componente (su `afterDOMLoaded`):
+//  1. Se piden todos los resultados a FlexSearch, no 8.
+//  2. Antes de cortar en 8, se ordenan con `ordenarBusqueda`, que premia la
+//     frase en el titulo, la frase como linea propia (un encabezado o el
+//     titulo de una definicion), las veces que aparece la frase en el texto
+//     y las palabras de la busqueda en el titulo.
+//  3. Se ignoran las tildes al indexar y al buscar: "logica" encuentra
+//     "lógica".
+//
+//  FRAGIL: depende del texto minificado del plugin (version 0.1.0). Si al
+//  actualizarlo deja de calzar, el build falla con un error que lo dice,
+//  en vez de publicar una busqueda sin arreglar.
+// ════════════════════════════════════════════════════════════════════════
+
+const ORDENAR_BUSQUEDA = String.raw`window.__ordenarBusqueda=(ids,consulta,datos,slugs)=>{
+  const sinTildes=(s)=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()
+  const q=sinTildes(consulta).trim().replace(/\s+/g," ")
+  const palabras=q.split(" ").filter(Boolean)
+  if(!palabras.length||!datos)return ids
+  const contar=(texto,trozo,tope)=>{let n=0,i=texto.indexOf(trozo);while(i!==-1&&n<tope){n++;i=texto.indexOf(trozo,i+trozo.length)}return n}
+  const puntaje=(id)=>{
+    const d=datos[slugs[id]]
+    if(!d)return 0
+    const t=sinTildes(d.title),c=sinTildes(d.content)
+    let s=0
+    if(t===q)s+=1000
+    else if(t.includes(q))s+=400
+    const enTitulo=t.split(/[\s,.:;()]+/)
+    s+=150*palabras.filter((p)=>enTitulo.some((x)=>x.startsWith(p))).length/palabras.length
+    s+=100*palabras.filter((p)=>enTitulo.includes(p)).length/palabras.length
+    if(c.split("\n").some((l)=>l.trim().replace(/[.:]+$/,"")===q))s+=200
+    const veces=contar(c,q,10)
+    s+=20*veces
+    if(veces)s+=10*(1-c.indexOf(q)/Math.max(c.length,1))
+    for(const p of palabras)s+=(palabras.length>1?1:2)*contar(c,p,20)
+    return s
+  }
+  const notas=new Map(ids.map((id,i)=>[id,puntaje(id)-i*0.001]))
+  return [...ids].sort((a,b)=>notas.get(b)-notas.get(a))
+};`
+
+const PARCHES_BUSQUEDA: [string, string][] = [
+  [`limit:S.tags.length>0?1e4:kn,index:["title","content"]`, `limit:1e4,index:["title","content"]`],
+  [
+    `he=Nt.map(at=>Bi(ft,at))`,
+    `he=(S.query?window.__ordenarBusqueda(Nt,S.query,Z,Ht):Nt).map(at=>Bi(ft,at))`,
+  ],
+  [
+    `i=t.toLowerCase(),s=0;for(let u of i)`,
+    String.raw`i=t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(),s=0;for(let u of i)`,
+  ],
+]
+
+function parcharBusqueda(script: string): string {
+  let nuevo = script
+  for (const [antes, despues] of PARCHES_BUSQUEDA) {
+    if (!nuevo.includes(antes)) {
+      throw new Error(
+        `quartz.ts (busqueda): el script de @quartz-community/search cambio y ya no contiene ${antes}. Revisar PARCHES_BUSQUEDA.`,
+      )
+    }
+    nuevo = nuevo.replace(antes, despues)
+  }
+  return ORDENAR_BUSQUEDA + "\n" + nuevo
+}
+
+const parchados = new Map<string, string>()
+
+function parcharSiEsBusqueda(script: unknown): unknown {
+  if (typeof script !== "string") return script
+  if (!script.includes("le.searchAsync") || script.includes("__ordenarBusqueda")) return script
+  if (!parchados.has(script)) parchados.set(script, parcharBusqueda(script))
+  return parchados.get(script)
+}
+
+// El script esta en la instancia del componente (que tambien guarda el
+// registro de componentes) y copiado en los grupos Flex que lo contienen.
+function recorrerBusqueda(valor: unknown, vistos: Set<unknown>): void {
+  if (valor === null || (typeof valor !== "object" && typeof valor !== "function")) return
+  if (vistos.has(valor)) return
+  vistos.add(valor)
+  const objeto = valor as Record<string, unknown>
+  const script = objeto.afterDOMLoaded
+  if (Array.isArray(script)) objeto.afterDOMLoaded = script.map(parcharSiEsBusqueda)
+  else if (script !== undefined) objeto.afterDOMLoaded = parcharSiEsBusqueda(script)
+  for (const clave of Object.keys(objeto)) {
+    if (clave !== "afterDOMLoaded") recorrerBusqueda(objeto[clave], vistos)
+  }
+}
+
+const vistosBusqueda = new Set<unknown>()
+recorrerBusqueda(layoutBase, vistosBusqueda)
+for (const componente of componentRegistry.getAllComponents()) {
+  recorrerBusqueda(componente, vistosBusqueda)
+}
+if (parchados.size === 0) {
+  throw new Error("quartz.ts (busqueda): no se encontro el script del componente de busqueda.")
 }
 
 // `loadQuartzConfig` ya construyo internamente el PageTypeDispatcher con el
