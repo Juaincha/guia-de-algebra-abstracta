@@ -104,7 +104,7 @@ El teorema también sirve para contar cuántas simetrías tiene una figura sin t
 
 **Las rotaciones del cubo.** Sea $G$ el grupo de rotaciones de un cubo, actuando sobre sus $6$ caras. Toda cara se puede llevar a cualquier otra girando, así que la órbita de una cara tiene $6$ elementos. Las rotaciones que dejan fija una cara son los giros de $0°$, $90°$, $180°$ y $270°$ en torno al eje perpendicular a ella. Luego el cubo tiene $6·4=24$ rotaciones.
 
-En [[Ecuación de clases y centro de un grupo]] estudiaremos en detalle la acción por conjugación, y en [[Teoremas de Sylow]] usaremos acciones para demostrar resultados sobre el grupo mismo.
+En [[Lema de Burnside]] usaremos el teorema para contar órbitas, como cuántos collares distintos se pueden armar. En [[Ecuación de clases y centro de un grupo]] estudiaremos en detalle la acción por conjugación, y en [[Teoremas de Sylow]] usaremos acciones para demostrar resultados sobre el grupo mismo.
 
 ## Ejercicios
 

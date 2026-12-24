@@ -99,7 +99,60 @@ def diamante():
     guardar(fig, "isomorfia-diamante.svg")
 
 
+def collares_4():
+    from estilo import GRIS, LINEA
+    fig, ax = lienzo(10.4, 2.9)
+    pinturas = ["BBBB", "NNNN", "NBBB", "BNNN", "NNBB", "NBNB"]
+    tamanos = [1, 1, 4, 4, 4, 2]
+    R = 0.55
+    for j, (pint, t) in enumerate(zip(pinturas, tamanos)):
+        cx, cy = 0.95 + j * 1.7, 1.65
+        ax.add_patch(Circle((cx, cy), R, fc="none", ec=GRIS, lw=1.3, zorder=1))
+        for i, c in enumerate(pint):
+            ang = np.pi / 2 - i * np.pi / 2
+            x, y = cx + R * np.cos(ang), cy + R * np.sin(ang)
+            fc = TINTA if c == "N" else "white"
+            ax.add_patch(Circle((x, y), 0.16, fc=fc, ec=LINEA, lw=1.2, zorder=3))
+        ax.text(cx, 0.52, rf"${t}$", ha="center", va="center", fontsize=15, color=TINTA)
+    guardar(fig, "grupos-collares-4.svg")
+
+
+def ejes_cubo():
+    from estilo import GRIS, LINEA, VERDE
+    fig, ax = lienzo(10.6, 4.3)
+    ox, oy = 0.42, 0.3  # proyección oblicua
+
+    def P(c, x, y, z, s=1.45):
+        return (c[0] + s * (x + ox * y), c[1] + s * (z + oy * y))
+
+    verts = [(x, y, z) for x in (0, 1) for y in (0, 1) for z in (0, 1)]
+    aristas = [(a, b) for a in verts for b in verts
+               if sum(abs(a[i] - b[i]) for i in range(3)) == 1 and a < b]
+    ejes = [((0.5, 0.5, -0.35), (0.5, 0.5, 1.35), AZUL),
+            ((-0.15, -0.15, -0.15), (1.15, 1.15, 1.15), NARANJA),
+            ((0.5, -0.3, -0.3), (0.5, 1.3, 1.3), VERDE)]
+    textos = ["giros de $90^\\circ$, $180^\\circ$, $270^\\circ$\n$3$ ejes, $9$ rotaciones",
+              "giros de $120^\\circ$, $240^\\circ$\n$4$ ejes, $8$ rotaciones",
+              "giro de $180^\\circ$\n$6$ ejes, $6$ rotaciones"]
+    for j, ((a, b, col), t) in enumerate(zip(ejes, textos)):
+        c = (0.75 + j * 3.45, 1.35)
+        for u, v in aristas:
+            p, q = P(c, *u), P(c, *v)
+            hidden = (0, 1, 0) in (u, v)
+            ax.plot([p[0], q[0]], [p[1], q[1]], color=GRIS if hidden else LINEA,
+                    lw=1.0 if hidden else 1.5, ls=(0, (3, 2)) if hidden else "-", zorder=2)
+        p, q = P(c, *a), P(c, *b)
+        ax.plot([p[0], q[0]], [p[1], q[1]], color=col, lw=2.2, zorder=3)
+        ax.add_patch(Circle(q, 0.05, fc=col, ec="none", zorder=4))
+        ax.add_patch(Circle(p, 0.05, fc=col, ec="none", zorder=4))
+        ax.text(c[0] + 1.05, 0.42, t, ha="center", va="center", fontsize=12, color=TINTA,
+                linespacing=1.4)
+    guardar(fig, "grupos-ejes-cubo.svg")
+
+
 if __name__ == "__main__":
     cruces_s3()
     cuadrado()
     diamante()
+    collares_4()
+    ejes_cubo()
