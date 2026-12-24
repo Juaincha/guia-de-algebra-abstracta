@@ -1,8 +1,8 @@
 # Guía de Álgebra Abstracta
 
-Una guía de álgebra abstracta en español, pensada para aprender desde cero, de Sebastián Podlech.
+Una guía de álgebra abstracta en español, pensada para aprender desde cero, de Sebastián Podlech. También está en inglés.
 
-**Sitio:** https://juaincha.github.io/guia-de-algebra-abstracta/
+**Sitio:** https://juaincha.github.io/guia-de-algebra-abstracta/ (en inglés: https://juaincha.github.io/guia-de-algebra-abstracta/en/)
 
 La guía está ordenada en tres niveles:
 
@@ -12,9 +12,11 @@ La guía está ordenada en tres niveles:
 
 ## Cómo está organizado el repositorio
 
-- `content/`: los artículos en Markdown, una carpeta por sección, y las figuras en SVG. Es lo único que se publica.
+- `content/`: los artículos en Markdown, una carpeta por sección, y las figuras en SVG.
+- `content-en/`: la traducción al inglés, con la misma estructura. Junto con `content/`, es lo único que se publica.
+- `traduccion/`: la tabla de páginas español ↔ inglés, el glosario de teoremas, las reglas de traducción y su revisión automática.
 - `figuras/`: los scripts de Python que generan las figuras, con un estilo común en `figuras/estilo.py`.
-- `scripts/`: la revisión automática del contenido (enlaces, figuras, fórmulas).
+- `scripts/`: la revisión automática del contenido (enlaces, figuras, fórmulas) y el build de los dos idiomas.
 - `FLUJO.md`: cómo llega un cambio al sitio y el estado de cada artículo.
 - `quartz.config.yaml` y `quartz.ts`: la configuración del sitio y sus ajustes propios.
 - `quartz/`: el generador del sitio.
@@ -28,7 +30,9 @@ npm ci
 npx quartz build --serve
 ```
 
-El sitio queda en `http://localhost:8080`. Cada cambio que llega a `main` se publica solo en GitHub Pages.
+El sitio queda en `http://localhost:8080`. Así se ve solo la versión en español. El sitio completo, con el inglés en `public/en/`, se arma con `bash scripts/construir.sh`.
+
+Cada cambio que llega a `main` se publica solo en GitHub Pages.
 
 ## Créditos
 

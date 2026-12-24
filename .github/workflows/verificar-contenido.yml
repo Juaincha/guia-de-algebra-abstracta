@@ -29,10 +29,19 @@ jobs:
         run: npm ci
 
       - name: Enlaces, imágenes y llamadas
-        run: python3 scripts/verificar_contenido.py content
+        run: |
+          python3 scripts/verificar_contenido.py content
+          python3 scripts/verificar_contenido.py content-en
 
       - name: Fórmulas (KaTeX)
-        run: node scripts/verificar_formulas.mjs content
+        run: |
+          node scripts/verificar_formulas.mjs content
+          node scripts/verificar_formulas.mjs content-en
 
-      - name: Construir el sitio
-        run: npx quartz build
+      # Cada página en inglés tiene que calzar con su original en español:
+      # mismas llamadas, fórmulas, figuras y enlaces (ver traduccion/GUIA.md).
+      - name: Traducción al inglés
+        run: python3 traduccion/revisar.py --todo
+
+      - name: Construir el sitio (español e inglés)
+        run: bash scripts/construir.sh

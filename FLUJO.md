@@ -1,6 +1,6 @@
 # Flujo de trabajo de la guía
 
-Este archivo no se publica en el sitio (Quartz solo publica `content/`). Describe cómo se escriben, revisan y publican los artículos, y el estado de cada uno. Claude lo actualiza en cada cambio que propone.
+Este archivo no se publica en el sitio (Quartz solo publica `content/` y `content-en/`). Describe cómo se escriben, revisan y publican los artículos, y el estado de cada uno. Claude lo actualiza en cada cambio que propone.
 
 ## Cómo llega un cambio al sitio
 
@@ -15,6 +15,16 @@ Este archivo no se publica en el sitio (Quartz solo publica `content/`). Describ
 Las figuras nuevas se generan con los scripts de `figuras/`, que usan el mismo estilo que las publicadas (`figuras/estilo.py`). Para ajustar una figura basta cambiar su script y volver a correrlo, en vez de rehacerla a mano.
 
 Las figuras no llevan palabras, solo fórmulas, letras, números y símbolos, para que sirvan igual en español y en inglés. Lo que haga falta explicar va en el pie de imagen y en el texto alternativo.
+
+## Versión en inglés
+
+El sitio se publica en dos idiomas: en español en la raíz y en inglés bajo `/en/`. Cada página enlaza a su traducción con el botón «English» o «Español» de la barra izquierda, y los buscadores ven los pares por los enlaces `hreflang` y el mapa del sitio.
+
+- **Dónde está:** `content-en/` tiene la misma estructura que `content/`, con nombres en inglés. La tabla `traduccion/paginas.tsv` dice qué archivo en inglés corresponde a cada uno en español, y `traduccion/glosario.tsv` cómo se traduce el título de cada teorema.
+- **Cómo se traduce:** con las reglas de `traduccion/GUIA.md`. Las figuras no se duplican: el build en inglés usa las de `content/`.
+- **Al cambiar un artículo en español:** se cambia también su par en inglés, en el mismo pull request. Un artículo nuevo agrega su fila a `traduccion/paginas.tsv`, y un teorema nuevo la suya a `traduccion/glosario.tsv`.
+- **Se verifica solo:** «Verificar contenido» compara cada página en inglés con su original (mismas llamadas, fórmulas, figuras, enlaces y encabezados) y construye los dos idiomas.
+- **Construir en el computador:** `bash scripts/construir.sh` arma el sitio completo en `public/`. Para ver solo el inglés: `GUIA_IDIOMA=en npx quartz build -d content-en --serve` (sin figuras: esas se copian al armar el sitio completo).
 
 ## Estado de los artículos
 

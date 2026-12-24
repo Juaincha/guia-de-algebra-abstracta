@@ -1,0 +1,56 @@
+---
+description: "The regular representation contains each irreducible representation as many times as its degree; that is why a finite group has finitely many irreducibles, and the sum of the squares of their degrees is the order of the group."
+---
+The regular representation looks uninteresting, because it only permutes the elements of the group. But its character is so simple that the orthogonality relations decompose it immediately, and the answer says that it contains all the irreducible representations of the group at once. Throughout the article, $G$ is a finite group and representations are over $\mathbb{C}$.
+
+## Review
+
+The **regular representation** is that of $G$ acting on itself from the left: its space has a basis $\{e_x \mid x \in G\}$ and $\rho_{\mathrm{reg}}(g)e_x=e_{gx}$, as in [[Definition of a Representation]]. Its character, computed in [[Characters]], is $\chi_{\mathrm{reg}}(e)=|G|$ and $\chi_{\mathrm{reg}}(g)=0$ for $g \neq e$. By the **multiplicities** theorem, from [[Orthogonality Relations]], an irreducible $U$ with character $\psi$ appears $\langle \chi,\psi \rangle$ times in a representation with character $\chi$.
+
+## The Theorem
+
+>[!general] Decomposition of the regular representation
+>>[!teorema] Theorem
+>> Let $U$ be an irreducible representation of degree $d$. Then $U$ appears exactly $d$ times in the regular representation. Consequently:
+>> 1. $G$ has finitely many irreducible representations, up to equivalence.
+>> 2. If $U_1,\dots,U_k$ are all of them, without repeating equivalent ones, and $d_i$ is the degree of $U_i$, then
+>>
+>> $$
+>> d_1^2+d_2^2+\cdots+d_k^2=|G|.
+>> $$
+>
+>>[!demostracion] Proof
+>> Let $\psi$ be the character of $U$. Since $\chi_{\mathrm{reg}}$ is $0$ away from $e$,
+>>
+>> $$
+>> \langle \chi_{\mathrm{reg}},\psi \rangle=\frac{1}{|G|}\,\chi_{\mathrm{reg}}(e)\,\overline{\psi(e)}=\frac{1}{|G|}·|G|·d=d,
+>> $$
+>>
+>> because $\psi(e)=d$ is real. By the **multiplicities** theorem, $U$ appears $d \geq 1$ times in the regular representation.
+>> 1. The regular representation has degree $|G|$, so it is a sum of at most $|G|$ irreducibles, and every irreducible is equivalent to one of them.
+>> 2. The regular representation is equivalent to $d_1U_1 \oplus \cdots \oplus d_kU_k$. Comparing degrees, $|G|=d_1·d_1+\cdots+d_k·d_k$.
+
+One of the $U_i$ is always the trivial representation, of degree $1$, so the sum has a term $1$.
+
+## Examples
+
+- **$S_3$.** We already know three irreducibles: the trivial one and the sign, of degree $1$, and the one of the triangle, of degree $2$, which is irreducible by an example in [[Orthogonality Relations]]. Since $1^2+1^2+2^2=6=|S_3|$, there are no more.
+- **Abelian groups.** By [[Schur's Lemma]], all irreducibles have degree $1$, so there are exactly $|G|$ of them.
+- **Non-abelian groups of order $8$.** If $G$ is $D_4$ or $Q_8$, the degrees satisfy $\sum d_i^2=8$ with some $d_i=1$ and not all equal to $1$, because if they were all $1$, the matrices $\rho(g)$ of each irreducible would commute with each other, and since the regular representation is faithful and is equivalent to a sum of them, $G$ would be abelian. The only possibility is $1+1+1+1+4=8$: four irreducibles of degree $1$ and one of degree $2$.
+
+## Exercises
+
+>[!ejercicio] Exercise
+> Can a group of order $6$ have an irreducible representation of degree $3$?
+>>[!demostracion]- Solution
+>> No: $3^2=9>6$, and the sum of the squares of the degrees of the irreducibles is $6$. More generally, every degree $d$ of an irreducible satisfies $d^2 \leq |G|$, that is, $d \leq \sqrt{|G|}$.
+
+>[!ejercicio] Exercise
+> Prove that the regular representation of $\mathbb{Z}_n$ is the direct sum of its $n$ irreducibles, each one once, and find a vector that spans the copy of $\rho_j$.
+>>[!demostracion]- Solution
+>> All irreducibles have degree $1$, so each one appears once. For $\rho_j(k)=\omega^{jk}$, let $v_j=\sum_{x=0}^{n-1}\omega^{-jx}e_x$. Then $\rho_{\mathrm{reg}}(k)v_j=\sum_x\omega^{-jx}e_{x+k}=\sum_y\omega^{-j(y-k)}e_y=\omega^{jk}v_j$, so the line spanned by $v_j$ is a copy of $\rho_j$. These vectors are the basis of the discrete Fourier transform.
+
+>[!ejercicio] Exercise
+> Let $G$ be a group of order $12$ with exactly three representations of degree $1$. What are the degrees of the others?
+>>[!demostracion]- Solution
+>> The missing degrees satisfy $\sum d_i^2=12-3=9$ with $d_i \geq 2$. The options are $9=3^2$ or sums of squares of numbers at least $2$, such as $4+4=8$ or $4+4+4=12$, which do not give $9$. Hence there is exactly one more, of degree $3$. This is the case of $A_4$.

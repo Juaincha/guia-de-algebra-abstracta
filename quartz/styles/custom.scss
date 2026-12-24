@@ -659,3 +659,29 @@ p > em.recomendacion {
 em.recomendacion a {
   font-weight: 400;
 }
+
+// ═══════════════════════════════════════════════════════════════════
+//  Enlace al otro idioma
+//
+//  quartz.ts (CambioIdioma) lo pone en la barra izquierda, bajo el
+//  título del sitio: "English" en las páginas en español y "Español"
+//  en las páginas en inglés.
+// ═══════════════════════════════════════════════════════════════════
+
+a.cambio-idioma {
+  display: inline-block;
+  align-self: flex-start;
+  margin: 0 0 0.5rem;
+  padding: 0.1rem 0.6rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  color: var(--darkgray);
+  background: none;
+  text-decoration: none;
+
+  &:hover {
+    color: var(--secondary);
+    border-color: var(--secondary);
+  }
+}

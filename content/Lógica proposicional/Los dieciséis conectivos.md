@@ -9,7 +9,7 @@ Un **conectivo binario** queda determinado por su tabla de verdad, es decir, por
 
 ![[logica-dieciseis-conectivos.svg|Una tabla con cuatro filas, una por cada combinación de valores de A y B, y dieciséis columnas de casillas verdes y rojas, una por cada conectivo binario, con una proposición equivalente escrita debajo de cada columna|720]]
 
-*Las dieciséis columnas posibles de una tabla de verdad de dos proposiciones. Cada una es un conectivo, y debajo está escrita una proposición equivalente en términos de $\neg$, $\land$, $\lor$, $\Rightarrow$ y $\equiv$. Las casillas verdes son V y las rojas son F.*
+*Las dieciséis columnas posibles de una tabla de verdad de dos proposiciones. Cada una es un conectivo, y debajo está escrita una proposición equivalente en términos de $\neg$, $\land$, $\lor$, $\Rightarrow$ y $\equiv$. Las casillas verdes son V y las rojas son F, también en las columnas de $A$ y $B$. Las constantes se escriben $\top$ (siempre V) y $\bot$ (siempre F).*
 
 Algunos de ellos tienen nombre propio, que se usa sobre todo en computación, donde se llaman **compuertas lógicas**:
 

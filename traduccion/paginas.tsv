@@ -1,0 +1,197 @@
+index.md	index.md
+Aritmética de los enteros/index.md	Integer Arithmetic/index.md
+Aritmética de los enteros/Congruencias.md	Integer Arithmetic/Congruences.md
+Aritmética de los enteros/Divisibilidad y división con resto.md	Integer Arithmetic/Divisibility and Division with Remainder.md
+Aritmética de los enteros/Máximo común divisor.md	Integer Arithmetic/Greatest Common Divisor.md
+Aritmética de los enteros/Números primos y factorización.md	Integer Arithmetic/Prime Numbers and Factorization.md
+Lógica proposicional/index.md	Propositional Logic/index.md
+Lógica proposicional/Cuantificadores.md	Propositional Logic/Quantifiers.md
+Lógica proposicional/Introducción a la lógica proposicional.md	Propositional Logic/Introduction to Propositional Logic.md
+Lógica proposicional/Los dieciséis conectivos.md	Propositional Logic/The Sixteen Connectives.md
+Lógica proposicional/Métodos de demostración.md	Propositional Logic/Proof Methods.md
+Lógica proposicional/Teoremas básicos de la lógica.md	Propositional Logic/Basic Theorems of Logic.md
+Lógica proposicional/Álgebra de Boole.md	Propositional Logic/Boolean Algebra.md
+Relaciones/index.md	Relations/index.md
+Relaciones/Conjuntos numerables.md	Relations/Countable Sets.md
+Relaciones/Conjuntos.md	Relations/Sets.md
+Relaciones/Elementos maximales y cadenas.md	Relations/Maximal Elements and Chains.md
+Relaciones/Funciones.md	Relations/Functions.md
+Relaciones/Lema de Zorn.md	Relations/Zorn's Lemma.md
+Relaciones/Particiones.md	Relations/Partitions.md
+Relaciones/Relaciones de equivalencia.md	Relations/Equivalence Relations.md
+Relaciones/Relaciones de orden.md	Relations/Order Relations.md
+Relaciones/Relaciones de tolerancia.md	Relations/Tolerance Relations.md
+Teoría Algebraica de Números/index.md	Algebraic Number Theory/index.md
+Teoría Algebraica de Números/Cuerpos cuadráticos.md	Algebraic Number Theory/Quadratic Fields.md
+Teoría Algebraica de Números/El grupo de unidades módulo n.md	Algebraic Number Theory/The Group of Units Modulo n.md
+Teoría Algebraica de Números/El número de clases es finito.md	Algebraic Number Theory/The Class Number Is Finite.md
+Teoría Algebraica de Números/Enteros algebraicos.md	Algebraic Number Theory/Algebraic Integers.md
+Teoría Algebraica de Números/Factorización de ideales.md	Algebraic Number Theory/Factorization of Ideals.md
+Teoría Algebraica de Números/Ideales y norma.md	Algebraic Number Theory/Ideals and Norm.md
+Teoría Algebraica de Números/La ecuación de Pell.md	Algebraic Number Theory/Pell's Equation.md
+Teoría Algebraica de Números/Primos en anillos cuadráticos.md	Algebraic Number Theory/Primes in Quadratic Rings.md
+Teoría Algebraica de Números/Raíces primitivas.md	Algebraic Number Theory/Primitive Roots.md
+Teoría Algebraica de Números/Reciprocidad cuadrática.md	Algebraic Number Theory/Quadratic Reciprocity.md
+Teoría Algebraica de Números/Residuos cuadráticos.md	Algebraic Number Theory/Quadratic Residues.md
+Teoría Algebraica de Números/Sumas de dos cuadrados.md	Algebraic Number Theory/Sums of Two Squares.md
+Teoría Algebraica de Números/Teorema de los cuatro cuadrados.md	Algebraic Number Theory/Four-Square Theorem.md
+Teoría Algebraica de Números/Unidades y factorización.md	Algebraic Number Theory/Units and Factorization.md
+Teoría de Anillos/index.md	Ring Theory/index.md
+Teoría de Anillos/Anillos cociente.md	Ring Theory/Quotient Rings.md
+Teoría de Anillos/Anillos con división y cuaterniones.md	Ring Theory/Division Rings and Quaternions.md
+Teoría de Anillos/Anillos de matrices.md	Ring Theory/Matrix Rings.md
+Teoría de Anillos/Anillos de polinomios.md	Ring Theory/Polynomial Rings.md
+Teoría de Anillos/Cuerpo de fracciones.md	Ring Theory/Field of Fractions.md
+Teoría de Anillos/Definición de anillo.md	Ring Theory/Definition of a Ring.md
+Teoría de Anillos/Divisibilidad en un dominio.md	Ring Theory/Divisibility in a Domain.md
+Teoría de Anillos/Dominios de ideales principales.md	Ring Theory/Principal Ideal Domains.md
+Teoría de Anillos/Dominios de integridad y cuerpos.md	Ring Theory/Integral Domains and Fields.md
+Teoría de Anillos/Dominios euclidianos.md	Ring Theory/Euclidean Domains.md
+Teoría de Anillos/Enteros de Gauss.md	Ring Theory/Gaussian Integers.md
+Teoría de Anillos/Factorización única.md	Ring Theory/Unique Factorization.md
+Teoría de Anillos/Homomorfismos de anillos.md	Ring Theory/Ring Homomorphisms.md
+Teoría de Anillos/Ideales por un lado.md	Ring Theory/One-Sided Ideals.md
+Teoría de Anillos/Ideales primos y maximales.md	Ring Theory/Prime and Maximal Ideals.md
+Teoría de Anillos/Polinomios irreducibles.md	Ring Theory/Irreducible Polynomials.md
+Teoría de Anillos/Polinomios simétricos.md	Ring Theory/Symmetric Polynomials.md
+Teoría de Anillos/Series de potencias formales.md	Ring Theory/Formal Power Series.md
+Teoría de Anillos/Subanillos e ideales.md	Ring Theory/Subrings and Ideals.md
+Teoría de Anillos/Teorema chino del resto.md	Ring Theory/Chinese Remainder Theorem.md
+Teoría de Anillos/Teorema de Wedderburn.md	Ring Theory/Wedderburn's Theorem.md
+Teoría de Categorías/index.md	Category Theory/index.md
+Teoría de Categorías/Definición de categoría.md	Category Theory/Definition of a Category.md
+Teoría de Categorías/Equivalencias de categorías.md	Category Theory/Equivalences of Categories.md
+Teoría de Categorías/Funtores.md	Category Theory/Functors.md
+Teoría de Categorías/Lema de Yoneda.md	Category Theory/Yoneda Lemma.md
+Teoría de Categorías/Los adjuntos preservan límites.md	Category Theory/Adjoints Preserve Limits.md
+Teoría de Categorías/Límites y colímites.md	Category Theory/Limits and Colimits.md
+Teoría de Categorías/Monomorfismos y epimorfismos.md	Category Theory/Monomorphisms and Epimorphisms.md
+Teoría de Categorías/Objetos iniciales y terminales.md	Category Theory/Initial and Terminal Objects.md
+Teoría de Categorías/Objetos libres y adjunciones.md	Category Theory/Free Objects and Adjunctions.md
+Teoría de Categorías/Productos y coproductos.md	Category Theory/Products and Coproducts.md
+Teoría de Categorías/Transformaciones naturales.md	Category Theory/Natural Transformations.md
+Teoría de Cuerpos/index.md	Field Theory/index.md
+Teoría de Cuerpos/Característica y cuerpo primo.md	Field Theory/Characteristic and Prime Field.md
+Teoría de Cuerpos/Construcciones con regla y compás.md	Field Theory/Straightedge and Compass Constructions.md
+Teoría de Cuerpos/Cuerpos finitos.md	Field Theory/Finite Fields.md
+Teoría de Cuerpos/Definición de cuerpo.md	Field Theory/Definition of a Field.md
+Teoría de Cuerpos/Elementos algebraicos y polinomio mínimo.md	Field Theory/Algebraic Elements and Minimal Polynomial.md
+Teoría de Cuerpos/Espacios vectoriales sobre un cuerpo.md	Field Theory/Vector Spaces over a Field.md
+Teoría de Cuerpos/Existencia y unicidad de los cuerpos finitos.md	Field Theory/Existence and Uniqueness of Finite Fields.md
+Teoría de Cuerpos/Extensiones y grado.md	Field Theory/Extensions and Degree.md
+Teoría de Cuerpos/Ley de la torre.md	Field Theory/Tower Law.md
+Teoría de Cuerpos/Los números algebraicos.md	Field Theory/The Algebraic Numbers.md
+Teoría de Cuerpos/Números trascendentes.md	Field Theory/Transcendental Numbers.md
+Teoría de Cuerpos/Polinomios con coeficientes reales.md	Field Theory/Polynomials with Real Coefficients.md
+Teoría de Cuerpos/Polinomios irreducibles sobre cuerpos finitos.md	Field Theory/Irreducible Polynomials over Finite Fields.md
+Teoría de Cuerpos/Polinomios sobre un cuerpo.md	Field Theory/Polynomials over a Field.md
+Teoría de Cuerpos/Subcuerpos y homomorfismos de cuerpos.md	Field Theory/Subfields and Field Homomorphisms.md
+Teoría de Cuerpos/Teorema fundamental del álgebra.md	Field Theory/Fundamental Theorem of Algebra.md
+Teoría de Galois/index.md	Galois Theory/index.md
+Teoría de Galois/Automorfismos de cuerpos.md	Galois Theory/Field Automorphisms.md
+Teoría de Galois/Cuerpo de descomposición.md	Galois Theory/Splitting Field.md
+Teoría de Galois/El automorfismo de Frobenius.md	Galois Theory/The Frobenius Automorphism.md
+Teoría de Galois/El discriminante.md	Galois Theory/The Discriminant.md
+Teoría de Galois/El grupo de Galois de x³-2.md	Galois Theory/The Galois Group of x³-2.md
+Teoría de Galois/Extensiones ciclotómicas.md	Galois Theory/Cyclotomic Extensions.md
+Teoría de Galois/Extensiones de Galois.md	Galois Theory/Galois Extensions.md
+Teoría de Galois/Homomorfismos hacia los complejos.md	Galois Theory/Homomorphisms into the Complex Numbers.md
+Teoría de Galois/Polígonos regulares construibles.md	Galois Theory/Constructible Regular Polygons.md
+Teoría de Galois/Resolubilidad por radicales.md	Galois Theory/Solvability by Radicals.md
+Teoría de Galois/Teorema del elemento primitivo.md	Galois Theory/Primitive Element Theorem.md
+Teoría de Galois/Teorema fundamental de Galois.md	Galois Theory/Fundamental Theorem of Galois Theory.md
+Teoría de Grupos/index.md	Group Theory/index.md
+Teoría de Grupos/Acciones de grupo y teorema órbita-estabilizador.md	Group Theory/Group Actions and the Orbit-Stabilizer Theorem.md
+Teoría de Grupos/Automorfismos internos.md	Group Theory/Inner Automorphisms.md
+Teoría de Grupos/Biyectividad del producto y orden.md	Group Theory/Bijectivity of the Product and Order.md
+Teoría de Grupos/Clases de conjugación del grupo simétrico.md	Group Theory/Conjugacy Classes of the Symmetric Group.md
+Teoría de Grupos/Clases laterales y teorema de Lagrange.md	Group Theory/Cosets and Lagrange's Theorem.md
+Teoría de Grupos/Contar coloraciones.md	Group Theory/Counting Colorings.md
+Teoría de Grupos/Definiciones de grupo.md	Group Theory/Definitions of a Group.md
+Teoría de Grupos/Ecuación de clases y centro de un grupo.md	Group Theory/Class Equation and Center of a Group.md
+Teoría de Grupos/Generadores y relaciones.md	Group Theory/Generators and Relations.md
+Teoría de Grupos/Grafos de Cayley.md	Group Theory/Cayley Graphs.md
+Teoría de Grupos/Grupo aditivo de enteros mod n.md	Group Theory/Additive Group of Integers mod n.md
+Teoría de Grupos/Grupo diedral.md	Group Theory/Dihedral Group.md
+Teoría de Grupos/Grupo simétrico.md	Group Theory/Symmetric Group.md
+Teoría de Grupos/Grupos abelianos finitos.md	Group Theory/Finite Abelian Groups.md
+Teoría de Grupos/Grupos cíclicos.md	Group Theory/Cyclic Groups.md
+Teoría de Grupos/Grupos de orden 12.md	Group Theory/Groups of Order 12.md
+Teoría de Grupos/Grupos de orden pequeño.md	Group Theory/Groups of Small Order.md
+Teoría de Grupos/Grupos de orden pq.md	Group Theory/Groups of Order pq.md
+Teoría de Grupos/Grupos libres.md	Group Theory/Free Groups.md
+Teoría de Grupos/Grupos nilpotentes.md	Group Theory/Nilpotent Groups.md
+Teoría de Grupos/Grupos resolubles.md	Group Theory/Solvable Groups.md
+Teoría de Grupos/Grupos simples.md	Group Theory/Simple Groups.md
+Teoría de Grupos/Homomorfismos e isomorfismos.md	Group Theory/Homomorphisms and Isomorphisms.md
+Teoría de Grupos/Introducción.md	Group Theory/Introduction.md
+Teoría de Grupos/Lema de Burnside.md	Group Theory/Burnside's Lemma.md
+Teoría de Grupos/Primer teorema de isomorfía.md	Group Theory/First Isomorphism Theorem.md
+Teoría de Grupos/Producto directo de grupos.md	Group Theory/Direct Product of Groups.md
+Teoría de Grupos/Productos semidirectos.md	Group Theory/Semidirect Products.md
+Teoría de Grupos/Propiedades básicas.md	Group Theory/Basic Properties.md
+Teoría de Grupos/Segundo y tercer teoremas de isomorfía.md	Group Theory/Second and Third Isomorphism Theorems.md
+Teoría de Grupos/Series de composición y teorema de Jordan-Hölder.md	Group Theory/Composition Series and the Jordan-Hölder Theorem.md
+Teoría de Grupos/Signo de una permutación y grupo alternante.md	Group Theory/Sign of a Permutation and the Alternating Group.md
+Teoría de Grupos/Subgrupos característicos.md	Group Theory/Characteristic Subgroups.md
+Teoría de Grupos/Subgrupos normales y grupos cociente.md	Group Theory/Normal Subgroups and Quotient Groups.md
+Teoría de Grupos/Subgrupos.md	Group Theory/Subgroups.md
+Teoría de Grupos/Tablas de Cayley.md	Group Theory/Cayley Tables.md
+Teoría de Grupos/Teorema de Cauchy.md	Group Theory/Cauchy's Theorem.md
+Teoría de Grupos/Teorema de Cayley.md	Group Theory/Cayley's Theorem.md
+Teoría de Grupos/Teoremas de Fermat y Euler.md	Group Theory/Fermat's and Euler's Theorems.md
+Teoría de Grupos/Teoremas de Sylow.md	Group Theory/Sylow Theorems.md
+Teoría de Grupos/Trabajar con presentaciones.md	Group Theory/Working with Presentations.md
+Teoría de Módulos/index.md	Module Theory/index.md
+Teoría de Módulos/Cálculo de la forma de Jordan.md	Module Theory/Computing the Jordan Form.md
+Teoría de Módulos/Definición de módulo.md	Module Theory/Definition of a Module.md
+Teoría de Módulos/Factores invariantes de una matriz.md	Module Theory/Invariant Factors of a Matrix.md
+Teoría de Módulos/Forma normal de Smith.md	Module Theory/Smith Normal Form.md
+Teoría de Módulos/Grupos abelianos finitamente generados.md	Module Theory/Finitely Generated Abelian Groups.md
+Teoría de Módulos/Homomorfismos de módulos.md	Module Theory/Module Homomorphisms.md
+Teoría de Módulos/Matrices y formas canónicas.md	Module Theory/Matrices and Canonical Forms.md
+Teoría de Módulos/Módulos noetherianos.md	Module Theory/Noetherian Modules.md
+Teoría de Módulos/Módulos semisimples.md	Module Theory/Semisimple Modules.md
+Teoría de Módulos/Submódulos y cocientes de módulos.md	Module Theory/Submodules and Quotient Modules.md
+Teoría de Módulos/Sumas directas y módulos libres.md	Module Theory/Direct Sums and Free Modules.md
+Teoría de Módulos/Teorema de estructura de módulos.md	Module Theory/Structure Theorem for Modules.md
+Teoría de Representaciones/index.md	Representation Theory/index.md
+Teoría de Representaciones/Caracteres.md	Representation Theory/Characters.md
+Teoría de Representaciones/Definición de representación.md	Representation Theory/Definition of a Representation.md
+Teoría de Representaciones/Diagramas de Young.md	Representation Theory/Young Diagrams.md
+Teoría de Representaciones/El grupo dual.md	Representation Theory/The Dual Group.md
+Teoría de Representaciones/La representación regular.md	Representation Theory/The Regular Representation.md
+Teoría de Representaciones/La tabla de caracteres de A4.md	Representation Theory/The Character Table of A4.md
+Teoría de Representaciones/La tabla de caracteres de A5.md	Representation Theory/The Character Table of A5.md
+Teoría de Representaciones/La tabla de caracteres de S4.md	Representation Theory/The Character Table of S4.md
+Teoría de Representaciones/La transformada de Fourier finita.md	Representation Theory/The Finite Fourier Transform.md
+Teoría de Representaciones/Lema de Schur.md	Representation Theory/Schur's Lemma.md
+Teoría de Representaciones/Producto tensorial de representaciones.md	Representation Theory/Tensor Product of Representations.md
+Teoría de Representaciones/Relaciones de ortogonalidad.md	Representation Theory/Orthogonality Relations.md
+Teoría de Representaciones/Representaciones de los grupos diedrales.md	Representation Theory/Representations of the Dihedral Groups.md
+Teoría de Representaciones/Representaciones inducidas.md	Representation Theory/Induced Representations.md
+Teoría de Representaciones/Subrepresentaciones y teorema de Maschke.md	Representation Theory/Subrepresentations and Maschke's Theorem.md
+Teoría de Representaciones/Tablas de caracteres.md	Representation Theory/Character Tables.md
+Álgebra Conmutativa/index.md	Commutative Algebra/index.md
+Álgebra Conmutativa/Anillos locales y lema de Nakayama.md	Commutative Algebra/Local Rings and Nakayama's Lemma.md
+Álgebra Conmutativa/Anillos noetherianos.md	Commutative Algebra/Noetherian Rings.md
+Álgebra Conmutativa/Anillos íntegramente cerrados.md	Commutative Algebra/Integrally Closed Rings.md
+Álgebra Conmutativa/Componentes irreducibles.md	Commutative Algebra/Irreducible Components.md
+Álgebra Conmutativa/Conjuntos algebraicos.md	Commutative Algebra/Algebraic Sets.md
+Álgebra Conmutativa/Elementos enteros.md	Commutative Algebra/Integral Elements.md
+Álgebra Conmutativa/Localización.md	Commutative Algebra/Localization.md
+Álgebra Conmutativa/Teorema de la base de Hilbert.md	Commutative Algebra/Hilbert's Basis Theorem.md
+Álgebra Conmutativa/Teorema de los ceros de Hilbert.md	Commutative Algebra/Hilbert's Nullstellensatz.md
+Álgebra Homológica/index.md	Homological Algebra/index.md
+Álgebra Homológica/El lema de la serpiente.md	Homological Algebra/The Snake Lemma.md
+Álgebra Homológica/Funtores Hom.md	Homological Algebra/Hom Functors.md
+Álgebra Homológica/Grupos divisibles.md	Homological Algebra/Divisible Groups.md
+Álgebra Homológica/La sucesión exacta larga de homología.md	Homological Algebra/The Long Exact Sequence in Homology.md
+Álgebra Homológica/Los funtores Ext.md	Homological Algebra/The Ext Functors.md
+Álgebra Homológica/Los funtores Tor.md	Homological Algebra/The Tor Functors.md
+Álgebra Homológica/Módulos inyectivos.md	Homological Algebra/Injective Modules.md
+Álgebra Homológica/Módulos proyectivos.md	Homological Algebra/Projective Modules.md
+Álgebra Homológica/Producto tensorial.md	Homological Algebra/Tensor Product.md
+Álgebra Homológica/Resoluciones proyectivas.md	Homological Algebra/Projective Resolutions.md
+Álgebra Homológica/Sucesiones exactas que se parten.md	Homological Algebra/Split Exact Sequences.md
+Álgebra Homológica/Sucesiones exactas.md	Homological Algebra/Exact Sequences.md
