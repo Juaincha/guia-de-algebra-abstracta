@@ -98,6 +98,10 @@ Así, existe un cuerpo con $1024$ elementos, aunque nadie lo haya escrito elemen
 
 Los cuerpos con $9$ elementos que salen de $x^2+1$ y de $x^2+x+2$, ambos irreducibles en $\mathbb{Z}_3[x]$, se ven distintos: en el primero hay un $i$ con $i^2=-1$, y en el segundo un $\beta$ con $\beta^2=-\beta-2=2\beta+1$. Pero en el primero también hay una raíz de $x^2+x+2$: probando, $\beta=1+i$ cumple $(1+i)^2+(1+i)+2=2i+1+i+2=3+3i=0$. Así, $a+b\beta \mapsto a+b(1+i)$ traduce un cuerpo en el otro. El teorema dice que esto pasa siempre.
 
+![[cuerpos-f9-polinomios-minimos.svg|Una cuadrícula de tres por tres con los nueve elementos a más b i del cuerpo de nueve elementos; la fila de abajo, 0, 1 y 2, en turquesa; la columna de i y 2i en azul; la de 1 más i y 1 más 2i en naranjo; la de 2 más i y 2 más 2i en verde; al lado, cada color con su polinomio: x por x menos 1 por x menos 2, x cuadrado más 1, x cuadrado más x más 2 y x cuadrado más 2x más 2, y abajo x a la 9 menos x como el producto de todos ellos|600]]
+
+*Los nueve elementos de $\mathbb{F}_9=\{a+bi\}$, coloreados según su polinomio mínimo sobre $\mathbb{Z}_3$: los de $\mathbb{Z}_3$ en turquesa, las raíces de $x^2+1$ en azul, las de $x^2+x+2$ en naranjo y las de $x^2+2x+2$ en verde. Cada irreducible de grado $2$ tiene sus dos raíces dentro del cuerpo, así que construir $\mathbb{F}_9$ con cualquiera de ellos da el mismo cuerpo.*
+
 >[!general] Unicidad de los cuerpos finitos
 >>[!teorema] Teorema
 >> Dos cuerpos con la misma cantidad de elementos son isomorfos.

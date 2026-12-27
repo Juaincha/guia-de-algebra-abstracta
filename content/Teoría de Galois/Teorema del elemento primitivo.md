@@ -35,6 +35,10 @@ La hipótesis que se usó es que hay $n$ homomorfismos distintos, que viene de q
 
 **$\mathbb{Q}(\sqrt{2},\sqrt{3})$.** Con $c=1$, $\gamma=\sqrt{2}+\sqrt{3}$. Los cuatro homomorfismos mandan $\gamma$ en $\pm\sqrt{2}\pm\sqrt{3}$, que son cuatro números distintos, así que $\mathbb{Q}(\sqrt{2},\sqrt{3})=\mathbb{Q}(\sqrt{2}+\sqrt{3})$. Esto mismo se verificó a mano en un ejercicio de [[Ley de la torre]].
 
+![[galois-elemento-primitivo-imagenes.svg|Dos rectas numéricas con puntos de cuatro colores, uno por cada homomorfismo; en la de arriba, para gamma igual a raíz de 2, los puntos turquesa y azul coinciden en raíz de 2 y los naranjo y morado coinciden en menos raíz de 2; en la de abajo, para gamma igual a raíz de 2 más raíz de 3, los cuatro puntos caen en cuatro lugares distintos: más o menos raíz de 2 más o menos raíz de 3|640]]
+
+*Las imágenes de $\gamma$ por los cuatro homomorfismos de $\mathbb{Q}(\sqrt{2},\sqrt{3})$ en $\mathbb{C}$, un color por homomorfismo: en turquesa el que deja fijos $\sqrt{2}$ y $\sqrt{3}$, en azul el que cambia el signo de $\sqrt{3}$, en naranjo el que cambia el de $\sqrt{2}$ y en morado el que cambia ambos. Con $\gamma=\sqrt{2}$, que corresponde a $c=0$, los puntos se apilan de a dos, y $\gamma$ no es primitivo; con $\gamma=\sqrt{2}+\sqrt{3}$ son cuatro puntos distintos.*
+
 El criterio también da el polinomio mínimo de $\gamma$: tiene grado $4$ y sus raíces son las imágenes de $\gamma$, así que es
 $$
 \prod_{\pm,\pm}\big(x-(\pm\sqrt{2}\pm\sqrt{3})\big)=\big(x^2-(\sqrt{2}+\sqrt{3})^2\big)\big(x^2-(\sqrt{2}-\sqrt{3})^2\big)=(x^2-5)^2-24=x^4-10x^2+1.

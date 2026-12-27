@@ -15,6 +15,10 @@ En un anillo conmutativo las tres nociones coinciden con la de ideal. En $M_n(K)
 
 **Un ideal por la izquierda que no es bilateral.** Sea $L \subseteq M_2(K)$ el conjunto de las matrices cuya segunda columna es $0$, de la forma $\begin{pmatrix} * & 0 \\ * & 0 \end{pmatrix}$. Es un subgrupo, y si $X \in L$, la segunda columna de $AX$ es $A$ por la segunda columna de $X$, que es $0$. Luego $L$ es un ideal por la izquierda. Pero no es por la derecha: $E_{11} \in L$ y $E_{11}E_{12}=E_{12} \notin L$, con las unidades matriciales de [[Anillos de matrices]].
 
+![[anillos-ideal-izquierda-columnas.svg|Dos productos de matrices de dos por dos dibujadas como casillas: arriba una matriz cualquiera gris por una con la segunda columna en cero, que da una matriz azul con la segunda columna en cero; abajo la matriz con segunda columna cero por una cualquiera, que da una matriz naranja sin ceros|540]]
+
+*Las casillas con $*$ son entradas cualesquiera. Multiplicar por la izquierda una matriz de $L$, en azul, conserva la columna de ceros, y el resultado sigue en $L$. Multiplicarla por la derecha mezcla las columnas, y en general el resultado, en naranja, ya no tiene la segunda columna nula.*
+
 Del mismo modo, las matrices cuya segunda fila es $0$ forman un ideal por la derecha que no es por la izquierda.
 
 ## Los cocientes

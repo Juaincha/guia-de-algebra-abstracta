@@ -40,6 +40,10 @@ Que toda irreducible aparezca al menos una vez también se puede ver sin caracte
 - **Grupos abelianos.** Por el [[Lema de Schur]], todas las irreducibles tienen grado $1$, así que hay exactamente $|G|$ de ellas.
 - **Grupos de orden $8$ no abelianos.** Si $G$ es $D_4$ o $Q_8$, los grados cumplen $\sum d_i^2=8$ con algún $d_i=1$ y no todos $1$, porque si todos fueran $1$, las matrices $\rho(g)$ de cada irreducible conmutarían entre sí, y como la representación regular es fiel y equivale a una suma de ellas, $G$ sería abeliano. La única posibilidad es $1+1+1+1+4=8$: cuatro irreducibles de grado $1$ y una de grado $2$.
 
+![[representaciones-regular-por-bloques.svg|Dos matrices cuadriculadas con bloques de color en la diagonal. La de S sub 3, de 6 por 6, tiene un bloque turquesa de 1 por 1, uno azul de 1 por 1 y dos naranjos de 2 por 2. La de D sub 4, de 8 por 8, tiene cuatro bloques de 1 por 1 en turquesa, azul, verde y morado, y dos naranjos de 2 por 2. Debajo, 1 al cuadrado más 1 al cuadrado más 2 al cuadrado igual a 6, y 1 al cuadrado más 1 al cuadrado más 1 al cuadrado más 1 al cuadrado más 2 al cuadrado igual a 8|640]]
+
+*En una base adecuada, cada matriz de la representación regular es diagonal por bloques. Cada irreducible de grado $1$ ocupa un bloque de $1 \times 1$, en turquesa, azul, verde y morado, y la de grado $2$ aparece dos veces, en los dos bloques naranjos. Una irreducible de grado $d$ aparece en $d$ bloques de $d \times d$, que ocupan $d·d=d^2$ filas; como la matriz tiene $|G|$ filas, los cuadrados de los grados suman $|G|$.*
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

@@ -35,6 +35,10 @@ Los elementos de la forma $m \otimes n$ se llaman **tensores puros**. Todo eleme
 >>[!demostracion] Demostración
 >> Como $F$ es libre, hay un único homomorfismo $\tilde{\beta}: F \to P$ con $\tilde{\beta}(e_{(m,n)})=\beta(m,n)$. Como $\beta$ es bilineal, $\tilde{\beta}$ se anula en cada generador de $K$; por ejemplo, $\tilde{\beta}(e_{(m+m',n)}-e_{(m,n)}-e_{(m',n)})=\beta(m+m',n)-\beta(m,n)-\beta(m',n)=0$. Luego se anula en $K$, y $\bar{\beta}(x+K)=\tilde{\beta}(x)$ está bien definido. Es único porque los $m \otimes n$ generan $M \otimes N$.
 
+![[homologica-propiedad-tensorial.svg|Un triángulo con M por N arriba a la izquierda, M tensor N arriba a la derecha y P abajo a la derecha; una flecha rotulada con el símbolo tensor va de M por N a M tensor N, una flecha azul beta va de M por N a P, y una flecha punteada beta barra baja de M tensor N a P|330]]
+
+*La flecha de arriba manda $(m,n)$ en $m \otimes n$. Toda función bilineal $\beta$, en azul, se factoriza de una única forma a través de ella: la flecha punteada $\bar{\beta}$ es un homomorfismo y $\bar{\beta}(m \otimes n)=\beta(m,n)$.*
+
 En la práctica, para definir un homomorfismo desde $M \otimes N$ se da una fórmula en los tensores puros y se comprueba que es bilineal.
 
 ## Cálculos
@@ -83,6 +87,10 @@ $$
 R^m \otimes R^n \cong R^{mn}.
 $$
 Si $e_1,\dots,e_m$ y $e_1',\dots,e_n'$ son las bases usuales, los $mn$ tensores $e_i \otimes e_j'$ forman una base de $R^m \otimes R^n$. Para espacios vectoriales, esto dice que **las dimensiones se multiplican**: $\dim(V \otimes W)=\dim V·\dim W$, mientras que en la suma directa se suman. Por ejemplo, $\mathbb{R}^2 \otimes \mathbb{R}^3$ tiene dimensión $6$, y un elemento cualquiera es una suma $\sum a_{ij}\,e_i \otimes e_j'$, que se puede pensar como una matriz de $2 \times 3$ con entradas $a_{ij}$. Los tensores puros $u \otimes v$ corresponden a las matrices de la forma $uv^T$, que son pocas: el segundo ejercicio muestra que $e_1 \otimes e_1+e_2 \otimes e_2$ no es una de ellas.
+
+![[homologica-base-tensorial.svg|A la izquierda, dos casillas azules e1 y e2 y tres casillas naranjas e1 prima, e2 prima y e3 prima, con la cuenta 2 más 3 igual a 5. A la derecha, una tabla con e1 y e2 en azul en las filas, e1 prima, e2 prima y e3 prima en naranja en las columnas, y en cada una de las seis casillas turquesas el tensor ei tensor ej prima, con la cuenta 2 por 3 igual a 6|600]]
+
+*En azul, la base de $\mathbb{R}^2$; en naranja, la de $\mathbb{R}^3$. Juntas forman una base de la suma directa, con $2+3$ elementos, mientras que la base de $\mathbb{R}^2 \otimes \mathbb{R}^3$, en turquesa, tiene un elemento por cada par, ordenados como las entradas de una matriz de $2 \times 3$.*
 
 ## Exactitud a la derecha
 

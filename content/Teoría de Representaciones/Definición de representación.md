@@ -5,7 +5,7 @@ Un grupo abstracto se entiende mejor cuando se lo ve actuar. En [[Acciones de gr
 
 ## Repaso
 
-Recordemos de [[Homomorfismos e isomorfismos]] que un **homomorfismo** de grupos es una función $\varphi: G \to H$ con $\varphi(ab)=\varphi(a)\varphi(b)$; manda el neutro en el neutro y los inversos en los inversos. Para un espacio vectorial $V$, el **grupo lineal** $GL(V)$ es el conjunto de las funciones lineales biyectivas $V \to V$ con la composición. Si $V=\mathbb{C}^n$, $GL(V)$ es el grupo $GL_n(\mathbb{C})$ de las matrices invertibles de $n \times n$.
+Recordemos de [[Homomorfismos e isomorfismos]] que un **homomorfismo** de grupos es una función $\varphi: G \to H$ con $\varphi(ab)=\varphi(a)\varphi(b)$; manda el neutro en el neutro y los inversos en los inversos. Para un espacio vectorial $V$, el **grupo lineal** $GL(V)$ es el conjunto de las funciones lineales biyectivas $V \to V$ con la composición. Si $V=\mathbb{C}^n$, $GL(V)$ es el grupo $GL_n(\mathbb{C})$ de las matrices invertibles de $n \times n$ (ver [[Matrices]]).
 
 ## La definición
 

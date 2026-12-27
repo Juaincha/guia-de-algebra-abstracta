@@ -79,6 +79,10 @@ c \mapsto \begin{pmatrix} \omega & 0 \\ 0 & \omega^2 \end{pmatrix}, \qquad t \ma
 $$
 con trazas $\omega+\omega^2=-1$ y $0$, como dice la fórmula. Son las matrices de $\rho_1$ en [[Representaciones de los grupos diedrales]], con $n=3$: el triángulo escrito en una base en la que la rotación es diagonal. Así, la representación irreducible de grado $2$ de $S_3$ se obtiene induciendo un carácter de grado $1$ del subgrupo de rotaciones. Por la reciprocidad de Frobenius, esto también dice que la restricción del triángulo a $A_3$ contiene a $\psi$ una vez, y lo mismo para su conjugado $\overline{\psi}$.
 
+![[representaciones-inducida-s3.svg|Dos cajas, e W sobre A sub 3 y t W sobre t A sub 3. Sobre cada caja hay un bucle azul: c por omega en la primera y c por omega al cuadrado en la segunda. Dos flechas naranjas, marcadas t por 1, van de una caja a la otra en ambos sentidos|520]]
+
+*Una copia de $W$ por cada clase lateral, $A_3$ y $tA_3$, en gris. La rotación $c$, en azul, deja cada copia en su lugar y la multiplica por $\omega$ o por $\omega^2$; la transposición $t$, en naranjo, intercambia las copias sin multiplicar por nada. Son las dos matrices de arriba.*
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

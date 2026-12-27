@@ -41,6 +41,10 @@ En [[Grupos abelianos finitos]] los grupos aparecen escritos con cíclicos de or
 
 Por ejemplo, $\mathbb{Z}_2 \oplus \mathbb{Z}_6 \cong \mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}_3$, y $\mathbb{Z}_{12} \cong \mathbb{Z}_4 \oplus \mathbb{Z}_3$. Al revés, de los divisores elementales se obtienen los factores invariantes juntando, para el último $d_k$, la mayor potencia de cada primo; para $d_{k-1}$, la siguiente; y así sucesivamente. Por ejemplo, con $\mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}_4 \oplus \mathbb{Z}_3 \oplus \mathbb{Z}_9$, se ordenan las potencias de cada primo de mayor a menor, $4,2,2$ y $9,3$, y se multiplican por columnas: $d_3=4·9=36$, $d_2=2·3=6$ y $d_1=2$. Queda $\mathbb{Z}_2 \oplus \mathbb{Z}_6 \oplus \mathbb{Z}_{36}$, y en efecto $2 \mid 6 \mid 36$.
 
+![[abelianos-de-divisores-a-factores.svg|Una tabla de tres columnas. La fila de p igual a 2 tiene 4, 2 y 2 en azul; la de p igual a 3 tiene 9 y 3 en verde y un 1 en gris; bajo una línea con un signo por, la fila naranja tiene los productos 36, 6 y 2, marcados d sub 3, d sub 2 y d sub 1, y al lado 2 divide a 6 divide a 36|460]]
+
+*Las potencias de $2$, en azul, y de $3$, en verde, ordenadas de mayor a menor; donde falta una potencia se pone un $1$, en gris. El producto de cada columna, en naranjo, es un factor invariante, y como en cada fila las potencias bajan de izquierda a derecha, cada producto divide al de su izquierda.*
+
 ## Cómo calcular
 
 Un grupo abeliano dado por generadores y relaciones se calcula con la forma normal de Smith.

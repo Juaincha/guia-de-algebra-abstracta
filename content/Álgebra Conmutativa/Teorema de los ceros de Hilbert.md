@@ -75,6 +75,10 @@ porque $(1+yx)(1-yx)=1-y^2x^2$. Aquí $g_1=y^2$, así que $N=2$. Multiplicando p
 >>[!demostracion] Demostración
 >> Si $J$ es radical, por el **teorema de los ceros de Hilbert**, $I(V(J))=\sqrt{J}=J$. Si $X$ es algebraico, $V(I(X))=X$ por las **propiedades de V e I**, y $I(X)$ es radical por **el ideal de un conjunto es radical**. Las inclusiones se invierten por la parte 1 de las propiedades. Por la **forma débil del teorema de los ceros**, los maximales son los $\mathfrak{m}_p=I(\{p\})$, que corresponden a los puntos.
 
+![[conmutativa-ideales-y-ceros.svg|Dos columnas unidas por pares de flechas, azules hacia la derecha rotuladas V y naranjas hacia la izquierda rotuladas I. A la izquierda, de arriba abajo, los ideales generados por 0, por xy, por x, por x e y, y por 1, con signos de inclusión entre ellos; a la derecha, sus conjuntos de ceros: un cuadrado relleno de turquesa, la cruz de los dos ejes, el eje vertical, el origen y el conjunto vacío, con signos de inclusión al revés|440]]
+
+*A la izquierda, ideales radicales de $\mathbb{C}[x,y]$, cada uno contenido en el de abajo; a la derecha, sus conjuntos de ceros, dibujados solo en sus puntos reales: todo el plano, la cruz $xy=0$, la recta $x=0$, el origen y el vacío. Las flechas azules son $V$ y las naranjas son $I$: al bajar, los ideales crecen y los conjuntos se achican.*
+
 ## Ejercicios
 
 >[!ejercicio] Ejercicio

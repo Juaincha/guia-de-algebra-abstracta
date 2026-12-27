@@ -10,6 +10,10 @@ Un módulo libre $R^n$ tiene una propiedad muy útil: para definir un homomorfis
 
 Dicho de otra manera: cualquier asignación de los elementos de $S$ a elementos de $X$ se extiende de una única manera a un homomorfismo $F(S) \to X$. Como con el producto, la misma cuenta de la **unicidad del producto**, de [[Productos y coproductos]], demuestra que el objeto libre es único salvo un único isomorfismo.
 
+![[categorias-objeto-libre.svg|A la izquierda, bajo Set, un triángulo: una flecha verde iota de S a U de F de S, una flecha azul f de S a U de X, y una flecha naranja punteada U de f barra de U de F de S a U de X. A la derecha, bajo C, una flecha naranja punteada f barra de F de S a X|480]]
+
+*La función $f$, en azul, se extiende a una única flecha $\bar f: F(S) \to X$ de $\mathcal{C}$, en naranjo punteado, tal que el triángulo de la izquierda conmuta: seguir $\iota$, en verde, y luego $U(\bar f)$ es lo mismo que seguir $f$.*
+
 ## Ejemplos
 
 **Módulos libres.** Sea $R^S$ el módulo de las funciones $S \to R$ que valen $0$ salvo en una cantidad finita de puntos, con la base $\{e_s\}$, donde $e_s$ vale $1$ en $s$ y $0$ en el resto. Con $\iota(s)=e_s$, es el $R$-módulo libre sobre $S$: dada $f: S \to M$, la única opción es $\bar{f}\left(\sum r_se_s\right)=\sum r_sf(s)$, y es un homomorfismo. Si $S$ tiene $n$ elementos, es el $R^n$ de [[Sumas directas y módulos libres]].

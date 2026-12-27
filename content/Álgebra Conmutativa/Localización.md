@@ -25,6 +25,10 @@ D_P=\left\{\frac{a}{s} \,\middle|\, a \in D,\ s \notin P\right\}.
 $$
 Con $D=\mathbb{Z}$ y $P=\langle p \rangle$, el anillo $\mathbb{Z}_{\langle p \rangle}$, que suele escribirse $\mathbb{Z}_{(p)}$, son los racionales $\frac{a}{s}$ cuyo denominador no es múltiplo de $p$. Hay que no confundirlo con $\mathbb{Z}_p$, los enteros módulo $p$. Por ejemplo, $\frac{1}{3} \in \mathbb{Z}_{(2)}$ y $\frac{1}{2} \notin \mathbb{Z}_{(2)}$.
 
+![[conmutativa-localizaciones-de-z.svg|Un rectángulo rotulado Q con dos óvalos que se cortan: el azul, Z de un medio, contiene a tres octavos, un cuarto y menos cinco medios; el naranja, Z sub 2, contiene a un tercio, cinco séptimos y menos dos novenos; en la intersección, rotulada Z, están 1, 0 y menos 3; fuera de ambos óvalos, en gris, están un sexto, cinco doceavos y un décimo|560]]
+
+*En azul, $\mathbb{Z}\left[\frac{1}{2}\right]$, las fracciones cuyo denominador reducido es una potencia de $2$; en naranja, $\mathbb{Z}_{(2)}$, las de denominador impar. Las dos se cortan exactamente en $\mathbb{Z}$, y las fracciones en gris, con denominador par que no es potencia de $2$, quedan fuera de ambas aunque están en $\mathbb{Q}$.*
+
 **Funciones cerca de un punto.** El nombre se entiende mejor con polinomios. Sea $D=\mathbb{C}[x]$, sea $a \in \mathbb{C}$ y sea $P=\langle x-a \rangle$, que es primo porque $\mathbb{C}[x]/\langle x-a \rangle \cong \mathbb{C}$ es un cuerpo: el isomorfismo es evaluar en $a$. Por el **teorema del factor**, de [[Anillos de polinomios]], un polinomio $g$ está en $P$ si y solo si $g(a)=0$. Así,
 $$
 \mathbb{C}[x]_{\langle x-a \rangle}=\left\{\frac{f}{g} \,\middle|\, f,g \in \mathbb{C}[x],\ g(a) \neq 0\right\}

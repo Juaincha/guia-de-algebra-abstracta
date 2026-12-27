@@ -46,6 +46,10 @@ $$
 $$
 donde la segunda cuenta es la primera con todo conjugado, porque $\rho(r)$ tiene entradas reales. En la base $(1,-i)$, $(1,i)$, la rotación es la matriz diagonal con $\omega$ y $\omega^2$, y su traza es $\omega+\omega^2=-1$, la misma que la de $\rho(r)$ en la base original. Por eso conviene trabajar sobre $\mathbb{C}$: ahí toda matriz $\rho(g)$ se diagonaliza.
 
+![[representaciones-valores-propios-rotacion.svg|La circunferencia unitaria del plano complejo con las tres raíces cúbicas de la unidad: 1 en gris, y omega y omega al cuadrado en azul con flechas desde el origen; la suma de esas dos flechas, completada con un paralelogramo punteado, es una flecha naranja que llega a menos 1|420]]
+
+*Los valores propios de $\rho(r)$ son $\omega$ y $\omega^2$, en azul, sobre la circunferencia de radio $1$. Su suma, en naranjo, es $-1$, que es la traza de $\rho(r)$: el carácter suma los valores propios.*
+
 ## El carácter
 
 >[!definicion] Definición

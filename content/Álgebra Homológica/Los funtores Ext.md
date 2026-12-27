@@ -72,6 +72,10 @@ El nombre $\mathrm{Ext}$ viene de **extensión**. El teorema siguiente es la con
 >> $$
 >> así que $g \circ s=\mathrm{id}_C$, y $s$ es una sección.
 
+![[homologica-ext-escalera.svg|Un diagrama de dos filas. Arriba, P2, P1, P0, C y 0 unidos por d2, d1 y épsilon; abajo, 0, A, B, C y 0 unidos por f y g. Una flecha azul beta baja de P1 a A, una naranja alfa baja de P0 a B, y las dos C están unidas por una doble raya. Una flecha morada punteada h va en diagonal de P0 a A, y una flecha verde punteada s vuelve de C a B por debajo|640]]
+
+*Arriba, la resolución proyectiva de $C$; abajo, la sucesión dada. La flecha naranja $\alpha$ levanta $\varepsilon$, la azul $\beta$ es lo que $\alpha$ induce en $P_1$, y los cuadrados conmutan. Si la clase de $\beta$ en $\mathrm{Ext}^1(C,A)$ es $0$, existe la flecha morada $h$ con $\beta=h \circ d_1$, y corrigiendo $\alpha$ por $f \circ h$ se obtiene la sección verde $s$.*
+
 La demostración muestra algo más: a cada sucesión exacta corta le corresponde un elemento de $\mathrm{Ext}^1(C,A)$, la clase de $\beta$, y la sucesión se parte si y solo si esa clase es $0$. Si es $0$, el argumento de arriba construye una sección. Al revés, si hay una sección $s$, se puede elegir $\alpha=s \circ \varepsilon$, y entonces $\alpha \circ d_1=s \circ \varepsilon \circ d_1=0$, así que $\beta=0$.
 
 La clase de $\beta$ no depende del levantamiento $\alpha$ elegido. Si $\alpha'$ es otro, $g \circ (\alpha-\alpha')=\varepsilon-\varepsilon=0$, así que $\alpha-\alpha'$ cae en $\ker g=\mathrm{Im}\,f$, y como $f$ es inyectivo, $\alpha-\alpha'=f \circ h$ para un homomorfismo $h: P_0 \to A$. Entonces $f \circ (\beta-\beta')=(\alpha-\alpha') \circ d_1=f \circ h \circ d_1$, y como $f$ es inyectivo, $\beta-\beta'=h \circ d_1=d_1^*(h)$, que está en la imagen de $d_1^*$. Es decir, $\beta$ y $\beta'$ dan la misma clase en $\mathrm{Ext}^1(C,A)$.

@@ -36,3 +36,27 @@ Otro grupo es el de los movimientos posibles en el cubo de Rubik. Según la nota
 *Al girar la cara derecha con $R$, cambia una columna de la cara de arriba y otra de la cara frontal. Al girarla con $R'$, el cubo vuelve a como estaba.*
 
 ¡Ya es hora de entender los grupos desde una perspectiva algebraica! Más adelante la volveremos a conectar con esta noción de simetría.
+
+## Ejercicios
+
+>[!ejercicio] Ejercicio
+> En las simetrías del triángulo, ¿qué simetría es $r^3$? Encuentra el inverso de $r$, de $r^2$ y de $s$.
+>>[!demostracion]- Solución
+>> $r^3$ es rotar tres veces 120° en sentido antihorario, es decir, 360°: el triángulo da una vuelta completa y cada vértice vuelve a su lugar, así que $r^3=e$. Como $r^2r=r^3=e$ y $rr^2=r^3=e$, el inverso de $r$ es $r^2$ y el inverso de $r^2$ es $r$: deshacer una rotación de 120° en sentido antihorario es rotar 240° más en el mismo sentido, que equivale a rotar 120° en sentido horario. Por último, reflejar dos veces respecto al mismo eje deja todo como estaba, así que $ss=e$ y el inverso de $s$ es el mismo $s$.
+
+>[!ejercicio] Ejercicio
+> Escribe cada simetría del triángulo como una de $e$, $r$, $r^2$, $s$, $rs$ o $r^2s$:
+> 1. Rotar 600° en sentido antihorario.
+> 2. Rotar 240° en sentido horario.
+> 3. $r^4$.
+>>[!demostracion]- Solución
+>> 1. Rotar 600° es dar una vuelta completa de 360° y luego rotar 240° más. La vuelta completa no cambia dónde quedan los vértices, así que es lo mismo que rotar 240° en sentido antihorario, es decir, $r^2$.
+>> 2. Rotar 240° en sentido horario deja los vértices donde los deja rotar 120° en sentido antihorario, ya que 360° − 240° = 120°, porque las dos rotaciones juntas suman una vuelta completa. Luego es $r$.
+>> 3. $r^4=r^3r=er=r$, usando el ejercicio anterior.
+
+>[!ejercicio] Ejercicio
+> Explica por qué los números $\{0,1,2,3,\dots\}$ con la suma no forman un grupo, y por qué los enteros con la resta tampoco.
+>>[!demostracion]- Solución
+>> Con la suma, los números $0,1,2,\dots$ cumplen la clausura y la asociatividad, y el $0$ deja todo como estaba. Lo que falla son los inversos: para deshacer "sumar $1$" habría que sumar un número $x$ con $1+x=0$, y ningún número de $\{0,1,2,\dots\}$ cumple eso, porque $1+x \geq 1$.
+>>
+>> Con la resta, falla la asociatividad: $(1-1)-1=-1$, mientras que $1-(1-1)=1-0=1$. Como el resultado depende de dónde van los paréntesis, la resta no es asociativa, y los enteros con la resta no forman un grupo, aunque con la suma sí lo forman.

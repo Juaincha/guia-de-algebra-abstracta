@@ -8,6 +8,10 @@ Un módulo proyectivo es uno desde el que todo homomorfismo se puede **levantar*
 >[!definicion] Definición
 > Un módulo $I$ es **inyectivo** si, para todo homomorfismo inyectivo $f: A \to B$ y todo homomorfismo $\varphi: A \to I$, existe un homomorfismo $\psi: B \to I$ con $\psi \circ f=\varphi$.
 
+![[homologica-extension-inyectivo.svg|Un triángulo con I arriba a la izquierda, A abajo a la izquierda y B abajo a la derecha; una flecha de 0 a A, una flecha naranja f de A a B, una flecha azul phi de A hacia arriba hasta I, y una flecha punteada psi de B a I|330]]
+
+*Dados la inyección naranja $f$ y el homomorfismo azul $\varphi$, la flecha punteada $\psi$ existe y cierra el triángulo: $\psi \circ f=\varphi$. Es el triángulo del levantamiento de los proyectivos, con las flechas al revés.*
+
 Pensando en $A$ como un submódulo de $B$, mediante $f$, la definición dice que todo homomorfismo definido en el submódulo $A$ se puede **extender** a todo $B$. Por ejemplo, en álgebra lineal, toda función lineal definida en un subespacio se extiende a todo el espacio: se completa una base del subespacio a una base del espacio y se manda el resto de la base a $0$. Así, **todo espacio vectorial es inyectivo** sobre su cuerpo. Sobre $\mathbb{Z}$ pasa algo muy distinto.
 
 **$\mathbb{Z}$ no es inyectivo.** Sea $f: \mathbb{Z} \to \mathbb{Z}$ multiplicar por $2$, que es inyectivo, y sea $\varphi=\mathrm{id}: \mathbb{Z} \to \mathbb{Z}$. Una extensión $\psi$ cumpliría $\psi(2)=\psi(f(1))=\varphi(1)=1$, pero $\psi(2)=2\psi(1)$ es par. En palabras: el homomorfismo identidad del subgrupo $2\mathbb{Z} \cong \mathbb{Z}$, que manda $2$ en $1$, no se extiende a $\mathbb{Z}$, porque haría falta "dividir $1$ por $2$" dentro de $\mathbb{Z}$.

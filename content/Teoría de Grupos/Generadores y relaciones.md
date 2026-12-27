@@ -55,6 +55,10 @@ La herramienta para reconocer un grupo dado por una presentación es la siguient
 >>[!demostracion] Demostración
 >> Por la propiedad universal de [[Grupos libres]], hay un único homomorfismo $\bar{f}: F(S) \to G$ que extiende a $f$. La hipótesis dice que $R \subseteq \ker \bar{f}$, y el núcleo es un subgrupo normal, así que $\langle\langle R \rangle\rangle \subseteq \ker \bar{f}$ por el teorema anterior. Luego la función $w\langle\langle R \rangle\rangle \mapsto \bar{f}(w)$ está bien definida: si $w\langle\langle R \rangle\rangle=w'\langle\langle R \rangle\rangle$, entonces $w^{-1}w' \in \ker \bar{f}$ y $\bar{f}(w)=\bar{f}(w')$. Es un homomorfismo porque $\bar{f}$ lo es, y es el único porque las clases de las letras generan el cociente. Su imagen es la de $\bar{f}$, que es el subgrupo generado por los $f(x)$.
 
+![[presentaciones-von-dyck.svg|Un diagrama con S, F de S y el grupo presentado en la fila de arriba y G abajo, con flechas azules f desde S y f barra desde F de S hacia G, una flecha verde pi de F de S al grupo presentado, y una flecha naranja punteada del grupo presentado hacia G|500]]
+
+*El teorema de von Dyck. La función $f$, en azul, se extiende al homomorfismo $\bar{f}$ que sale del grupo libre, y la proyección $\pi$, en verde, es el paso al cociente. Como las relaciones van a dar a $e$, $\bar{f}$ pasa al cociente: existe un único homomorfismo, la flecha naranja punteada, con el que recorrer el triángulo por cualquiera de los dos caminos da lo mismo.*
+
 El teorema de von Dyck da una cota por arriba: $G$ es un cociente de $\langle S \mid R \rangle$, así que $|G| \leq |\langle S \mid R \rangle|$. Para demostrar que una presentación describe exactamente a $G$, casi siempre se combina con una cota por abajo, como en los ejemplos siguientes.
 
 ## Ejemplos

@@ -51,7 +51,7 @@ Una consecuencia inmediata es que $D_n$ no es abeliano cuando $n \geq 3$. Multip
 
 ## Demostración con números complejos
 
-Hasta ahora no se ha demostrado ninguna de estas afirmaciones. Hay varias formas de demostrar las tres propiedades fundamentales, pero prefiero hacerlo utilizando números complejos.
+Hasta ahora no se ha demostrado ninguna de estas afirmaciones. Hay varias formas de demostrar las tres propiedades fundamentales, pero prefiero hacerlo utilizando números complejos (ver [[Números complejos]] y [[Forma polar y raíces de la unidad]]).
 
 >[!teorema] Teorema
 > Sea $P$ un polígono regular de $n$ lados en el plano. Luego:

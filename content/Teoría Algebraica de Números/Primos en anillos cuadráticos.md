@@ -48,6 +48,10 @@ Contar clases confirma el cuadro. En el caso que se parte, cada uno de los dos i
 - $p=7$: $-5 \equiv 2 \equiv 3^2 \pmod 7$, así que se parte con $a=3$.
 - $p=11$: $-5 \equiv 6 \pmod{11}$, y $6$ no es un cuadrado módulo $11$, así que $11$ es inerte.
 
+![[numeros-inerte-parte-ramifica.svg|Tres columnas que van de un ideal de Z, en azul arriba, a ideales de Z de raíz de menos 5, en verde abajo; el 11 baja por una línea a un solo ideal, el de 11, de norma 121; el 3 se abre en dos líneas hacia los ideales de 3 y 1 más raíz de menos 5 y de 3 y 1 menos raíz de menos 5, de norma 3 cada uno; el 5 baja por una línea doble al cuadrado del ideal de raíz de menos 5, de norma 5; abajo de cada columna, el símbolo de Legendre de menos 5 sobre 11 igual a menos 1, el de menos 5 sobre 3 igual a 1, y 5 divide a menos 5|680]]
+
+*Los tres comportamientos en $\mathbb{Z}[\sqrt{-5}]$. El $11$ es inerte: $\langle 11 \rangle$ sigue siendo primo, con norma $11^2=121$. El $3$ se parte en dos ideales distintos de norma $3$. El $5$ se ramifica: la línea doble indica que $\langle 5 \rangle$ es el cuadrado de un solo ideal, de norma $5$. En los tres casos, el producto de las normas de abajo es $N(\langle p \rangle)=p^2$.*
+
 Con la [[Reciprocidad cuadrática]], decidir qué hace un primo es un cálculo rápido incluso para primos grandes.
 
 ## Cuando d ≡ 1 módulo 4

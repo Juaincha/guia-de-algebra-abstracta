@@ -39,6 +39,10 @@ $$
 $$
 cada paso tiene grado $2$, y por el primer ejercicio de este artículo, cada uno es de Galois. Pero $\mathbb{Q}(\sqrt[4]{2})/\mathbb{Q}$ no lo es: el $\mathbb{Q}$-homomorfismo que manda $\sqrt[4]{2}$ en $i\sqrt[4]{2}$, que existe por **extensiones a $K(\alpha)$** porque $i\sqrt[4]{2}$ es raíz del polinomio mínimo $x^4-2$, tiene una imagen que contiene a un número no real, así que no es $\mathbb{Q}(\sqrt[4]{2}) \subseteq \mathbb{R}$, y falla la condición 2 de la caracterización.
 
+![[galois-raices-x4-menos-2.svg|A la izquierda, la torre Q, Q de raíz de 2 y Q de raíz cuarta de 2, con cada paso marcado con un 2 y el total marcado con un 4; a la derecha, el plano complejo con las cuatro raíces de x a la cuarta menos 2: raíz cuarta de 2 y su opuesto sobre el eje real resaltado, en verde, e i por raíz cuarta de 2 y su opuesto sobre el eje imaginario, como círculos grises vacíos; una flecha naranja marcada phi va de la raíz cuarta de 2 a i por raíz cuarta de 2|620]]
+
+*Cada piso de la torre tiene grado $2$ y es de Galois, pero el total no lo es. El cuerpo $\mathbb{Q}(\sqrt[4]{2})$ vive en el eje real, en azul, y contiene solo dos de las cuatro raíces de $x^4-2$, las verdes. El homomorfismo $\varphi$, en naranjo, manda $\sqrt[4]{2}$ a la raíz gris $i\sqrt[4]{2}$, fuera del cuerpo.*
+
 ## Cuerpos fijos
 
 >[!definicion] Definición
