@@ -117,6 +117,20 @@ for (const [archivos, ingles] of [
   }
 }
 
+// Página de error. GitHub Pages sirve el 404.html de la raíz para cualquier
+// dirección que no exista, también bajo /en/. Si la dirección pedida es de
+// la versión en inglés, se muestra el 404 en inglés.
+const base = new URL(BASE).pathname.replace(/\/$/, "")
+const error404 = path.join(SALIDA, "404.html")
+if (!fs.existsSync(error404)) throw new Error(`No existe ${error404}`)
+const script404 =
+  `<script>(function(){var b=${JSON.stringify(base)},p=location.pathname;` +
+  `if(p.indexOf(b+"/en/")===0&&p.indexOf(b+"/en/404")!==0)location.replace(b+"/en/404");})();</script>`
+fs.writeFileSync(
+  error404,
+  fs.readFileSync(error404, "utf-8").replace("<head>", `<head>${script404}`),
+)
+
 const faltan = pares.filter(([es, en]) => !vistas.es.has(es) || !vistas.en.has(en))
 if (faltan.length) {
   throw new Error(
