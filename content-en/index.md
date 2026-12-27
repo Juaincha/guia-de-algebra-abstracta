@@ -16,11 +16,13 @@ The guide is arranged in three levels. Each level uses what comes before it, so 
 
 ## Foundations
 
-What you need before starting abstract algebra: the language of proofs, relations between sets, and the arithmetic of the integers.
+What you need before starting abstract algebra: the language of proofs, relations between sets, the arithmetic of the integers, and complex numbers and matrices.
 
 - **[[Propositional Logic/index|Propositional Logic]]:** the connectives and their truth tables, quantifiers, proof methods, and Boolean algebras.
 - **[[Relations/index|Relations]]:** sets, equivalence, order and tolerance relations, partitions, functions, countable sets, and Zorn's lemma, which come up again and again in the rest of the guide.
 - **[[Integer Arithmetic/index|Integer Arithmetic]]:** divisibility, division with remainder, the greatest common divisor with the Euclidean algorithm, prime numbers and their unique factorization, and congruences.
+- **[[Complex Numbers and Matrices/index|Complex Numbers and Matrices]]:** the complex plane, polar form and roots of unity, matrix multiplication, the group $GL_n(K)$, rotations and reflections of the plane, determinants, and eigenvalues.
+- **[[Symbols and Notation]]:** the table of the symbols used in the guide, with what each one means and the article where it is defined.
 
 ## Abstract algebra
 

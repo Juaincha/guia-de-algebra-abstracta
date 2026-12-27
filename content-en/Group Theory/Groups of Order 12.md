@@ -36,6 +36,10 @@ If $n_3=1$, the Sylow $3$-subgroup $P \cong \mathbb{Z}_3$ is normal. Let $Q$ be 
 
 **If $Q \cong \mathbb{Z}_2 \times \mathbb{Z}_2$.** The trivial one gives $\mathbb{Z}_3 \times \mathbb{Z}_2 \times \mathbb{Z}_2 \cong \mathbb{Z}_6 \times \mathbb{Z}_2$. A nontrivial one has as its kernel one of the three subgroups of order $2$ of $Q$, and there is one for each. But any permutation of the three nonzero elements of $\mathbb{Z}_2 \times \mathbb{Z}_2$ is an automorphism, because the sum of two different ones is always the third. So two nontrivial homomorphisms are obtained from each other by composing with an automorphism of $Q$, and by **changing the action by an automorphism**, from [[Groups of Order pq]], they give isomorphic groups. A single group remains, which is $D_6$: in $D_6$, the subgroup $\langle r^2 \rangle \cong \mathbb{Z}_3$ is normal, $\{e,r^3,s,r^3s\} \cong \mathbb{Z}_2 \times \mathbb{Z}_2$ complements it, and $s$ acts by inverting $r^2$.
 
+![[grupos-orden-12-arbol.svg|A tree that starts from a group of order 12 and splits according to whether there are four Sylow 3-subgroups or one; the first branch ends at A4 and the second splits according to the Sylow 2-subgroup and according to whether the action is trivial, ending at Z12, Z3 semidirect Z4, Z6 times Z2 and D6|680]]
+
+*The path of the proof. Each branch ends at one of the five groups: the green ones are abelian, because they come from the trivial action, and the orange ones are not.*
+
 ## They are different
 
 The five groups are not isomorphic to each other:

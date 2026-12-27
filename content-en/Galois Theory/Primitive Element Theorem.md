@@ -35,6 +35,10 @@ The hypotheses we used are that there are $n$ distinct homomorphisms, which come
 
 **$\mathbb{Q}(\sqrt{2},\sqrt{3})$.** With $c=1$, $\gamma=\sqrt{2}+\sqrt{3}$. The four homomorphisms send $\gamma$ to $\pm\sqrt{2}\pm\sqrt{3}$, which are four distinct numbers, so $\mathbb{Q}(\sqrt{2},\sqrt{3})=\mathbb{Q}(\sqrt{2}+\sqrt{3})$. This same fact was checked by hand in an exercise of [[Tower Law]].
 
+![[galois-elemento-primitivo-imagenes.svg|Two number lines with points in four colors, one for each homomorphism; on the top one, for gamma equal to the square root of 2, the turquoise and blue points coincide at the square root of 2 and the orange and purple ones coincide at minus the square root of 2; on the bottom one, for gamma equal to the square root of 2 plus the square root of 3, the four points fall in four different places: plus or minus the square root of 2 plus or minus the square root of 3|640]]
+
+*The images of $\gamma$ under the four homomorphisms from $\mathbb{Q}(\sqrt{2},\sqrt{3})$ into $\mathbb{C}$, one color per homomorphism: in turquoise the one that fixes $\sqrt{2}$ and $\sqrt{3}$, in blue the one that changes the sign of $\sqrt{3}$, in orange the one that changes the sign of $\sqrt{2}$ and in purple the one that changes both. With $\gamma=\sqrt{2}$, which corresponds to $c=0$, the points pile up in pairs, and $\gamma$ is not primitive; with $\gamma=\sqrt{2}+\sqrt{3}$ there are four distinct points.*
+
 The criterion also gives the minimal polynomial of $\gamma$: it has degree $4$ and its roots are the images of $\gamma$, so it is
 $$
 \prod_{\pm,\pm}\big(x-(\pm\sqrt{2}\pm\sqrt{3})\big)=\big(x^2-(\sqrt{2}+\sqrt{3})^2\big)\big(x^2-(\sqrt{2}-\sqrt{3})^2\big)=(x^2-5)^2-24=x^4-10x^2+1.

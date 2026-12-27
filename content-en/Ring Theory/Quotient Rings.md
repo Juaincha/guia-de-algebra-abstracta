@@ -58,6 +58,10 @@ This explains, for example, the rule of nines: since $10-1=9 \in 9\mathbb{Z}$, i
 - **The trivial quotients.** $R/R$ has a single element, so it is the zero ring, and $R/\{0\}$ has one class for each element, so it is a copy of $R$.
 - **Polynomials.** In $\mathbb{R}[x]$, the ideal $\langle x^2+1 \rangle$ gives a quotient in which $x^2+1$ is zero, that is, in which the class of $x$ satisfies $x^2=-1$. This quotient is a copy of $\mathbb{C}$, as we will see in [[Polynomial Rings]].
 
+![[anillos-cociente-z12-por-4.svg|On the left, the twelve elements of Z12 on a circle, colored with four colors that repeat every four, and on the right, four circles with the classes 0, 1, 2 and 3 bar in those same colors, with an arrow pi between the two|600]]
+
+*The quotient $\mathbb{Z}_{12}/\langle [4] \rangle$. Each color is a class: turquoise for $\{0,4,8\}$, blue for $\{1,5,9\}$, green for $\{2,6,10\}$ and orange for $\{3,7,11\}$. The projection $\pi$ sends each element to its class, and the quotient is left with the four elements on the right.*
+
 ## How to compute in a quotient
 
 In practice, to operate in $R/I$ we choose representatives, operate with them in $R$, and at the end replace the result with a simpler representative of the same class, by adding or subtracting elements of $I$. The theorem that **the multiplication of the quotient is well defined** guarantees that the result does not depend on the representatives chosen.

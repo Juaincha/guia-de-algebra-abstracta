@@ -39,6 +39,10 @@ $$
 $$
 each step has degree $2$, and by the first exercise of this article, each one is Galois. But $\mathbb{Q}(\sqrt[4]{2})/\mathbb{Q}$ is not: the $\mathbb{Q}$-homomorphism that sends $\sqrt[4]{2}$ to $i\sqrt[4]{2}$, which exists by **extensions to $K(\alpha)$** because $i\sqrt[4]{2}$ is a root of the minimal polynomial $x^4-2$, has an image that contains a non-real number, so it is not $\mathbb{Q}(\sqrt[4]{2}) \subseteq \mathbb{R}$, and condition 2 of the characterization fails.
 
+![[galois-raices-x4-menos-2.svg|On the left, the tower Q, Q of the square root of 2 and Q of the fourth root of 2, with each step labeled 2 and the total labeled 4; on the right, the complex plane with the four roots of x to the fourth minus 2: the fourth root of 2 and its opposite on the highlighted real axis, in green, and i times the fourth root of 2 and its opposite on the imaginary axis, as empty gray circles; an orange arrow labeled phi goes from the fourth root of 2 to i times the fourth root of 2|620]]
+
+*Each floor of the tower has degree $2$ and is Galois, but the whole tower is not. The field $\mathbb{Q}(\sqrt[4]{2})$ lives on the real axis, in blue, and contains only two of the four roots of $x^4-2$, the green ones. The homomorphism $\varphi$, in orange, sends $\sqrt[4]{2}$ to the gray root $i\sqrt[4]{2}$, outside the field.*
+
 ## Fixed fields
 
 >[!definicion] Definition

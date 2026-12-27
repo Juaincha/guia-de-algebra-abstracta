@@ -36,3 +36,27 @@ Another group is that of the possible moves on a Rubik's cube. In Rubik's cube n
 *Turning the right face with $R$ changes one column of the top face and one of the front face. Turning it with $R'$ puts the cube back the way it was.*
 
 It's time to understand groups from an algebraic point of view! Later on we will connect it back to this notion of symmetry.
+
+## Exercises
+
+>[!ejercicio] Exercise
+> Among the symmetries of the triangle, which symmetry is $r^3$? Find the inverse of $r$, of $r^2$ and of $s$.
+>>[!demostracion]- Solution
+>> $r^3$ is rotating 120° counterclockwise three times, that is, 360°: the triangle makes a full turn and each vertex returns to its place, so $r^3=e$. Since $r^2r=r^3=e$ and $rr^2=r^3=e$, the inverse of $r$ is $r^2$ and the inverse of $r^2$ is $r$: undoing a rotation by 120° counterclockwise means rotating another 240° in the same direction, which amounts to rotating 120° clockwise. Finally, reflecting twice across the same axis leaves everything as it was, so $ss=e$ and the inverse of $s$ is $s$ itself.
+
+>[!ejercicio] Exercise
+> Write each symmetry of the triangle as one of $e$, $r$, $r^2$, $s$, $rs$ or $r^2s$:
+> 1. Rotating 600° counterclockwise.
+> 2. Rotating 240° clockwise.
+> 3. $r^4$.
+>>[!demostracion]- Solution
+>> 1. Rotating 600° means making a full 360° turn and then rotating another 240°. The full turn doesn't change where the vertices end up, so it is the same as rotating 240° counterclockwise, that is, $r^2$.
+>> 2. Rotating 240° clockwise leaves the vertices where rotating 120° counterclockwise leaves them, since 360° − 240° = 120°, because the two rotations together add up to a full turn. So it is $r$.
+>> 3. $r^4=r^3r=er=r$, using the previous exercise.
+
+>[!ejercicio] Exercise
+> Explain why the numbers $\{0,1,2,3,\dots\}$ with addition do not form a group, and why the integers with subtraction don't either.
+>>[!demostracion]- Solution
+>> With addition, the numbers $0,1,2,\dots$ satisfy closure and associativity, and $0$ leaves everything as it was. What fails is the inverses: to undo "add $1$" we would have to add a number $x$ with $1+x=0$, and no number in $\{0,1,2,\dots\}$ satisfies that, because $1+x \geq 1$.
+>>
+>> With subtraction, associativity fails: $(1-1)-1=-1$, while $1-(1-1)=1-0=1$. Since the result depends on where the parentheses go, subtraction is not associative, and the integers with subtraction do not form a group, although with addition they do.

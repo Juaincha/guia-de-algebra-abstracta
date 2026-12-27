@@ -79,6 +79,10 @@ c \mapsto \begin{pmatrix} \omega & 0 \\ 0 & \omega^2 \end{pmatrix}, \qquad t \ma
 $$
 with traces $\omega+\omega^2=-1$ and $0$, as the formula says. These are the matrices of $\rho_1$ in [[Representations of the Dihedral Groups]], with $n=3$: the triangle written in a basis in which the rotation is diagonal. Thus the irreducible representation of degree $2$ of $S_3$ is obtained by inducing a degree $1$ character of the subgroup of rotations. By Frobenius reciprocity, this also says that the restriction of the triangle representation to $A_3$ contains $\psi$ once, and the same holds for its conjugate $\overline{\psi}$.
 
+![[representaciones-inducida-s3.svg|Two boxes, e W over A sub 3 and t W over t A sub 3. Above each box there is a blue loop: c times omega on the first and c times omega squared on the second. Two orange arrows, labeled t times 1, go from one box to the other in both directions|520]]
+
+*One copy of $W$ for each coset, $A_3$ and $tA_3$, in gray. The rotation $c$, in blue, leaves each copy in its place and multiplies it by $\omega$ or by $\omega^2$; the transposition $t$, in orange, swaps the copies without multiplying by anything. These are the two matrices above.*
+
 ## Exercises
 
 >[!ejercicio] Exercise

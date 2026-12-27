@@ -15,6 +15,10 @@ In a commutative ring the three notions coincide with that of an ideal. In $M_n(
 
 **A left ideal that is not two-sided.** Let $L \subseteq M_2(K)$ be the set of matrices whose second column is $0$, of the form $\begin{pmatrix} * & 0 \\ * & 0 \end{pmatrix}$. It is a subgroup, and if $X \in L$, the second column of $AX$ is $A$ times the second column of $X$, which is $0$. So $L$ is a left ideal. But it is not a right ideal: $E_{11} \in L$ and $E_{11}E_{12}=E_{12} \notin L$, with the matrix units from [[Matrix Rings]].
 
+![[anillos-ideal-izquierda-columnas.svg|Two products of two by two matrices drawn as boxes: at the top, an arbitrary gray matrix times one with the second column zero, which gives a blue matrix with the second column zero; at the bottom, the matrix with zero second column times an arbitrary one, which gives an orange matrix with no zeros|540]]
+
+*The boxes with $*$ are arbitrary entries. Multiplying a matrix of $L$, in blue, on the left keeps the column of zeros, and the result is still in $L$. Multiplying it on the right mixes the columns, and in general the result, in orange, no longer has a zero second column.*
+
 In the same way, the matrices whose second row is $0$ form a right ideal that is not a left ideal.
 
 ## Quotients

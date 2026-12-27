@@ -35,6 +35,10 @@ Elements of the form $m \otimes n$ are called **pure tensors**. Every element of
 >>[!demostracion] Proof
 >> Since $F$ is free, there is a unique homomorphism $\tilde{\beta}: F \to P$ with $\tilde{\beta}(e_{(m,n)})=\beta(m,n)$. Since $\beta$ is bilinear, $\tilde{\beta}$ vanishes on each generator of $K$; for example, $\tilde{\beta}(e_{(m+m',n)}-e_{(m,n)}-e_{(m',n)})=\beta(m+m',n)-\beta(m,n)-\beta(m',n)=0$. So it vanishes on $K$, and $\bar{\beta}(x+K)=\tilde{\beta}(x)$ is well defined. It is unique because the $m \otimes n$ generate $M \otimes N$.
 
+![[homologica-propiedad-tensorial.svg|A triangle with M times N at the top left, M tensor N at the top right and P at the bottom right; an arrow labeled with the tensor symbol goes from M times N to M tensor N, a blue arrow beta goes from M times N to P, and a dotted arrow beta bar goes down from M tensor N to P|330]]
+
+*The top arrow sends $(m,n)$ to $m \otimes n$. Every bilinear map $\beta$, in blue, factors through it in a unique way: the dotted arrow $\bar{\beta}$ is a homomorphism and $\bar{\beta}(m \otimes n)=\beta(m,n)$.*
+
 In practice, to define a homomorphism out of $M \otimes N$ we give a formula on pure tensors and check that it is bilinear.
 
 ## Computations
@@ -83,6 +87,10 @@ $$
 R^m \otimes R^n \cong R^{mn}.
 $$
 If $e_1,\dots,e_m$ and $e_1',\dots,e_n'$ are the usual bases, the $mn$ tensors $e_i \otimes e_j'$ form a basis of $R^m \otimes R^n$. For vector spaces, this says that **dimensions multiply**: $\dim(V \otimes W)=\dim V·\dim W$, whereas in the direct sum they add. For example, $\mathbb{R}^2 \otimes \mathbb{R}^3$ has dimension $6$, and an arbitrary element is a sum $\sum a_{ij}\,e_i \otimes e_j'$, which can be thought of as a $2 \times 3$ matrix with entries $a_{ij}$. The pure tensors $u \otimes v$ correspond to the matrices of the form $uv^T$, which are few: the second exercise shows that $e_1 \otimes e_1+e_2 \otimes e_2$ is not one of them.
+
+![[homologica-base-tensorial.svg|On the left, two blue boxes e1 and e2 and three orange boxes e1 prime, e2 prime and e3 prime, with the count 2 plus 3 equals 5. On the right, a table with e1 and e2 in blue on the rows, e1 prime, e2 prime and e3 prime in orange on the columns, and in each of the six turquoise cells the tensor ei tensor ej prime, with the count 2 times 3 equals 6|600]]
+
+*In blue, the basis of $\mathbb{R}^2$; in orange, that of $\mathbb{R}^3$. Together they form a basis of the direct sum, with $2+3$ elements, while the basis of $\mathbb{R}^2 \otimes \mathbb{R}^3$, in turquoise, has one element for each pair, arranged like the entries of a $2 \times 3$ matrix.*
 
 ## Right exactness
 

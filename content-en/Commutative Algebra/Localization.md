@@ -25,6 +25,10 @@ D_P=\left\{\frac{a}{s} \,\middle|\, a \in D,\ s \notin P\right\}.
 $$
 With $D=\mathbb{Z}$ and $P=\langle p \rangle$, the ring $\mathbb{Z}_{\langle p \rangle}$, usually written $\mathbb{Z}_{(p)}$, consists of the rationals $\frac{a}{s}$ whose denominator is not a multiple of $p$. It should not be confused with $\mathbb{Z}_p$, the integers modulo $p$. For example, $\frac{1}{3} \in \mathbb{Z}_{(2)}$ and $\frac{1}{2} \notin \mathbb{Z}_{(2)}$.
 
+![[conmutativa-localizaciones-de-z.svg|A rectangle labeled Q with two overlapping ovals: the blue one, Z of one half, contains three eighths, one quarter and minus five halves; the orange one, Z sub 2, contains one third, five sevenths and minus two ninths; in the intersection, labeled Z, are 1, 0 and minus 3; outside both ovals, in gray, are one sixth, five twelfths and one tenth|560]]
+
+*In blue, $\mathbb{Z}\left[\frac{1}{2}\right]$, the fractions whose reduced denominator is a power of $2$; in orange, $\mathbb{Z}_{(2)}$, those with odd denominator. The two meet exactly in $\mathbb{Z}$, and the fractions in gray, with an even denominator that is not a power of $2$, are outside both even though they are in $\mathbb{Q}$.*
+
 **Functions near a point.** The name is easier to understand with polynomials. Let $D=\mathbb{C}[x]$, let $a \in \mathbb{C}$ and let $P=\langle x-a \rangle$, which is prime because $\mathbb{C}[x]/\langle x-a \rangle \cong \mathbb{C}$ is a field: the isomorphism is evaluation at $a$. By the **factor theorem**, from [[Polynomial Rings]], a polynomial $g$ is in $P$ if and only if $g(a)=0$. Thus
 $$
 \mathbb{C}[x]_{\langle x-a \rangle}=\left\{\frac{f}{g} \,\middle|\, f,g \in \mathbb{C}[x],\ g(a) \neq 0\right\}

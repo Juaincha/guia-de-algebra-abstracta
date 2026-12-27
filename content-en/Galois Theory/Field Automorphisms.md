@@ -55,6 +55,10 @@ The theorem is mostly useful for ruling out candidates. For example, there is no
 
 The theorem gives a list of candidates, one for each root of $m$, but the inequality can be strict for a concrete reason: $\sigma(\alpha)$ has to be a root of $m$ that **lies in $K(\alpha)$**, because $\sigma$ goes from $K(\alpha)$ to itself. If some roots of $m$ lie outside $K(\alpha)$, those candidates are lost. The examples that follow show both cases: in the first one all the roots are in the field, and in the last one two of the three are missing.
 
+![[galois-automorfismos-candidatos.svg|Two complex planes with the real axis highlighted in blue; in the first, the roots square root of 2 and minus square root of 2 are on the real axis, in green, and two orange arrows labeled sigma swap them; in the second, the cube root of 2 is on the real axis, in green, and the other two roots, the cube root of 2 times omega and times omega squared, are off the axis, as empty gray circles|640]]
+
+*The candidates for $\sigma(\alpha)$. The real axis, in blue, contains $\mathbb{Q}(\sqrt{2})$ and $\mathbb{Q}(\sqrt[3]{2})$. On the left, the two roots of $x^2-2$ are in the field, in green, and the conjugation $\sigma$, in orange, swaps them. On the right, of the three roots of $x^3-2$ only the green one is in the field; the other two, in gray, are outside, and those candidates are lost.*
+
 ## Examples
 
 **$\mathbb{Q}(\sqrt{2})$.** The minimal polynomial of $\sqrt{2}$ is $x^2-2$, with roots $\pm\sqrt{2}$, both in $\mathbb{Q}(\sqrt{2})$. Besides the identity there is the conjugation $\sigma(a+b\sqrt{2})=a-b\sqrt{2}$, which we saw is an automorphism in [[Subfields and Field Homomorphisms]]. For example, $(1+\sqrt{2})(3+\sqrt{2})=5+4\sqrt{2}$, and if we change the sign of $\sqrt{2}$ everywhere, the equation is still true: $(1-\sqrt{2})(3-\sqrt{2})=5-4\sqrt{2}$. This is what it means for $\sqrt{2}$ and $-\sqrt{2}$ to be indistinguishable from $\mathbb{Q}$. Hence $\mathrm{Aut}(\mathbb{Q}(\sqrt{2})/\mathbb{Q})=\{\mathrm{id},\sigma\} \cong \mathbb{Z}_2$, which has as many elements as the degree.

@@ -76,6 +76,10 @@ The pair $(i,j)$ is $r^is^j$, and the formula says that passing $s$ over $r^k$ c
 
 **A nonabelian group of order 21.** The group $\mathrm{Aut}(\mathbb{Z}_7) \cong \mathbb{Z}_7^\times$ has order $6$, and the element $2$ has order $3$, because $2^3=8 \equiv 1 \pmod 7$. Let $\varphi: \mathbb{Z}_3 \to \mathrm{Aut}(\mathbb{Z}_7)$ with $\varphi_1$ = multiplication by $2$. Then $\mathbb{Z}_7 \rtimes_\varphi \mathbb{Z}_3$ is a group of order $21$ that is not abelian: with $a=(1,0)$ and $b=(0,1)$, we have $bab^{-1}=(2,0)=a^2 \neq a$. Any product is computed the same way: for example, $(3,1)(2,2)=(3+2·2,\ 1+2)=(7,3)=(0,0)$, so $(3,1)$ and $(2,2)$ are inverses. In [[Groups of Order pq]] we see that, up to isomorphism, it is the only nonabelian group of order $21$.
 
+![[grupos-semidirecto-z7-z3.svg|The 0 in turquoise with an arrow that returns to itself, a blue triangle of arrows 1 to 2, 2 to 4 and 4 to 1, and an orange triangle of arrows 3 to 6, 6 to 5 and 5 to 3|440]]
+
+*The action of $b$ on $\mathbb{Z}_7$: multiplication by $2$. The $0$, in turquoise, stays fixed, and the other elements move in two cycles of length $3$, the blue one and the orange one. That is why applying the action three times gives the identity, which corresponds to $b^3=e$.*
+
 ## Exercises
 
 >[!ejercicio] Exercise

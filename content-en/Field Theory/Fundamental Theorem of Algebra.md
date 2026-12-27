@@ -3,7 +3,7 @@ description: "The proof that every nonconstant complex polynomial has a complex 
 ---
 In [[Polynomials over a Field]] we saw that a polynomial of degree $n$ has at most $n$ roots in a field, and in [[Extensions and Degree]], that $x^2+1$ has no roots in $\mathbb{R}$, so we had to enlarge the field to $\mathbb{C}$. One might fear that for $x^5-x-1$, or for a polynomial with complex coefficients, we would have to enlarge $\mathbb{C}$ again. The fundamental theorem of algebra says no: all the roots are already in $\mathbb{C}$. In this article we see a proof, which is the one used by [[Galois Theory/index|Galois Theory]] and many other sections of the guide.
 
-Unlike the rest of the section, the proof is not purely algebraic: it uses two facts from calculus about the complex numbers, which we review first.
+Unlike the rest of the section, the proof is not purely algebraic: it uses two facts from calculus about the complex numbers, which we review first (the complex numbers are introduced from scratch in [[Complex Numbers]]).
 
 ## Review of the complex numbers
 

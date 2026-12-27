@@ -18,6 +18,10 @@ and in general, when we distribute $(1+\cdots+1)·(1+\cdots+1)$ we get $m·n$ pr
 
 In other words, the characteristic is the order of $1$ in the group $(K,+)$, or $0$ if that order is infinite. For example, $\mathbb{Q}$, $\mathbb{R}$ and $\mathbb{C}$ have characteristic $0$, and $\mathbb{Z}_p$ has characteristic $p$.
 
+![[cuerpos-caracteristica-sumar-uno.svg|On the left, the five elements of Z5 on a circle, from 0 to 4, joined by blue arrows that add 1, and the red arrow from 4 goes back to 0; on the right, the numbers 0, 1, 2, 3, 4, 5 on a line, with blue arrows that add 1 and go on without ever returning to 0|640]]
+
+*Adding $1$ over and over. In $\mathbb{Z}_5$ the path goes around and the fifth arrow, in red, returns to $0$, so the characteristic is $5$. In $\mathbb{Q}$ the path goes on forever without returning to $0$, and the characteristic is $0$.*
+
 >[!general] The characteristic is zero or a prime
 >>[!teorema] Theorem
 >> The characteristic of a field is $0$ or a prime number.

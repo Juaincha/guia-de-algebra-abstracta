@@ -48,6 +48,10 @@ Counting classes confirms the picture. In the split case, each of the two ideals
 - $p=7$: $-5 \equiv 2 \equiv 3^2 \pmod 7$, so it splits with $a=3$.
 - $p=11$: $-5 \equiv 6 \pmod{11}$, and $6$ is not a square modulo $11$, so $11$ is inert.
 
+![[numeros-inerte-parte-ramifica.svg|Three columns that go from an ideal of Z, in blue at the top, to ideals of Z of the square root of minus 5, in green at the bottom; 11 goes down along one line to a single ideal, the ideal of 11, of norm 121; 3 opens into two lines toward the ideals of 3 and 1 plus the square root of minus 5 and of 3 and 1 minus the square root of minus 5, each of norm 3; 5 goes down along a double line to the square of the ideal of the square root of minus 5, of norm 5; below each column, the Legendre symbol of minus 5 over 11 equal to minus 1, that of minus 5 over 3 equal to 1, and 5 divides minus 5|680]]
+
+*The three behaviors in $\mathbb{Z}[\sqrt{-5}]$. The prime $11$ is inert: $\langle 11 \rangle$ is still prime, with norm $11^2=121$. The prime $3$ splits into two distinct ideals of norm $3$. The prime $5$ ramifies: the double line indicates that $\langle 5 \rangle$ is the square of a single ideal, of norm $5$. In all three cases, the product of the norms at the bottom is $N(\langle p \rangle)=p^2$.*
+
 With [[Quadratic Reciprocity]], deciding what a prime does is a quick computation even for large primes.
 
 ## When d ≡ 1 modulo 4

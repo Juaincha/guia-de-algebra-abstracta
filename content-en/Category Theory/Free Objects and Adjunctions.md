@@ -10,6 +10,10 @@ A free module $R^n$ has a very useful property: to define a homomorphism out of 
 
 In other words: any assignment of the elements of $S$ to elements of $X$ extends in a unique way to a homomorphism $F(S) \to X$. As with the product, the same computation as in the **uniqueness of the product**, from [[Products and Coproducts]], proves that the free object is unique up to a unique isomorphism.
 
+![[categorias-objeto-libre.svg|On the left, under Set, a triangle: a green arrow iota from S to U of F of S, a blue arrow f from S to U of X, and a dashed orange arrow U of f bar from U of F of S to U of X. On the right, under C, a dashed orange arrow f bar from F of S to X|480]]
+
+*The function $f$, in blue, extends to a unique arrow $\bar f: F(S) \to X$ of $\mathcal{C}$, in dashed orange, such that the triangle on the left commutes: following $\iota$, in green, and then $U(\bar f)$ is the same as following $f$.*
+
 ## Examples
 
 **Free modules.** Let $R^S$ be the module of functions $S \to R$ that are $0$ except at finitely many points, with the basis $\{e_s\}$, where $e_s$ is $1$ at $s$ and $0$ elsewhere. With $\iota(s)=e_s$, it is the free $R$-module on $S$: given $f: S \to M$, the only option is $\bar{f}\left(\sum r_se_s\right)=\sum r_sf(s)$, and it is a homomorphism. If $S$ has $n$ elements, it is the $R^n$ of [[Direct Sums and Free Modules]].
