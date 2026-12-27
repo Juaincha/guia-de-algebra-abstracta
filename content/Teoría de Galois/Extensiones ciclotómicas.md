@@ -3,7 +3,7 @@ description: "Las extensiones ciclotómicas Q(ζ_n), generadas por una raíz n-�
 ---
 En [[Resolubilidad por radicales]] usamos que agregar raíces de la unidad da extensiones de Galois con grupo abeliano. En este artículo calculamos ese grupo exactamente. La respuesta une la teoría de Galois con la aritmética módulo $n$: el grupo de Galois de $\mathbb{Q}(\zeta_n)$ es $\mathbb{Z}_n^\times$, el grupo de las unidades módulo $n$.
 
-Como en el resto de la sección, $\zeta_n=e^{2\pi i/n}$. Una raíz $n$-ésima de la unidad $\zeta_n^k$ es **primitiva** si su orden multiplicativo es exactamente $n$, lo que pasa si y solo si $\mathrm{mcd}(k,n)=1$, como en [[Grupos cíclicos]]. Así, hay $\varphi(n)$ raíces primitivas, donde $\varphi(n)$ es la cantidad de enteros entre $1$ y $n$ coprimos con $n$, es decir, $\varphi(n)=|\mathbb{Z}_n^\times|$.
+Como en el resto de la sección, $\zeta_n=e^{2\pi i/n}$ (ver [[Forma polar y raíces de la unidad]]). Una raíz $n$-ésima de la unidad $\zeta_n^k$ es **primitiva** si su orden multiplicativo es exactamente $n$, lo que pasa si y solo si $\mathrm{mcd}(k,n)=1$, como en [[Grupos cíclicos]]. Así, hay $\varphi(n)$ raíces primitivas, donde $\varphi(n)$ es la cantidad de enteros entre $1$ y $n$ coprimos con $n$, es decir, $\varphi(n)=|\mathbb{Z}_n^\times|$.
 
 ## El polinomio ciclotómico
 

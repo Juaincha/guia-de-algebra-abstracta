@@ -55,6 +55,10 @@ El teorema sirve sobre todo para descartar candidatos. Por ejemplo, no hay ning�
 
 El teorema da una lista de candidatos, uno por cada raíz de $m$, pero la desigualdad puede ser estricta por una razón concreta: $\sigma(\alpha)$ tiene que ser una raíz de $m$ que **esté en $K(\alpha)$**, porque $\sigma$ va de $K(\alpha)$ en sí mismo. Si algunas raíces de $m$ quedan fuera de $K(\alpha)$, esos candidatos se pierden. Los ejemplos que siguen muestran los dos casos: en el primero todas las raíces están en el cuerpo, y en el último faltan dos de las tres.
 
+![[galois-automorfismos-candidatos.svg|Dos planos complejos con el eje real resaltado en azul; en el primero, las raíces raíz de 2 y menos raíz de 2 están sobre el eje real, en verde, y dos flechas naranjas marcadas sigma las intercambian; en el segundo, la raíz cúbica de 2 está sobre el eje real, en verde, y las otras dos raíces, raíz cúbica de 2 por omega y por omega cuadrado, están fuera del eje, como círculos grises vacíos|640]]
+
+*Los candidatos para $\sigma(\alpha)$. El eje real, en azul, contiene a $\mathbb{Q}(\sqrt{2})$ y a $\mathbb{Q}(\sqrt[3]{2})$. A la izquierda, las dos raíces de $x^2-2$ están en el cuerpo, en verde, y la conjugación $\sigma$, en naranjo, las intercambia. A la derecha, de las tres raíces de $x^3-2$ solo la verde está en el cuerpo; las otras dos, en gris, están fuera, y esos candidatos se pierden.*
+
 ## Ejemplos
 
 **$\mathbb{Q}(\sqrt{2})$.** El polinomio mínimo de $\sqrt{2}$ es $x^2-2$, con raíces $\pm\sqrt{2}$, ambas en $\mathbb{Q}(\sqrt{2})$. Además de la identidad está la conjugación $\sigma(a+b\sqrt{2})=a-b\sqrt{2}$, que en [[Subcuerpos y homomorfismos de cuerpos]] vimos que es un automorfismo. Por ejemplo, $(1+\sqrt{2})(3+\sqrt{2})=5+4\sqrt{2}$, y al cambiar el signo de $\sqrt{2}$ en todas partes la igualdad sigue siendo cierta: $(1-\sqrt{2})(3-\sqrt{2})=5-4\sqrt{2}$. Eso es lo que significa que $\sqrt{2}$ y $-\sqrt{2}$ sean indistinguibles desde $\mathbb{Q}$. Luego $\mathrm{Aut}(\mathbb{Q}(\sqrt{2})/\mathbb{Q})=\{\mathrm{id},\sigma\} \cong \mathbb{Z}_2$, y tiene tantos elementos como el grado.

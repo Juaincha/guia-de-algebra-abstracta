@@ -98,6 +98,10 @@ So there is a field with $1024$ elements, even though nobody has written it out 
 
 The fields with $9$ elements that come from $x^2+1$ and from $x^2+x+2$, both irreducible in $\mathbb{Z}_3[x]$, look different: in the first there is an $i$ with $i^2=-1$, and in the second a $\beta$ with $\beta^2=-\beta-2=2\beta+1$. But the first one also contains a root of $x^2+x+2$: by trial, $\beta=1+i$ satisfies $(1+i)^2+(1+i)+2=2i+1+i+2=3+3i=0$. So $a+b\beta \mapsto a+b(1+i)$ translates one field into the other. The theorem says that this always happens.
 
+![[cuerpos-f9-polinomios-minimos.svg|A three by three grid with the nine elements a plus b i of the field with nine elements; the bottom row, 0, 1 and 2, in turquoise; the column of i and 2i in blue; that of 1 plus i and 1 plus 2i in orange; that of 2 plus i and 2 plus 2i in green; beside it, each color with its polynomial: x times x minus 1 times x minus 2, x squared plus 1, x squared plus x plus 2 and x squared plus 2x plus 2, and below, x to the 9 minus x as the product of all of them|600]]
+
+*The nine elements of $\mathbb{F}_9=\{a+bi\}$, colored by their minimal polynomial over $\mathbb{Z}_3$: those of $\mathbb{Z}_3$ in turquoise, the roots of $x^2+1$ in blue, those of $x^2+x+2$ in orange and those of $x^2+2x+2$ in green. Each irreducible polynomial of degree $2$ has its two roots inside the field, so building $\mathbb{F}_9$ with any of them gives the same field.*
+
 >[!general] Uniqueness of finite fields
 >>[!teorema] Theorem
 >> Two fields with the same number of elements are isomorphic.

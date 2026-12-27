@@ -72,6 +72,10 @@ The name $\mathrm{Ext}$ comes from **extension**. The next theorem is the most d
 >> $$
 >> so $g \circ s=\mathrm{id}_C$, and $s$ is a section.
 
+![[homologica-ext-escalera.svg|A diagram with two rows. On top, P2, P1, P0, C and 0 joined by d2, d1 and epsilon; below, 0, A, B, C and 0 joined by f and g. A blue arrow beta goes down from P1 to A, an orange arrow alpha goes down from P0 to B, and the two copies of C are joined by a double line. A dotted purple arrow h goes diagonally from P0 to A, and a dotted green arrow s goes back from C to B underneath|640]]
+
+*On top, the projective resolution of $C$; below, the given sequence. The orange arrow $\alpha$ lifts $\varepsilon$, the blue $\beta$ is what $\alpha$ induces on $P_1$, and the squares commute. If the class of $\beta$ in $\mathrm{Ext}^1(C,A)$ is $0$, there is the purple arrow $h$ with $\beta=h \circ d_1$, and correcting $\alpha$ by $f \circ h$ gives the green section $s$.*
+
 The proof shows something more: each short exact sequence corresponds to an element of $\mathrm{Ext}^1(C,A)$, the class of $\beta$, and the sequence splits if and only if that class is $0$. If it is $0$, the argument above builds a section. Conversely, if there is a section $s$, we can choose $\alpha=s \circ \varepsilon$, and then $\alpha \circ d_1=s \circ \varepsilon \circ d_1=0$, so $\beta=0$.
 
 The class of $\beta$ does not depend on the chosen lift $\alpha$. If $\alpha'$ is another one, $g \circ (\alpha-\alpha')=\varepsilon-\varepsilon=0$, so $\alpha-\alpha'$ lands in $\ker g=\mathrm{Im}\,f$, and since $f$ is injective, $\alpha-\alpha'=f \circ h$ for a homomorphism $h: P_0 \to A$. Then $f \circ (\beta-\beta')=(\alpha-\alpha') \circ d_1=f \circ h \circ d_1$, and since $f$ is injective, $\beta-\beta'=h \circ d_1=d_1^*(h)$, which is in the image of $d_1^*$. That is, $\beta$ and $\beta'$ give the same class in $\mathrm{Ext}^1(C,A)$.

@@ -46,6 +46,10 @@ $$
 $$
 where the second computation is the first with everything conjugated, because $\rho(r)$ has real entries. In the basis $(1,-i)$, $(1,i)$, the rotation is the diagonal matrix with $\omega$ and $\omega^2$, and its trace is $\omega+\omega^2=-1$, the same as that of $\rho(r)$ in the original basis. That is why it pays to work over $\mathbb{C}$: there every matrix $\rho(g)$ can be diagonalized.
 
+![[representaciones-valores-propios-rotacion.svg|The unit circle of the complex plane with the three cube roots of unity: 1 in gray, and omega and omega squared in blue with arrows from the origin; the sum of those two arrows, completed with a dotted parallelogram, is an orange arrow that reaches minus 1|420]]
+
+*The eigenvalues of $\rho(r)$ are $\omega$ and $\omega^2$, in blue, on the circle of radius $1$. Their sum, in orange, is $-1$, which is the trace of $\rho(r)$: the character adds up the eigenvalues.*
+
 ## The Character
 
 >[!definicion] Definition

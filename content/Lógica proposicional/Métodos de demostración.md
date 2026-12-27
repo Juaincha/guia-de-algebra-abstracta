@@ -77,6 +77,10 @@ que es $P(k+1)$. Por el principio de inducción, $P(n)$ es verdadera para todo $
 
 **Por qué hacen falta las dos partes.** Un paso inductivo sin caso base no demuestra nada: "si $k+1=k$, entonces $(k+1)+1=k+1$" es una implicación verdadera para todo $k$, pero $n+1=n$ es falsa para todo $n$, porque ninguna ficha cae primero. Y el paso inductivo tiene que valer para **todo** $k$. Un ejemplo clásico de error es "todos los caballos tienen el mismo color", por inducción en la cantidad $n$ de caballos de un grupo: el caso $n=1$ es cierto, y para pasar de $k$ a $k+1$ se separan los $k+1$ caballos en los primeros $k$ y los últimos $k$, que por hipótesis de inducción tienen cada grupo un solo color, y como los dos grupos comparten caballos, todos tienen el mismo color. El error está en el paso de $k=1$ a $k+1=2$: los "primeros $k$" son el primer caballo y los "últimos $k$" son el segundo, y no comparten ninguno. La cadena de fichas se corta entre la primera y la segunda.
 
+![[logica-induccion-caballos.svg|Arriba cinco círculos numerados del 1 al 5, con un corchete azul bajo los cuatro primeros y uno naranja sobre los cuatro últimos, y los círculos 2, 3 y 4 en verde; abajo dos círculos, 1 y 2, con un corchete azul bajo el primero y uno naranja sobre el segundo|560]]
+
+*El paso inductivo de los caballos. El corchete azul marca los primeros $k$ caballos y el naranja los últimos $k$. Con $k+1=5$ comparten los caballos verdes, que transmiten el color de un grupo al otro, pero con $k+1=2$ no comparten ninguno, y el argumento no conecta los dos grupos.*
+
 Hay una variante, la **inducción fuerte**, en la que para deducir $P(k+1)$ se puede suponer no solo $P(k)$ sino $P(1),\dots,P(k)$ a la vez. Sirve cuando el caso $k+1$ se apoya en un caso anterior cualquiera, no necesariamente en el inmediatamente anterior.
 
 >[!general] Inducción fuerte

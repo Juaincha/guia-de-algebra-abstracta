@@ -1,7 +1,7 @@
 ---
 description: "How to find the Jordan form of a matrix in practice: from the invariant factors, or by counting dimensions of kernels of (A - λI)^k, which tell how many blocks there are of each size. Includes how to build a Jordan basis with chains, and the powers of a Jordan block."
 ---
-The **Jordan form** theorem, from [[Matrices and Canonical Forms]], says that over $\mathbb{C}$ every matrix is similar to a block diagonal matrix with Jordan blocks $J_e(\lambda)$, but it does not say which blocks or how to find the basis. In this article we see two ways of knowing which blocks appear, one with the invariant factors from [[Invariant Factors of a Matrix]] and another using only ranks of matrices, and how to build a Jordan basis. Throughout the article, $A$ is an $n \times n$ matrix over $\mathbb{C}$.
+The **Jordan form** theorem, from [[Matrices and Canonical Forms]], says that over $\mathbb{C}$ every matrix is similar to a block diagonal matrix with Jordan blocks $J_e(\lambda)$, but it does not say which blocks or how to find the basis. In this article we see two ways of knowing which blocks appear, one with the invariant factors from [[Invariant Factors of a Matrix]] and another using only ranks of matrices, and how to build a Jordan basis. Throughout the article, $A$ is an $n \times n$ matrix over $\mathbb{C}$; eigenvalues and the characteristic polynomial are introduced from scratch in [[Determinants]].
 
 ## From the invariant factors
 

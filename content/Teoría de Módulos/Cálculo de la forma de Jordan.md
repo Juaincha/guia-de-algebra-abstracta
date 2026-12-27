@@ -1,7 +1,7 @@
 ---
 description: "Cómo encontrar la forma de Jordan de una matriz en la práctica: desde los factores invariantes, o contando dimensiones de núcleos de (A - λI)^k, que dicen cuántos bloques hay de cada tamaño. Incluye cómo construir una base de Jordan con cadenas, y las potencias de un bloque de Jordan."
 ---
-El teorema de la **forma de Jordan**, de [[Matrices y formas canónicas]], dice que sobre $\mathbb{C}$ toda matriz es semejante a una matriz diagonal por bloques de Jordan $J_e(\lambda)$, pero no dice cuáles bloques ni cómo encontrar la base. En este artículo vemos dos maneras de saber qué bloques aparecen, una con los factores invariantes de [[Factores invariantes de una matriz]] y otra solo con rangos de matrices, y cómo construir una base de Jordan. En todo el artículo, $A$ es una matriz de $n \times n$ sobre $\mathbb{C}$.
+El teorema de la **forma de Jordan**, de [[Matrices y formas canónicas]], dice que sobre $\mathbb{C}$ toda matriz es semejante a una matriz diagonal por bloques de Jordan $J_e(\lambda)$, pero no dice cuáles bloques ni cómo encontrar la base. En este artículo vemos dos maneras de saber qué bloques aparecen, una con los factores invariantes de [[Factores invariantes de una matriz]] y otra solo con rangos de matrices, y cómo construir una base de Jordan. En todo el artículo, $A$ es una matriz de $n \times n$ sobre $\mathbb{C}$; los valores propios y el polinomio característico se presentan desde cero en [[Determinantes]].
 
 ## Desde los factores invariantes
 

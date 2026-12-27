@@ -42,6 +42,10 @@ Given two functors $F,G: \mathcal{C} \to \mathcal{D}$, we write $\mathrm{Nat}(F,
 
 The idea is that the identity $\mathrm{id}_A$ is a "universal" element of $\mathrm{Hom}(A,A)$: every arrow $\varphi: A \to X$ is obtained from it by applying $\varphi_*$, so it is enough to know where it goes.
 
+![[categorias-yoneda-cuadrado.svg|On the left, a square with Hom of A A at the top left, Hom of A X at the top right, F of A at the bottom left and F of X at the bottom right; the blue horizontal arrows are phi star and F of phi, and the orange vertical ones are eta sub A and eta sub X. On the right, the same square with elements: the identity of A goes to phi, the identity of A goes to u, phi goes to F of phi applied to u, and u goes to F of phi applied to u|680]]
+
+*On the left, the naturality condition for $\varphi: A \to X$; on the right, what happens to $\mathrm{id}_A$ along the two paths. Going right first, in blue, and then down, in orange, we reach $\eta_X(\varphi)$; going down first and then right, we reach $F(\varphi)(u)$, in green. Since the square commutes, $\eta_X(\varphi)=F(\varphi)(u)$.*
+
 **An example: natural operations on rings.** Let $U: \mathbf{Ring} \to \mathbf{Set}$ be the forgetful functor, which is represented by $\mathbb{Z}[x]$. A natural transformation $\eta: U \Rightarrow U$ is an "operation" that gives, in each ring $R$, a function $\eta_R: R \to R$, compatible with all homomorphisms: $\eta_S(\varphi(a))=\varphi(\eta_R(a))$ for every $\varphi: R \to S$. For example, $a \mapsto a^2+3a$ is one, because homomorphisms respect sums and products. The lemma says there are no others: all of them have the form $a \mapsto p(a)$ with $p \in \mathbb{Z}[x]$. The proof, in this case, is the proof of the lemma. Let $p=\eta_{\mathbb{Z}[x]}(x)$, the image of the variable in the polynomial ring. Given $a \in R$, let $\varphi_a: \mathbb{Z}[x] \to R$ be the evaluation homomorphism, with $\varphi_a(x)=a$. Naturality for $\varphi_a$ gives
 $$
 \eta_R(a)=\eta_R(\varphi_a(x))=\varphi_a\big(\eta_{\mathbb{Z}[x]}(x)\big)=\varphi_a(p)=p(a).

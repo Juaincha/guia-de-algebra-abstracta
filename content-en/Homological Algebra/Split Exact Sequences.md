@@ -26,6 +26,10 @@ The section $s$ is the way to "put the quotient back" inside $B$: for each $c \i
 
 The retraction $r$ does the same from the other side: it is a way to "project" $B$ onto the copy of $A$ that lives inside, without moving the elements of that copy. And condition 3 says that, with either of the two, $B$ is the direct sum of the copy of $A$ and a copy of $C$, so that $f$ is "put $A$ in as the first coordinate" and $g$ is "keep the second coordinate".
 
+![[homologica-seccion-y-retraccion.svg|The sequence 0, A, B, C, 0 in a row, with a blue arrow f from A to B and an orange arrow g from B to C; underneath, a dotted purple arrow r goes back from B to A and a dotted green arrow s goes back from C to B|560]]
+
+*The arrows $f$ and $g$, in blue and orange, form the short exact sequence; the dotted ones are a retraction $r$, in purple, with $r \circ f=\mathrm{id}_A$, and a section $s$, in green, with $g \circ s=\mathrm{id}_C$. The splitting lemma says that either one is enough to have the other.*
+
 Condition 3 asks for more than $B \cong A \oplus C$: it asks for an isomorphism that respects $f$ and $g$. The difference matters. There are sequences that do not split even though $B$ is isomorphic to $A \oplus C$ by some other isomorphism, as in the last exercise; what cannot happen is that $B$ is **not** isomorphic to $A \oplus C$ and the sequence splits.
 
 ## Examples

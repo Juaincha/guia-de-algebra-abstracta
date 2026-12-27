@@ -18,6 +18,10 @@ y en general, al distribuir $(1+\cdots+1)·(1+\cdots+1)$ aparecen $m·n$ product
 
 Es decir, la característica es el orden de $1$ en el grupo $(K,+)$, o $0$ si ese orden es infinito. Por ejemplo, $\mathbb{Q}$, $\mathbb{R}$ y $\mathbb{C}$ tienen característica $0$, y $\mathbb{Z}_p$ tiene característica $p$.
 
+![[cuerpos-caracteristica-sumar-uno.svg|A la izquierda, los cinco elementos de Z5 en un círculo, del 0 al 4, unidos por flechas azules que suman 1, y la flecha roja del 4 vuelve al 0; a la derecha, los números 0, 1, 2, 3, 4, 5 en una recta, con flechas azules que suman 1 y siguen sin volver nunca al 0|640]]
+
+*Sumar $1$ una y otra vez. En $\mathbb{Z}_5$ el camino da la vuelta y la quinta flecha, en rojo, vuelve al $0$, así que la característica es $5$. En $\mathbb{Q}$ el camino sigue para siempre sin volver al $0$, y la característica es $0$.*
+
 >[!general] La característica es cero o un primo
 >>[!teorema] Teorema
 >> La característica de un cuerpo es $0$ o un número primo.

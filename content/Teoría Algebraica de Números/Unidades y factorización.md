@@ -28,6 +28,10 @@ La norma convierte preguntas de divisibilidad en $\mathcal{O}$ en preguntas sobr
 
 La demostración tiene una lectura geométrica. Si $d<0$, la norma $N(\alpha)=|\alpha|^2$ es el cuadrado de la distancia al origen en el plano complejo, así que las unidades son los puntos del anillo sobre el círculo de radio $1$. Como los puntos del anillo forman una red, como en la figura de [[Cuerpos cuadráticos]], el círculo solo puede pasar por una cantidad finita de ellos: cuatro en $\mathbb{Z}[i]$, seis en $\mathbb{Z}[\omega]$ y dos en los demás. Si $d>0$, en cambio, $N(a+b\sqrt{d})=a^2-db^2=\pm 1$ describe hipérbolas, que no son acotadas, y pueden pasar por infinitos puntos del anillo.
 
+![[numeros-unidades-en-el-circulo.svg|Tres redes de puntos azules en el plano complejo, cada una con el círculo de radio 1 dibujado en naranjo con línea punteada; en la red cuadrada de Z de i, el círculo pasa por cuatro puntos, 1, i, menos 1 y menos i; en la red triangular de Z de omega, pasa por seis puntos; en la red de Z de raíz de menos 5, cuyas filas están separadas por raíz de 5, pasa solo por 1 y menos 1; los puntos sobre el círculo están en naranjo|700]]
+
+*Las unidades de los anillos imaginarios son los puntos de la red sobre el círculo de radio $1$, en naranjo: cuatro en $\mathbb{Z}[i]$, seis en $\mathbb{Z}[\omega]$ y dos en $\mathbb{Z}[\sqrt{-5}]$, cuyas filas de puntos están a distancia $\sqrt{5}>1$ del eje real.*
+
 En los cuerpos cuadráticos reales pasa lo contrario: siempre hay infinitas unidades. Por ejemplo, las de $\mathbb{Z}[\sqrt{2}]$ son exactamente los $\pm(1+\sqrt{2})^n$ con $n \in \mathbb{Z}$. Que existan unidades distintas de $\pm 1$ equivale a que la **ecuación de Pell** $a^2-db^2=\pm 1$ tenga soluciones con $b \neq 0$, y en [[La ecuación de Pell]] demostramos que siempre las tiene, aunque la más pequeña puede ser enorme: para $d=61$, es $a=29718$, $b=3805$, con norma $-1$.
 
 ## Factorización en irreducibles

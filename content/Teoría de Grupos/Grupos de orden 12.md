@@ -36,6 +36,10 @@ Si $n_3=1$, el $3$-subgrupo de Sylow $P \cong \mathbb{Z}_3$ es normal. Sea $Q$ u
 
 **Si $Q \cong \mathbb{Z}_2 \times \mathbb{Z}_2$.** El trivial da $\mathbb{Z}_3 \times \mathbb{Z}_2 \times \mathbb{Z}_2 \cong \mathbb{Z}_6 \times \mathbb{Z}_2$. Un no trivial tiene como núcleo uno de los tres subgrupos de orden $2$ de $Q$, y hay uno para cada uno. Pero cualquier permutación de los tres elementos no nulos de $\mathbb{Z}_2 \times \mathbb{Z}_2$ es un automorfismo, porque la suma de dos distintos es siempre el tercero. Así, dos homomorfismos no triviales se obtienen uno del otro componiendo con un automorfismo de $Q$, y por **cambiar la acción por un automorfismo**, de [[Grupos de orden pq]], dan grupos isomorfos. Queda un solo grupo, que es $D_6$: en $D_6$, el subgrupo $\langle r^2 \rangle \cong \mathbb{Z}_3$ es normal, $\{e,r^3,s,r^3s\} \cong \mathbb{Z}_2 \times \mathbb{Z}_2$ lo complementa, y $s$ actúa invirtiendo $r^2$.
 
+![[grupos-orden-12-arbol.svg|Un árbol que parte de un grupo de orden 12 y se divide según si hay cuatro o un 3-subgrupo de Sylow; la primera rama termina en A4 y la segunda se divide según el 2-subgrupo de Sylow y según si la acción es trivial, terminando en Z12, Z3 semidirecto Z4, Z6 por Z2 y D6|680]]
+
+*El recorrido de la demostración. Cada rama termina en uno de los cinco grupos: los verdes son abelianos, porque vienen de la acción trivial, y los naranjos no lo son.*
+
 ## Son distintos
 
 Los cinco grupos no son isomorfos entre sí:

@@ -22,6 +22,10 @@ En el lenguaje de [[Teoría de Anillos/index|Teoría de Anillos]], un cuerpo es 
 - **Los enteros módulo un primo.** Sea $p$ primo y sea $\mathbb{Z}_p=\{[0],[1],\dots,[p-1]\}$, con $[a]+[b]=[a+b]$ y $[a]·[b]=[a·b]$, como en [[Grupo aditivo de enteros mod n]]. Entonces $\mathbb{Z}_p$ es un cuerpo, como demostramos abajo.
 - **$\mathbb{Z}_6$ no.** En $\mathbb{Z}_6$, $[2]·[3]=[6]=[0]$, así que el producto de dos elementos distintos de $0$ da $0$, y $(\mathbb{Z}_6 \setminus \{[0]\},·)$ ni siquiera es cerrado.
 
+![[cuerpos-tablas-z5-z6.svg|Las tablas de multiplicar de Z5 y de Z6 lado a lado; en la de Z5 cada fila distinta de la del 0 tiene exactamente un 1, marcado en turquesa, y ningún 0 fuera de la fila y la columna del 0; en la de Z6 las filas del 2, del 3 y del 4 no tienen ningún 1 y tienen ceros marcados en rojo|560]]
+
+*Las tablas de multiplicar de $\mathbb{Z}_5$ y de $\mathbb{Z}_6$. En $\mathbb{Z}_5$, cada fila distinta de la del $0$ tiene un $1$, en turquesa, que señala el inverso del elemento de esa fila. En $\mathbb{Z}_6$, las filas del $2$, del $3$ y del $4$ no tienen ningún $1$, y en cambio tienen ceros, en rojo, que vienen de multiplicar dos elementos distintos de $0$.*
+
 >[!general] Z_p es un cuerpo
 >>[!teorema] Teorema
 >> Si $p$ es primo, $\mathbb{Z}_p$ es un cuerpo.

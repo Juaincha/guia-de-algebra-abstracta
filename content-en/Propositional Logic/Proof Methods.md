@@ -77,6 +77,10 @@ which is $P(k+1)$. By the principle of induction, $P(n)$ is true for all $n \in 
 
 **Why both parts are needed.** An inductive step without a base case proves nothing: "if $k+1=k$, then $(k+1)+1=k+1$" is a true implication for every $k$, but $n+1=n$ is false for every $n$, because no domino falls first. And the inductive step has to hold for **every** $k$. A classic example of a mistake is "all horses have the same color", by induction on the number $n$ of horses in a group: the case $n=1$ is true, and to go from $k$ to $k+1$ we split the $k+1$ horses into the first $k$ and the last $k$, each of which has a single color by the induction hypothesis, and since the two groups share horses, all of them have the same color. The mistake is in the step from $k=1$ to $k+1=2$: the "first $k$" is the first horse and the "last $k$" is the second, and they share none. The chain of dominoes breaks between the first and the second.
 
+![[logica-induccion-caballos.svg|At the top, five circles numbered 1 to 5, with a blue bracket under the first four and an orange one over the last four, and circles 2, 3 and 4 in green; at the bottom, two circles, 1 and 2, with a blue bracket under the first and an orange one over the second|560]]
+
+*The inductive step for the horses. The blue bracket marks the first $k$ horses and the orange one the last $k$. With $k+1=5$ they share the green horses, which carry the color from one group to the other, but with $k+1=2$ they share none, and the argument does not connect the two groups.*
+
 There is a variant, **strong induction**, in which to deduce $P(k+1)$ we may assume not only $P(k)$ but $P(1),\dots,P(k)$ all at once. It is useful when the case $k+1$ relies on any earlier case, not necessarily the one immediately before.
 
 >[!general] Strong induction

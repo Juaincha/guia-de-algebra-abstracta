@@ -41,6 +41,10 @@ In [[Finite Abelian Groups]] the groups appear written with cyclic groups of pri
 
 For example, $\mathbb{Z}_2 \oplus \mathbb{Z}_6 \cong \mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}_3$, and $\mathbb{Z}_{12} \cong \mathbb{Z}_4 \oplus \mathbb{Z}_3$. Conversely, the invariant factors are obtained from the elementary divisors by gathering, for the last $d_k$, the highest power of each prime; for $d_{k-1}$, the next one; and so on. For example, with $\mathbb{Z}_2 \oplus \mathbb{Z}_2 \oplus \mathbb{Z}_4 \oplus \mathbb{Z}_3 \oplus \mathbb{Z}_9$, we order the powers of each prime from largest to smallest, $4,2,2$ and $9,3$, and multiply them by columns: $d_3=4·9=36$, $d_2=2·3=6$ and $d_1=2$. We get $\mathbb{Z}_2 \oplus \mathbb{Z}_6 \oplus \mathbb{Z}_{36}$, and indeed $2 \mid 6 \mid 36$.
 
+![[abelianos-de-divisores-a-factores.svg|A table with three columns. The row for p equal to 2 has 4, 2 and 2 in blue; the row for p equal to 3 has 9 and 3 in green and a 1 in gray; below a line with a times sign, the orange row has the products 36, 6 and 2, labeled d sub 3, d sub 2 and d sub 1, and next to it 2 divides 6 divides 36|460]]
+
+*The powers of $2$, in blue, and of $3$, in green, ordered from largest to smallest; where a power is missing we put a $1$, in gray. The product of each column, in orange, is an invariant factor, and since in each row the powers decrease from left to right, each product divides the one to its left.*
+
 ## How to compute
 
 An abelian group given by generators and relations is computed with the Smith normal form.

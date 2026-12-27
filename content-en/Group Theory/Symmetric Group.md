@@ -89,3 +89,19 @@ After this introduction, it is time to interpret the permutations of a set as a 
 > Having gathered the four axioms, $(S_n,\circ)$ is a group.
 
 This proof sheds light on how to find the inverse of permutations written in cycle notation: it is enough to write each cycle backwards. For example, the inverse of $\sigma=(13)(254)$ is $\sigma^{-1}=(31)(452)$, which is also written $(13)(245)$, starting each cycle with its smallest element. Let's check with $2$: $\sigma$ sends it to $5$, and $\sigma^{-1}$ sends $5$ back to $2$.
+
+## Exercises
+
+>[!ejercicio] Exercise
+> Let $\sigma=\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6\\ 2 & 4 & 6 & 1 & 3 & 5\end{pmatrix}$. Write $\sigma$ in cycle notation and find $\sigma^{-1}$, in cycle notation and in matrix notation.
+>>[!demostracion]- Solution
+>> Using the recipe: $1$ goes to $2$, $2$ goes to $4$ and $4$ goes back to $1$, which gives $(124)$. The smallest one left is $3$, which goes to $6$, $6$ goes to $5$ and $5$ goes back to $3$, which gives $(365)$. So $\sigma=(124)(365)$.
+>>
+>> For the inverse, we write each cycle backwards: $\sigma^{-1}=(421)(563)$, which, starting each cycle with its smallest element, is $(142)(356)$. In matrix notation, $\sigma^{-1}$ sends $1$ to $4$, $2$ to $1$, $3$ to $5$, $4$ to $2$, $5$ to $6$ and $6$ to $3$, so $\sigma^{-1}=\begin{pmatrix} 1 & 2 & 3 & 4 & 5 & 6\\ 4 & 1 & 5 & 2 & 6 & 3\end{pmatrix}$. It can also be obtained by swapping the two rows of $\sigma$ and sorting the columns by the top row. Let's check with $3$: $\sigma$ sends it to $6$, and $\sigma^{-1}$ sends $6$ back to $3$.
+
+>[!ejercicio] Exercise
+> In $S_4$, let $\tau=(1234)$. Compute $\tau^2$, $\tau^3$ and $\tau^4$, and conclude what $\tau^{-1}$ is.
+>>[!demostracion]- Solution
+>> $\tau$ sends each number to the next one, and $4$ to $1$. Then $\tau^2$ moves everything forward two places: $1 \mapsto 3$, $3 \mapsto 1$, $2 \mapsto 4$ and $4 \mapsto 2$, so $\tau^2=(13)(24)$. $\tau^3$ moves everything forward three places, which is the same as moving back one: $1 \mapsto 4$, $4 \mapsto 3$, $3 \mapsto 2$ and $2 \mapsto 1$, so $\tau^3=(1432)$. $\tau^4$ moves everything forward four places, and each number returns to its place, so $\tau^4=\mathrm{id}$.
+>>
+>> Since $\tau^3·\tau=\tau^4=\mathrm{id}$, the inverse of $\tau$ is $\tau^3=(1432)$. This agrees with the rule of writing the cycle backwards: $(4321)$, which starting with $1$ is $(1432)$.

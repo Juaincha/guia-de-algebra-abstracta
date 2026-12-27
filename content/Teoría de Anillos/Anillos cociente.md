@@ -58,6 +58,10 @@ Esto explica, por ejemplo, la regla de los nueves: como $10-1=9 \in 9\mathbb{Z}$
 - **Los cocientes triviales.** $R/R$ tiene un solo elemento, así que es el anillo cero, y $R/\{0\}$ tiene una clase por cada elemento, así que es una copia de $R$.
 - **Polinomios.** En $\mathbb{R}[x]$, el ideal $\langle x^2+1 \rangle$ da un cociente en el que $x^2+1$ es cero, es decir, en el que la clase de $x$ cumple $x^2=-1$. Este cociente es una copia de $\mathbb{C}$, como veremos en [[Anillos de polinomios]].
 
+![[anillos-cociente-z12-por-4.svg|A la izquierda los doce elementos de Z12 en un círculo, coloreados en cuatro colores que se repiten cada cuatro, y a la derecha cuatro círculos con las clases 0, 1, 2 y 3 barra en esos mismos colores, con una flecha pi entre ambos|600]]
+
+*El cociente $\mathbb{Z}_{12}/\langle [4] \rangle$. Cada color es una clase: turquesa para $\{0,4,8\}$, azul para $\{1,5,9\}$, verde para $\{2,6,10\}$ y naranja para $\{3,7,11\}$. La proyección $\pi$ manda cada elemento a su clase, y en el cociente quedan los cuatro elementos de la derecha.*
+
 ## Cómo se calcula en un cociente
 
 En la práctica, para operar en $R/I$ se eligen representantes, se opera con ellos en $R$, y al final se cambia el resultado por un representante más simple de la misma clase, sumándole o restándole elementos de $I$. El teorema de que **la multiplicación del cociente está bien definida** garantiza que el resultado no depende de los representantes elegidos.

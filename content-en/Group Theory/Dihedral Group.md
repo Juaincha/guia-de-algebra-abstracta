@@ -51,7 +51,7 @@ An immediate consequence is that $D_n$ is not abelian when $n \geq 3$. Multiplyi
 
 ## Proof with complex numbers
 
-So far none of these claims has been proved. There are several ways to prove the three fundamental properties, but I prefer to do it using complex numbers.
+So far none of these claims has been proved. There are several ways to prove the three fundamental properties, but I prefer to do it using complex numbers (see [[Complex Numbers]] and [[Polar Form and Roots of Unity]]).
 
 >[!teorema] Theorem
 > Let $P$ be a regular polygon with $n$ sides in the plane. Then:

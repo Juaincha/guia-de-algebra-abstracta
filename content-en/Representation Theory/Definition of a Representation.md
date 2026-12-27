@@ -5,7 +5,7 @@ An abstract group is easier to understand when we see it act. In [[Group Actions
 
 ## Review
 
-Recall from [[Homomorphisms and Isomorphisms]] that a group **homomorphism** is a function $\varphi: G \to H$ with $\varphi(ab)=\varphi(a)\varphi(b)$; it sends the identity to the identity and inverses to inverses. For a vector space $V$, the **general linear group** $GL(V)$ is the set of bijective linear maps $V \to V$ under composition. If $V=\mathbb{C}^n$, $GL(V)$ is the group $GL_n(\mathbb{C})$ of invertible $n \times n$ matrices.
+Recall from [[Homomorphisms and Isomorphisms]] that a group **homomorphism** is a function $\varphi: G \to H$ with $\varphi(ab)=\varphi(a)\varphi(b)$; it sends the identity to the identity and inverses to inverses. For a vector space $V$, the **general linear group** $GL(V)$ is the set of bijective linear maps $V \to V$ under composition. If $V=\mathbb{C}^n$, $GL(V)$ is the group $GL_n(\mathbb{C})$ of invertible $n \times n$ matrices (see [[Matrices]]).
 
 ## The Definition
 

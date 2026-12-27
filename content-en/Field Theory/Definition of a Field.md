@@ -22,6 +22,10 @@ In the language of [[Ring Theory/index|Ring Theory]], a field is a commutative r
 - **The integers modulo a prime.** Let $p$ be prime and let $\mathbb{Z}_p=\{[0],[1],\dots,[p-1]\}$, with $[a]+[b]=[a+b]$ and $[a]·[b]=[a·b]$, as in [[Additive Group of Integers mod n]]. Then $\mathbb{Z}_p$ is a field, as we prove below.
 - **Not $\mathbb{Z}_6$.** In $\mathbb{Z}_6$, $[2]·[3]=[6]=[0]$, so the product of two elements other than $0$ is $0$, and $(\mathbb{Z}_6 \setminus \{[0]\},·)$ is not even closed.
 
+![[cuerpos-tablas-z5-z6.svg|The multiplication tables of Z5 and of Z6 side by side; in the table of Z5, every row other than the row of 0 has exactly one 1, marked in turquoise, and no 0 outside the row and the column of 0; in the table of Z6, the rows of 2, 3 and 4 have no 1 and have zeros marked in red|560]]
+
+*The multiplication tables of $\mathbb{Z}_5$ and of $\mathbb{Z}_6$. In $\mathbb{Z}_5$, every row other than the row of $0$ has a $1$, in turquoise, which points to the inverse of the element of that row. In $\mathbb{Z}_6$, the rows of $2$, $3$ and $4$ have no $1$, and instead they have zeros, in red, which come from multiplying two elements other than $0$.*
+
 >[!general] Z_p is a field
 >>[!teorema] Theorem
 >> If $p$ is prime, $\mathbb{Z}_p$ is a field.

@@ -8,6 +8,10 @@ A projective module is one from which every homomorphism can be **lifted** throu
 >[!definicion] Definition
 > A module $I$ is **injective** if, for every injective homomorphism $f: A \to B$ and every homomorphism $\varphi: A \to I$, there is a homomorphism $\psi: B \to I$ with $\psi \circ f=\varphi$.
 
+![[homologica-extension-inyectivo.svg|A triangle with I at the top left, A at the bottom left and B at the bottom right; an arrow from 0 to A, an orange arrow f from A to B, a blue arrow phi from A up to I, and a dotted arrow psi from B to I|330]]
+
+*Given the orange injection $f$ and the blue homomorphism $\varphi$, the dotted arrow $\psi$ exists and closes the triangle: $\psi \circ f=\varphi$. It is the lifting triangle of projective modules, with the arrows reversed.*
+
 Thinking of $A$ as a submodule of $B$, via $f$, the definition says that every homomorphism defined on the submodule $A$ can be **extended** to all of $B$. For example, in linear algebra, every linear map defined on a subspace extends to the whole space: we complete a basis of the subspace to a basis of the space and send the rest of the basis to $0$. So **every vector space is injective** over its field. Over $\mathbb{Z}$ something very different happens.
 
 **$\mathbb{Z}$ is not injective.** Let $f: \mathbb{Z} \to \mathbb{Z}$ be multiplication by $2$, which is injective, and let $\varphi=\mathrm{id}: \mathbb{Z} \to \mathbb{Z}$. An extension $\psi$ would satisfy $\psi(2)=\psi(f(1))=\varphi(1)=1$, but $\psi(2)=2\psi(1)$ is even. In words: the identity homomorphism of the subgroup $2\mathbb{Z} \cong \mathbb{Z}$, which sends $2$ to $1$, does not extend to $\mathbb{Z}$, because that would require "dividing $1$ by $2$" inside $\mathbb{Z}$.

@@ -16,11 +16,13 @@ La guía está ordenada en tres niveles. Cada nivel usa lo que viene antes, así
 
 ## Fundamentos
 
-Lo que se necesita antes de empezar con el álgebra abstracta: el lenguaje de las demostraciones, las relaciones entre conjuntos y la aritmética de los enteros.
+Lo que se necesita antes de empezar con el álgebra abstracta: el lenguaje de las demostraciones, las relaciones entre conjuntos, la aritmética de los enteros, y los números complejos y las matrices.
 
 - **[[Lógica proposicional/index|Lógica proposicional]]:** los conectivos y sus tablas de verdad, los cuantificadores, los métodos de demostración y las álgebras de Boole.
 - **[[Relaciones/index|Relaciones]]:** los conjuntos, las relaciones de equivalencia, de orden y de tolerancia, las particiones, las funciones, los conjuntos numerables y el lema de Zorn, que reaparecen una y otra vez en el resto de la guía.
 - **[[Aritmética de los enteros/index|Aritmética de los enteros]]:** la divisibilidad, la división con resto, el máximo común divisor con el algoritmo de Euclides, los números primos y su factorización única, y las congruencias.
+- **[[Números complejos y matrices/index|Números complejos y matrices]]:** el plano complejo, la forma polar y las raíces de la unidad, el producto de matrices, el grupo $GL_n(K)$, los giros y reflexiones del plano, los determinantes y los valores propios.
+- **[[Símbolos y notación]]:** la tabla de los símbolos que usa la guía, con lo que significa cada uno y el artículo donde se define.
 
 ## Álgebra abstracta
 

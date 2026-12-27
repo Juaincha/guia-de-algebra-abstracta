@@ -119,3 +119,20 @@ De la misma forma, **inversos con exponentes** vale para todo $n \in \mathbb{Z}$
 >> Ahora, sea $s \in \mathbb{Z}^-$ tal que $s=-n$, donde $n\in \mathbb{N}$. Luego, $(a^m)^s=(a^m)^{-n}=((a^m)^n)^{-1}$. Como ya se demostró $(a^m)^n=a^{mn}$, sustituyendo: $((a^m)^n)^{-1}=(a^{mn})^{-1}=a^{-mn}$. Sustituyendo $-n=s$: $a^{-mn}=a^{ms}$. Por lo tanto $(a^m)^s=a^{ms}$, por lo que la propiedad se cumple para los exponentes negativos. Para incluir el $0$, notamos que $(a^m)^0=e=a^0=a^{m0}$, por lo que $(a^m)^0=a^{m0}$ y por lo tanto la propiedad se cumple para todo $n \in \mathbb{Z}$. Como $a\in G$ y $m\in \mathbb{Z}$ son arbitrarios, para todo $a\in G$, $m,n\in \mathbb{Z}$ se cumple $(a^m)^n=a^{mn}$.
 
 Estas propiedades básicas son suficientes para trabajar con grupos. A partir del próximo capítulo veremos grupos importantes en los que aplicar las propiedades que hemos aprendido hasta ahora.
+
+## Ejercicios
+
+>[!ejercicio] Ejercicio
+> Demuestra que, para todo $a,b,c \in G$, $(a·b·c)^{-1}=c^{-1}·b^{-1}·a^{-1}$.
+>>[!demostracion]- Solución
+>> Sean $a,b,c \in G$. Agrupando $a·b·c=(a·b)·c$ y usando el **inverso del producto** con los elementos $a·b$ y $c$, obtenemos $(a·b·c)^{-1}=c^{-1}·(a·b)^{-1}$. Usando otra vez el **inverso del producto**, ahora con $a$ y $b$, $(a·b)^{-1}=b^{-1}·a^{-1}$. Sustituyendo, $(a·b·c)^{-1}=c^{-1}·b^{-1}·a^{-1}$. Como en el ejemplo de vestirse, para deshacer tres pasos se deshace primero el último.
+
+>[!ejercicio] Ejercicio
+> Sea $a \in G$ tal que $a·a=a$. Demuestra que $a=e$.
+>>[!demostracion]- Solución
+>> Multiplicando $a·a=a$ a ambos lados por $a^{-1}$ por la izquierda, obtenemos $a^{-1}·a·a=a^{-1}·a$. Como $a^{-1}·a=e$, el lado izquierdo es $e·a=a$ y el lado derecho es $e$. Por lo tanto $a=e$. Es decir, el neutro es el único elemento de un grupo que no cambia al multiplicarlo por sí mismo.
+
+>[!ejercicio] Ejercicio
+> Supongamos que $a·a=e$ para todo $a \in G$. Demuestra que $G$ es abeliano.
+>>[!demostracion]- Solución
+>> Si $a·a=e$, entonces $a$ es un inverso de sí mismo, y por la **unicidad del inverso**, $a^{-1}=a$. Esto vale para todo elemento de $G$. Sean $a,b \in G$. Como $a·b$ también es un elemento de $G$, $(a·b)^{-1}=a·b$. Por el **inverso del producto**, $(a·b)^{-1}=b^{-1}·a^{-1}=b·a$. Por transitividad, $a·b=b·a$. Como $a$ y $b$ son arbitrarios, $G$ es abeliano.

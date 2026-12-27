@@ -38,6 +38,10 @@ $$
 
 Es raro a primera vista que un polinomio multiplique a un vector, pero no es más que una forma compacta de escribir combinaciones de $v$, $T(v)$, $T^2(v)$, etc. Este ejemplo es el que conecta los módulos con las matrices, en [[Matrices y formas canónicas]].
 
+![[modulos-operador-en-el-plano.svg|Un plano con cuadrícula y cuatro flechas desde el origen: en azul v igual a 1 1, en verde x por v igual a 2 3, en naranjo x al cuadrado por v igual a 4 9, y en morado x al cuadrado menos 1 por v igual a 3 8; una flecha gris punteada que representa menos v va de la punta naranja a la punta morada|380]]
+
+*Con $T(a,b)=(2a,3b)$, multiplicar por $x$ es aplicar $T$: de $v=(1,1)$, en azul, se pasa a $x\cdot v=(2,3)$, en verde, y a $x^2\cdot v=(4,9)$, en naranjo. Restando $v$, la flecha gris punteada, se llega a $(x^2-1)\cdot v=(3,8)$, en morado.*
+
 Este ejemplo muestra también que un módulo no es solo un grupo: es un grupo **junto con** una manera de multiplicar por escalares, y un mismo grupo puede ser módulo de varias maneras. El espacio $\mathbb{R}^2$ con $T=\mathrm{id}$ y con $T(a,b)=(2a,3b)$ son dos $\mathbb{R}[x]$-módulos distintos sobre el mismo grupo. En el primero, $x·v=v$ para todo $v$, y el polinomio $x-1$ anula a todo el módulo. En el segundo, $(x-1)·(1,1)=(2,3)-(1,1)=(1,2) \neq 0$, y lo que anula a todo el módulo es $(x-2)(x-3)$: $(x-2)(x-3)·(a,b)=(T-2)(T-3)(a,b)=(T-2)(-a,0)=(0,0)$. Así, toda la información sobre $T$ queda guardada en cómo actúa $x$, y estudiar el operador es lo mismo que estudiar su $K[x]$-módulo.
 
 ## Lo que cambia respecto de los espacios vectoriales

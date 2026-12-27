@@ -28,6 +28,10 @@ The norm turns questions about divisibility in $\mathcal{O}$ into questions abou
 
 The proof has a geometric reading. If $d<0$, the norm $N(\alpha)=|\alpha|^2$ is the square of the distance to the origin in the complex plane, so the units are the points of the ring on the circle of radius $1$. Since the points of the ring form a lattice, as in the figure in [[Quadratic Fields]], the circle can only pass through finitely many of them: four in $\mathbb{Z}[i]$, six in $\mathbb{Z}[\omega]$ and two in the others. If $d>0$, on the other hand, $N(a+b\sqrt{d})=a^2-db^2=\pm 1$ describes hyperbolas, which are not bounded, and they can pass through infinitely many points of the ring.
 
+![[numeros-unidades-en-el-circulo.svg|Three lattices of blue points in the complex plane, each with the circle of radius 1 drawn as a dashed orange line; in the square lattice of Z of i, the circle passes through four points, 1, i, minus 1 and minus i; in the triangular lattice of Z of omega, it passes through six points; in the lattice of Z of the square root of minus 5, whose rows are the square root of 5 apart, it passes only through 1 and minus 1; the points on the circle are orange|700]]
+
+*The units of the imaginary rings are the lattice points on the circle of radius $1$, in orange: four in $\mathbb{Z}[i]$, six in $\mathbb{Z}[\omega]$ and two in $\mathbb{Z}[\sqrt{-5}]$, whose rows of points are at distance $\sqrt{5}>1$ from the real axis.*
+
 In real quadratic fields the opposite happens: there are always infinitely many units. For example, those of $\mathbb{Z}[\sqrt{2}]$ are exactly the $\pm(1+\sqrt{2})^n$ with $n \in \mathbb{Z}$. The existence of units other than $\pm 1$ is equivalent to **Pell's equation** $a^2-db^2=\pm 1$ having solutions with $b \neq 0$, and in [[Pell's Equation]] we prove that it always has them, although the smallest one can be huge: for $d=61$, it is $a=29718$, $b=3805$, with norm $-1$.
 
 ## Factorization into irreducibles

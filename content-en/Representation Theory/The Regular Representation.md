@@ -40,6 +40,10 @@ That every irreducible appears at least once can also be seen without characters
 - **Abelian groups.** By [[Schur's Lemma]], all irreducibles have degree $1$, so there are exactly $|G|$ of them.
 - **Non-abelian groups of order $8$.** If $G$ is $D_4$ or $Q_8$, the degrees satisfy $\sum d_i^2=8$ with some $d_i=1$ and not all equal to $1$, because if they were all $1$, the matrices $\rho(g)$ of each irreducible would commute with each other, and since the regular representation is faithful and is equivalent to a sum of them, $G$ would be abelian. The only possibility is $1+1+1+1+4=8$: four irreducibles of degree $1$ and one of degree $2$.
 
+![[representaciones-regular-por-bloques.svg|Two grid matrices with colored blocks on the diagonal. The one for S sub 3, 6 by 6, has a turquoise 1 by 1 block, a blue 1 by 1 block and two orange 2 by 2 blocks. The one for D sub 4, 8 by 8, has four 1 by 1 blocks in turquoise, blue, green and purple, and two orange 2 by 2 blocks. Below, 1 squared plus 1 squared plus 2 squared equals 6, and 1 squared plus 1 squared plus 1 squared plus 1 squared plus 2 squared equals 8|640]]
+
+*In a suitable basis, each matrix of the regular representation is block diagonal. Each irreducible of degree $1$ occupies a $1 \times 1$ block, in turquoise, blue, green and purple, and the one of degree $2$ appears twice, in the two orange blocks. An irreducible of degree $d$ appears in $d$ blocks of size $d \times d$, which take up $d·d=d^2$ rows; since the matrix has $|G|$ rows, the squares of the degrees add up to $|G|$.*
+
 ## Exercises
 
 >[!ejercicio] Exercise

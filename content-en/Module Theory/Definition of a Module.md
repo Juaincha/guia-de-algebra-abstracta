@@ -38,6 +38,10 @@ $$
 
 It is strange at first sight for a polynomial to multiply a vector, but it is nothing more than a compact way of writing combinations of $v$, $T(v)$, $T^2(v)$, etc. This example is the one that connects modules with matrices, in [[Matrices and Canonical Forms]].
 
+![[modulos-operador-en-el-plano.svg|A plane with a grid and four arrows from the origin: in blue v equal to 1 1, in green x times v equal to 2 3, in orange x squared times v equal to 4 9, and in purple x squared minus 1 times v equal to 3 8; a dotted gray arrow representing minus v goes from the orange tip to the purple tip|380]]
+
+*With $T(a,b)=(2a,3b)$, multiplying by $x$ means applying $T$: from $v=(1,1)$, in blue, we go to $x\cdot v=(2,3)$, in green, and to $x^2\cdot v=(4,9)$, in orange. Subtracting $v$, the dotted gray arrow, we reach $(x^2-1)\cdot v=(3,8)$, in purple.*
+
 This example also shows that a module is not just a group: it is a group **together with** a way of multiplying by scalars, and the same group can be a module in several ways. The space $\mathbb{R}^2$ with $T=\mathrm{id}$ and with $T(a,b)=(2a,3b)$ gives two different $\mathbb{R}[x]$-modules on the same group. In the first, $x·v=v$ for every $v$, and the polynomial $x-1$ kills the whole module. In the second, $(x-1)·(1,1)=(2,3)-(1,1)=(1,2) \neq 0$, and what kills the whole module is $(x-2)(x-3)$: $(x-2)(x-3)·(a,b)=(T-2)(T-3)(a,b)=(T-2)(-a,0)=(0,0)$. So all the information about $T$ is stored in how $x$ acts, and studying the operator is the same as studying its $K[x]$-module.
 
 ## What changes compared to vector spaces

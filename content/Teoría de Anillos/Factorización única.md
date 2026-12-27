@@ -37,6 +37,10 @@ El recíproco también vale: en un DFU, todo irreducible es primo, como se pide 
 
 Para la existencia hay que evitar que un elemento se pueda partir para siempre: $a=a_1·b_1$, $a_1=a_2·b_2$, y así sin terminar. En $\mathbb{Z}$ es claro por qué no pasa: si partimos $60=2·30$, luego $30=2·15$ y $15=3·5$, cada factor que seguimos partiendo es más chico en valor absoluto, así que el proceso termina. En el lenguaje de ideales, cada paso agranda el ideal: $\langle 60 \rangle \subsetneq \langle 30 \rangle \subsetneq \langle 15 \rangle \subsetneq \langle 5 \rangle$, porque dividir por un factor que no es unidad da un generador del que el anterior es múltiplo. En un anillo cualquiera no hay un "tamaño" que baje, pero en un DIP las cadenas de ideales cumplen la siguiente propiedad, que hace el mismo trabajo.
 
+![[anillos-cadena-60.svg|Un árbol que parte el 60 en 2 por 30, el 30 en 2 por 15 y el 15 en 3 por 5, con los números que se siguen partiendo en azul y los primos en naranja, y a la derecha los ideales generados por 60, 30, 15 y 5, cada uno contenido estrictamente en el siguiente|560]]
+
+*Partir el $60$ hasta llegar a primos. Cada número azul se parte en un factor primo, en naranja, y otro factor que se sigue partiendo. A la derecha, los ideales generados por los factores que se siguen partiendo forman una cadena que crece en cada paso, y que se detiene cuando el factor es irreducible.*
+
 >[!general] Cadenas de ideales en un DIP
 >>[!teorema] Teorema
 >> Sea $R$ un DIP y sea $I_1 \subseteq I_2 \subseteq I_3 \subseteq \cdots$ una cadena de ideales de $R$. Luego existe $N$ tal que $I_n=I_N$ para todo $n \geq N$.

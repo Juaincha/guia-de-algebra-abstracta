@@ -53,6 +53,10 @@ $$
 $$
 Subir en $\mathbb{Z}$ es pasar a un divisor, y un número tiene finitos divisores. Bajar es pasar a un múltiplo, y eso se puede hacer para siempre.
 
+![[conmutativa-cadenas-de-ideales.svg|A la izquierda, un diagrama con los ideales de Z que contienen al generado por 12: abajo el 12, luego el 4 y el 6, luego el 2 y el 3, y arriba Z; la cadena 12, 6, 2, Z está rellena de turquesa y unida por flechas azules hacia arriba. A la derecha, una columna Z, 2, 4, 8 unida por flechas naranjas hacia abajo, que sigue con puntos suspensivos|520]]
+
+*A la izquierda, los ideales de $\mathbb{Z}$ que contienen a $\langle 12 \rangle$, con los más grandes arriba; en turquesa y azul, la cadena ascendente $\langle 12 \rangle \subsetneq \langle 6 \rangle \subsetneq \langle 2 \rangle \subsetneq \mathbb{Z}$, que llega a $\mathbb{Z}$ en tres pasos porque $12$ tiene finitos divisores. A la derecha, en naranja, la cadena descendente $\mathbb{Z} \supsetneq \langle 2 \rangle \supsetneq \langle 4 \rangle \supsetneq \cdots$, que no termina nunca.*
+
 Esta forma de la definición se usa así: para demostrar algo en un anillo noetheriano, se toma un ideal "lo más grande posible" con alguna propiedad, y la condición de cadena garantiza que existe.
 
 >[!general] Elementos maximales

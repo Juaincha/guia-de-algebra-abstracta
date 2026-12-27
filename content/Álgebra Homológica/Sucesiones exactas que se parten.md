@@ -26,6 +26,10 @@ La sección $s$ es la forma de "volver a meter" el cociente dentro de $B$: elige
 
 La retracción $r$ hace lo mismo desde el otro lado: es una forma de "proyectar" $B$ sobre la copia de $A$ que vive adentro, sin mover los elementos de esa copia. Y la condición 3 dice que, con cualquiera de las dos, $B$ es la suma directa de la copia de $A$ y una copia de $C$, de modo que $f$ es "meter $A$ como primera coordenada" y $g$ es "quedarse con la segunda coordenada".
 
+![[homologica-seccion-y-retraccion.svg|La sucesión 0, A, B, C, 0 en una fila, con una flecha azul f de A a B y una naranja g de B a C; por debajo, una flecha morada punteada r vuelve de B a A y una flecha verde punteada s vuelve de C a B|560]]
+
+*Las flechas $f$ y $g$, en azul y naranja, forman la sucesión exacta corta; las punteadas son una retracción $r$, en morado, con $r \circ f=\mathrm{id}_A$, y una sección $s$, en verde, con $g \circ s=\mathrm{id}_C$. El lema de partición dice que basta una de las dos para tener la otra.*
+
 La condición 3 pide más que $B \cong A \oplus C$: pide un isomorfismo que respete $f$ y $g$. La diferencia importa. Hay sucesiones que no se parten aunque $B$ sea isomorfo a $A \oplus C$ por algún otro isomorfismo, como en el último ejercicio; lo que no puede pasar es que $B$ **no** sea isomorfo a $A \oplus C$ y la sucesión se parta.
 
 ## Ejemplos

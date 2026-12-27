@@ -42,6 +42,10 @@ Dados dos funtores $F,G: \mathcal{C} \to \mathcal{D}$, escribimos $\mathrm{Nat}(
 
 La idea es que la identidad $\mathrm{id}_A$ es un elemento "universal" de $\mathrm{Hom}(A,A)$: toda flecha $\varphi: A \to X$ se obtiene de ella aplicando $\varphi_*$, así que basta saber a dónde va ella.
 
+![[categorias-yoneda-cuadrado.svg|A la izquierda, un cuadrado con Hom de A A arriba a la izquierda, Hom de A X arriba a la derecha, F de A abajo a la izquierda y F de X abajo a la derecha; las flechas horizontales azules son phi estrella y F de phi, y las verticales naranjas son eta sub A y eta sub X. A la derecha, el mismo cuadrado con elementos: la identidad de A va a phi, la identidad de A va a u, phi va a F de phi aplicado a u, y u va a F de phi aplicado a u|680]]
+
+*A la izquierda, la condición de naturalidad para $\varphi: A \to X$; a la derecha, lo que le pasa a $\mathrm{id}_A$ por los dos caminos. Yendo primero a la derecha, en azul, y luego hacia abajo, en naranjo, se llega a $\eta_X(\varphi)$; yendo primero hacia abajo y luego a la derecha, se llega a $F(\varphi)(u)$, en verde. Como el cuadrado conmuta, $\eta_X(\varphi)=F(\varphi)(u)$.*
+
 **Un ejemplo: las operaciones naturales en los anillos.** Sea $U: \mathbf{Ring} \to \mathbf{Set}$ el olvido, que está representado por $\mathbb{Z}[x]$. Una transformación natural $\eta: U \Rightarrow U$ es una "operación" que en cada anillo $R$ da una función $\eta_R: R \to R$, compatible con todos los homomorfismos: $\eta_S(\varphi(a))=\varphi(\eta_R(a))$ para todo $\varphi: R \to S$. Por ejemplo, $a \mapsto a^2+3a$ es una, porque los homomorfismos respetan sumas y productos. El lema dice que no hay otras: todas son de la forma $a \mapsto p(a)$ con $p \in \mathbb{Z}[x]$. La demostración, en este caso, es la del lema. Sea $p=\eta_{\mathbb{Z}[x]}(x)$, la imagen de la variable en el anillo de polinomios. Dado $a \in R$, sea $\varphi_a: \mathbb{Z}[x] \to R$ el homomorfismo de evaluación, con $\varphi_a(x)=a$. La naturalidad para $\varphi_a$ da
 $$
 \eta_R(a)=\eta_R(\varphi_a(x))=\varphi_a\big(\eta_{\mathbb{Z}[x]}(x)\big)=\varphi_a(p)=p(a).
